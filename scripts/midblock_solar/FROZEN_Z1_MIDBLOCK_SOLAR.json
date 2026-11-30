@@ -1,0 +1,331 @@
+{
+ "all_rows_sha256": "17f85294bf0aa5b11d83f1165a52c67f22d14e99ed6e4ce0538cd1ec26b124b5",
+ "block": "midblock_8_23",
+ "bos_policy": {
+  "bos_in_ids": true,
+  "bos_token_id": 1,
+  "ids_equal": true,
+  "note": "BOS doklejany ręcznie na początku każdego promptu dla obu modeli (jak SOLAR_E3B_CUDA_MAIN / run_e3b_solar.py)"
+ },
+ "code_sha256": "72dcd60843bd2768c3f8f9551cd57e77a11729cd137c53bc1fac8d051cdbf8d5",
+ "control_rule": {
+  "ctrl_joint": "(L, ctrl_L_matched) + (L+16, ctrl_L16_matched)",
+  "matched": "najbliższy neuron tej samej warstwy wg |log(|act|_j/|act|_n)| + |log(||w_down_j||/||w_down_n||)| w base_pass TEST (bez użycia pos/neg/efektu)",
+  "random": "losowy indeks z warstwy (seed=20261129), rozłączny z celami i innymi losowymi"
+ },
+ "counts_per_task": {
+  "num_close": 5,
+  "pronoun_distract": 3,
+  "sva_was": 4,
+  "yesno": 3
+ },
+ "created_at": "2026-11-29 17:41:48",
+ "expected_model_revisions": {
+  "Mistral-7B-v0.1": {
+   "config.json": "cf25cdf4719f181d1d1d371973285d9afe9afde0d0c6a6fd48de857555ce1e0d",
+   "model.safetensors.index.json": "c94ab46aaf5fcca44720c10bcc498c1b0d9759d47534a396e3512edc451ebd06",
+   "tokenizer.json": "11c08db21487c885d8c792180f0be237f6a261b89a46f128a6a80a3aa4bd1720",
+   "tokenizer.model": "dadfd56d766715c61d2ef780a525ab43b8e6da4de6865bda3d95fdef5e134055",
+   "tokenizer_config.json": "ddb008229511e51607002ffe28925001c4a9ca4177dc4de3a655d085cc610b99"
+  },
+  "SOLAR-10.7B-v1.0": {
+   "config.json": "23e8200df67a48ebb6cdef348d7d8103b59733e2061c29a55e189278a8e84d0f",
+   "model.safetensors.index.json": "bf5eb0b288bc70f9d6257e89b905a65329d35b47805e56e4c9d9e96f6c653758",
+   "tokenizer.json": "fc4f0bd70b3709312d9d1d9e5ba674794b6bc5abc17429897a540f93882f25fc",
+   "tokenizer.model": "dadfd56d766715c61d2ef780a525ab43b8e6da4de6865bda3d95fdef5e134055",
+   "tokenizer_config.json": "1eb08ee1890af18ddbc89717907e8e942e0af812dbebfc762e813478863f73a1"
+  }
+ },
+ "expected_shard_sizes": {
+  "Mistral-7B-v0.1": {
+   "model-00001-of-00002.safetensors": 9942981696,
+   "model-00002-of-00002.safetensors": 4540516344
+  },
+  "SOLAR-10.7B-v1.0": {
+   "model-00001-of-00005.safetensors": 4943162240,
+   "model-00002-of-00005.safetensors": 4999819232,
+   "model-00003-of-00005.safetensors": 4915916080,
+   "model-00004-of-00005.safetensors": 4915916080,
+   "model-00005-of-00005.safetensors": 1688284744
+  }
+ },
+ "manifest_sha256": "924c333bb0a63753bbd13fc29665908db75aad5076251f9a2836d94186143928",
+ "models": {
+  "child": "SOLAR-10.7B-v1.0",
+  "parent": "Mistral-7B-v0.1"
+ },
+ "name": "lineage_v5_midblock_solar_pilot_Z1",
+ "pairs": [
+  {
+   "L": 20,
+   "a_sel_by_class": {
+    "no": -0.7242968678474426,
+    "yes": -0.8019163012504578
+   },
+   "a_sel_target_cls": -0.8019163012504578,
+   "clone_1_L": 20,
+   "clone_2_L": 36,
+   "ctrl_L16_random": 3165,
+   "ctrl_L_random": 13805,
+   "n": 14286,
+   "pair_id": "P01_num_close_L20N14286",
+   "target_cls": "yes",
+   "task": "num_close"
+  },
+  {
+   "L": 21,
+   "a_sel_by_class": {
+    "no": -0.5158736109733582,
+    "yes": 0.2854137122631073
+   },
+   "a_sel_target_cls": -0.5158736109733582,
+   "clone_1_L": 21,
+   "clone_2_L": 37,
+   "ctrl_L16_random": 2292,
+   "ctrl_L_random": 12411,
+   "n": 12485,
+   "pair_id": "P02_yesno_L21N12485",
+   "target_cls": "no",
+   "task": "yesno"
+  },
+  {
+   "L": 21,
+   "a_sel_by_class": {
+    "pl": 0.03420371189713478,
+    "sg": 0.20799396932125092
+   },
+   "a_sel_target_cls": 0.20799396932125092,
+   "clone_1_L": 21,
+   "clone_2_L": 37,
+   "ctrl_L16_random": 3912,
+   "ctrl_L_random": 5823,
+   "n": 8324,
+   "pair_id": "P03_sva_was_L21N8324",
+   "target_cls": "sg",
+   "task": "sva_was"
+  },
+  {
+   "L": 23,
+   "a_sel_by_class": {
+    "female": 0.34242939949035645,
+    "male": -0.0022473286371678114
+   },
+   "a_sel_target_cls": 0.34242939949035645,
+   "clone_1_L": 23,
+   "clone_2_L": 39,
+   "ctrl_L16_random": 12211,
+   "ctrl_L_random": 3261,
+   "n": 6372,
+   "pair_id": "P04_pronoun_distract_L23N6372",
+   "target_cls": "female",
+   "task": "pronoun_distract"
+  },
+  {
+   "L": 17,
+   "a_sel_by_class": {
+    "no": 0.371169775724411,
+    "yes": -0.7911348342895508
+   },
+   "a_sel_target_cls": -0.7911348342895508,
+   "clone_1_L": 17,
+   "clone_2_L": 33,
+   "ctrl_L16_random": 9999,
+   "ctrl_L_random": 5102,
+   "n": 13329,
+   "pair_id": "P05_num_close_L17N13329",
+   "target_cls": "yes",
+   "task": "num_close"
+  },
+  {
+   "L": 18,
+   "a_sel_by_class": {
+    "no": 0.23044545948505402,
+    "yes": -0.38457775115966797
+   },
+   "a_sel_target_cls": -0.38457775115966797,
+   "clone_1_L": 18,
+   "clone_2_L": 34,
+   "ctrl_L16_random": 8798,
+   "ctrl_L_random": 11026,
+   "n": 9145,
+   "pair_id": "P06_yesno_L18N9145",
+   "target_cls": "yes",
+   "task": "yesno"
+  },
+  {
+   "L": 22,
+   "a_sel_by_class": {
+    "pl": -0.16189606487751007,
+    "sg": 0.16998909413814545
+   },
+   "a_sel_target_cls": 0.16998909413814545,
+   "clone_1_L": 22,
+   "clone_2_L": 38,
+   "ctrl_L16_random": 6575,
+   "ctrl_L_random": 11212,
+   "n": 8309,
+   "pair_id": "P07_sva_was_L22N8309",
+   "target_cls": "sg",
+   "task": "sva_was"
+  },
+  {
+   "L": 23,
+   "a_sel_by_class": {
+    "female": -0.21084921061992645,
+    "male": -0.031969986855983734
+   },
+   "a_sel_target_cls": -0.21084921061992645,
+   "clone_1_L": 23,
+   "clone_2_L": 39,
+   "ctrl_L16_random": 7440,
+   "ctrl_L_random": 7796,
+   "n": 8667,
+   "pair_id": "P08_pronoun_distract_L23N8667",
+   "target_cls": "female",
+   "task": "pronoun_distract"
+  },
+  {
+   "L": 18,
+   "a_sel_by_class": {
+    "no": 0.5092269778251648,
+    "yes": -0.47722649574279785
+   },
+   "a_sel_target_cls": 0.5092269778251648,
+   "clone_1_L": 18,
+   "clone_2_L": 34,
+   "ctrl_L16_random": 10761,
+   "ctrl_L_random": 12735,
+   "n": 12579,
+   "pair_id": "P09_num_close_L18N12579",
+   "target_cls": "no",
+   "task": "num_close"
+  },
+  {
+   "L": 20,
+   "a_sel_by_class": {
+    "no": 0.2444530874490738,
+    "yes": -0.21697558462619781
+   },
+   "a_sel_target_cls": 0.2444530874490738,
+   "clone_1_L": 20,
+   "clone_2_L": 36,
+   "ctrl_L16_random": 554,
+   "ctrl_L_random": 3424,
+   "n": 2221,
+   "pair_id": "P10_yesno_L20N2221",
+   "target_cls": "no",
+   "task": "yesno"
+  },
+  {
+   "L": 18,
+   "a_sel_by_class": {
+    "pl": -0.12994162738323212,
+    "sg": -0.08572891354560852
+   },
+   "a_sel_target_cls": -0.12994162738323212,
+   "clone_1_L": 18,
+   "clone_2_L": 34,
+   "ctrl_L16_random": 7790,
+   "ctrl_L_random": 13363,
+   "n": 8505,
+   "pair_id": "P11_sva_was_L18N8505",
+   "target_cls": "pl",
+   "task": "sva_was"
+  },
+  {
+   "L": 20,
+   "a_sel_by_class": {
+    "female": 0.013773509301245213,
+    "male": -0.10180571675300598
+   },
+   "a_sel_target_cls": -0.10180571675300598,
+   "clone_1_L": 20,
+   "clone_2_L": 36,
+   "ctrl_L16_random": 10298,
+   "ctrl_L_random": 2996,
+   "n": 428,
+   "pair_id": "P12_pronoun_distract_L20N428",
+   "target_cls": "male",
+   "task": "pronoun_distract"
+  },
+  {
+   "L": 18,
+   "a_sel_by_class": {
+    "no": -0.28595849871635437,
+    "yes": 0.21188855171203613
+   },
+   "a_sel_target_cls": -0.28595849871635437,
+   "clone_1_L": 18,
+   "clone_2_L": 34,
+   "ctrl_L16_random": 2002,
+   "ctrl_L_random": 1168,
+   "n": 10681,
+   "pair_id": "P13_num_close_L18N10681",
+   "target_cls": "no",
+   "task": "num_close"
+  },
+  {
+   "L": 19,
+   "a_sel_by_class": {
+    "pl": -0.07044849544763565,
+    "sg": -0.1168041005730629
+   },
+   "a_sel_target_cls": -0.1168041005730629,
+   "clone_1_L": 19,
+   "clone_2_L": 35,
+   "ctrl_L16_random": 13919,
+   "ctrl_L_random": 896,
+   "n": 9981,
+   "pair_id": "P14_sva_was_L19N9981",
+   "target_cls": "sg",
+   "task": "sva_was"
+  },
+  {
+   "L": 18,
+   "a_sel_by_class": {
+    "no": -0.1218944787979126,
+    "yes": 0.22877608239650726
+   },
+   "a_sel_target_cls": 0.22877608239650726,
+   "clone_1_L": 18,
+   "clone_2_L": 34,
+   "ctrl_L16_random": 1574,
+   "ctrl_L_random": 8152,
+   "n": 8429,
+   "pair_id": "P15_num_close_L18N8429",
+   "target_cls": "yes",
+   "task": "num_close"
+  }
+ ],
+ "pairs_sha256": "326044f8a15d214db58218e908a209f37b6597859d678c5a5b38a8419e266800",
+ "selection_rule": {
+  "a_sel_min_abs": 0.1,
+  "layers": "8..23",
+  "max_per_task": 5,
+  "n_pairs": 15,
+  "ordering": "round-robin po zadaniach wg malejącego max|a| na SEL, unikalne (L, n)",
+  "source": "runs/SOLAR_E3B_RUNPOD_20261129/SOLAR_E3B_CUDA_MAIN/dla_Mistral-7B-v0.1_*.npz (SEL wyłącznie, zero podglądania SOLAR-10.7B-v1.0)"
+ },
+ "source_sha256": {
+  "analysis\\families_20261118\\dus_map_SOLAR.json": "f3411271bac1d4ca1e3e0d6aa71b081f7766aebccdf4956c3076545b96eec7b2",
+  "analysis\\lineage_v5_20261121\\FROZEN_E3b_SOLAR.json": "5e669a1b7b5065ae32641e4b10467f2343d48046f4c8dd44f79b5dfe5e502f30",
+  "runs\\SOLAR_E3B_RUNPOD_20261129\\SOLAR_E3B_CUDA_MAIN\\dla_Mistral-7B-v0.1_num_close.npz": "72e5ea846e4d6ca6f6e31080eb103a30def8ef571757bb5ddbce3c4f481a1477",
+  "runs\\SOLAR_E3B_RUNPOD_20261129\\SOLAR_E3B_CUDA_MAIN\\dla_Mistral-7B-v0.1_pronoun_distract.npz": "ad0207a6f773bb9577c95a6620f7fd24c11339232705bbd3983fb5b0501ac94b",
+  "runs\\SOLAR_E3B_RUNPOD_20261129\\SOLAR_E3B_CUDA_MAIN\\dla_Mistral-7B-v0.1_sva_was.npz": "5fb57ab615a254536a8c52bca5668f59f3512f950bd9a5ac8ba302e0b326a625",
+  "runs\\SOLAR_E3B_RUNPOD_20261129\\SOLAR_E3B_CUDA_MAIN\\dla_Mistral-7B-v0.1_yesno.npz": "c392945d8d1e810b204cdf55badae173c61756a4eca8d5b36153ffa52e993f7a",
+  "runs\\SOLAR_E3B_RUNPOD_20261129\\SOLAR_E3B_CUDA_MAIN\\tasks_E3_Yi.json": "1036cdd78ed0e1647205abf9ba2cbd5639349586146a44c5dd6792b27d5dc0e5"
+ },
+ "tasks": [
+  "num_close",
+  "yesno",
+  "sva_was",
+  "pronoun_distract"
+ ],
+ "test_row_counts": {
+  "num_close": 96,
+  "pronoun_distract": 88,
+  "sva_was": 96,
+  "yesno": 96
+ },
+ "test_rows_sha256": "5f2110b81a0cd3cc0f2ed63c29d58759cffd3dfb16eae827c69a4b5c95a0b099"
+}

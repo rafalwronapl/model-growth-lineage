@@ -1,0 +1,46 @@
+{
+ "files": {
+  "run_e3b_solar.py": "7e3e99458264bc7a7fcfe2f434674fe3f1f13b7ea1826d376aefa454667eb32e",
+  "waiter_e3b_solar.py": "6496def5f937f86d80faaa575251faa7bb0a7839b55cec00d2666d3c478ffc3f",
+  "freeze_e3b_solar.py": "58157b9bb32b3d62067373602a17f63b3245a780759887a1d812e3a31f695987",
+  "PREREG_E3b_SOLAR.md": "10e629bc5b39d5ff028326f669e93263216134c671dfc27382d632818118bb65",
+  "run_e3b.py": "7867fb4b979464871a4714937f8cd9eb10a0f456b59c45f783b2e432ddb2f041",
+  "analyze_e3b.py": "f4310b55a759fe41ce7eb23aac8aa52fa6fa81608d1881bd075179f6a14679c8",
+  "e3_tasks.py": "11a84c5dfc78db1c54b7c130a9ee0ee8b434ee4a8a60ebcfb59eef49dadb02aa",
+  "RECENZJA_OPUS_E3b_SOLAR.md": "f0210d89878070ac76aba50bc3e37065a930012d44d0c615a83dc4e1b56477b1"
+ },
+ "frozen_e3_sha": "7602766f5d667f55794783e1473b06065b700a5f9a7d7878730e71db0b94a1a5",
+ "frozen_e3b_sha": "3412ffa62f1e0fa7e4f928e18d90ec87f7b8c86891a9e8db6132a23bbb58ffcc",
+ "revisions": {
+  "Mistral-7B-v0.1": {
+   "config.json": "cf25cdf4719f181d1d1d371973285d9afe9afde0d0c6a6fd48de857555ce1e0d",
+   "model.safetensors.index.json": "c94ab46aaf5fcca44720c10bcc498c1b0d9759d47534a396e3512edc451ebd06",
+   "tokenizer.json": "11c08db21487c885d8c792180f0be237f6a261b89a46f128a6a80a3aa4bd1720",
+   "tokenizer.model": "dadfd56d766715c61d2ef780a525ab43b8e6da4de6865bda3d95fdef5e134055",
+   "tokenizer_config.json": "ddb008229511e51607002ffe28925001c4a9ca4177dc4de3a655d085cc610b99"
+  },
+  "SOLAR-10.7B-v1.0": {
+   "config.json": "23e8200df67a48ebb6cdef348d7d8103b59733e2061c29a55e189278a8e84d0f",
+   "model.safetensors.index.json": "bf5eb0b288bc70f9d6257e89b905a65329d35b47805e56e4c9d9e96f6c653758",
+   "tokenizer.json": "fc4f0bd70b3709312d9d1d9e5ba674794b6bc5abc17429897a540f93882f25fc",
+   "tokenizer.model": "dadfd56d766715c61d2ef780a525ab43b8e6da4de6865bda3d95fdef5e134055",
+   "tokenizer_config.json": "1eb08ee1890af18ddbc89717907e8e942e0af812dbebfc762e813478863f73a1"
+  }
+ },
+ "shard_sizes": {
+  "Mistral-7B-v0.1": {
+   "model-00001-of-00002.safetensors": 9942981696,
+   "model-00002-of-00002.safetensors": 4540516344
+  },
+  "SOLAR-10.7B-v1.0": {
+   "model-00001-of-00005.safetensors": 4943162240,
+   "model-00002-of-00005.safetensors": 4999819232,
+   "model-00003-of-00005.safetensors": 4915916080,
+   "model-00004-of-00005.safetensors": 4915916080,
+   "model-00005-of-00005.safetensors": 1688284744
+  }
+ },
+ "start_condition": "po wyniku E3b Yi (E3b/WYNIK_E3b.json); przy pora\u017cce regu\u0142y N aneks ANEKS_E3b_SOLAR*.md przed startem",
+ "time": "2026-11-25 15:48:50",
+ "tag": "freeze/lineage_E3b_SOLAR/1"
+}

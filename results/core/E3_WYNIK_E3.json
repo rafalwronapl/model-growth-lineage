@@ -1,0 +1,217 @@
+{
+ "label": "TEST",
+ "prereg": "PREREG_E3_Yi.md (Z1: FROZEN_E3.json, Z2: FROZEN_Z2_E3.json, Z3: FROZEN_Z3_E3.json)",
+ "gate": {
+  "accuracy_SEL": {
+   "gender_analogy": [
+    0.9375,
+    0.9583333333333334
+   ],
+   "gender_noun_pronoun": [
+    1.0,
+    1.0
+   ],
+   "num_close": [
+    0.9895833333333334,
+    1.0
+   ],
+   "plural_after_num": [
+    1.0,
+    1.0
+   ],
+   "pronoun_distract": [
+    1.0,
+    1.0
+   ],
+   "sentiment": [
+    0.7291666666666666,
+    0.6041666666666666
+   ],
+   "sva_has": [
+    1.0,
+    1.0
+   ],
+   "sva_long": [
+    1.0,
+    1.0
+   ],
+   "sva_probably": [
+    1.0,
+    1.0
+   ],
+   "sva_that": [
+    0.9895833333333334,
+    1.0
+   ],
+   "sva_was": [
+    1.0,
+    1.0
+   ],
+   "tense": [
+    1.0,
+    0.9791666666666666
+   ],
+   "truefalse": [
+    0.5729166666666666,
+    0.7083333333333334
+   ],
+   "truefalse_neg": [
+    0.59375,
+    0.5833333333333334
+   ],
+   "yesno": [
+    1.0,
+    1.0
+   ]
+  },
+  "cat": {
+   "gender_analogy": "gender",
+   "gender_noun_pronoun": "gender",
+   "num_close": "sequence",
+   "plural_after_num": "syntax",
+   "pronoun_distract": "gender",
+   "sentiment": "lexical",
+   "sva_has": "syntax",
+   "sva_long": "syntax",
+   "sva_probably": "syntax",
+   "sva_that": "syntax",
+   "sva_was": "syntax",
+   "tense": "syntax",
+   "truefalse": "logic",
+   "truefalse_neg": "logic",
+   "yesno": "logic"
+  },
+  "n_selected": 4,
+  "rule": "awaryjna: najbliższe oknu do 4 (nasycone)",
+  "saturated": [
+   "gender_analogy",
+   "sva_long"
+  ],
+  "selected": [
+   "sva_long",
+   "truefalse_neg",
+   "gender_analogy",
+   "sentiment"
+  ],
+  "table": [
+   {
+    "acc_child": 1.0,
+    "acc_parent": 1.0,
+    "cat": "syntax",
+    "task": "sva_long"
+   },
+   {
+    "acc_child": 1.0,
+    "acc_parent": 1.0,
+    "cat": "gender",
+    "task": "pronoun_distract"
+   },
+   {
+    "acc_child": 0.5833333333333334,
+    "acc_parent": 0.59375,
+    "cat": "logic",
+    "task": "truefalse_neg"
+   },
+   {
+    "acc_child": 1.0,
+    "acc_parent": 0.9895833333333334,
+    "cat": "sequence",
+    "task": "num_close"
+   },
+   {
+    "acc_child": 0.9583333333333334,
+    "acc_parent": 0.9375,
+    "cat": "gender",
+    "task": "gender_analogy"
+   },
+   {
+    "acc_child": 1.0,
+    "acc_parent": 1.0,
+    "cat": "gender",
+    "task": "gender_noun_pronoun"
+   },
+   {
+    "acc_child": 1.0,
+    "acc_parent": 1.0,
+    "cat": "syntax",
+    "task": "plural_after_num"
+   },
+   {
+    "acc_child": 0.6041666666666666,
+    "acc_parent": 0.7291666666666666,
+    "cat": "lexical",
+    "task": "sentiment"
+   },
+   {
+    "acc_child": 1.0,
+    "acc_parent": 1.0,
+    "cat": "syntax",
+    "task": "sva_has"
+   },
+   {
+    "acc_child": 1.0,
+    "acc_parent": 1.0,
+    "cat": "syntax",
+    "task": "sva_probably"
+   },
+   {
+    "acc_child": 1.0,
+    "acc_parent": 0.9895833333333334,
+    "cat": "syntax",
+    "task": "sva_that"
+   },
+   {
+    "acc_child": 1.0,
+    "acc_parent": 1.0,
+    "cat": "syntax",
+    "task": "sva_was"
+   },
+   {
+    "acc_child": 0.9791666666666666,
+    "acc_parent": 1.0,
+    "cat": "syntax",
+    "task": "tense"
+   },
+   {
+    "acc_child": 0.7083333333333334,
+    "acc_parent": 0.5729166666666666,
+    "cat": "logic",
+    "task": "truefalse"
+   },
+   {
+    "acc_child": 1.0,
+    "acc_parent": 1.0,
+    "cat": "logic",
+    "task": "yesno"
+   }
+  ]
+ },
+ "flow_parent": {
+  "cells": 26,
+  "cells_CM": 0,
+  "neurons_CD": 0,
+  "neurons_CM": 0,
+  "neurons_CM_dup_block": 0,
+  "neurons_CM_shift_block": 0,
+  "partners_shared": 0,
+  "targets": 20,
+  "tasks_CM": 0,
+  "unique_partners": 0
+ },
+ "flow_child": {
+  "cells": 0,
+  "copies": 0,
+  "copies_qualify": 0,
+  "neurons_CD": 0,
+  "neurons_triples": 0,
+  "sign_change": 0,
+  "tasks_triples": 0,
+  "triples": 0,
+  "unique_child_partners": 0
+ },
+ "main_CM": {
+  "verdict": "NIEDOSTATECZNA LICZEBNOŚĆ",
+  "status": "licznik po P3 < 12 neuronów lub < 3 zadania"
+ },
+ "verdict": "NIEDOSTATECZNA LICZEBNOŚĆ"
+}

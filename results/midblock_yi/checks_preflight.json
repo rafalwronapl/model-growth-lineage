@@ -1,0 +1,32 @@
+{
+ "PASS": true,
+ "metrics": {
+  "base_margin_max_abs_diff": 3.814697265625e-06,
+  "clone_1_max_abs_a_diff": 8.344650268554688e-07,
+  "clone_1_max_abs_d_diff": 5.245208740234375e-06,
+  "clone_2_max_abs_a_diff": 4.5299530029296875e-06,
+  "clone_2_max_abs_d_diff": 3.933906555175781e-06,
+  "effect_clone_1_abs_mean": 5.884403895586729,
+  "effect_clone_2_abs_mean": 4.312358770519495,
+  "effect_joint_abs_mean": 7.116265323013067,
+  "joint_diff_from_sum_max": 7.224626660346985,
+  "joint_l2_act_capture_max_diff": 6.705522537231445e-08,
+  "joint_max_abs_d_diff": 3.993511199951172e-06,
+  "kv_check_max_abs_diff": 5.364418029785156e-07,
+  "sham_joint_max_abs_d": 9.5367431640625e-07,
+  "sham_single_max_abs_a": 0.0,
+  "sham_single_max_abs_d": 9.5367431640625e-07
+ },
+ "mini_model": {
+  "dtype": "float32",
+  "l1": 2,
+  "l2": 18,
+  "layers": 20,
+  "n1": 7,
+  "n2": 19
+ },
+ "parity_pass": true,
+ "sham_pass": true,
+ "time": "2026-11-29 18:24:58",
+ "tol": 1e-05
+}

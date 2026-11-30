@@ -1,0 +1,22 @@
+{
+ "calib": [],
+ "cells": [],
+ "counts": {
+  "cells": 0,
+  "copies": 0,
+  "copies_qualify": 0,
+  "neurons_CD": 0,
+  "neurons_triples": 0,
+  "sign_change": 0,
+  "tasks_triples": 0,
+  "triples": 0,
+  "unique_child_partners": 0
+ },
+ "ff": 0,
+ "frozen_sha": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+ "layers": [],
+ "model": "Yi-9B",
+ "skipped": "licznik po P3 < 12 neuronów lub < 3 zadania",
+ "tasks": [],
+ "valid1": []
+}

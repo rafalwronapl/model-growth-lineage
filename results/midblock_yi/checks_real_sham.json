@@ -1,0 +1,22 @@
+{
+ "Yi-6B_num_close": {
+  "L": 22,
+  "PASS": true,
+  "kind": "single",
+  "kv_check_max": 6.103515625e-05,
+  "max_abs_d": 1.6093254089355469e-06,
+  "model": "Yi-6B",
+  "n": 2301,
+  "task": "num_close"
+ },
+ "Yi-9B_num_close": {
+  "L": 22,
+  "PASS": true,
+  "kind": "joint_L_plus_L16",
+  "kv_check_max": 3.0517578125e-05,
+  "max_abs_d": 3.0994415283203125e-06,
+  "model": "Yi-9B",
+  "n": 2301,
+  "task": "num_close"
+ }
+}

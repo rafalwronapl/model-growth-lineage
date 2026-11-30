@@ -1,0 +1,1182 @@
+{
+ "cells": [
+  {
+   "a": -7.997244358062744,
+   "a_pred": -7.994842529296875,
+   "cd": false,
+   "cls": "no",
+   "cos": null,
+   "d_pred": -3.48701548576355,
+   "l": 20,
+   "n": 4548,
+   "n_candidates": 0,
+   "partner": null,
+   "r_parent": 0.5638418801889493,
+   "rank": null,
+   "task": "yesno"
+  },
+  {
+   "a": 7.749056339263916,
+   "a_pred": 7.762691497802734,
+   "cd": false,
+   "cls": "yes",
+   "cos": null,
+   "d_pred": 3.1645584106445312,
+   "l": 20,
+   "n": 4548,
+   "n_candidates": 0,
+   "partner": null,
+   "r_parent": 0.5923374757917053,
+   "rank": null,
+   "task": "yesno"
+  },
+  {
+   "a": 3.482579469680786,
+   "a_pred": 3.4872844219207764,
+   "cd": false,
+   "cls": "no",
+   "cos": null,
+   "d_pred": 2.9393508434295654,
+   "l": 22,
+   "n": 1502,
+   "n_candidates": 0,
+   "partner": null,
+   "r_parent": 0.1571232833912103,
+   "rank": null,
+   "task": "yesno"
+  },
+  {
+   "a": -3.479506731033325,
+   "a_pred": -3.486609697341919,
+   "cd": false,
+   "cls": "yes",
+   "cos": null,
+   "d_pred": -3.3022146224975586,
+   "l": 22,
+   "n": 1502,
+   "n_candidates": 0,
+   "partner": null,
+   "r_parent": 0.0528866408491141,
+   "rank": null,
+   "task": "yesno"
+  },
+  {
+   "a": 2.4463627338409424,
+   "a_pred": 2.366201877593994,
+   "cd": false,
+   "cls": "yes",
+   "cos": null,
+   "d_pred": 2.3617589473724365,
+   "l": 23,
+   "n": 220,
+   "n_candidates": 0,
+   "partner": null,
+   "r_parent": 0.001877663213620373,
+   "rank": null,
+   "task": "yesno"
+  },
+  {
+   "a": -2.3018109798431396,
+   "a_pred": -2.3358705043792725,
+   "cd": false,
+   "cls": "yes",
+   "cos": null,
+   "d_pred": -0.7464041113853455,
+   "l": 19,
+   "n": 286,
+   "n_candidates": 0,
+   "partner": null,
+   "r_parent": 0.6804599784166149,
+   "rank": null,
+   "task": "yesno"
+  },
+  {
+   "a": 1.991010069847107,
+   "a_pred": 2.0015437602996826,
+   "cd": false,
+   "cls": "no",
+   "cos": null,
+   "d_pred": 0.8262085914611816,
+   "l": 19,
+   "n": 286,
+   "n_candidates": 0,
+   "partner": null,
+   "r_parent": 0.5872143253378197,
+   "rank": null,
+   "task": "yesno"
+  },
+  {
+   "a": -1.6170493364334106,
+   "a_pred": -1.5122870206832886,
+   "cd": false,
+   "cls": "no",
+   "cos": null,
+   "d_pred": -1.5122398138046265,
+   "l": 23,
+   "n": 220,
+   "n_candidates": 0,
+   "partner": null,
+   "r_parent": 3.121555499485673e-05,
+   "rank": null,
+   "task": "yesno"
+  },
+  {
+   "a": -1.2741599082946777,
+   "a_pred": -1.2996922731399536,
+   "cd": false,
+   "cls": "yes",
+   "cos": null,
+   "d_pred": -0.4552578628063202,
+   "l": 16,
+   "n": 4840,
+   "n_candidates": 0,
+   "partner": null,
+   "r_parent": 0.6497187278751352,
+   "rank": null,
+   "task": "yesno"
+  },
+  {
+   "a": 0.9501736760139465,
+   "a_pred": 0.9697801470756531,
+   "cd": false,
+   "cls": "no",
+   "cos": null,
+   "d_pred": 0.9624320864677429,
+   "l": 23,
+   "n": 1979,
+   "n_candidates": 0,
+   "partner": null,
+   "r_parent": 0.00757703756884287,
+   "rank": null,
+   "task": "yesno"
+  },
+  {
+   "a": 0.8725280165672302,
+   "a_pred": 0.8906466364860535,
+   "cd": false,
+   "cls": "no",
+   "cos": null,
+   "d_pred": 0.45570239424705505,
+   "l": 16,
+   "n": 4840,
+   "n_candidates": 0,
+   "partner": null,
+   "r_parent": 0.48834658373047046,
+   "rank": null,
+   "task": "yesno"
+  },
+  {
+   "a": -0.8402819633483887,
+   "a_pred": -0.8221176266670227,
+   "cd": false,
+   "cls": "present",
+   "cos": null,
+   "d_pred": -0.42027604579925537,
+   "l": 21,
+   "n": 1688,
+   "n_candidates": 0,
+   "partner": null,
+   "r_parent": 0.48878842617313545,
+   "rank": null,
+   "task": "tense"
+  },
+  {
+   "a": -0.7680545449256897,
+   "a_pred": -0.7817786335945129,
+   "cd": false,
+   "cls": "yes",
+   "cos": null,
+   "d_pred": -0.7789821624755859,
+   "l": 23,
+   "n": 1979,
+   "n_candidates": 0,
+   "partner": null,
+   "r_parent": 0.0035770626092315183,
+   "rank": null,
+   "task": "yesno"
+  },
+  {
+   "a": -0.7109449505805969,
+   "a_pred": -0.7134191393852234,
+   "cd": false,
+   "cls": "yes",
+   "cos": null,
+   "d_pred": -0.27282068133354187,
+   "l": 14,
+   "n": 2041,
+   "n_candidates": 0,
+   "partner": null,
+   "r_parent": 0.6175871009451185,
+   "rank": null,
+   "task": "yesno"
+  },
+  {
+   "a": -0.6951025128364563,
+   "a_pred": -0.6999320983886719,
+   "cd": false,
+   "cls": "no",
+   "cos": null,
+   "d_pred": -0.7196898460388184,
+   "l": 23,
+   "n": 2539,
+   "n_candidates": 0,
+   "partner": null,
+   "r_parent": -0.028228091975823322,
+   "rank": null,
+   "task": "yesno"
+  },
+  {
+   "a": 0.6851384043693542,
+   "a_pred": 0.6811239123344421,
+   "cd": false,
+   "cls": "pos",
+   "cos": null,
+   "d_pred": 0.6957948803901672,
+   "l": 23,
+   "n": 1049,
+   "n_candidates": 0,
+   "partner": null,
+   "r_parent": -0.02153935251728689,
+   "rank": null,
+   "task": "sentiment"
+  },
+  {
+   "a": 0.6599270701408386,
+   "a_pred": 0.66623455286026,
+   "cd": false,
+   "cls": "yes",
+   "cos": null,
+   "d_pred": 0.6614686250686646,
+   "l": 23,
+   "n": 2539,
+   "n_candidates": 0,
+   "partner": null,
+   "r_parent": 0.007153528394969189,
+   "rank": null,
+   "task": "yesno"
+  },
+  {
+   "a": 0.6401590704917908,
+   "a_pred": 0.6425541639328003,
+   "cd": false,
+   "cls": "no",
+   "cos": null,
+   "d_pred": 0.35248979926109314,
+   "l": 14,
+   "n": 2041,
+   "n_candidates": 0,
+   "partner": null,
+   "r_parent": 0.45142399030822045,
+   "rank": null,
+   "task": "yesno"
+  },
+  {
+   "a": -0.5528755187988281,
+   "a_pred": -0.32509464025497437,
+   "cd": false,
+   "cls": "female",
+   "cos": null,
+   "d_pred": -0.3357923924922943,
+   "l": 20,
+   "n": 2844,
+   "n_candidates": 0,
+   "partner": null,
+   "r_parent": -0.032906578308795176,
+   "rank": null,
+   "task": "gender_analogy"
+  },
+  {
+   "a": 0.5506610870361328,
+   "a_pred": 0.5220614075660706,
+   "cd": false,
+   "cls": "no",
+   "cos": null,
+   "d_pred": 0.5200912356376648,
+   "l": 23,
+   "n": 900,
+   "n_candidates": 0,
+   "partner": null,
+   "r_parent": 0.003773831775060743,
+   "rank": null,
+   "task": "yesno"
+  },
+  {
+   "a": 0.5322431325912476,
+   "a_pred": 0.5393269062042236,
+   "cd": false,
+   "cls": "past",
+   "cos": null,
+   "d_pred": 0.5725477933883667,
+   "l": 22,
+   "n": 1532,
+   "n_candidates": 0,
+   "partner": null,
+   "r_parent": -0.06159694018967321,
+   "rank": null,
+   "task": "tense"
+  },
+  {
+   "a": 0.5128982663154602,
+   "a_pred": 0.5146805644035339,
+   "cd": false,
+   "cls": "yes",
+   "cos": null,
+   "d_pred": 0.04815495014190674,
+   "l": 18,
+   "n": 1718,
+   "n_candidates": 0,
+   "partner": null,
+   "r_parent": 0.906437208877872,
+   "rank": null,
+   "task": "yesno"
+  },
+  {
+   "a": -0.5101354718208313,
+   "a_pred": -0.5127845406532288,
+   "cd": false,
+   "cls": "no",
+   "cos": null,
+   "d_pred": -0.25517621636390686,
+   "l": 22,
+   "n": 1222,
+   "n_candidates": 0,
+   "partner": null,
+   "r_parent": 0.5023714715758756,
+   "rank": null,
+   "task": "yesno"
+  },
+  {
+   "a": 0.5009226202964783,
+   "a_pred": 0.508560061454773,
+   "cd": false,
+   "cls": "yes",
+   "cos": null,
+   "d_pred": 0.21958695352077484,
+   "l": 22,
+   "n": 1222,
+   "n_candidates": 0,
+   "partner": null,
+   "r_parent": 0.5682182495954746,
+   "rank": null,
+   "task": "yesno"
+  },
+  {
+   "a": 0.49486860632896423,
+   "a_pred": 0.49057555198669434,
+   "cd": false,
+   "cls": "neg",
+   "cos": null,
+   "d_pred": 0.4777244031429291,
+   "l": 23,
+   "n": 2539,
+   "n_candidates": 0,
+   "partner": null,
+   "r_parent": 0.026196064585203405,
+   "rank": null,
+   "task": "sentiment"
+  },
+  {
+   "a": -0.49306222796440125,
+   "a_pred": -0.46997690200805664,
+   "cd": false,
+   "cls": "yes",
+   "cos": null,
+   "d_pred": -0.46884509921073914,
+   "l": 23,
+   "n": 900,
+   "n_candidates": 0,
+   "partner": null,
+   "r_parent": 0.0024082094087638506,
+   "rank": null,
+   "task": "yesno"
+  },
+  {
+   "a": 0.47663334012031555,
+   "a_pred": 0.08003442734479904,
+   "cd": false,
+   "cls": "female",
+   "cos": null,
+   "d_pred": 0.0872620940208435,
+   "l": 23,
+   "n": 3383,
+   "n_candidates": 0,
+   "partner": null,
+   "r_parent": -0.09030697058537962,
+   "rank": null,
+   "task": "gender_analogy"
+  },
+  {
+   "a": -0.4747844934463501,
+   "a_pred": -0.07229390740394592,
+   "cd": false,
+   "cls": "male",
+   "cos": null,
+   "d_pred": -0.053273946046829224,
+   "l": 23,
+   "n": 3383,
+   "n_candidates": 0,
+   "partner": null,
+   "r_parent": 0.26309217526231754,
+   "rank": null,
+   "task": "gender_analogy"
+  },
+  {
+   "a": -0.473937064409256,
+   "a_pred": -0.47302499413490295,
+   "cd": false,
+   "cls": "no",
+   "cos": null,
+   "d_pred": -0.03239843621850014,
+   "l": 18,
+   "n": 1718,
+   "n_candidates": 0,
+   "partner": null,
+   "r_parent": 0.9315079824106285,
+   "rank": null,
+   "task": "yesno"
+  },
+  {
+   "a": -0.46159306168556213,
+   "a_pred": -0.5033041834831238,
+   "cd": false,
+   "cls": "neg",
+   "cos": null,
+   "d_pred": -0.5045856237411499,
+   "l": 23,
+   "n": 1049,
+   "n_candidates": 0,
+   "partner": null,
+   "r_parent": -0.002546055248652701,
+   "rank": null,
+   "task": "sentiment"
+  },
+  {
+   "a": -0.4611932933330536,
+   "a_partner": -0.3477051556110382,
+   "a_pred": -0.44805362820625305,
+   "cd": false,
+   "cls": "no",
+   "cos": -0.17228153687791192,
+   "d_partner": -0.3487088680267334,
+   "d_pred": -0.4626156985759735,
+   "l": 23,
+   "n": 1121,
+   "n_candidates": 1,
+   "partner": 1926,
+   "r_parent": -0.03250073083442828,
+   "r_partner": -0.002886676828047996,
+   "rank": 1,
+   "task": "yesno"
+  },
+  {
+   "a": -0.45872652530670166,
+   "a_pred": -0.46799585223197937,
+   "cd": false,
+   "cls": "neg",
+   "cos": null,
+   "d_pred": -0.25281384587287903,
+   "l": 21,
+   "n": 1893,
+   "n_candidates": 0,
+   "partner": null,
+   "r_parent": 0.45979468692478376,
+   "rank": null,
+   "task": "sentiment"
+  },
+  {
+   "a": 0.45145726203918457,
+   "a_partner": 0.31140783429145813,
+   "a_pred": 0.4394436180591583,
+   "cd": false,
+   "cls": "yes",
+   "cos": -0.17228153687791192,
+   "d_partner": 0.3116115629673004,
+   "d_pred": 0.43983137607574463,
+   "l": 23,
+   "n": 1121,
+   "n_candidates": 1,
+   "partner": 1926,
+   "r_parent": -0.0008823839979719139,
+   "r_partner": -0.0006542182097180049,
+   "rank": 1,
+   "task": "yesno"
+  },
+  {
+   "a": -0.4488653838634491,
+   "a_pred": -0.4534631073474884,
+   "cd": false,
+   "cls": "pos",
+   "cos": null,
+   "d_pred": -0.5299904346466064,
+   "l": 23,
+   "n": 2539,
+   "n_candidates": 0,
+   "partner": null,
+   "r_parent": -0.16876196995773518,
+   "rank": null,
+   "task": "sentiment"
+  },
+  {
+   "a": -0.4340003728866577,
+   "a_pred": -0.30597230792045593,
+   "cd": false,
+   "cls": "past",
+   "cos": null,
+   "d_pred": -0.1410815566778183,
+   "l": 21,
+   "n": 1972,
+   "n_candidates": 0,
+   "partner": null,
+   "r_parent": 0.5389074336933279,
+   "rank": null,
+   "task": "tense"
+  },
+  {
+   "a": -0.42093679308891296,
+   "a_partner": -0.35672008991241455,
+   "a_pred": -0.1751461774110794,
+   "cd": false,
+   "cls": "past",
+   "cos": 0.24266879074251338,
+   "d_partner": -0.3464079201221466,
+   "d_pred": -0.17506736516952515,
+   "l": 23,
+   "n": 2539,
+   "n_candidates": 1,
+   "partner": 2027,
+   "r_parent": 0.0004499797981276643,
+   "r_partner": 0.028908295556888564,
+   "rank": 1,
+   "task": "tense"
+  },
+  {
+   "a": 0.41732606291770935,
+   "a_pred": 0.18026866018772125,
+   "cd": false,
+   "cls": "present",
+   "cos": null,
+   "d_pred": 0.15701782703399658,
+   "l": 23,
+   "n": 2539,
+   "n_candidates": 0,
+   "partner": null,
+   "r_parent": 0.12897878715863653,
+   "rank": null,
+   "task": "tense"
+  },
+  {
+   "a": -0.41560497879981995,
+   "a_pred": -0.4140383005142212,
+   "cd": false,
+   "cls": "yes",
+   "cos": null,
+   "d_pred": -0.12256824970245361,
+   "l": 16,
+   "n": 896,
+   "n_candidates": 0,
+   "partner": null,
+   "r_parent": 0.7039688126672626,
+   "rank": null,
+   "task": "yesno"
+  },
+  {
+   "a": 0.39511045813560486,
+   "a_pred": 0.3802749216556549,
+   "cd": false,
+   "cls": "pos",
+   "cos": null,
+   "d_pred": 0.16163606941699982,
+   "l": 21,
+   "n": 1893,
+   "n_candidates": 0,
+   "partner": null,
+   "r_parent": 0.574949437335329,
+   "rank": null,
+   "task": "sentiment"
+  },
+  {
+   "a": -0.38371196389198303,
+   "a_partner": -0.3477051556110382,
+   "a_pred": -0.36904945969581604,
+   "cd": false,
+   "cls": "no",
+   "cos": -0.046223317217560025,
+   "d_partner": -0.3487088680267334,
+   "d_pred": -0.36832761764526367,
+   "l": 23,
+   "n": 2743,
+   "n_candidates": 1,
+   "partner": 1926,
+   "r_parent": 0.0019559493493022106,
+   "r_partner": -0.002886676828047996,
+   "rank": 1,
+   "task": "yesno"
+  },
+  {
+   "a": 0.3732599914073944,
+   "a_pred": 0.36924687027931213,
+   "cd": false,
+   "cls": "no",
+   "cos": null,
+   "d_pred": 0.06252076476812363,
+   "l": 16,
+   "n": 2648,
+   "n_candidates": 0,
+   "partner": null,
+   "r_parent": 0.8306803122777165,
+   "rank": null,
+   "task": "yesno"
+  },
+  {
+   "a": -0.35498395562171936,
+   "a_pred": -0.35045742988586426,
+   "cd": false,
+   "cls": "yes",
+   "cos": null,
+   "d_pred": -0.06018965318799019,
+   "l": 16,
+   "n": 2648,
+   "n_candidates": 0,
+   "partner": null,
+   "r_parent": 0.8282540244400225,
+   "rank": null,
+   "task": "yesno"
+  },
+  {
+   "a": -0.33545711636543274,
+   "a_pred": -0.3159559965133667,
+   "cd": false,
+   "cls": "pos",
+   "cos": null,
+   "d_pred": -0.42567840218544006,
+   "l": 23,
+   "n": 1121,
+   "n_candidates": 0,
+   "partner": null,
+   "r_parent": -0.34727116080365805,
+   "rank": null,
+   "task": "sentiment"
+  },
+  {
+   "a": -0.32526829838752747,
+   "a_pred": -0.3327796757221222,
+   "cd": false,
+   "cls": "past",
+   "cos": null,
+   "d_pred": -0.3237200677394867,
+   "l": 22,
+   "n": 2782,
+   "n_candidates": 0,
+   "partner": null,
+   "r_parent": 0.027224042342659294,
+   "rank": null,
+   "task": "tense"
+  },
+  {
+   "a": -0.31638869643211365,
+   "a_pred": -0.32210612297058105,
+   "cd": false,
+   "cls": "neg",
+   "cos": null,
+   "d_pred": -0.34639009833335876,
+   "l": 22,
+   "n": 4085,
+   "n_candidates": 0,
+   "partner": null,
+   "r_parent": -0.07539122553406297,
+   "rank": null,
+   "task": "sentiment"
+  },
+  {
+   "a": 0.30901625752449036,
+   "a_partner": 0.31140783429145813,
+   "a_pred": 0.29800936579704285,
+   "cd": false,
+   "cls": "yes",
+   "cos": -0.046223317217560025,
+   "d_partner": 0.3116115629673004,
+   "d_pred": 0.2979656457901001,
+   "l": 23,
+   "n": 2743,
+   "n_candidates": 1,
+   "partner": 1926,
+   "r_parent": 0.00014670682186723738,
+   "r_partner": -0.0006542182097180049,
+   "rank": 1,
+   "task": "yesno"
+  },
+  {
+   "a": -0.3081538677215576,
+   "a_pred": -0.31055644154548645,
+   "cd": false,
+   "cls": "no",
+   "cos": null,
+   "d_pred": -0.11174172908067703,
+   "l": 21,
+   "n": 1848,
+   "n_candidates": 0,
+   "partner": null,
+   "r_parent": 0.6401886609577523,
+   "rank": null,
+   "task": "yesno"
+  },
+  {
+   "a": 0.30324992537498474,
+   "a_pred": 0.3132503926753998,
+   "cd": false,
+   "cls": "neg",
+   "cos": null,
+   "d_pred": 0.3009692430496216,
+   "l": 23,
+   "n": 1121,
+   "n_candidates": 0,
+   "partner": null,
+   "r_parent": 0.03920553625132828,
+   "rank": null,
+   "task": "sentiment"
+  },
+  {
+   "a": 0.3025921881198883,
+   "a_partner": 0.07381107658147812,
+   "a_pred": 0.2742141783237457,
+   "cd": false,
+   "cls": "past",
+   "cos": 0.0035887143332879894,
+   "d_partner": 0.13393497467041016,
+   "d_pred": 0.2681698501110077,
+   "l": 21,
+   "n": 1688,
+   "n_candidates": 1,
+   "partner": 1712,
+   "r_parent": 0.022042362104274238,
+   "r_partner": -0.8145647086255792,
+   "rank": 1,
+   "task": "tense"
+  },
+  {
+   "a": -0.30212274193763733,
+   "a_pred": -0.3234460651874542,
+   "cd": false,
+   "cls": "neg",
+   "cos": null,
+   "d_pred": -0.5623682141304016,
+   "l": 18,
+   "n": 4009,
+   "n_candidates": 0,
+   "partner": null,
+   "r_parent": -0.7386769376974158,
+   "rank": null,
+   "task": "sentiment"
+  }
+ ],
+ "selection_sha": "63bd29329e6cdc12d06fccccf814746c89d23f08a2a1efdab43a033250b30ee7",
+ "sha256": "be382845b6521330c30edda7e3288da99275d575787a1dcea3c1a296cac338f2",
+ "targets": [
+  {
+   "cells": [
+    [
+     "yesno",
+     "no",
+     -7.997244358062744
+    ],
+    [
+     "yesno",
+     "yes",
+     7.749056339263916
+    ]
+   ],
+   "l": 20,
+   "n": 4548
+  },
+  {
+   "cells": [
+    [
+     "yesno",
+     "no",
+     3.482579469680786
+    ],
+    [
+     "yesno",
+     "yes",
+     -3.479506731033325
+    ]
+   ],
+   "l": 22,
+   "n": 1502
+  },
+  {
+   "cells": [
+    [
+     "yesno",
+     "no",
+     -1.6170493364334106
+    ],
+    [
+     "yesno",
+     "yes",
+     2.4463627338409424
+    ]
+   ],
+   "l": 23,
+   "n": 220
+  },
+  {
+   "cells": [
+    [
+     "yesno",
+     "no",
+     1.991010069847107
+    ],
+    [
+     "yesno",
+     "yes",
+     -2.3018109798431396
+    ]
+   ],
+   "l": 19,
+   "n": 286
+  },
+  {
+   "cells": [
+    [
+     "yesno",
+     "no",
+     0.8725280165672302
+    ],
+    [
+     "yesno",
+     "yes",
+     -1.2741599082946777
+    ]
+   ],
+   "l": 16,
+   "n": 4840
+  },
+  {
+   "cells": [
+    [
+     "yesno",
+     "no",
+     0.9501736760139465
+    ],
+    [
+     "yesno",
+     "yes",
+     -0.7680545449256897
+    ]
+   ],
+   "l": 23,
+   "n": 1979
+  },
+  {
+   "cells": [
+    [
+     "tense",
+     "past",
+     0.3025921881198883
+    ],
+    [
+     "tense",
+     "present",
+     -0.8402819633483887
+    ]
+   ],
+   "l": 21,
+   "n": 1688
+  },
+  {
+   "cells": [
+    [
+     "yesno",
+     "no",
+     0.6401590704917908
+    ],
+    [
+     "yesno",
+     "yes",
+     -0.7109449505805969
+    ]
+   ],
+   "l": 14,
+   "n": 2041
+  },
+  {
+   "cells": [
+    [
+     "sentiment",
+     "neg",
+     0.49486860632896423
+    ],
+    [
+     "sentiment",
+     "pos",
+     -0.4488653838634491
+    ],
+    [
+     "tense",
+     "past",
+     -0.42093679308891296
+    ],
+    [
+     "tense",
+     "present",
+     0.41732606291770935
+    ],
+    [
+     "yesno",
+     "no",
+     -0.6951025128364563
+    ],
+    [
+     "yesno",
+     "yes",
+     0.6599270701408386
+    ]
+   ],
+   "l": 23,
+   "n": 2539
+  },
+  {
+   "cells": [
+    [
+     "sentiment",
+     "neg",
+     -0.46159306168556213
+    ],
+    [
+     "sentiment",
+     "pos",
+     0.6851384043693542
+    ]
+   ],
+   "l": 23,
+   "n": 1049
+  },
+  {
+   "cells": [
+    [
+     "gender_analogy",
+     "female",
+     -0.5528755187988281
+    ]
+   ],
+   "l": 20,
+   "n": 2844
+  },
+  {
+   "cells": [
+    [
+     "yesno",
+     "no",
+     0.5506610870361328
+    ],
+    [
+     "yesno",
+     "yes",
+     -0.49306222796440125
+    ]
+   ],
+   "l": 23,
+   "n": 900
+  },
+  {
+   "cells": [
+    [
+     "tense",
+     "past",
+     0.5322431325912476
+    ]
+   ],
+   "l": 22,
+   "n": 1532
+  },
+  {
+   "cells": [
+    [
+     "yesno",
+     "no",
+     -0.473937064409256
+    ],
+    [
+     "yesno",
+     "yes",
+     0.5128982663154602
+    ]
+   ],
+   "l": 18,
+   "n": 1718
+  },
+  {
+   "cells": [
+    [
+     "yesno",
+     "no",
+     -0.5101354718208313
+    ],
+    [
+     "yesno",
+     "yes",
+     0.5009226202964783
+    ]
+   ],
+   "l": 22,
+   "n": 1222
+  },
+  {
+   "cells": [
+    [
+     "gender_analogy",
+     "female",
+     0.47663334012031555
+    ],
+    [
+     "gender_analogy",
+     "male",
+     -0.4747844934463501
+    ]
+   ],
+   "l": 23,
+   "n": 3383
+  },
+  {
+   "cells": [
+    [
+     "sentiment",
+     "neg",
+     0.30324992537498474
+    ],
+    [
+     "sentiment",
+     "pos",
+     -0.33545711636543274
+    ],
+    [
+     "yesno",
+     "no",
+     -0.4611932933330536
+    ],
+    [
+     "yesno",
+     "yes",
+     0.45145726203918457
+    ]
+   ],
+   "l": 23,
+   "n": 1121
+  },
+  {
+   "cells": [
+    [
+     "sentiment",
+     "neg",
+     -0.45872652530670166
+    ],
+    [
+     "sentiment",
+     "pos",
+     0.39511045813560486
+    ]
+   ],
+   "l": 21,
+   "n": 1893
+  },
+  {
+   "cells": [
+    [
+     "tense",
+     "past",
+     -0.4340003728866577
+    ]
+   ],
+   "l": 21,
+   "n": 1972
+  },
+  {
+   "cells": [
+    [
+     "yesno",
+     "yes",
+     -0.41560497879981995
+    ]
+   ],
+   "l": 16,
+   "n": 896
+  },
+  {
+   "cells": [
+    [
+     "yesno",
+     "no",
+     -0.38371196389198303
+    ],
+    [
+     "yesno",
+     "yes",
+     0.30901625752449036
+    ]
+   ],
+   "l": 23,
+   "n": 2743
+  },
+  {
+   "cells": [
+    [
+     "yesno",
+     "no",
+     0.3732599914073944
+    ],
+    [
+     "yesno",
+     "yes",
+     -0.35498395562171936
+    ]
+   ],
+   "l": 16,
+   "n": 2648
+  },
+  {
+   "cells": [
+    [
+     "tense",
+     "past",
+     -0.32526829838752747
+    ]
+   ],
+   "l": 22,
+   "n": 2782
+  },
+  {
+   "cells": [
+    [
+     "sentiment",
+     "neg",
+     -0.31638869643211365
+    ]
+   ],
+   "l": 22,
+   "n": 4085
+  },
+  {
+   "cells": [
+    [
+     "yesno",
+     "no",
+     -0.3081538677215576
+    ]
+   ],
+   "l": 21,
+   "n": 1848
+  },
+  {
+   "cells": [
+    [
+     "sentiment",
+     "neg",
+     -0.30212274193763733
+    ]
+   ],
+   "l": 18,
+   "n": 4009
+  }
+ ]
+}

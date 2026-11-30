@@ -1,0 +1,2708 @@
+{
+ "candidates": [
+  "gender_analogy",
+  "gender_noun_pronoun",
+  "plural_after_num",
+  "sentiment",
+  "sva_has",
+  "sva_probably",
+  "sva_that",
+  "sva_was",
+  "tense",
+  "truefalse",
+  "yesno"
+ ],
+ "cap_per_class_set": 48,
+ "ids_equal": true,
+ "info": {
+  "animal_sound": {
+   "candidate": false,
+   "classes": [
+    "bark",
+    "buzz",
+    "chatter",
+    "click",
+    "crow",
+    "cry",
+    "grunt",
+    "hum",
+    "low",
+    "moo",
+    "neigh",
+    "roar",
+    "sing",
+    "trumpet",
+    "tweet"
+   ],
+   "counts": {
+    "bark": {
+     "PRED": 64,
+     "SEL": 0,
+     "TEST": 64,
+     "all": 128,
+     "groups_PRED": 2,
+     "groups_SEL": 0,
+     "groups_TEST": 2
+    },
+    "buzz": {
+     "PRED": 31,
+     "SEL": 31,
+     "TEST": 93,
+     "all": 155,
+     "groups_PRED": 1,
+     "groups_SEL": 1,
+     "groups_TEST": 3
+    },
+    "chatter": {
+     "PRED": 33,
+     "SEL": 66,
+     "TEST": 0,
+     "all": 99,
+     "groups_PRED": 1,
+     "groups_SEL": 2,
+     "groups_TEST": 0
+    },
+    "click": {
+     "PRED": 0,
+     "SEL": 0,
+     "TEST": 35,
+     "all": 35,
+     "groups_PRED": 0,
+     "groups_SEL": 0,
+     "groups_TEST": 1
+    },
+    "crow": {
+     "PRED": 35,
+     "SEL": 0,
+     "TEST": 0,
+     "all": 35,
+     "groups_PRED": 1,
+     "groups_SEL": 0,
+     "groups_TEST": 0
+    },
+    "cry": {
+     "PRED": 35,
+     "SEL": 0,
+     "TEST": 0,
+     "all": 35,
+     "groups_PRED": 1,
+     "groups_SEL": 0,
+     "groups_TEST": 0
+    },
+    "grunt": {
+     "PRED": 0,
+     "SEL": 99,
+     "TEST": 0,
+     "all": 99,
+     "groups_PRED": 0,
+     "groups_SEL": 3,
+     "groups_TEST": 0
+    },
+    "hum": {
+     "PRED": 35,
+     "SEL": 0,
+     "TEST": 0,
+     "all": 35,
+     "groups_PRED": 1,
+     "groups_SEL": 0,
+     "groups_TEST": 0
+    },
+    "low": {
+     "PRED": 0,
+     "SEL": 35,
+     "TEST": 0,
+     "all": 35,
+     "groups_PRED": 0,
+     "groups_SEL": 1,
+     "groups_TEST": 0
+    },
+    "moo": {
+     "PRED": 68,
+     "SEL": 0,
+     "TEST": 0,
+     "all": 68,
+     "groups_PRED": 2,
+     "groups_SEL": 0,
+     "groups_TEST": 0
+    },
+    "neigh": {
+     "PRED": 68,
+     "SEL": 0,
+     "TEST": 0,
+     "all": 68,
+     "groups_PRED": 2,
+     "groups_SEL": 0,
+     "groups_TEST": 0
+    },
+    "roar": {
+     "PRED": 62,
+     "SEL": 31,
+     "TEST": 62,
+     "all": 155,
+     "groups_PRED": 2,
+     "groups_SEL": 1,
+     "groups_TEST": 2
+    },
+    "sing": {
+     "PRED": 64,
+     "SEL": 0,
+     "TEST": 64,
+     "all": 128,
+     "groups_PRED": 2,
+     "groups_SEL": 0,
+     "groups_TEST": 2
+    },
+    "trumpet": {
+     "PRED": 0,
+     "SEL": 0,
+     "TEST": 35,
+     "all": 35,
+     "groups_PRED": 0,
+     "groups_SEL": 0,
+     "groups_TEST": 1
+    },
+    "tweet": {
+     "PRED": 0,
+     "SEL": 34,
+     "TEST": 34,
+     "all": 68,
+     "groups_PRED": 0,
+     "groups_SEL": 1,
+     "groups_TEST": 1
+    }
+   },
+   "reason": "nie dwuklasowe"
+  },
+  "antonym": {
+   "candidate": false,
+   "classes": [
+    "after",
+    "bad",
+    "below",
+    "bottom",
+    "closed",
+    "cold",
+    "dead",
+    "down",
+    "dry",
+    "empty",
+    "end",
+    "far",
+    "hate",
+    "last",
+    "late",
+    "less",
+    "light",
+    "lose",
+    "low",
+    "never",
+    "outside",
+    "poor",
+    "pull",
+    "quiet",
+    "sad",
+    "sell",
+    "shallow",
+    "short",
+    "slow",
+    "small",
+    "soft",
+    "south",
+    "thin",
+    "weak",
+    "west",
+    "white",
+    "young"
+   ],
+   "counts": {
+    "after": {
+     "PRED": 0,
+     "SEL": 37,
+     "TEST": 0,
+     "all": 37,
+     "groups_PRED": 0,
+     "groups_SEL": 1,
+     "groups_TEST": 0
+    },
+    "bad": {
+     "PRED": 37,
+     "SEL": 0,
+     "TEST": 0,
+     "all": 37,
+     "groups_PRED": 1,
+     "groups_SEL": 0,
+     "groups_TEST": 0
+    },
+    "below": {
+     "PRED": 0,
+     "SEL": 0,
+     "TEST": 37,
+     "all": 37,
+     "groups_PRED": 0,
+     "groups_SEL": 0,
+     "groups_TEST": 1
+    },
+    "bottom": {
+     "PRED": 37,
+     "SEL": 0,
+     "TEST": 0,
+     "all": 37,
+     "groups_PRED": 1,
+     "groups_SEL": 0,
+     "groups_TEST": 0
+    },
+    "closed": {
+     "PRED": 37,
+     "SEL": 0,
+     "TEST": 0,
+     "all": 37,
+     "groups_PRED": 1,
+     "groups_SEL": 0,
+     "groups_TEST": 0
+    },
+    "cold": {
+     "PRED": 37,
+     "SEL": 0,
+     "TEST": 0,
+     "all": 37,
+     "groups_PRED": 1,
+     "groups_SEL": 0,
+     "groups_TEST": 0
+    },
+    "dead": {
+     "PRED": 0,
+     "SEL": 0,
+     "TEST": 37,
+     "all": 37,
+     "groups_PRED": 0,
+     "groups_SEL": 0,
+     "groups_TEST": 1
+    },
+    "down": {
+     "PRED": 0,
+     "SEL": 37,
+     "TEST": 0,
+     "all": 37,
+     "groups_PRED": 0,
+     "groups_SEL": 1,
+     "groups_TEST": 0
+    },
+    "dry": {
+     "PRED": 0,
+     "SEL": 0,
+     "TEST": 37,
+     "all": 37,
+     "groups_PRED": 0,
+     "groups_SEL": 0,
+     "groups_TEST": 1
+    },
+    "empty": {
+     "PRED": 0,
+     "SEL": 0,
+     "TEST": 37,
+     "all": 37,
+     "groups_PRED": 0,
+     "groups_SEL": 0,
+     "groups_TEST": 1
+    },
+    "end": {
+     "PRED": 37,
+     "SEL": 0,
+     "TEST": 0,
+     "all": 37,
+     "groups_PRED": 1,
+     "groups_SEL": 0,
+     "groups_TEST": 0
+    },
+    "far": {
+     "PRED": 37,
+     "SEL": 0,
+     "TEST": 0,
+     "all": 37,
+     "groups_PRED": 1,
+     "groups_SEL": 0,
+     "groups_TEST": 0
+    },
+    "hate": {
+     "PRED": 0,
+     "SEL": 0,
+     "TEST": 37,
+     "all": 37,
+     "groups_PRED": 0,
+     "groups_SEL": 0,
+     "groups_TEST": 1
+    },
+    "last": {
+     "PRED": 37,
+     "SEL": 0,
+     "TEST": 0,
+     "all": 37,
+     "groups_PRED": 1,
+     "groups_SEL": 0,
+     "groups_TEST": 0
+    },
+    "late": {
+     "PRED": 0,
+     "SEL": 0,
+     "TEST": 37,
+     "all": 37,
+     "groups_PRED": 0,
+     "groups_SEL": 0,
+     "groups_TEST": 1
+    },
+    "less": {
+     "PRED": 0,
+     "SEL": 0,
+     "TEST": 37,
+     "all": 37,
+     "groups_PRED": 0,
+     "groups_SEL": 0,
+     "groups_TEST": 1
+    },
+    "light": {
+     "PRED": 36,
+     "SEL": 0,
+     "TEST": 36,
+     "all": 72,
+     "groups_PRED": 1,
+     "groups_SEL": 0,
+     "groups_TEST": 1
+    },
+    "lose": {
+     "PRED": 0,
+     "SEL": 0,
+     "TEST": 37,
+     "all": 37,
+     "groups_PRED": 0,
+     "groups_SEL": 0,
+     "groups_TEST": 1
+    },
+    "low": {
+     "PRED": 37,
+     "SEL": 0,
+     "TEST": 0,
+     "all": 37,
+     "groups_PRED": 1,
+     "groups_SEL": 0,
+     "groups_TEST": 0
+    },
+    "never": {
+     "PRED": 0,
+     "SEL": 0,
+     "TEST": 37,
+     "all": 37,
+     "groups_PRED": 0,
+     "groups_SEL": 0,
+     "groups_TEST": 1
+    },
+    "outside": {
+     "PRED": 0,
+     "SEL": 37,
+     "TEST": 0,
+     "all": 37,
+     "groups_PRED": 0,
+     "groups_SEL": 1,
+     "groups_TEST": 0
+    },
+    "poor": {
+     "PRED": 0,
+     "SEL": 0,
+     "TEST": 37,
+     "all": 37,
+     "groups_PRED": 0,
+     "groups_SEL": 0,
+     "groups_TEST": 1
+    },
+    "pull": {
+     "PRED": 0,
+     "SEL": 37,
+     "TEST": 0,
+     "all": 37,
+     "groups_PRED": 0,
+     "groups_SEL": 1,
+     "groups_TEST": 0
+    },
+    "quiet": {
+     "PRED": 37,
+     "SEL": 0,
+     "TEST": 0,
+     "all": 37,
+     "groups_PRED": 1,
+     "groups_SEL": 0,
+     "groups_TEST": 0
+    },
+    "sad": {
+     "PRED": 37,
+     "SEL": 0,
+     "TEST": 0,
+     "all": 37,
+     "groups_PRED": 1,
+     "groups_SEL": 0,
+     "groups_TEST": 0
+    },
+    "sell": {
+     "PRED": 0,
+     "SEL": 37,
+     "TEST": 0,
+     "all": 37,
+     "groups_PRED": 0,
+     "groups_SEL": 1,
+     "groups_TEST": 0
+    },
+    "shallow": {
+     "PRED": 0,
+     "SEL": 37,
+     "TEST": 0,
+     "all": 37,
+     "groups_PRED": 0,
+     "groups_SEL": 1,
+     "groups_TEST": 0
+    },
+    "short": {
+     "PRED": 0,
+     "SEL": 37,
+     "TEST": 0,
+     "all": 37,
+     "groups_PRED": 0,
+     "groups_SEL": 1,
+     "groups_TEST": 0
+    },
+    "slow": {
+     "PRED": 0,
+     "SEL": 37,
+     "TEST": 0,
+     "all": 37,
+     "groups_PRED": 0,
+     "groups_SEL": 1,
+     "groups_TEST": 0
+    },
+    "small": {
+     "PRED": 37,
+     "SEL": 0,
+     "TEST": 0,
+     "all": 37,
+     "groups_PRED": 1,
+     "groups_SEL": 0,
+     "groups_TEST": 0
+    },
+    "soft": {
+     "PRED": 0,
+     "SEL": 0,
+     "TEST": 37,
+     "all": 37,
+     "groups_PRED": 0,
+     "groups_SEL": 0,
+     "groups_TEST": 1
+    },
+    "south": {
+     "PRED": 37,
+     "SEL": 0,
+     "TEST": 0,
+     "all": 37,
+     "groups_PRED": 1,
+     "groups_SEL": 0,
+     "groups_TEST": 0
+    },
+    "thin": {
+     "PRED": 37,
+     "SEL": 0,
+     "TEST": 0,
+     "all": 37,
+     "groups_PRED": 1,
+     "groups_SEL": 0,
+     "groups_TEST": 0
+    },
+    "weak": {
+     "PRED": 0,
+     "SEL": 0,
+     "TEST": 37,
+     "all": 37,
+     "groups_PRED": 0,
+     "groups_SEL": 0,
+     "groups_TEST": 1
+    },
+    "west": {
+     "PRED": 37,
+     "SEL": 0,
+     "TEST": 0,
+     "all": 37,
+     "groups_PRED": 1,
+     "groups_SEL": 0,
+     "groups_TEST": 0
+    },
+    "white": {
+     "PRED": 37,
+     "SEL": 0,
+     "TEST": 0,
+     "all": 37,
+     "groups_PRED": 1,
+     "groups_SEL": 0,
+     "groups_TEST": 0
+    },
+    "young": {
+     "PRED": 0,
+     "SEL": 37,
+     "TEST": 0,
+     "all": 37,
+     "groups_PRED": 0,
+     "groups_SEL": 1,
+     "groups_TEST": 0
+    }
+   },
+   "reason": "nie dwuklasowe"
+  },
+  "capital": {
+   "candidate": false,
+   "classes": [
+    "Ankara",
+    "Athens",
+    "Bangkok",
+    "Beijing",
+    "Belfast",
+    "Berlin",
+    "Cairo",
+    "Delhi",
+    "Dublin",
+    "Guatemala",
+    "Havana",
+    "Jerusalem",
+    "Kiev",
+    "Kuwait",
+    "Lima",
+    "Lisbon",
+    "London",
+    "Luxembourg",
+    "Madrid",
+    "Male",
+    "Monaco",
+    "Moscow",
+    "Nairobi",
+    "Oslo",
+    "Ottawa",
+    "Panama",
+    "Paris",
+    "Pyongyang",
+    "Rome",
+    "Santiago",
+    "Singapore",
+    "Stockholm",
+    "Tehran",
+    "Tokyo",
+    "Victoria",
+    "Vienna",
+    "Warsaw",
+    "Washington",
+    "Wellington"
+   ],
+   "counts": {
+    "Ankara": {
+     "PRED": 0,
+     "SEL": 0,
+     "TEST": 38,
+     "all": 38,
+     "groups_PRED": 0,
+     "groups_SEL": 0,
+     "groups_TEST": 1
+    },
+    "Athens": {
+     "PRED": 0,
+     "SEL": 38,
+     "TEST": 0,
+     "all": 38,
+     "groups_PRED": 0,
+     "groups_SEL": 1,
+     "groups_TEST": 0
+    },
+    "Bangkok": {
+     "PRED": 0,
+     "SEL": 0,
+     "TEST": 38,
+     "all": 38,
+     "groups_PRED": 0,
+     "groups_SEL": 0,
+     "groups_TEST": 1
+    },
+    "Beijing": {
+     "PRED": 0,
+     "SEL": 0,
+     "TEST": 38,
+     "all": 38,
+     "groups_PRED": 0,
+     "groups_SEL": 0,
+     "groups_TEST": 1
+    },
+    "Belfast": {
+     "PRED": 38,
+     "SEL": 0,
+     "TEST": 0,
+     "all": 38,
+     "groups_PRED": 1,
+     "groups_SEL": 0,
+     "groups_TEST": 0
+    },
+    "Berlin": {
+     "PRED": 0,
+     "SEL": 0,
+     "TEST": 38,
+     "all": 38,
+     "groups_PRED": 0,
+     "groups_SEL": 0,
+     "groups_TEST": 1
+    },
+    "Cairo": {
+     "PRED": 0,
+     "SEL": 0,
+     "TEST": 38,
+     "all": 38,
+     "groups_PRED": 0,
+     "groups_SEL": 0,
+     "groups_TEST": 1
+    },
+    "Delhi": {
+     "PRED": 0,
+     "SEL": 38,
+     "TEST": 0,
+     "all": 38,
+     "groups_PRED": 0,
+     "groups_SEL": 1,
+     "groups_TEST": 0
+    },
+    "Dublin": {
+     "PRED": 0,
+     "SEL": 38,
+     "TEST": 0,
+     "all": 38,
+     "groups_PRED": 0,
+     "groups_SEL": 1,
+     "groups_TEST": 0
+    },
+    "Guatemala": {
+     "PRED": 38,
+     "SEL": 0,
+     "TEST": 0,
+     "all": 38,
+     "groups_PRED": 1,
+     "groups_SEL": 0,
+     "groups_TEST": 0
+    },
+    "Havana": {
+     "PRED": 0,
+     "SEL": 0,
+     "TEST": 38,
+     "all": 38,
+     "groups_PRED": 0,
+     "groups_SEL": 0,
+     "groups_TEST": 1
+    },
+    "Jerusalem": {
+     "PRED": 0,
+     "SEL": 38,
+     "TEST": 0,
+     "all": 38,
+     "groups_PRED": 0,
+     "groups_SEL": 1,
+     "groups_TEST": 0
+    },
+    "Kiev": {
+     "PRED": 0,
+     "SEL": 0,
+     "TEST": 38,
+     "all": 38,
+     "groups_PRED": 0,
+     "groups_SEL": 0,
+     "groups_TEST": 1
+    },
+    "Kuwait": {
+     "PRED": 0,
+     "SEL": 38,
+     "TEST": 0,
+     "all": 38,
+     "groups_PRED": 0,
+     "groups_SEL": 1,
+     "groups_TEST": 0
+    },
+    "Lima": {
+     "PRED": 38,
+     "SEL": 0,
+     "TEST": 0,
+     "all": 38,
+     "groups_PRED": 1,
+     "groups_SEL": 0,
+     "groups_TEST": 0
+    },
+    "Lisbon": {
+     "PRED": 0,
+     "SEL": 38,
+     "TEST": 0,
+     "all": 38,
+     "groups_PRED": 0,
+     "groups_SEL": 1,
+     "groups_TEST": 0
+    },
+    "London": {
+     "PRED": 0,
+     "SEL": 0,
+     "TEST": 38,
+     "all": 38,
+     "groups_PRED": 0,
+     "groups_SEL": 0,
+     "groups_TEST": 1
+    },
+    "Luxembourg": {
+     "PRED": 0,
+     "SEL": 38,
+     "TEST": 0,
+     "all": 38,
+     "groups_PRED": 0,
+     "groups_SEL": 1,
+     "groups_TEST": 0
+    },
+    "Madrid": {
+     "PRED": 0,
+     "SEL": 38,
+     "TEST": 0,
+     "all": 38,
+     "groups_PRED": 0,
+     "groups_SEL": 1,
+     "groups_TEST": 0
+    },
+    "Male": {
+     "PRED": 0,
+     "SEL": 0,
+     "TEST": 38,
+     "all": 38,
+     "groups_PRED": 0,
+     "groups_SEL": 0,
+     "groups_TEST": 1
+    },
+    "Monaco": {
+     "PRED": 38,
+     "SEL": 0,
+     "TEST": 0,
+     "all": 38,
+     "groups_PRED": 1,
+     "groups_SEL": 0,
+     "groups_TEST": 0
+    },
+    "Moscow": {
+     "PRED": 0,
+     "SEL": 38,
+     "TEST": 0,
+     "all": 38,
+     "groups_PRED": 0,
+     "groups_SEL": 1,
+     "groups_TEST": 0
+    },
+    "Nairobi": {
+     "PRED": 0,
+     "SEL": 38,
+     "TEST": 0,
+     "all": 38,
+     "groups_PRED": 0,
+     "groups_SEL": 1,
+     "groups_TEST": 0
+    },
+    "Oslo": {
+     "PRED": 0,
+     "SEL": 38,
+     "TEST": 0,
+     "all": 38,
+     "groups_PRED": 0,
+     "groups_SEL": 1,
+     "groups_TEST": 0
+    },
+    "Ottawa": {
+     "PRED": 38,
+     "SEL": 0,
+     "TEST": 0,
+     "all": 38,
+     "groups_PRED": 1,
+     "groups_SEL": 0,
+     "groups_TEST": 0
+    },
+    "Panama": {
+     "PRED": 0,
+     "SEL": 0,
+     "TEST": 38,
+     "all": 38,
+     "groups_PRED": 0,
+     "groups_SEL": 0,
+     "groups_TEST": 1
+    },
+    "Paris": {
+     "PRED": 0,
+     "SEL": 0,
+     "TEST": 38,
+     "all": 38,
+     "groups_PRED": 0,
+     "groups_SEL": 0,
+     "groups_TEST": 1
+    },
+    "Pyongyang": {
+     "PRED": 0,
+     "SEL": 0,
+     "TEST": 38,
+     "all": 38,
+     "groups_PRED": 0,
+     "groups_SEL": 0,
+     "groups_TEST": 1
+    },
+    "Rome": {
+     "PRED": 0,
+     "SEL": 38,
+     "TEST": 0,
+     "all": 38,
+     "groups_PRED": 0,
+     "groups_SEL": 1,
+     "groups_TEST": 0
+    },
+    "Santiago": {
+     "PRED": 0,
+     "SEL": 0,
+     "TEST": 38,
+     "all": 38,
+     "groups_PRED": 0,
+     "groups_SEL": 0,
+     "groups_TEST": 1
+    },
+    "Singapore": {
+     "PRED": 0,
+     "SEL": 38,
+     "TEST": 0,
+     "all": 38,
+     "groups_PRED": 0,
+     "groups_SEL": 1,
+     "groups_TEST": 0
+    },
+    "Stockholm": {
+     "PRED": 0,
+     "SEL": 38,
+     "TEST": 0,
+     "all": 38,
+     "groups_PRED": 0,
+     "groups_SEL": 1,
+     "groups_TEST": 0
+    },
+    "Tehran": {
+     "PRED": 0,
+     "SEL": 38,
+     "TEST": 0,
+     "all": 38,
+     "groups_PRED": 0,
+     "groups_SEL": 1,
+     "groups_TEST": 0
+    },
+    "Tokyo": {
+     "PRED": 0,
+     "SEL": 38,
+     "TEST": 0,
+     "all": 38,
+     "groups_PRED": 0,
+     "groups_SEL": 1,
+     "groups_TEST": 0
+    },
+    "Victoria": {
+     "PRED": 0,
+     "SEL": 0,
+     "TEST": 38,
+     "all": 38,
+     "groups_PRED": 0,
+     "groups_SEL": 0,
+     "groups_TEST": 1
+    },
+    "Vienna": {
+     "PRED": 0,
+     "SEL": 38,
+     "TEST": 0,
+     "all": 38,
+     "groups_PRED": 0,
+     "groups_SEL": 1,
+     "groups_TEST": 0
+    },
+    "Warsaw": {
+     "PRED": 0,
+     "SEL": 0,
+     "TEST": 38,
+     "all": 38,
+     "groups_PRED": 0,
+     "groups_SEL": 0,
+     "groups_TEST": 1
+    },
+    "Washington": {
+     "PRED": 0,
+     "SEL": 0,
+     "TEST": 38,
+     "all": 38,
+     "groups_PRED": 0,
+     "groups_SEL": 0,
+     "groups_TEST": 1
+    },
+    "Wellington": {
+     "PRED": 38,
+     "SEL": 0,
+     "TEST": 0,
+     "all": 38,
+     "groups_PRED": 1,
+     "groups_SEL": 0,
+     "groups_TEST": 0
+    }
+   },
+   "reason": "nie dwuklasowe"
+  },
+  "color": {
+   "candidate": false,
+   "classes": [
+    "black",
+    "blue",
+    "brown",
+    "dark",
+    "gray",
+    "green",
+    "orange",
+    "purple",
+    "red",
+    "white",
+    "yellow"
+   ],
+   "counts": {
+    "black": {
+     "PRED": 28,
+     "SEL": 28,
+     "TEST": 0,
+     "all": 56,
+     "groups_PRED": 1,
+     "groups_SEL": 1,
+     "groups_TEST": 0
+    },
+    "blue": {
+     "PRED": 27,
+     "SEL": 54,
+     "TEST": 0,
+     "all": 81,
+     "groups_PRED": 1,
+     "groups_SEL": 2,
+     "groups_TEST": 0
+    },
+    "brown": {
+     "PRED": 28,
+     "SEL": 28,
+     "TEST": 0,
+     "all": 56,
+     "groups_PRED": 1,
+     "groups_SEL": 1,
+     "groups_TEST": 0
+    },
+    "dark": {
+     "PRED": 0,
+     "SEL": 0,
+     "TEST": 29,
+     "all": 29,
+     "groups_PRED": 0,
+     "groups_SEL": 0,
+     "groups_TEST": 1
+    },
+    "gray": {
+     "PRED": 29,
+     "SEL": 0,
+     "TEST": 0,
+     "all": 29,
+     "groups_PRED": 1,
+     "groups_SEL": 0,
+     "groups_TEST": 0
+    },
+    "green": {
+     "PRED": 25,
+     "SEL": 25,
+     "TEST": 75,
+     "all": 125,
+     "groups_PRED": 1,
+     "groups_SEL": 1,
+     "groups_TEST": 3
+    },
+    "orange": {
+     "PRED": 0,
+     "SEL": 27,
+     "TEST": 54,
+     "all": 81,
+     "groups_PRED": 0,
+     "groups_SEL": 1,
+     "groups_TEST": 2
+    },
+    "purple": {
+     "PRED": 0,
+     "SEL": 0,
+     "TEST": 29,
+     "all": 29,
+     "groups_PRED": 0,
+     "groups_SEL": 0,
+     "groups_TEST": 1
+    },
+    "red": {
+     "PRED": 50,
+     "SEL": 75,
+     "TEST": 0,
+     "all": 125,
+     "groups_PRED": 2,
+     "groups_SEL": 3,
+     "groups_TEST": 0
+    },
+    "white": {
+     "PRED": 54,
+     "SEL": 27,
+     "TEST": 0,
+     "all": 81,
+     "groups_PRED": 2,
+     "groups_SEL": 1,
+     "groups_TEST": 0
+    },
+    "yellow": {
+     "PRED": 52,
+     "SEL": 52,
+     "TEST": 0,
+     "all": 104,
+     "groups_PRED": 2,
+     "groups_SEL": 2,
+     "groups_TEST": 0
+    }
+   },
+   "reason": "nie dwuklasowe"
+  },
+  "copy_seq": {
+   "candidate": false,
+   "classes": [
+    "p2",
+    "p3"
+   ],
+   "counts": {
+    "p2": {
+     "PRED": 55,
+     "SEL": 37,
+     "TEST": 28,
+     "all": 120,
+     "groups_PRED": 7,
+     "groups_SEL": 5,
+     "groups_TEST": 4
+    },
+    "p3": {
+     "PRED": 56,
+     "SEL": 36,
+     "TEST": 28,
+     "all": 120,
+     "groups_PRED": 7,
+     "groups_SEL": 5,
+     "groups_TEST": 4
+    }
+   },
+   "reason": "za mało wierszy w klasie/zbiorze"
+  },
+  "days": {
+   "candidate": false,
+   "classes": [
+    "Friday",
+    "Monday",
+    "Saturday",
+    "Sunday",
+    "Thursday",
+    "Tuesday",
+    "Wednesday"
+   ],
+   "counts": {
+    "Friday": {
+     "PRED": 0,
+     "SEL": 0,
+     "TEST": 6,
+     "all": 6,
+     "groups_PRED": 0,
+     "groups_SEL": 0,
+     "groups_TEST": 1
+    },
+    "Monday": {
+     "PRED": 6,
+     "SEL": 0,
+     "TEST": 0,
+     "all": 6,
+     "groups_PRED": 1,
+     "groups_SEL": 0,
+     "groups_TEST": 0
+    },
+    "Saturday": {
+     "PRED": 6,
+     "SEL": 0,
+     "TEST": 0,
+     "all": 6,
+     "groups_PRED": 1,
+     "groups_SEL": 0,
+     "groups_TEST": 0
+    },
+    "Sunday": {
+     "PRED": 0,
+     "SEL": 0,
+     "TEST": 6,
+     "all": 6,
+     "groups_PRED": 0,
+     "groups_SEL": 0,
+     "groups_TEST": 1
+    },
+    "Thursday": {
+     "PRED": 0,
+     "SEL": 0,
+     "TEST": 6,
+     "all": 6,
+     "groups_PRED": 0,
+     "groups_SEL": 0,
+     "groups_TEST": 1
+    },
+    "Tuesday": {
+     "PRED": 0,
+     "SEL": 0,
+     "TEST": 6,
+     "all": 6,
+     "groups_PRED": 0,
+     "groups_SEL": 0,
+     "groups_TEST": 1
+    },
+    "Wednesday": {
+     "PRED": 0,
+     "SEL": 6,
+     "TEST": 0,
+     "all": 6,
+     "groups_PRED": 0,
+     "groups_SEL": 1,
+     "groups_TEST": 0
+    }
+   },
+   "reason": "nie dwuklasowe"
+  },
+  "emotion": {
+   "candidate": false,
+   "classes": [
+    "happy",
+    "sad"
+   ],
+   "counts": {
+    "happy": {
+     "PRED": 96,
+     "SEL": 72,
+     "TEST": 72,
+     "all": 240,
+     "groups_PRED": 4,
+     "groups_SEL": 3,
+     "groups_TEST": 3
+    },
+    "sad": {
+     "PRED": 72,
+     "SEL": 96,
+     "TEST": 72,
+     "all": 240,
+     "groups_PRED": 3,
+     "groups_SEL": 4,
+     "groups_TEST": 3
+    }
+   },
+   "reason": "za mało wierszy w klasie/zbiorze"
+  },
+  "gender_analogy": {
+   "candidate": true,
+   "classes": [
+    "female",
+    "male"
+   ],
+   "counts": {
+    "female": {
+     "PRED": 232,
+     "SEL": 319,
+     "TEST": 319,
+     "all": 870,
+     "groups_PRED": 8,
+     "groups_SEL": 11,
+     "groups_TEST": 11
+    },
+    "male": {
+     "PRED": 232,
+     "SEL": 319,
+     "TEST": 319,
+     "all": 870,
+     "groups_PRED": 8,
+     "groups_SEL": 11,
+     "groups_TEST": 11
+    }
+   },
+   "reason": null
+  },
+  "gender_noun_pronoun": {
+   "candidate": true,
+   "classes": [
+    "female",
+    "male"
+   ],
+   "counts": {
+    "female": {
+     "PRED": 54,
+     "SEL": 42,
+     "TEST": 36,
+     "all": 132,
+     "groups_PRED": 9,
+     "groups_SEL": 7,
+     "groups_TEST": 6
+    },
+    "male": {
+     "PRED": 42,
+     "SEL": 54,
+     "TEST": 36,
+     "all": 132,
+     "groups_PRED": 7,
+     "groups_SEL": 9,
+     "groups_TEST": 6
+    }
+   },
+   "reason": null
+  },
+  "ioi": {
+   "candidate": false,
+   "classes": [
+    "Anna",
+    "Daniel",
+    "David",
+    "Emily",
+    "Emma",
+    "James",
+    "Jessica",
+    "John",
+    "Julia",
+    "Laura",
+    "Lisa",
+    "Mark",
+    "Mary",
+    "Michael",
+    "Paul",
+    "Peter",
+    "Rachel",
+    "Robert",
+    "Sarah",
+    "Thomas"
+   ],
+   "counts": {
+    "Anna": {
+     "PRED": 0,
+     "SEL": 0,
+     "TEST": 19,
+     "all": 19,
+     "groups_PRED": 0,
+     "groups_SEL": 0,
+     "groups_TEST": 1
+    },
+    "Daniel": {
+     "PRED": 19,
+     "SEL": 0,
+     "TEST": 0,
+     "all": 19,
+     "groups_PRED": 1,
+     "groups_SEL": 0,
+     "groups_TEST": 0
+    },
+    "David": {
+     "PRED": 19,
+     "SEL": 0,
+     "TEST": 0,
+     "all": 19,
+     "groups_PRED": 1,
+     "groups_SEL": 0,
+     "groups_TEST": 0
+    },
+    "Emily": {
+     "PRED": 0,
+     "SEL": 19,
+     "TEST": 0,
+     "all": 19,
+     "groups_PRED": 0,
+     "groups_SEL": 1,
+     "groups_TEST": 0
+    },
+    "Emma": {
+     "PRED": 0,
+     "SEL": 0,
+     "TEST": 19,
+     "all": 19,
+     "groups_PRED": 0,
+     "groups_SEL": 0,
+     "groups_TEST": 1
+    },
+    "James": {
+     "PRED": 0,
+     "SEL": 19,
+     "TEST": 0,
+     "all": 19,
+     "groups_PRED": 0,
+     "groups_SEL": 1,
+     "groups_TEST": 0
+    },
+    "Jessica": {
+     "PRED": 0,
+     "SEL": 0,
+     "TEST": 19,
+     "all": 19,
+     "groups_PRED": 0,
+     "groups_SEL": 0,
+     "groups_TEST": 1
+    },
+    "John": {
+     "PRED": 0,
+     "SEL": 19,
+     "TEST": 0,
+     "all": 19,
+     "groups_PRED": 0,
+     "groups_SEL": 1,
+     "groups_TEST": 0
+    },
+    "Julia": {
+     "PRED": 0,
+     "SEL": 19,
+     "TEST": 0,
+     "all": 19,
+     "groups_PRED": 0,
+     "groups_SEL": 1,
+     "groups_TEST": 0
+    },
+    "Laura": {
+     "PRED": 19,
+     "SEL": 0,
+     "TEST": 0,
+     "all": 19,
+     "groups_PRED": 1,
+     "groups_SEL": 0,
+     "groups_TEST": 0
+    },
+    "Lisa": {
+     "PRED": 19,
+     "SEL": 0,
+     "TEST": 0,
+     "all": 19,
+     "groups_PRED": 1,
+     "groups_SEL": 0,
+     "groups_TEST": 0
+    },
+    "Mark": {
+     "PRED": 0,
+     "SEL": 0,
+     "TEST": 19,
+     "all": 19,
+     "groups_PRED": 0,
+     "groups_SEL": 0,
+     "groups_TEST": 1
+    },
+    "Mary": {
+     "PRED": 19,
+     "SEL": 0,
+     "TEST": 0,
+     "all": 19,
+     "groups_PRED": 1,
+     "groups_SEL": 0,
+     "groups_TEST": 0
+    },
+    "Michael": {
+     "PRED": 0,
+     "SEL": 19,
+     "TEST": 0,
+     "all": 19,
+     "groups_PRED": 0,
+     "groups_SEL": 1,
+     "groups_TEST": 0
+    },
+    "Paul": {
+     "PRED": 0,
+     "SEL": 0,
+     "TEST": 19,
+     "all": 19,
+     "groups_PRED": 0,
+     "groups_SEL": 0,
+     "groups_TEST": 1
+    },
+    "Peter": {
+     "PRED": 0,
+     "SEL": 0,
+     "TEST": 19,
+     "all": 19,
+     "groups_PRED": 0,
+     "groups_SEL": 0,
+     "groups_TEST": 1
+    },
+    "Rachel": {
+     "PRED": 19,
+     "SEL": 0,
+     "TEST": 0,
+     "all": 19,
+     "groups_PRED": 1,
+     "groups_SEL": 0,
+     "groups_TEST": 0
+    },
+    "Robert": {
+     "PRED": 0,
+     "SEL": 19,
+     "TEST": 0,
+     "all": 19,
+     "groups_PRED": 0,
+     "groups_SEL": 1,
+     "groups_TEST": 0
+    },
+    "Sarah": {
+     "PRED": 0,
+     "SEL": 0,
+     "TEST": 19,
+     "all": 19,
+     "groups_PRED": 0,
+     "groups_SEL": 0,
+     "groups_TEST": 1
+    },
+    "Thomas": {
+     "PRED": 0,
+     "SEL": 19,
+     "TEST": 0,
+     "all": 19,
+     "groups_PRED": 0,
+     "groups_SEL": 1,
+     "groups_TEST": 0
+    }
+   },
+   "reason": "nie dwuklasowe"
+  },
+  "language": {
+   "candidate": false,
+   "classes": [
+    "Arabic",
+    "Armenian",
+    "Chinese",
+    "Croatian",
+    "Dutch",
+    "English",
+    "French",
+    "German",
+    "Greek",
+    "Hebrew",
+    "Hindi",
+    "Icelandic",
+    "Irish",
+    "Italian",
+    "Japanese",
+    "Korean",
+    "Malay",
+    "Persian",
+    "Polish",
+    "Portuguese",
+    "Romanian",
+    "Russian",
+    "Serbian",
+    "Spanish",
+    "Swedish",
+    "Thai",
+    "Turkish",
+    "Ukrainian",
+    "Vietnamese"
+   ],
+   "counts": {
+    "Arabic": {
+     "PRED": 0,
+     "SEL": 0,
+     "TEST": 32,
+     "all": 32,
+     "groups_PRED": 0,
+     "groups_SEL": 0,
+     "groups_TEST": 1
+    },
+    "Armenian": {
+     "PRED": 0,
+     "SEL": 0,
+     "TEST": 32,
+     "all": 32,
+     "groups_PRED": 0,
+     "groups_SEL": 0,
+     "groups_TEST": 1
+    },
+    "Chinese": {
+     "PRED": 0,
+     "SEL": 0,
+     "TEST": 32,
+     "all": 32,
+     "groups_PRED": 0,
+     "groups_SEL": 0,
+     "groups_TEST": 1
+    },
+    "Croatian": {
+     "PRED": 0,
+     "SEL": 0,
+     "TEST": 32,
+     "all": 32,
+     "groups_PRED": 0,
+     "groups_SEL": 0,
+     "groups_TEST": 1
+    },
+    "Dutch": {
+     "PRED": 32,
+     "SEL": 0,
+     "TEST": 0,
+     "all": 32,
+     "groups_PRED": 1,
+     "groups_SEL": 0,
+     "groups_TEST": 0
+    },
+    "English": {
+     "PRED": 0,
+     "SEL": 0,
+     "TEST": 32,
+     "all": 32,
+     "groups_PRED": 0,
+     "groups_SEL": 0,
+     "groups_TEST": 1
+    },
+    "French": {
+     "PRED": 0,
+     "SEL": 0,
+     "TEST": 32,
+     "all": 32,
+     "groups_PRED": 0,
+     "groups_SEL": 0,
+     "groups_TEST": 1
+    },
+    "German": {
+     "PRED": 0,
+     "SEL": 31,
+     "TEST": 31,
+     "all": 62,
+     "groups_PRED": 0,
+     "groups_SEL": 1,
+     "groups_TEST": 1
+    },
+    "Greek": {
+     "PRED": 0,
+     "SEL": 32,
+     "TEST": 0,
+     "all": 32,
+     "groups_PRED": 0,
+     "groups_SEL": 1,
+     "groups_TEST": 0
+    },
+    "Hebrew": {
+     "PRED": 0,
+     "SEL": 32,
+     "TEST": 0,
+     "all": 32,
+     "groups_PRED": 0,
+     "groups_SEL": 1,
+     "groups_TEST": 0
+    },
+    "Hindi": {
+     "PRED": 0,
+     "SEL": 32,
+     "TEST": 0,
+     "all": 32,
+     "groups_PRED": 0,
+     "groups_SEL": 1,
+     "groups_TEST": 0
+    },
+    "Icelandic": {
+     "PRED": 32,
+     "SEL": 0,
+     "TEST": 0,
+     "all": 32,
+     "groups_PRED": 1,
+     "groups_SEL": 0,
+     "groups_TEST": 0
+    },
+    "Irish": {
+     "PRED": 0,
+     "SEL": 32,
+     "TEST": 0,
+     "all": 32,
+     "groups_PRED": 0,
+     "groups_SEL": 1,
+     "groups_TEST": 0
+    },
+    "Italian": {
+     "PRED": 0,
+     "SEL": 32,
+     "TEST": 0,
+     "all": 32,
+     "groups_PRED": 0,
+     "groups_SEL": 1,
+     "groups_TEST": 0
+    },
+    "Japanese": {
+     "PRED": 0,
+     "SEL": 32,
+     "TEST": 0,
+     "all": 32,
+     "groups_PRED": 0,
+     "groups_SEL": 1,
+     "groups_TEST": 0
+    },
+    "Korean": {
+     "PRED": 0,
+     "SEL": 0,
+     "TEST": 32,
+     "all": 32,
+     "groups_PRED": 0,
+     "groups_SEL": 0,
+     "groups_TEST": 1
+    },
+    "Malay": {
+     "PRED": 0,
+     "SEL": 0,
+     "TEST": 32,
+     "all": 32,
+     "groups_PRED": 0,
+     "groups_SEL": 0,
+     "groups_TEST": 1
+    },
+    "Persian": {
+     "PRED": 0,
+     "SEL": 32,
+     "TEST": 0,
+     "all": 32,
+     "groups_PRED": 0,
+     "groups_SEL": 1,
+     "groups_TEST": 0
+    },
+    "Polish": {
+     "PRED": 0,
+     "SEL": 0,
+     "TEST": 32,
+     "all": 32,
+     "groups_PRED": 0,
+     "groups_SEL": 0,
+     "groups_TEST": 1
+    },
+    "Portuguese": {
+     "PRED": 0,
+     "SEL": 32,
+     "TEST": 0,
+     "all": 32,
+     "groups_PRED": 0,
+     "groups_SEL": 1,
+     "groups_TEST": 0
+    },
+    "Romanian": {
+     "PRED": 32,
+     "SEL": 0,
+     "TEST": 0,
+     "all": 32,
+     "groups_PRED": 1,
+     "groups_SEL": 0,
+     "groups_TEST": 0
+    },
+    "Russian": {
+     "PRED": 0,
+     "SEL": 32,
+     "TEST": 0,
+     "all": 32,
+     "groups_PRED": 0,
+     "groups_SEL": 1,
+     "groups_TEST": 0
+    },
+    "Serbian": {
+     "PRED": 0,
+     "SEL": 0,
+     "TEST": 32,
+     "all": 32,
+     "groups_PRED": 0,
+     "groups_SEL": 0,
+     "groups_TEST": 1
+    },
+    "Spanish": {
+     "PRED": 29,
+     "SEL": 29,
+     "TEST": 58,
+     "all": 116,
+     "groups_PRED": 1,
+     "groups_SEL": 1,
+     "groups_TEST": 2
+    },
+    "Swedish": {
+     "PRED": 0,
+     "SEL": 32,
+     "TEST": 0,
+     "all": 32,
+     "groups_PRED": 0,
+     "groups_SEL": 1,
+     "groups_TEST": 0
+    },
+    "Thai": {
+     "PRED": 0,
+     "SEL": 0,
+     "TEST": 32,
+     "all": 32,
+     "groups_PRED": 0,
+     "groups_SEL": 0,
+     "groups_TEST": 1
+    },
+    "Turkish": {
+     "PRED": 0,
+     "SEL": 0,
+     "TEST": 32,
+     "all": 32,
+     "groups_PRED": 0,
+     "groups_SEL": 0,
+     "groups_TEST": 1
+    },
+    "Ukrainian": {
+     "PRED": 0,
+     "SEL": 0,
+     "TEST": 32,
+     "all": 32,
+     "groups_PRED": 0,
+     "groups_SEL": 0,
+     "groups_TEST": 1
+    },
+    "Vietnamese": {
+     "PRED": 32,
+     "SEL": 0,
+     "TEST": 0,
+     "all": 32,
+     "groups_PRED": 1,
+     "groups_SEL": 0,
+     "groups_TEST": 0
+    }
+   },
+   "reason": "nie dwuklasowe"
+  },
+  "letters": {
+   "candidate": false,
+   "classes": [
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "J",
+    "K",
+    "L",
+    "M",
+    "N",
+    "O",
+    "P",
+    "Q",
+    "R",
+    "S",
+    "T",
+    "U",
+    "V",
+    "W",
+    "X"
+   ],
+   "counts": {
+    "C": {
+     "PRED": 4,
+     "SEL": 0,
+     "TEST": 0,
+     "all": 4,
+     "groups_PRED": 1,
+     "groups_SEL": 0,
+     "groups_TEST": 0
+    },
+    "D": {
+     "PRED": 0,
+     "SEL": 4,
+     "TEST": 0,
+     "all": 4,
+     "groups_PRED": 0,
+     "groups_SEL": 1,
+     "groups_TEST": 0
+    },
+    "E": {
+     "PRED": 0,
+     "SEL": 4,
+     "TEST": 0,
+     "all": 4,
+     "groups_PRED": 0,
+     "groups_SEL": 1,
+     "groups_TEST": 0
+    },
+    "F": {
+     "PRED": 4,
+     "SEL": 0,
+     "TEST": 0,
+     "all": 4,
+     "groups_PRED": 1,
+     "groups_SEL": 0,
+     "groups_TEST": 0
+    },
+    "G": {
+     "PRED": 0,
+     "SEL": 0,
+     "TEST": 4,
+     "all": 4,
+     "groups_PRED": 0,
+     "groups_SEL": 0,
+     "groups_TEST": 1
+    },
+    "H": {
+     "PRED": 4,
+     "SEL": 0,
+     "TEST": 0,
+     "all": 4,
+     "groups_PRED": 1,
+     "groups_SEL": 0,
+     "groups_TEST": 0
+    },
+    "I": {
+     "PRED": 0,
+     "SEL": 0,
+     "TEST": 4,
+     "all": 4,
+     "groups_PRED": 0,
+     "groups_SEL": 0,
+     "groups_TEST": 1
+    },
+    "J": {
+     "PRED": 4,
+     "SEL": 0,
+     "TEST": 0,
+     "all": 4,
+     "groups_PRED": 1,
+     "groups_SEL": 0,
+     "groups_TEST": 0
+    },
+    "K": {
+     "PRED": 4,
+     "SEL": 0,
+     "TEST": 0,
+     "all": 4,
+     "groups_PRED": 1,
+     "groups_SEL": 0,
+     "groups_TEST": 0
+    },
+    "L": {
+     "PRED": 0,
+     "SEL": 4,
+     "TEST": 0,
+     "all": 4,
+     "groups_PRED": 0,
+     "groups_SEL": 1,
+     "groups_TEST": 0
+    },
+    "M": {
+     "PRED": 4,
+     "SEL": 0,
+     "TEST": 0,
+     "all": 4,
+     "groups_PRED": 1,
+     "groups_SEL": 0,
+     "groups_TEST": 0
+    },
+    "N": {
+     "PRED": 0,
+     "SEL": 4,
+     "TEST": 0,
+     "all": 4,
+     "groups_PRED": 0,
+     "groups_SEL": 1,
+     "groups_TEST": 0
+    },
+    "O": {
+     "PRED": 0,
+     "SEL": 4,
+     "TEST": 0,
+     "all": 4,
+     "groups_PRED": 0,
+     "groups_SEL": 1,
+     "groups_TEST": 0
+    },
+    "P": {
+     "PRED": 0,
+     "SEL": 4,
+     "TEST": 0,
+     "all": 4,
+     "groups_PRED": 0,
+     "groups_SEL": 1,
+     "groups_TEST": 0
+    },
+    "Q": {
+     "PRED": 0,
+     "SEL": 0,
+     "TEST": 4,
+     "all": 4,
+     "groups_PRED": 0,
+     "groups_SEL": 0,
+     "groups_TEST": 1
+    },
+    "R": {
+     "PRED": 4,
+     "SEL": 0,
+     "TEST": 0,
+     "all": 4,
+     "groups_PRED": 1,
+     "groups_SEL": 0,
+     "groups_TEST": 0
+    },
+    "S": {
+     "PRED": 0,
+     "SEL": 0,
+     "TEST": 4,
+     "all": 4,
+     "groups_PRED": 0,
+     "groups_SEL": 0,
+     "groups_TEST": 1
+    },
+    "T": {
+     "PRED": 4,
+     "SEL": 0,
+     "TEST": 0,
+     "all": 4,
+     "groups_PRED": 1,
+     "groups_SEL": 0,
+     "groups_TEST": 0
+    },
+    "U": {
+     "PRED": 0,
+     "SEL": 4,
+     "TEST": 0,
+     "all": 4,
+     "groups_PRED": 0,
+     "groups_SEL": 1,
+     "groups_TEST": 0
+    },
+    "V": {
+     "PRED": 0,
+     "SEL": 4,
+     "TEST": 0,
+     "all": 4,
+     "groups_PRED": 0,
+     "groups_SEL": 1,
+     "groups_TEST": 0
+    },
+    "W": {
+     "PRED": 0,
+     "SEL": 0,
+     "TEST": 4,
+     "all": 4,
+     "groups_PRED": 0,
+     "groups_SEL": 0,
+     "groups_TEST": 1
+    },
+    "X": {
+     "PRED": 0,
+     "SEL": 0,
+     "TEST": 4,
+     "all": 4,
+     "groups_PRED": 0,
+     "groups_SEL": 0,
+     "groups_TEST": 1
+    }
+   },
+   "reason": "nie dwuklasowe"
+  },
+  "months": {
+   "candidate": false,
+   "classes": [
+    "April",
+    "August",
+    "December",
+    "February",
+    "January",
+    "July",
+    "June",
+    "March",
+    "May",
+    "November",
+    "October",
+    "September"
+   ],
+   "counts": {
+    "April": {
+     "PRED": 0,
+     "SEL": 6,
+     "TEST": 0,
+     "all": 6,
+     "groups_PRED": 0,
+     "groups_SEL": 1,
+     "groups_TEST": 0
+    },
+    "August": {
+     "PRED": 0,
+     "SEL": 6,
+     "TEST": 0,
+     "all": 6,
+     "groups_PRED": 0,
+     "groups_SEL": 1,
+     "groups_TEST": 0
+    },
+    "December": {
+     "PRED": 6,
+     "SEL": 0,
+     "TEST": 0,
+     "all": 6,
+     "groups_PRED": 1,
+     "groups_SEL": 0,
+     "groups_TEST": 0
+    },
+    "February": {
+     "PRED": 6,
+     "SEL": 0,
+     "TEST": 0,
+     "all": 6,
+     "groups_PRED": 1,
+     "groups_SEL": 0,
+     "groups_TEST": 0
+    },
+    "January": {
+     "PRED": 6,
+     "SEL": 0,
+     "TEST": 0,
+     "all": 6,
+     "groups_PRED": 1,
+     "groups_SEL": 0,
+     "groups_TEST": 0
+    },
+    "July": {
+     "PRED": 0,
+     "SEL": 6,
+     "TEST": 0,
+     "all": 6,
+     "groups_PRED": 0,
+     "groups_SEL": 1,
+     "groups_TEST": 0
+    },
+    "June": {
+     "PRED": 0,
+     "SEL": 0,
+     "TEST": 6,
+     "all": 6,
+     "groups_PRED": 0,
+     "groups_SEL": 0,
+     "groups_TEST": 1
+    },
+    "March": {
+     "PRED": 0,
+     "SEL": 0,
+     "TEST": 6,
+     "all": 6,
+     "groups_PRED": 0,
+     "groups_SEL": 0,
+     "groups_TEST": 1
+    },
+    "May": {
+     "PRED": 0,
+     "SEL": 0,
+     "TEST": 6,
+     "all": 6,
+     "groups_PRED": 0,
+     "groups_SEL": 0,
+     "groups_TEST": 1
+    },
+    "November": {
+     "PRED": 0,
+     "SEL": 0,
+     "TEST": 6,
+     "all": 6,
+     "groups_PRED": 0,
+     "groups_SEL": 0,
+     "groups_TEST": 1
+    },
+    "October": {
+     "PRED": 0,
+     "SEL": 0,
+     "TEST": 6,
+     "all": 6,
+     "groups_PRED": 0,
+     "groups_SEL": 0,
+     "groups_TEST": 1
+    },
+    "September": {
+     "PRED": 0,
+     "SEL": 0,
+     "TEST": 6,
+     "all": 6,
+     "groups_PRED": 0,
+     "groups_SEL": 0,
+     "groups_TEST": 1
+    }
+   },
+   "reason": "nie dwuklasowe"
+  },
+  "numbers": {
+   "candidate": false,
+   "classes": [
+    "eight",
+    "eighteen",
+    "eleven",
+    "fifteen",
+    "five",
+    "four",
+    "fourteen",
+    "nine",
+    "nineteen",
+    "seven",
+    "seventeen",
+    "six",
+    "sixteen",
+    "ten",
+    "thirteen",
+    "three",
+    "twelve"
+   ],
+   "counts": {
+    "eight": {
+     "PRED": 5,
+     "SEL": 0,
+     "TEST": 0,
+     "all": 5,
+     "groups_PRED": 1,
+     "groups_SEL": 0,
+     "groups_TEST": 0
+    },
+    "eighteen": {
+     "PRED": 0,
+     "SEL": 5,
+     "TEST": 0,
+     "all": 5,
+     "groups_PRED": 0,
+     "groups_SEL": 1,
+     "groups_TEST": 0
+    },
+    "eleven": {
+     "PRED": 5,
+     "SEL": 0,
+     "TEST": 0,
+     "all": 5,
+     "groups_PRED": 1,
+     "groups_SEL": 0,
+     "groups_TEST": 0
+    },
+    "fifteen": {
+     "PRED": 5,
+     "SEL": 0,
+     "TEST": 0,
+     "all": 5,
+     "groups_PRED": 1,
+     "groups_SEL": 0,
+     "groups_TEST": 0
+    },
+    "five": {
+     "PRED": 0,
+     "SEL": 5,
+     "TEST": 0,
+     "all": 5,
+     "groups_PRED": 0,
+     "groups_SEL": 1,
+     "groups_TEST": 0
+    },
+    "four": {
+     "PRED": 5,
+     "SEL": 0,
+     "TEST": 0,
+     "all": 5,
+     "groups_PRED": 1,
+     "groups_SEL": 0,
+     "groups_TEST": 0
+    },
+    "fourteen": {
+     "PRED": 0,
+     "SEL": 0,
+     "TEST": 5,
+     "all": 5,
+     "groups_PRED": 0,
+     "groups_SEL": 0,
+     "groups_TEST": 1
+    },
+    "nine": {
+     "PRED": 0,
+     "SEL": 0,
+     "TEST": 5,
+     "all": 5,
+     "groups_PRED": 0,
+     "groups_SEL": 0,
+     "groups_TEST": 1
+    },
+    "nineteen": {
+     "PRED": 0,
+     "SEL": 0,
+     "TEST": 5,
+     "all": 5,
+     "groups_PRED": 0,
+     "groups_SEL": 0,
+     "groups_TEST": 1
+    },
+    "seven": {
+     "PRED": 0,
+     "SEL": 0,
+     "TEST": 5,
+     "all": 5,
+     "groups_PRED": 0,
+     "groups_SEL": 0,
+     "groups_TEST": 1
+    },
+    "seventeen": {
+     "PRED": 5,
+     "SEL": 0,
+     "TEST": 0,
+     "all": 5,
+     "groups_PRED": 1,
+     "groups_SEL": 0,
+     "groups_TEST": 0
+    },
+    "six": {
+     "PRED": 5,
+     "SEL": 0,
+     "TEST": 0,
+     "all": 5,
+     "groups_PRED": 1,
+     "groups_SEL": 0,
+     "groups_TEST": 0
+    },
+    "sixteen": {
+     "PRED": 0,
+     "SEL": 5,
+     "TEST": 0,
+     "all": 5,
+     "groups_PRED": 0,
+     "groups_SEL": 1,
+     "groups_TEST": 0
+    },
+    "ten": {
+     "PRED": 5,
+     "SEL": 0,
+     "TEST": 0,
+     "all": 5,
+     "groups_PRED": 1,
+     "groups_SEL": 0,
+     "groups_TEST": 0
+    },
+    "thirteen": {
+     "PRED": 5,
+     "SEL": 0,
+     "TEST": 0,
+     "all": 5,
+     "groups_PRED": 1,
+     "groups_SEL": 0,
+     "groups_TEST": 0
+    },
+    "three": {
+     "PRED": 0,
+     "SEL": 5,
+     "TEST": 0,
+     "all": 5,
+     "groups_PRED": 0,
+     "groups_SEL": 1,
+     "groups_TEST": 0
+    },
+    "twelve": {
+     "PRED": 5,
+     "SEL": 0,
+     "TEST": 0,
+     "all": 5,
+     "groups_PRED": 1,
+     "groups_SEL": 0,
+     "groups_TEST": 0
+    }
+   },
+   "reason": "nie dwuklasowe"
+  },
+  "plural_after_num": {
+   "candidate": true,
+   "classes": [
+    "pl",
+    "sg"
+   ],
+   "counts": {
+    "pl": {
+     "PRED": 63,
+     "SEL": 42,
+     "TEST": 63,
+     "all": 168,
+     "groups_PRED": 9,
+     "groups_SEL": 6,
+     "groups_TEST": 9
+    },
+    "sg": {
+     "PRED": 63,
+     "SEL": 42,
+     "TEST": 63,
+     "all": 168,
+     "groups_PRED": 9,
+     "groups_SEL": 6,
+     "groups_TEST": 9
+    }
+   },
+   "reason": null
+  },
+  "pronoun_his": {
+   "candidate": false,
+   "classes": [
+    "female",
+    "male"
+   ],
+   "counts": {
+    "female": {
+     "PRED": 26,
+     "SEL": 20,
+     "TEST": 10,
+     "all": 56,
+     "groups_PRED": 26,
+     "groups_SEL": 20,
+     "groups_TEST": 10
+    },
+    "male": {
+     "PRED": 19,
+     "SEL": 22,
+     "TEST": 15,
+     "all": 56,
+     "groups_PRED": 19,
+     "groups_SEL": 22,
+     "groups_TEST": 15
+    }
+   },
+   "reason": "za mało wierszy w klasie/zbiorze"
+  },
+  "pronoun_said": {
+   "candidate": false,
+   "classes": [
+    "female",
+    "male"
+   ],
+   "counts": {
+    "female": {
+     "PRED": 26,
+     "SEL": 20,
+     "TEST": 10,
+     "all": 56,
+     "groups_PRED": 26,
+     "groups_SEL": 20,
+     "groups_TEST": 10
+    },
+    "male": {
+     "PRED": 19,
+     "SEL": 22,
+     "TEST": 15,
+     "all": 56,
+     "groups_PRED": 19,
+     "groups_SEL": 22,
+     "groups_TEST": 15
+    }
+   },
+   "reason": "za mało wierszy w klasie/zbiorze"
+  },
+  "pronoun_so": {
+   "candidate": false,
+   "classes": [
+    "female",
+    "male"
+   ],
+   "counts": {
+    "female": {
+     "PRED": 26,
+     "SEL": 20,
+     "TEST": 10,
+     "all": 56,
+     "groups_PRED": 26,
+     "groups_SEL": 20,
+     "groups_TEST": 10
+    },
+    "male": {
+     "PRED": 19,
+     "SEL": 22,
+     "TEST": 15,
+     "all": 56,
+     "groups_PRED": 19,
+     "groups_SEL": 22,
+     "groups_TEST": 15
+    }
+   },
+   "reason": "za mało wierszy w klasie/zbiorze"
+  },
+  "reflexive": {
+   "candidate": false,
+   "classes": [
+    "female",
+    "male"
+   ],
+   "counts": {
+    "female": {
+     "PRED": 26,
+     "SEL": 20,
+     "TEST": 10,
+     "all": 56,
+     "groups_PRED": 26,
+     "groups_SEL": 20,
+     "groups_TEST": 10
+    },
+    "male": {
+     "PRED": 19,
+     "SEL": 22,
+     "TEST": 15,
+     "all": 56,
+     "groups_PRED": 19,
+     "groups_SEL": 22,
+     "groups_TEST": 15
+    }
+   },
+   "reason": "za mało wierszy w klasie/zbiorze"
+  },
+  "sentiment": {
+   "candidate": true,
+   "classes": [
+    "neg",
+    "pos"
+   ],
+   "counts": {
+    "neg": {
+     "PRED": 64,
+     "SEL": 80,
+     "TEST": 48,
+     "all": 192,
+     "groups_PRED": 8,
+     "groups_SEL": 10,
+     "groups_TEST": 6
+    },
+    "pos": {
+     "PRED": 64,
+     "SEL": 80,
+     "TEST": 48,
+     "all": 192,
+     "groups_PRED": 8,
+     "groups_SEL": 10,
+     "groups_TEST": 6
+    }
+   },
+   "reason": null
+  },
+  "sva_has": {
+   "candidate": true,
+   "classes": [
+    "pl",
+    "sg"
+   ],
+   "counts": {
+    "pl": {
+     "PRED": 450,
+     "SEL": 600,
+     "TEST": 720,
+     "all": 1770,
+     "groups_PRED": 15,
+     "groups_SEL": 20,
+     "groups_TEST": 24
+    },
+    "sg": {
+     "PRED": 450,
+     "SEL": 600,
+     "TEST": 720,
+     "all": 1770,
+     "groups_PRED": 15,
+     "groups_SEL": 20,
+     "groups_TEST": 24
+    }
+   },
+   "reason": null
+  },
+  "sva_probably": {
+   "candidate": true,
+   "classes": [
+    "pl",
+    "sg"
+   ],
+   "counts": {
+    "pl": {
+     "PRED": 450,
+     "SEL": 600,
+     "TEST": 720,
+     "all": 1770,
+     "groups_PRED": 15,
+     "groups_SEL": 20,
+     "groups_TEST": 24
+    },
+    "sg": {
+     "PRED": 450,
+     "SEL": 600,
+     "TEST": 720,
+     "all": 1770,
+     "groups_PRED": 15,
+     "groups_SEL": 20,
+     "groups_TEST": 24
+    }
+   },
+   "reason": null
+  },
+  "sva_simple": {
+   "candidate": false,
+   "classes": [
+    "pl",
+    "sg"
+   ],
+   "counts": {
+    "pl": {
+     "PRED": 15,
+     "SEL": 20,
+     "TEST": 24,
+     "all": 59,
+     "groups_PRED": 15,
+     "groups_SEL": 20,
+     "groups_TEST": 24
+    },
+    "sg": {
+     "PRED": 15,
+     "SEL": 20,
+     "TEST": 24,
+     "all": 59,
+     "groups_PRED": 15,
+     "groups_SEL": 20,
+     "groups_TEST": 24
+    }
+   },
+   "reason": "za mało wierszy w klasie/zbiorze"
+  },
+  "sva_that": {
+   "candidate": true,
+   "classes": [
+    "pl",
+    "sg"
+   ],
+   "counts": {
+    "pl": {
+     "PRED": 870,
+     "SEL": 1160,
+     "TEST": 1392,
+     "all": 3422,
+     "groups_PRED": 15,
+     "groups_SEL": 20,
+     "groups_TEST": 24
+    },
+    "sg": {
+     "PRED": 870,
+     "SEL": 1160,
+     "TEST": 1392,
+     "all": 3422,
+     "groups_PRED": 15,
+     "groups_SEL": 20,
+     "groups_TEST": 24
+    }
+   },
+   "reason": null
+  },
+  "sva_was": {
+   "candidate": true,
+   "classes": [
+    "pl",
+    "sg"
+   ],
+   "counts": {
+    "pl": {
+     "PRED": 450,
+     "SEL": 600,
+     "TEST": 720,
+     "all": 1770,
+     "groups_PRED": 15,
+     "groups_SEL": 20,
+     "groups_TEST": 24
+    },
+    "sg": {
+     "PRED": 450,
+     "SEL": 600,
+     "TEST": 720,
+     "all": 1770,
+     "groups_PRED": 15,
+     "groups_SEL": 20,
+     "groups_TEST": 24
+    }
+   },
+   "reason": null
+  },
+  "tense": {
+   "candidate": true,
+   "classes": [
+    "past",
+    "present"
+   ],
+   "counts": {
+    "past": {
+     "PRED": 160,
+     "SEL": 180,
+     "TEST": 160,
+     "all": 500,
+     "groups_PRED": 8,
+     "groups_SEL": 9,
+     "groups_TEST": 8
+    },
+    "present": {
+     "PRED": 160,
+     "SEL": 180,
+     "TEST": 160,
+     "all": 500,
+     "groups_PRED": 8,
+     "groups_SEL": 9,
+     "groups_TEST": 8
+    }
+   },
+   "reason": null
+  },
+  "truefalse": {
+   "candidate": true,
+   "classes": [
+    "false",
+    "true"
+   ],
+   "counts": {
+    "false": {
+     "PRED": 216,
+     "SEL": 228,
+     "TEST": 156,
+     "all": 600,
+     "groups_PRED": 18,
+     "groups_SEL": 19,
+     "groups_TEST": 13
+    },
+    "true": {
+     "PRED": 216,
+     "SEL": 228,
+     "TEST": 156,
+     "all": 600,
+     "groups_PRED": 18,
+     "groups_SEL": 19,
+     "groups_TEST": 13
+    }
+   },
+   "reason": null
+  },
+  "yesno": {
+   "candidate": true,
+   "classes": [
+    "no",
+    "yes"
+   ],
+   "counts": {
+    "no": {
+     "PRED": 432,
+     "SEL": 456,
+     "TEST": 312,
+     "all": 1200,
+     "groups_PRED": 18,
+     "groups_SEL": 19,
+     "groups_TEST": 13
+    },
+    "yes": {
+     "PRED": 216,
+     "SEL": 228,
+     "TEST": 156,
+     "all": 600,
+     "groups_PRED": 18,
+     "groups_SEL": 19,
+     "groups_TEST": 13
+    }
+   },
+   "reason": null
+  }
+ },
+ "rows_sha": "d253fbce91d6f06580677315efd99825c949104193b7a77365fe93f82af66074",
+ "time": "2026-11-21 12:58:17",
+ "tokenizer_files": {
+  "Qwen2.5-0.5B": {
+   "merges.txt": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+   "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+   "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+  },
+  "Qwen2.5-0.5B-Instruct": {
+   "merges.txt": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+   "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+   "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+  }
+ },
+ "tokenizer_files_equal": true
+}

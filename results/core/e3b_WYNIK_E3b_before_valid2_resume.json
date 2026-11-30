@@ -1,0 +1,20 @@
+{
+ "label": "TEST",
+ "prereg": "PREREG_E3b_Yi.md (Z1: FROZEN_E3.json + FROZEN_E3b.json; Z2/Z3 w E3b/)",
+ "verdict": "NIEKOMPLETNE",
+ "technical": "selekcja != Z2",
+ "rule_N": {
+  "parent_counts": {
+   "cells": 26,
+   "cells_CM": 23,
+   "neurons_CD": 0,
+   "neurons_CM": 17,
+   "neurons_CM_dup_block": 1,
+   "neurons_CM_shift_block": 16,
+   "partners_shared": 1,
+   "targets": 20,
+   "tasks_CM": 4,
+   "unique_partners": 18
+  }
+ }
+}

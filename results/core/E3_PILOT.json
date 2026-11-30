@@ -1,0 +1,15 @@
+{
+ "name": "E3 lineage_v5 Yi",
+ "time": "2026-11-25 11:32:48",
+ "limit_h": 14.0,
+ "threshold_h": 21.0,
+ "factor": 1.5,
+ "free_gib": 7.3,
+ "threads": {},
+ "priority": "BELOW_NORMAL",
+ "state": "DONE_BEFORE_DECISION",
+ "mode": "in-run",
+ "sec_per_unit": 13143.764769077301,
+ "units_done": 1,
+ "rc": 0
+}

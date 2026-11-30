@@ -1,0 +1,81 @@
+{
+ "PASS": true,
+ "eta_h": 18.256205336386078,
+ "limit_h": 21.0,
+ "limit_peak_gib": 12.0,
+ "models": {
+  "Yi-6B": {
+   "L": 32,
+   "base_s": 324.3717563152313,
+   "free_gib": 7.287437438964844,
+   "lens": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+   ],
+   "peak_gib_after": 1.70660400390625,
+   "rows": 96,
+   "sec_per_rowvarlayer": 4.3587836747368175e-07,
+   "unit_s": 0.021424293518066406
+  },
+  "Yi-9B": {
+   "L": 48,
+   "base_s": 468.520005941391,
+   "free_gib": 4.402927398681641,
+   "lens": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+   ],
+   "peak_gib_after": 3.4276199340820312,
+   "rows": 96,
+   "sec_per_rowvarlayer": 0.006179699405038264,
+   "unit_s": 607.4891703128815
+  }
+ },
+ "note": "wejścia techniczne (losowe tokeny), bez wierszy zadań; PREREG §8",
+ "peak_gib": 3.4276199340820312,
+ "plan": {
+  "candidates": 15,
+  "cells_ub": 60.0,
+  "copies_ub": 90.0,
+  "targets": 40,
+  "tasks": 6,
+  "weight_child": 6272640.0,
+  "weight_parent": 2252160.0
+ },
+ "threads": 3,
+ "time": "2026-11-25 07:41:09"
+}

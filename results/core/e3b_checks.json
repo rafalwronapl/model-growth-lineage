@@ -1,0 +1,41 @@
+{
+ "dummy_max_abs_a": 0.0,
+ "dummy_max_abs_d": 2.86102294921875e-06,
+ "dummy_pass": true,
+ "hf_ref": "zastąpione: mini_model_check_e3.json (mini-Llama vs HF fp32) + PASS adaptera v2 (StreamerL vs HF) + parytet powyżej",
+ "neurons": [
+  "L4N1840",
+  "L12N1270",
+  "L20N9759",
+  "L26N7989",
+  "L31N2411"
+ ],
+ "stream_atlas_parity": {
+  "max_abs_d": 1.3113021850585938e-05,
+  "pass_": true,
+  "per_neuron": [
+   {
+    "max_abs_d": 1.0728836059570312e-05,
+    "neuron": "L4N1840"
+   },
+   {
+    "max_abs_d": 1.3113021850585938e-05,
+    "neuron": "L12N1270"
+   },
+   {
+    "max_abs_d": 1.0967254638671875e-05,
+    "neuron": "L20N9759"
+   },
+   {
+    "max_abs_d": 9.775161743164062e-06,
+    "neuron": "L26N7989"
+   },
+   {
+    "max_abs_d": 8.58306884765625e-06,
+    "neuron": "L31N2411"
+   }
+  ],
+  "tol": 0.001
+ },
+ "task": "sva_long"
+}

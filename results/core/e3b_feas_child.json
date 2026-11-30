@@ -1,0 +1,32 @@
+{
+ "wszystkie_14_thr0.3": {
+  "targets": 40,
+  "neurons_with_copy": 36,
+  "tasks": 14
+ },
+ "wszystkie_14_thr0.1": {
+  "targets": 40,
+  "neurons_with_copy": 39,
+  "tasks": 14
+ },
+ "wszystkie_14_thr0.05": {
+  "targets": 40,
+  "neurons_with_copy": 40,
+  "tasks": 14
+ },
+ "prawdopodobne_4_thr0.3": {
+  "targets": 20,
+  "neurons_with_copy": 15,
+  "tasks": 4
+ },
+ "prawdopodobne_4_thr0.1": {
+  "targets": 20,
+  "neurons_with_copy": 19,
+  "tasks": 4
+ },
+ "prawdopodobne_4_thr0.05": {
+  "targets": 20,
+  "neurons_with_copy": 20,
+  "tasks": 4
+ }
+}

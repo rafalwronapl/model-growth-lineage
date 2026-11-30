@@ -1,0 +1,20 @@
+{
+ "name": "lineage_E0_code",
+ "tag": "freeze/lineage_E0_code/20261121",
+ "frozen_at": "2026-11-21T11:20:16",
+ "files": {
+  "run.py": "551705b233dfda3284b126068f81f420d597ad74f6bf60c851712356d8dfe2b5",
+  "analyze.py": "e6353218c315d2df87d2595d826984c7ff538af83b097db9005d6d12024c2724",
+  "waiter_e0.py": "b05368eccddd5e5205686dc980634e4ae9becd2f6b4175c0f71c0a95f1710efe",
+  "mini_model_check.py": "4ce3101037ba34f89994da9802410154ef6253300b50f972ad8da1df72db71b4",
+  "../../atlas/lineage_v5_common.py": "a9b3903e657b7cc55d8b4493c16564fdb3f791cfa52ffe0f5f9d8711f5e99566"
+ },
+ "evidence": {
+  "selftest": "analyze.py --selftest OK",
+  "mini_model": "mini_model_check.json PASS",
+  "resume": "resume_check.json PASS (kill w zadaniu gender_noun_pronoun po 2 jednostkach PRED, przed SEL)",
+  "dry": "E0_dry_dbg2: HF ref 1.3e-5, parytet stream_atlas 1.4e-5, atrapa 2.6e-6"
+ },
+ "prereg": "FROZEN.json (freeze/lineage_E0/20261121)",
+ "commit": "22047d9941af0ad96e72b0d2a32449a7301810e2"
+}

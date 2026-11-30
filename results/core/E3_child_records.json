@@ -1,0 +1,14 @@
+{
+ "counts": {
+  "cells": 0,
+  "copies": 0,
+  "copies_qualify": 0,
+  "neurons_CD": 0,
+  "neurons_triples": 0,
+  "sign_change": 0,
+  "tasks_triples": 0,
+  "triples": 0,
+  "unique_child_partners": 0
+ },
+ "skipped": "licznik po C1"
+}

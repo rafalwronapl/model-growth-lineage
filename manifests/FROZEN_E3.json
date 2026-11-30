@@ -1,0 +1,138 @@
+{
+ "name": "lineage_E3_Yi Z1",
+ "tag": "freeze/lineage_E3/20261122",
+ "frozen_at": "2026-11-25 07:50:36",
+ "files": {
+  "run_e3.py": "fa63dd7b2fb4e0f54940b7a9a7f955d6871ab28d85a0b80e08ea30577087ecc4",
+  "analyze_e3.py": "f2f0db97df332e8642a72055aeacbde2e1b573d01def24bf3c70d8033df3d467",
+  "e3_tasks.py": "11a84c5dfc78db1c54b7c130a9ee0ee8b434ee4a8a60ebcfb59eef49dadb02aa",
+  "waiter_e3.py": "2e86228d1a07c4749f7f49cee0884b53e29fe8ac086cbf411230c57d3243234a",
+  "freeze_e3.py": "77ae534b556b8f41451243a254aa868e95a00b401d1601201e65c8af686099af",
+  "mini_model_check_e3.py": "626effa1cc91648b69bbd823537e9727d6eb7ae26c58927d630a668fcabbdefa",
+  "run.py": "551705b233dfda3284b126068f81f420d597ad74f6bf60c851712356d8dfe2b5",
+  "analyze.py": "e6353218c315d2df87d2595d826984c7ff538af83b097db9005d6d12024c2724",
+  "../../atlas/lineage_v5_common.py": "a9b3903e657b7cc55d8b4493c16564fdb3f791cfa52ffe0f5f9d8711f5e99566",
+  "../../atlas/decomp_pron_llama.py": "578857413925d76507af5116f927e7d24839397834b33c453c577b56243aaaae",
+  "../../atlas/decomp_pron.py": "410b7048507407502787beb3190b69758f792bcbfeae8ce9fe075f0b33aeb412",
+  "../../atlas/stream_atlas_llama.py": "01337ec93a9dd53c76b3c702d408154d20a71c4e63fd488459668037132c1689",
+  "../../atlas/heavy_F_comp.py": "5a693520c1816af3ec0db9cd32b26875da1261e9c6b79029c48eebb6fce5fbfa",
+  "../../atlas/tasks.py": "a8dc3ada1ad1722dfe31bf05b76987abc39206991e8929d0c6b87453c82db82e",
+  "PREREG_E3_Yi.md": "0160e406c93f76c4c81755fee6771d89934aa2112e4204dc59bad76480f6a8a7",
+  "../../atlas/nommap_e3.py": "bd093fc535a994f9101d26854f66a5c800a39389b1fee39bb3f15f1c42775f70",
+  "../../atlas/weights_nommap.py": "f94768b31bf6424bbc4604a16ac33bc046b17e31c797c595bdfa021f1e5859de"
+ },
+ "tasks_sha": "ae987144ab099aed9c6e2f61ff477173d4712364fd074deeb8eab9d3b50e0a45",
+ "revisions": {
+  "Yi-6B": {
+   "model-00001-of-00002.safetensors": "ef83351b38f5b5377283c507015f80c17a79d7e7a4d0b90f5b8f64dd1bb84f5a",
+   "model-00002-of-00002.safetensors": "5dd44ffe41b07e5c3ab04fc6a41d8461d45487586a17388e6290aac54568a23c",
+   "config.json": "d83b4384262d880318a406a4ab80416eeaa2265c19e96e23bec2762d055351d9",
+   "tokenizer.json": "a13ccc285aea27f5e9a98d40e04e330b01d89db6de7af10b013f56eec8eae8a2",
+   "tokenizer.model": "386c49cf943d71aa110361135338c50e38beeff0a66593480421f37b319e1a39",
+   "tokenizer_config.json": "80261d812f5b1bfff14b038e71c4ed36adc14b4e44d8e688817dcd8fed9bb8f3"
+  },
+  "Yi-9B": {
+   "model-00001-of-00002.safetensors": "9e28f313f3857add34318a2e9bd38441901cb1278fba6578c6d10e5231ac0e70",
+   "model-00002-of-00002.safetensors": "af434a93c07013ced97544bbfe524a6502e4caeabbfe6d750dd3fb6a4d3e4edd",
+   "config.json": "3c9e44a68c882237a168dbccdf6be3cdf9eb755233c5630ac82fa19e71e68b44",
+   "tokenizer.json": "a13ccc285aea27f5e9a98d40e04e330b01d89db6de7af10b013f56eec8eae8a2",
+   "tokenizer.model": "386c49cf943d71aa110361135338c50e38beeff0a66593480421f37b319e1a39",
+   "tokenizer_config.json": "80261d812f5b1bfff14b038e71c4ed36adc14b4e44d8e688817dcd8fed9bb8f3"
+  }
+ },
+ "sizes": {
+  "Yi-6B": {
+   "model-00001-of-00002.safetensors": 9943068816,
+   "model-00002-of-00002.safetensors": 2179036016
+  },
+  "Yi-9B": {
+   "model-00001-of-00002.safetensors": 9943068816,
+   "model-00002-of-00002.safetensors": 7715796224
+  }
+ },
+ "adapter": {
+  "Yi-6B": true,
+  "Yi-9B": true
+ },
+ "pilot": {
+  "PASS": true,
+  "eta_h": 18.256205336386078,
+  "limit_h": 21.0,
+  "limit_peak_gib": 12.0,
+  "models": {
+   "Yi-6B": {
+    "L": 32,
+    "base_s": 324.3717563152313,
+    "free_gib": 7.287437438964844,
+    "lens": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23
+    ],
+    "peak_gib_after": 1.70660400390625,
+    "rows": 96,
+    "sec_per_rowvarlayer": 4.3587836747368175e-07,
+    "unit_s": 0.021424293518066406
+   },
+   "Yi-9B": {
+    "L": 48,
+    "base_s": 468.520005941391,
+    "free_gib": 4.402927398681641,
+    "lens": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23
+    ],
+    "peak_gib_after": 3.4276199340820312,
+    "rows": 96,
+    "sec_per_rowvarlayer": 0.006179699405038264,
+    "unit_s": 607.4891703128815
+   }
+  },
+  "note": "wejścia techniczne (losowe tokeny), bez wierszy zadań; PREREG §8",
+  "peak_gib": 3.4276199340820312,
+  "plan": {
+   "candidates": 15,
+   "cells_ub": 60.0,
+   "copies_ub": 90.0,
+   "targets": 40,
+   "tasks": 6,
+   "weight_child": 6272640.0,
+   "weight_parent": 2252160.0
+  },
+  "threads": 3,
+  "time": "2026-11-25 07:41:09"
+ }
+}

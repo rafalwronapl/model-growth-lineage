@@ -1,0 +1,17 @@
+{
+ "name": "E0 lineage_v5",
+ "time": "2026-11-21 13:01:14",
+ "limit_h": 4.0,
+ "threshold_h": 6.0,
+ "factor": 1.5,
+ "free_gib": 9.0,
+ "threads": {},
+ "priority": "BELOW_NORMAL",
+ "state": "PASS",
+ "mode": "in-run/etajson",
+ "sec_per_unit": null,
+ "units_left": null,
+ "units_done": 0,
+ "fixed_s": 0.0,
+ "eta_h": 0.3
+}

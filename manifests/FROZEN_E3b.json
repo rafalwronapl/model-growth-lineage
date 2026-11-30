@@ -1,0 +1,17 @@
+{
+ "files": {
+  "run_e3b.py": "7867fb4b979464871a4714937f8cd9eb10a0f456b59c45f783b2e432ddb2f041",
+  "analyze_e3b.py": "f4310b55a759fe41ce7eb23aac8aa52fa6fa81608d1881bd075179f6a14679c8",
+  "waiter_e3b.py": "cb65f70592a8958e2823199750283233588c9718f9fc6f22467422154825bf11",
+  "freeze_e3b.py": "f3a20bfcdcec1ef05cdf1af06376d172cd4e0f211540e3da625b8e6610b03374",
+  "PREREG_E3b_Yi.md": "92431a8208238a42db8b9af4a82a76e32e4d674cbbd170b70c3784e995ae1353",
+  "e3b/feasibility.py": "3f3d70dda436d3a0d63ecbc63335d01a17d684aade7b29792c5ef71797513d3b",
+  "e3b/feasibility.json": "2397856d53a24ccfcf25606e583ab97aa6e19efe67463927875cb118dddcd341",
+  "e3b/feas_child.py": "4aaab1ea4c269f0841552ed624b4840dcbf596e67365c4f8a9e5ce532a5decc2",
+  "e3b/RECENZJA_FABLE_E3b.md": "c5bc3db0ea9e523b88cc703bbe9b7febef539d76303ffcb79707d7c26bf3442f"
+ },
+ "frozen_e3_sha": "7602766f5d667f55794783e1473b06065b700a5f9a7d7878730e71db0b94a1a5",
+ "reuse_manifest_sha": "d667f84d73e1b8f340a63fddc58f4bcb798172425b33bf054a34c6359d13b9a5",
+ "time": "2026-11-25 11:52:33",
+ "tag": "freeze/lineage_E3b_Yi/1"
+}

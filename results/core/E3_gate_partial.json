@@ -1,0 +1,122 @@
+{
+ "Yi-6B|gender_analogy": {
+  "acc": 0.9375,
+  "n": 96
+ },
+ "Yi-6B|gender_noun_pronoun": {
+  "acc": 1.0,
+  "n": 90
+ },
+ "Yi-6B|num_close": {
+  "acc": 0.9895833333333334,
+  "n": 96
+ },
+ "Yi-6B|plural_after_num": {
+  "acc": 1.0,
+  "n": 84
+ },
+ "Yi-6B|pronoun_distract": {
+  "acc": 1.0,
+  "n": 96
+ },
+ "Yi-6B|sentiment": {
+  "acc": 0.7291666666666666,
+  "n": 96
+ },
+ "Yi-6B|sva_has": {
+  "acc": 1.0,
+  "n": 96
+ },
+ "Yi-6B|sva_long": {
+  "acc": 1.0,
+  "n": 96
+ },
+ "Yi-6B|sva_probably": {
+  "acc": 1.0,
+  "n": 96
+ },
+ "Yi-6B|sva_that": {
+  "acc": 0.9895833333333334,
+  "n": 96
+ },
+ "Yi-6B|sva_was": {
+  "acc": 1.0,
+  "n": 96
+ },
+ "Yi-6B|tense": {
+  "acc": 1.0,
+  "n": 96
+ },
+ "Yi-6B|truefalse": {
+  "acc": 0.5729166666666666,
+  "n": 96
+ },
+ "Yi-6B|truefalse_neg": {
+  "acc": 0.59375,
+  "n": 96
+ },
+ "Yi-6B|yesno": {
+  "acc": 1.0,
+  "n": 96
+ },
+ "Yi-9B|gender_analogy": {
+  "acc": 0.9583333333333334,
+  "n": 96
+ },
+ "Yi-9B|gender_noun_pronoun": {
+  "acc": 1.0,
+  "n": 90
+ },
+ "Yi-9B|num_close": {
+  "acc": 1.0,
+  "n": 96
+ },
+ "Yi-9B|plural_after_num": {
+  "acc": 1.0,
+  "n": 84
+ },
+ "Yi-9B|pronoun_distract": {
+  "acc": 1.0,
+  "n": 96
+ },
+ "Yi-9B|sentiment": {
+  "acc": 0.6041666666666666,
+  "n": 96
+ },
+ "Yi-9B|sva_has": {
+  "acc": 1.0,
+  "n": 96
+ },
+ "Yi-9B|sva_long": {
+  "acc": 1.0,
+  "n": 96
+ },
+ "Yi-9B|sva_probably": {
+  "acc": 1.0,
+  "n": 96
+ },
+ "Yi-9B|sva_that": {
+  "acc": 1.0,
+  "n": 96
+ },
+ "Yi-9B|sva_was": {
+  "acc": 1.0,
+  "n": 96
+ },
+ "Yi-9B|tense": {
+  "acc": 0.9791666666666666,
+  "n": 96
+ },
+ "Yi-9B|truefalse": {
+  "acc": 0.7083333333333334,
+  "n": 96
+ },
+ "Yi-9B|truefalse_neg": {
+  "acc": 0.5833333333333334,
+  "n": 96
+ },
+ "Yi-9B|yesno": {
+  "acc": 1.0,
+  "n": 96
+ }
+}

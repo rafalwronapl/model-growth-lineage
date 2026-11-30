@@ -1,0 +1,17 @@
+{
+ "name": "E3b-SOLAR lineage_v5 Mistral->SOLAR (reguła N)",
+ "time": "2026-11-28 13:28:21",
+ "limit_h": 14.0,
+ "threshold_h": 21.0,
+ "factor": 1.5,
+ "free_gib": 8.8,
+ "threads": {},
+ "priority": "BELOW_NORMAL",
+ "state": "PASS",
+ "mode": "in-run/etajson",
+ "sec_per_unit": null,
+ "units_left": null,
+ "units_done": 0,
+ "fixed_s": 0.0,
+ "eta_h": 0.19
+}

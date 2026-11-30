@@ -1,0 +1,22 @@
+{
+ "Mistral-7B-v0.1_num_close": {
+  "L": 20,
+  "PASS": true,
+  "kind": "single",
+  "kv_check_max": 3.814697265625e-06,
+  "max_abs_d": 5.245208740234375e-06,
+  "model": "Mistral-7B-v0.1",
+  "n": 14286,
+  "task": "num_close"
+ },
+ "SOLAR-10.7B-v1.0_num_close": {
+  "L": 20,
+  "PASS": true,
+  "kind": "joint_L_plus_L16",
+  "kv_check_max": 3.814697265625e-06,
+  "max_abs_d": 2.652406692504883e-06,
+  "model": "SOLAR-10.7B-v1.0",
+  "n": 14286,
+  "task": "num_close"
+ }
+}

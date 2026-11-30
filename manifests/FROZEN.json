@@ -1,0 +1,21 @@
+{
+ "name": "lineage_E0",
+ "tag": "freeze/lineage_E0/20261121",
+ "frozen_at": "2026-11-21T10:34:11",
+ "scope": "PREREG_ONLY - sam tekst protokolu E0; kod (run.py, analyze.py, waiter_e0.py) nie istnial w chwili zamrozenia i NIE jest zamrozony",
+ "files": {
+  "PREREG_E0_sufit_Qwen25_05B.md": "646a0ce9b585b31150f154cfc3dd3ce344e6fdefbc7458a51e47930f8869fb63"
+ },
+ "referenced_not_frozen": {
+  "PREREG_E3_Yi.md": "0160e406c93f76c4c81755fee6771d89934aa2112e4204dc59bad76480f6a8a7",
+  "note": "E0 par.4 i par.7 odwoluja sie do regul E3 par.4-7 w TEJ wersji pliku (sha); E3 jako protokol Yi pozostaje niezamrozony"
+ },
+ "review": "docs/audyty_2026-11-21/RECENZJA_ASTRA_PREREG_E0_E3_2026-11-21.md (ZAMRAZAC PO POPRAWKACH); poprawki wprowadzone, bez ponownej recenzji",
+ "required_before_run": [
+  "selftest analizatora (kontrola 7)",
+  "parytet (kontrole 1a, 3)",
+  "rzeczywisty test wznowienia w srodku zadania na przebiegu probnym (kontrola 6)",
+  "drugie zamrozenie: kod, tag freeze/lineage_E0_code/<data>"
+ ],
+ "commit": "18b53a123e4ed9ff53122b5af21977c33d66c932"
+}

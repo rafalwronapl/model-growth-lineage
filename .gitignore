@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+*.log
+*.npz
+*.npy
+*.pt
+*.safetensors
+*.bin
+*.pdf
+*.tex
+*.aux
+*.bbl
+*.blg
+.DS_Store
+Thumbs.db

@@ -1,0 +1,57 @@
+{
+ "accuracy_SEL": {
+  "gender_analogy": [
+   0.6354166666666666,
+   0.6666666666666666
+  ],
+  "gender_noun_pronoun": [
+   0.9666666666666667,
+   0.9777777777777777
+  ],
+  "plural_after_num": [
+   1.0,
+   1.0
+  ],
+  "sentiment": [
+   0.9166666666666666,
+   0.90625
+  ],
+  "sva_has": [
+   1.0,
+   1.0
+  ],
+  "sva_probably": [
+   1.0,
+   1.0
+  ],
+  "sva_that": [
+   1.0,
+   1.0
+  ],
+  "sva_was": [
+   1.0,
+   1.0
+  ],
+  "tense": [
+   0.9166666666666666,
+   0.9270833333333334
+  ],
+  "truefalse": [
+   0.96875,
+   0.8229166666666666
+  ],
+  "yesno": [
+   0.5833333333333334,
+   0.5833333333333334
+  ]
+ },
+ "n_selected": 4,
+ "rule": "okno rozszerzone 0,50-0,95",
+ "saturated": [],
+ "selected": [
+  "gender_analogy",
+  "sentiment",
+  "tense",
+  "yesno"
+ ]
+}

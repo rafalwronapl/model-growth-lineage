@@ -1,0 +1,259 @@
+{
+ "matched_budget_per_task": {
+  "budget": 21,
+  "parent_hits": 12,
+  "parent_ci": [
+   0.3402063092802746,
+   0.7818031431148698
+  ],
+  "child_expected_hits": 7.25,
+  "P_child_hits_ge_parent": 0.0044,
+  "per_task": [
+   {
+    "task": "add1",
+    "k": 0,
+    "parent_hits": 0,
+    "child_list_n": 8,
+    "child_list_hits": 1,
+    "child_expected_hits_at_k": 0.0,
+    "union_confirmed": 1
+   },
+   {
+    "task": "animal_sound",
+    "k": 3,
+    "parent_hits": 1,
+    "child_list_n": 4,
+    "child_list_hits": 1,
+    "child_expected_hits_at_k": 0.75,
+    "union_confirmed": 5
+   },
+   {
+    "task": "cmp_num",
+    "k": 4,
+    "parent_hits": 2,
+    "child_list_n": 8,
+    "child_list_hits": 3,
+    "child_expected_hits_at_k": 1.5,
+    "union_confirmed": 4
+   },
+   {
+    "task": "copy_seq",
+    "k": 2,
+    "parent_hits": 0,
+    "child_list_n": 8,
+    "child_list_hits": 1,
+    "child_expected_hits_at_k": 0.25,
+    "union_confirmed": 1
+   },
+   {
+    "task": "ioi",
+    "k": 2,
+    "parent_hits": 2,
+    "child_list_n": 4,
+    "child_list_hits": 1,
+    "child_expected_hits_at_k": 0.5,
+    "union_confirmed": 2
+   },
+   {
+    "task": "pronoun_his",
+    "k": 4,
+    "parent_hits": 4,
+    "child_list_n": 8,
+    "child_list_hits": 4,
+    "child_expected_hits_at_k": 2.0,
+    "union_confirmed": 5
+   },
+   {
+    "task": "sva_that",
+    "k": 3,
+    "parent_hits": 1,
+    "child_list_n": 8,
+    "child_list_hits": 3,
+    "child_expected_hits_at_k": 1.125,
+    "union_confirmed": 3
+   },
+   {
+    "task": "truefalse",
+    "k": 3,
+    "parent_hits": 2,
+    "child_list_n": 8,
+    "child_list_hits": 3,
+    "child_expected_hits_at_k": 1.125,
+    "union_confirmed": 4
+   }
+  ],
+  "union_confirmed_total": 25,
+  "note": "lista dziecka w losowym porzadku wewnatrz zadania (PREREG nie ustalil rankingu kandydatow); zadania bez prognoz rodzica dostaja budzet 0"
+ },
+ "full_lists": {
+  "parent": {
+   "n": 21,
+   "hits": 12,
+   "ci": [
+    0.3402063092802746,
+    0.7818031431148698
+   ]
+  },
+  "child": {
+   "n": 56,
+   "hits": 17,
+   "ci": [
+    0.18779872988153506,
+    0.4409673736807175
+   ]
+  },
+  "union_denominator": 25,
+  "parent_recall_union": [
+   0.2779680096699465,
+   0.6869429555429678
+  ],
+  "child_recall_union": [
+   0.46499928250262756,
+   0.8505045773864304
+  ],
+  "both_lists_union": 22
+ },
+ "curve_global_posthoc": [
+  {
+   "k": 1,
+   "parent": 1,
+   "child": 0
+  },
+  {
+   "k": 2,
+   "parent": 2,
+   "child": 0
+  },
+  {
+   "k": 3,
+   "parent": 3,
+   "child": 0
+  },
+  {
+   "k": 4,
+   "parent": 4,
+   "child": 1
+  },
+  {
+   "k": 5,
+   "parent": 4,
+   "child": 1
+  },
+  {
+   "k": 6,
+   "parent": 5,
+   "child": 1
+  },
+  {
+   "k": 7,
+   "parent": 6,
+   "child": 2
+  },
+  {
+   "k": 8,
+   "parent": 6,
+   "child": 2
+  },
+  {
+   "k": 9,
+   "parent": 7,
+   "child": 2
+  },
+  {
+   "k": 10,
+   "parent": 8,
+   "child": 3
+  },
+  {
+   "k": 11,
+   "parent": 8,
+   "child": 3
+  },
+  {
+   "k": 12,
+   "parent": 9,
+   "child": 4
+  },
+  {
+   "k": 13,
+   "parent": 9,
+   "child": 4
+  },
+  {
+   "k": 14,
+   "parent": 9,
+   "child": 5
+  },
+  {
+   "k": 15,
+   "parent": 9,
+   "child": 5
+  },
+  {
+   "k": 16,
+   "parent": 9,
+   "child": 5
+  },
+  {
+   "k": 17,
+   "parent": 10,
+   "child": 5
+  },
+  {
+   "k": 18,
+   "parent": 11,
+   "child": 5
+  },
+  {
+   "k": 19,
+   "parent": 11,
+   "child": 5
+  },
+  {
+   "k": 20,
+   "parent": 11,
+   "child": 5
+  },
+  {
+   "k": 21,
+   "parent": 12,
+   "child": 5
+  }
+ ],
+ "split_half": {
+  "R": 200,
+  "unit": "polowa blokow TEST na zadanie, losowo; potwierdzenie i kontrole liczone w polowce",
+  "nC_half": {
+   "median": 16,
+   "q025": 14,
+   "q975": 18,
+   "n": 200
+  },
+  "screen_vs_screen_recall": {
+   "median": 0.875,
+   "q025": 0.7647058823529411,
+   "q975": 1.0,
+   "n": 200
+  },
+  "parent_vs_screenB_recall": {
+   "median": 0.42857142857142855,
+   "q025": 0.375,
+   "q975": 0.5,
+   "n": 200
+  },
+  "diff_screen_minus_parent": {
+   "median": 0.4444444444444445,
+   "q025": 0.3529411764705882,
+   "q975": 0.5333333333333333,
+   "n": 200
+  },
+  "frac_parent_ge_screen": 0.0,
+  "parent_precision_on_B": {
+   "median": 0.5238095238095238,
+   "q025": 0.47619047619047616,
+   "q975": 0.5714285714285714,
+   "n": 200
+  },
+  "note": "polowa wierszy = wiecej szumu niz pelny przesiew; pulap dla pelnego n jest raczej wyzszy (dolne oszacowanie)"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "commit": "8e9604f1e88cc77bf3cd22aac06ecdccaafb7012",
+ "counts": {
+  "cells": 26,
+  "cells_CM": 0,
+  "neurons_CD": 0,
+  "neurons_CM": 0,
+  "neurons_CM_dup_block": 0,
+  "neurons_CM_shift_block": 0,
+  "partners_shared": 0,
+  "targets": 20,
+  "tasks_CM": 0,
+  "unique_partners": 0
+ },
+ "n_cells": 0,
+ "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+ "time": "2026-11-25 11:32:12"
+}

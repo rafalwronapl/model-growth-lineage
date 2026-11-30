@@ -1,0 +1,90 @@
+{
+ "Qwen2.5-0.5B-Instruct|gender_analogy": {
+  "acc": 0.6666666666666666,
+  "n": 96
+ },
+ "Qwen2.5-0.5B-Instruct|gender_noun_pronoun": {
+  "acc": 0.9777777777777777,
+  "n": 90
+ },
+ "Qwen2.5-0.5B-Instruct|plural_after_num": {
+  "acc": 1.0,
+  "n": 84
+ },
+ "Qwen2.5-0.5B-Instruct|sentiment": {
+  "acc": 0.90625,
+  "n": 96
+ },
+ "Qwen2.5-0.5B-Instruct|sva_has": {
+  "acc": 1.0,
+  "n": 96
+ },
+ "Qwen2.5-0.5B-Instruct|sva_probably": {
+  "acc": 1.0,
+  "n": 96
+ },
+ "Qwen2.5-0.5B-Instruct|sva_that": {
+  "acc": 1.0,
+  "n": 96
+ },
+ "Qwen2.5-0.5B-Instruct|sva_was": {
+  "acc": 1.0,
+  "n": 96
+ },
+ "Qwen2.5-0.5B-Instruct|tense": {
+  "acc": 0.9270833333333334,
+  "n": 96
+ },
+ "Qwen2.5-0.5B-Instruct|truefalse": {
+  "acc": 0.8229166666666666,
+  "n": 96
+ },
+ "Qwen2.5-0.5B-Instruct|yesno": {
+  "acc": 0.5833333333333334,
+  "n": 96
+ },
+ "Qwen2.5-0.5B|gender_analogy": {
+  "acc": 0.6354166666666666,
+  "n": 96
+ },
+ "Qwen2.5-0.5B|gender_noun_pronoun": {
+  "acc": 0.9666666666666667,
+  "n": 90
+ },
+ "Qwen2.5-0.5B|plural_after_num": {
+  "acc": 1.0,
+  "n": 84
+ },
+ "Qwen2.5-0.5B|sentiment": {
+  "acc": 0.9166666666666666,
+  "n": 96
+ },
+ "Qwen2.5-0.5B|sva_has": {
+  "acc": 1.0,
+  "n": 96
+ },
+ "Qwen2.5-0.5B|sva_probably": {
+  "acc": 1.0,
+  "n": 96
+ },
+ "Qwen2.5-0.5B|sva_that": {
+  "acc": 1.0,
+  "n": 96
+ },
+ "Qwen2.5-0.5B|sva_was": {
+  "acc": 1.0,
+  "n": 96
+ },
+ "Qwen2.5-0.5B|tense": {
+  "acc": 0.9166666666666666,
+  "n": 96
+ },
+ "Qwen2.5-0.5B|truefalse": {
+  "acc": 0.96875,
+  "n": 96
+ },
+ "Qwen2.5-0.5B|yesno": {
+  "acc": 0.5833333333333334,
+  "n": 96
+ }
+}
