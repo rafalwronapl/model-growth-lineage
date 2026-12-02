@@ -1,0 +1,8 @@
+# Verbatim laboratory copies: keep exact bytes (no end-of-line conversion), because the frozen
+# sha256 manifests (FROZEN*.json, FREEZE.json, code_sha fields) refer to these exact bytes.
+/analysis/** -text
+/atlas/** -text
+/plans/** -text
+/results/core/E3b_SOLAR_CUDA_MAIN/** -text
+/results/controls_a3/*_units/** -text
+/results/midblock_*/units/** -text

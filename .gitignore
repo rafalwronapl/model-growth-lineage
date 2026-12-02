@@ -14,3 +14,7 @@ __pycache__/
 *.blg
 .DS_Store
 Thumbs.db
+
+# prompt-level unit arrays shipped with the package (small NPZ files)
+!results/**/units/*.npz
+!analysis/**/*.npz

@@ -1,0 +1,50 @@
+{
+ "test": "I35 (Qwen3.5-9B -> Qwen3.5-27B), lista zadan held-out -- PROPOZYCJA (2026-11-16, Claude), do zamrozenia razem z protokolem po recenzji",
+ "status": "PROPOSAL_NOT_FROZEN",
+ "battery": "atlas.tasks.generate_v3 (bateria v3), split_v3 (hash blokow), 48 FIT + 48 TEST wierszy/zadanie jak w I/I3",
+ "near": ["sva_that", "pronoun_his", "truefalse"],
+ "far": ["copy_seq", "ioi", "animal_sound", "numbers", "letters"],
+ "contrast": {
+  "sva_that": ["sg", "pl"],
+  "pronoun_his": ["female", "male"],
+  "truefalse": ["true", "false"],
+  "copy_seq": ["p3", "p2"],
+  "ioi": null,
+  "animal_sound": null,
+  "numbers": null,
+  "letters": null
+ },
+ "excluded_already_used": {
+  "atlas_core (stream_atlas, wszystkie atlasy programu)": ["attractor", "pronoun_so", "yesno", "capital", "reflexive", "sva_was"],
+  "held-out Testu I i I3": ["tense", "plural_after_num", "antonym", "language", "color", "emotion", "sva_has", "gender_noun_pronoun"],
+  "EXPOSED z I/I3 (paper_L, koncepty wagowe)": ["blank", "sva", "sentiment", "gender_analogy"]
+ },
+ "excluded_other_reasons": {
+  "addition": "0 wierszy przy tokenizerze Qwen3.5 (cyfry dzielone na pojedyncze tokeny / pos==neg) -- sprawdzone build(version=3)",
+  "greater_than": "0 wierszy przy tokenizerze Qwen3.5 (jak wyzej)",
+  "sva_probably": "prawie ten sam szablon co attractor ('The X beside the Ys' + probably) -- zbyt bliskie atlasowi rdzenia, wybrano sva_that",
+  "sva_simple": "trywialne (brak atraktora), 118 wierszy",
+  "pronoun_said": "szablon '<imie> said that' prawie identyczny z gender_noun_pronoun (held-out I/I3); wybrano pronoun_his",
+  "days": "7 blokow, 3 TEST -- za malo blokow dla bramki odpornej (>=5)",
+  "months": "12 blokow, tylko 4 FIT -- slaby przesiew; zostawione jako rezerwa NIE dokladana post hoc"
+ },
+ "counts_qwen35_tokenizer": {
+  "note": "build(version=3, max_per_task=inf) z tokenizerem models/Qwen3.5-0.8B-Base (ten sam slownik co 9B/27B; potwierdzic na tokenizerze 9B po pobraniu -- digest wierszy jest zamrazany w predykcji)",
+  "sva_that": {"rows": 6844, "blocks": 59, "test_blocks": 18, "fit_blocks": 41, "classes": 2},
+  "pronoun_his": {"rows": 112, "blocks": 112, "test_blocks": 34, "fit_blocks": 78, "classes": 2},
+  "truefalse": {"rows": 1200, "blocks": 50, "test_blocks": 15, "fit_blocks": 35, "classes": 2},
+  "copy_seq": {"rows": 240, "blocks": 16, "test_blocks": 10, "fit_blocks": 6, "classes": 2},
+  "ioi": {"rows": 380, "blocks": 20, "test_blocks": 10, "fit_blocks": 10, "classes": 20},
+  "animal_sound": {"rows": 1250, "blocks": 37, "test_blocks": 12, "fit_blocks": 25, "classes": 16},
+  "numbers": {"rows": 85, "blocks": 17, "test_blocks": 10, "fit_blocks": 7, "classes": 17},
+  "letters": {"rows": 88, "blocks": 22, "test_blocks": 10, "fit_blocks": 12, "classes": 22}
+ },
+ "rationale": {
+  "near": "ta sama funkcja jezykowa co zadanie uzyte wczesniej (sva_that ~ sva_was/attractor: zgodnosc liczby przez zdanie wzgledne; pronoun_his ~ pronoun_so: zaimek dzierzawczy wg plci imienia; truefalse ~ yesno: weryfikacja zdania), ale inny szablon i wiersze -- test, czy dziedziczenie trzyma sie na bliskim transferze",
+  "far": "brak analogu w atlasach programu: kopiowanie sekwencji (copy_seq), identyfikacja dopelnienia (ioi), wiedza leksykalna o dzwiekach zwierzat (animal_sound), nastepnik w ciagu liczebnikow i liter (numbers, letters)",
+  "two_class_preference": "zadania 2-klasowe z >=15 blokami daja komorki (zadanie x klasa) z >=5 blokami; w I3 6 komorek jednoblokowych pochodzilo z zadan wieloklasowych (color/language) -- tu zadania wieloklasowe (ioi, animal_sound, numbers, letters) beda ocenialne zwykle tylko w galezi pooled (komorka 'ALL'); komorki per-klasa z <5 blokami sa opisowe",
+  "power": "bramka wymaga >=6 ocenialnych komorek i >=4 zadan; 8 zadan daje zapas na zadania bez potwierdzonych neuronow (S2: brak dokladania zadan post hoc)"
+ },
+ "exposure_open_question": "Wszystkie zadania v2 (w tym te) wystepuja w analysis/atlas/Qwen3.5-0.8B-Base/dataset.json (pipeline atlasu 0.8B, inny model). heavy_I35_common.exposure_report traktuje jako BLOKUJACE tylko artefakty 9B/9B-Base/27B oraz liste wykluczen powyzej; trafienia w innych modelach Qwen3.5 sa raportowane opisowo (family_other). Do decyzji recenzenta.",
+ "no_child_test_data": "lista powstala bez zadnych danych z forwardu 27B (ani 9B) -- tylko liczniki wierszy z tokenizera"
+}
