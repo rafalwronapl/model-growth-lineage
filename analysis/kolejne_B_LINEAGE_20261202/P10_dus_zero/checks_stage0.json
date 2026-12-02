@@ -1,0 +1,57 @@
+{
+ "act_clone1_eq_parent": {
+  "PASS": true,
+  "max_abs_diff": 0.0,
+  "n": 200,
+  "tol_rel": 1e-06
+ },
+ "grown": {
+  "PASS": true,
+  "base_max_abs_diff": 5.4836273193359375e-06,
+  "config_num_hidden_layers": 36,
+  "d_max_abs_diff": 6.794929504394531e-06,
+  "d_mean_abs": 0.11346960067749023,
+  "edits": {
+   "16": [
+    [
+     4840,
+     1.0,
+     null
+    ]
+   ],
+   "28": [
+    [
+     4840,
+     1.0,
+     null
+    ]
+   ]
+  },
+  "last_layer_hook_calls": 11,
+  "margin_scale": 1.0,
+  "n_layers": 36,
+  "n_rows": 4,
+  "tol": 0.0001
+ },
+ "parent": {
+  "PASS": true,
+  "base_max_abs_diff": 4.32133674621582e-06,
+  "config_num_hidden_layers": 24,
+  "d_max_abs_diff": 7.271766662597656e-06,
+  "d_mean_abs": 0.26742005348205566,
+  "edits": {
+   "16": [
+    [
+     4840,
+     1.0,
+     null
+    ]
+   ]
+  },
+  "last_layer_hook_calls": 11,
+  "margin_scale": 1.0,
+  "n_layers": 24,
+  "n_rows": 4,
+  "tol": 0.0001
+ }
+}
