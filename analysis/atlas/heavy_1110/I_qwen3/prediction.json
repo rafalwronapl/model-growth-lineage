@@ -1,0 +1,2522 @@
+{
+ "test": "I3 (article L, replication of I): held-out atlas inheritance Qwen3-14B -> Qwen3-32B",
+ "parent": "Qwen3-14B",
+ "child": "Qwen3-32B",
+ "smoke": false,
+ "small": false,
+ "heldout": {
+  "far": [
+   "tense",
+   "plural_after_num",
+   "antonym",
+   "language",
+   "color",
+   "emotion"
+  ],
+  "near": [
+   "sva_has",
+   "gender_noun_pronoun"
+  ],
+  "contrast": {
+   "tense": [
+    "past",
+    "present"
+   ],
+   "plural_after_num": [
+    "sg",
+    "pl"
+   ],
+   "antonym": null,
+   "language": null,
+   "color": null,
+   "emotion": [
+    "happy",
+    "sad"
+   ],
+   "sva_has": [
+    "sg",
+    "pl"
+   ],
+   "gender_noun_pronoun": [
+    "female",
+    "male"
+   ]
+  },
+  "exposed_tasks": [
+   "attractor",
+   "pronoun_so",
+   "yesno",
+   "capital",
+   "reflexive",
+   "sva_was",
+   "blank",
+   "sva",
+   "sentiment",
+   "gender_analogy"
+  ],
+  "exposure": {
+   "files": [
+    "analysis\\atlas\\heavy_1110\\C1\\result.json",
+    "analysis\\atlas\\heavy_1110\\L4\\count_v3.json",
+    "analysis\\atlas\\heavy_1110\\L4\\decomp_child_pronoun_so.json",
+    "analysis\\atlas\\heavy_1110\\L4\\decomp_child_sva.json",
+    "analysis\\atlas\\heavy_1110\\L4\\decomp_child_yesno.json",
+    "analysis\\atlas\\heavy_1110\\L4\\decomp_parent_pronoun_so.json",
+    "analysis\\atlas\\heavy_1110\\L4\\decomp_parent_sva.json",
+    "analysis\\atlas\\heavy_1110\\L4\\decomp_parent_yesno.json",
+    "analysis\\atlas\\heavy_1110\\L4\\result.json",
+    "analysis\\atlas\\heavy_1110\\L5\\decomp_child_Qwen2.5-32B.json",
+    "analysis\\atlas\\heavy_1110\\L5\\decomp_parent_Qwen2.5-14B.json",
+    "analysis\\atlas\\heavy_1110\\L5\\result.json",
+    "analysis\\atlas\\heavy_1110\\X1\\result.json",
+    "analysis\\atlas\\lineage\\Qwen_Qwen2.5-14B__Qwen_Qwen3-14B.json",
+    "analysis\\atlas\\lineage\\Qwen_Qwen3-14B__Qwen_Qwen3-32B.json",
+    "analysis\\atlas\\lineage\\Qwen_Qwen3-14B__Qwen_Qwen3.5-27B.json",
+    "analysis\\atlas\\lineage\\Qwen_Qwen3-32B__Qwen_Qwen3-14B.json",
+    "analysis\\atlas\\lineage\\Qwen_Qwen3-8B__Qwen_Qwen3-14B.json",
+    "analysis\\atlas\\lineage\\copy_fate_Qwen_Qwen2.5-14B__Qwen_Qwen2.5-32B.json",
+    "analysis\\atlas\\lineage\\copy_fate_Qwen_Qwen2.5-14B__Qwen_Qwen2.5-32B_mid.json",
+    "analysis\\atlas\\lineage\\copy_fate_Qwen_Qwen3-14B__Qwen_Qwen3-32B.json",
+    "analysis\\atlas\\lineage\\copy_fate_Qwen_Qwen3-14B__Qwen_Qwen3-32B_mid.json",
+    "analysis\\atlas\\lineage\\copy_symmetry_Qwen_Qwen3-14B__Qwen_Qwen3-32B.json",
+    "analysis\\atlas\\remote\\Qwen__Qwen2.5-14B.json",
+    "analysis\\atlas\\remote\\Qwen__Qwen2.5-14B_even2.json",
+    "analysis\\atlas\\remote\\Qwen__Qwen2.5-14B_mid.json",
+    "analysis\\atlas\\remote\\Qwen__Qwen2.5-32B.json",
+    "analysis\\atlas\\remote\\Qwen__Qwen2.5-32B_even4.json",
+    "analysis\\atlas\\remote\\Qwen__Qwen3-14B.json",
+    "analysis\\atlas\\remote\\Qwen__Qwen3-14B_even2.json",
+    "analysis\\atlas\\remote\\Qwen__Qwen3-14B_mid.json",
+    "analysis\\atlas\\stream_atlas\\Qwen2.5-14B.json",
+    "analysis\\atlas\\stream_atlas\\Qwen2.5-14B_v3.json",
+    "analysis\\atlas\\stream_atlas\\Qwen2.5-32B.json",
+    "analysis\\atlas\\stream_atlas\\Qwen2.5-32B_v3.json",
+    "analysis\\atlas\\stream_redundancy\\Qwen2.5-0.5B.json",
+    "analysis\\atlas\\stream_redundancy\\Qwen2.5-14B.json",
+    "analysis\\atlas\\stream_redundancy\\Qwen2.5-14B_pron.json",
+    "analysis\\atlas\\stream_redundancy\\Qwen2.5-32B.json",
+    "analysis\\atlas\\stream_redundancy\\Qwen2.5-32B_pron.json",
+    "analysis\\atlas\\stream_redundancy\\act_sign.json",
+    "analysis\\atlas\\stream_redundancy\\decomp_pron.json",
+    "analysis\\atlas\\stream_redundancy\\decomp_pron_0.5B_c10.json",
+    "analysis\\atlas\\stream_redundancy\\decomp_pron_predictions.json",
+    "analysis\\atlas\\stream_redundancy\\decomp_smoke.json",
+    "analysis\\atlas\\stream_redundancy\\decomp_smoke2.json",
+    "analysis\\atlas\\stream_redundancy\\decomp_smoke_full.json",
+    "analysis\\atlas\\stream_redundancy\\takeover.json",
+    "analysis\\atlas\\todo_model\\54\\result.json",
+    "analysis\\atlas\\todo_model\\56_58\\result.json",
+    "analysis\\atlas\\todo_model\\57\\result.json",
+    "analysis\\atlas\\todo_model\\59\\result.json",
+    "analysis\\atlas\\todo_model\\60\\result.json",
+    "analysis\\atlas\\todo_model\\60v2\\result.json",
+    "analysis\\atlas\\todo_model\\62\\result.json",
+    "analysis\\atlas\\todo_model\\63_64\\result.json",
+    "analysis\\atlas\\todo_model\\66\\result.json",
+    "analysis\\atlas\\todo_model\\67\\result.json",
+    "analysis\\atlas\\todo_model\\71_72\\result.json",
+    "analysis\\atlas\\todo_model\\73\\result.json",
+    "analysis\\atlas\\todo_model\\74\\result.json",
+    "analysis\\atlas\\todo_model\\76_77\\result.json",
+    "analysis\\atlas\\todo_model\\78\\result.json",
+    "analysis\\atlas\\todo_model\\78v2\\result.json",
+    "analysis\\atlas\\todo_model\\M12b\\result.json",
+    "analysis\\atlas\\todo_model\\M13\\result.json",
+    "analysis\\atlas\\todo_model\\M15\\result.json",
+    "analysis\\atlas\\todo_model\\M15b\\result.json",
+    "analysis\\atlas\\todo_model\\M18b\\result.json",
+    "analysis\\atlas\\todo_model\\M1\\result.json",
+    "analysis\\atlas\\todo_model\\M20\\result.json",
+    "analysis\\atlas\\todo_model\\M21\\result.json",
+    "analysis\\atlas\\todo_model\\M22\\result.json",
+    "analysis\\atlas\\todo_model\\M23\\result.json",
+    "analysis\\atlas\\todo_model\\M24a\\result.json",
+    "analysis\\atlas\\todo_model\\M24b\\result.json",
+    "analysis\\atlas\\todo_model\\M25\\result.json",
+    "analysis\\atlas\\todo_model\\M26\\result.json",
+    "analysis\\atlas\\todo_model\\M29\\result.json",
+    "analysis\\atlas\\todo_model\\M2\\result.json",
+    "analysis\\atlas\\todo_model\\M30\\result.json",
+    "analysis\\atlas\\todo_model\\M3\\result.json",
+    "analysis\\atlas\\todo_model\\M4\\result.json",
+    "analysis\\atlas\\todo_model\\M5\\result.json",
+    "analysis\\atlas\\todo_model\\M6\\result.json",
+    "analysis\\atlas\\todo_model\\M7\\result.json",
+    "analysis\\atlas\\todo_model\\M9\\result.json",
+    "analysis\\atlas\\todo_model\\M9b\\result.json",
+    "analysis\\atlas\\yesno_massive\\Qwen2.5-0.5B-Instruct.json",
+    "analysis\\atlas\\yesno_massive\\Qwen2.5-0.5B-Instruct__chat.json",
+    "analysis\\atlas\\yesno_massive\\Qwen2.5-0.5B.json",
+    "analysis\\atlas\\yesno_massive\\Qwen2.5-0.5B__chat.json",
+    "analysis\\atlas\\yesno_massive\\Qwen3-0.6B-Instruct.json",
+    "analysis\\atlas\\yesno_massive\\Qwen3-0.6B-Instruct__chat.json",
+    "analysis\\atlas\\yesno_massive\\Qwen3-0.6B-Instruct__chat_instrspace.json",
+    "analysis\\atlas\\yesno_massive\\Qwen3-0.6B-Instruct__chat_tplonly.json",
+    "analysis\\atlas\\yesno_massive\\Qwen3-0.6B-Instruct__chat_tplspace.json",
+    "analysis\\atlas\\yesno_massive\\Qwen3-1.7B-Base.json",
+    "analysis\\atlas\\yesno_massive\\Qwen3-1.7B-Base__pairs.json",
+    "analysis\\atlas\\yesno_massive\\atp_by_act.json",
+    "analysis\\atlas\\yesno_massive\\qwen3-0.6b.json",
+    "analysis\\atlas\\yesno_massive\\qwen3-0.6b__chat.json",
+    "analysis\\atlas\\yesno_massive\\summary.json",
+    "analysis\\atlas\\yesno_massive\\weights_crossmodel.json",
+    "data\\paper_L\\blank.json",
+    "data\\paper_L\\capital.json",
+    "data\\paper_L\\decomp_smoke_spec_0.5B.json",
+    "data\\paper_L\\decomp_smoke_spec_0.5B_full.json",
+    "data\\paper_L\\decomp_spec_14B_32B.json",
+    "data\\paper_L\\frozen_neurons.json",
+    "data\\paper_L\\gender_analogy.json",
+    "data\\paper_L\\manifest.json",
+    "data\\paper_L\\pronoun_so.json",
+    "data\\paper_L\\reflexive.json",
+    "data\\paper_L\\sentiment.json",
+    "data\\paper_L\\smoke_spec_0.5B.json",
+    "data\\paper_L\\sva.json",
+    "data\\paper_L\\yesno.json"
+   ],
+   "hits": {},
+   "n_files": 118,
+   "positive_control": {
+    "pronoun_so": 11,
+    "sva_was": 6,
+    "yesno": 6
+   }
+  }
+ },
+ "rows": {
+  "per_task": 48,
+  "battery": 3,
+  "split_mode": "hash",
+  "rng": 11,
+  "digest": {
+   "tense": {
+    "fit": "32ea3524a559802ce1cd47b51ba20a3f293788bd5cde34f3993dc0fa83129454",
+    "test": "210e68e0d993e3a50662ffc2dfc1b6fc1804b8bdc4a639cb84d9f8c95aea91a3",
+    "n_fit": 48,
+    "n_test": 48
+   },
+   "plural_after_num": {
+    "fit": "c5e89ba9f16e762c76a5fd3587ed617c9f8d5c296385147772f63a570935dbab",
+    "test": "c0ccaf045cca0d377e9d159764c79969b912ae206094879d404f26e344f77827",
+    "n_fit": 48,
+    "n_test": 48
+   },
+   "antonym": {
+    "fit": "f939fff32f5251e19a1bae7ea5e34a7f10912ab323a4e8f30aa215d5c6250bb9",
+    "test": "d0a7dd8d3e4d4e740a3c05474e76026bce7c94a0111de9a59b7eeb23b763e58f",
+    "n_fit": 48,
+    "n_test": 48
+   },
+   "language": {
+    "fit": "615e65ef92c4a6cc5a0f63d3c8387afb335f278f3c0f3453827713bc7319eb08",
+    "test": "6c8af621532526bc0089a3469ee850bb0732d33cd6f0cc13287b623f0b52f19e",
+    "n_fit": 48,
+    "n_test": 48
+   },
+   "color": {
+    "fit": "a997907534c25edf2e58441bc87302b782b19b223430aec7398b7c41971d4b5e",
+    "test": "4c4d877690e95081cbd090f3e0ba1c4d6dcf6d7a40c52ab2317715829be71ab1",
+    "n_fit": 48,
+    "n_test": 48
+   },
+   "emotion": {
+    "fit": "b8340ebe1fde643d68fb8518f054c86177bc722081313a0b076d5ae4dfb7aa50",
+    "test": "e8c0075698a32971f67d9fa6396fdeb4c29b7b96f9469f0689b85210b322086d",
+    "n_fit": 48,
+    "n_test": 48
+   },
+   "sva_has": {
+    "fit": "94d46ada0c0056fc4f06c55e838311943b388796938ed3ed26b8026d0fd10dfe",
+    "test": "9e9c53532a88c9c79eb247970696c62cb75f040041fb830bcd26eed5371b4e8a",
+    "n_fit": 48,
+    "n_test": 48
+   },
+   "gender_noun_pronoun": {
+    "fit": "cfee892169cf4273787b97776de17554c3dc1b836424dc84c25d87f436833b79",
+    "test": "812d3b40df71d2b6328c18be6a535aa9c14a41a9c3ff470cdcbded4caa6f4fb2",
+    "n_fit": 48,
+    "n_test": 48
+   }
+  }
+ },
+ "rule": "every Qwen3-14B neuron confirmed by the stream_atlas rule on a held-out task -> same index at child_layers(l) ('0-7:0;8-31:0,24;32-39:24'), sign of the 14B ablation effect",
+ "atlas14": {
+  "file": "analysis\\atlas\\heavy_1110\\I_qwen3\\Qwen3-14B_atlasI.json",
+  "sha256": "fc08b399ebbc97a103ac6d1a433072a279355ccacb39f6193284388be85933ec",
+  "seconds": 29948.14728140831,
+  "atlas_seconds": 29881.18963074684
+ },
+ "n_primary": 18,
+ "predictions": [
+  {
+   "task": "tense",
+   "near_far": "far",
+   "parent": "L38N14037",
+   "parent_effect": -0.3445238063209935,
+   "parent_src": "dla",
+   "eval_cls": "past",
+   "child": "L62N14037",
+   "cl": 62,
+   "cn": 14037,
+   "slot": "old",
+   "sign": -1,
+   "primary": true,
+   "weights": {
+    "gate": {
+     "cos": 0.8759405612945557,
+     "z": 40.56673049926758
+    },
+    "up": {
+     "cos": 0.8652925491333008,
+     "z": 26.906949996948242
+    },
+    "down": {
+     "cos": 0.7278040051460266,
+     "z": 44.026824951171875
+    }
+   }
+  },
+  {
+   "task": "tense",
+   "near_far": "far",
+   "parent": "L39N2368",
+   "parent_effect": -0.4035504742672569,
+   "parent_src": "dla",
+   "eval_cls": "past",
+   "child": "L63N2368",
+   "cl": 63,
+   "cn": 2368,
+   "slot": "old",
+   "sign": -1,
+   "primary": true,
+   "weights": {
+    "gate": {
+     "cos": 0.7156722545623779,
+     "z": 13.294541358947754
+    },
+    "up": {
+     "cos": 0.6082811951637268,
+     "z": 34.853065490722656
+    },
+    "down": {
+     "cos": 0.5550743937492371,
+     "z": 10.65377140045166
+    }
+   }
+  },
+  {
+   "task": "tense",
+   "near_far": "far",
+   "parent": "L39N6665",
+   "parent_effect": -0.4011602237306792,
+   "parent_src": "dla",
+   "eval_cls": "present",
+   "child": "L63N6665",
+   "cl": 63,
+   "cn": 6665,
+   "slot": "old",
+   "sign": -1,
+   "primary": true,
+   "weights": {
+    "gate": {
+     "cos": 0.5508992075920105,
+     "z": 29.634580612182617
+    },
+    "up": {
+     "cos": 0.48584821820259094,
+     "z": 10.947431564331055
+    },
+    "down": {
+     "cos": 0.324722558259964,
+     "z": 18.521095275878906
+    }
+   }
+  },
+  {
+   "task": "language",
+   "near_far": "far",
+   "parent": "L39N11407",
+   "parent_effect": 0.5687431335449219,
+   "parent_src": "dla",
+   "eval_cls": "Spanish",
+   "child": "L63N11407",
+   "cl": 63,
+   "cn": 11407,
+   "slot": "old",
+   "sign": 1,
+   "primary": true,
+   "weights": {
+    "gate": {
+     "cos": 0.8918461203575134,
+     "z": 51.82844924926758
+    },
+    "up": {
+     "cos": 0.759124755859375,
+     "z": 33.79905319213867
+    },
+    "down": {
+     "cos": 0.8039804697036743,
+     "z": 60.50707244873047
+    }
+   }
+  },
+  {
+   "task": "language",
+   "near_far": "far",
+   "parent": "L39N15859",
+   "parent_effect": 1.119232177734375,
+   "parent_src": "dla",
+   "eval_cls": "Spanish",
+   "child": "L63N15859",
+   "cl": 63,
+   "cn": 15859,
+   "slot": "old",
+   "sign": 1,
+   "primary": true,
+   "weights": {
+    "gate": {
+     "cos": 0.9149194359779358,
+     "z": 39.038963317871094
+    },
+    "up": {
+     "cos": 0.8131403923034668,
+     "z": 26.227035522460938
+    },
+    "down": {
+     "cos": 0.8264619708061218,
+     "z": 59.39626693725586
+    }
+   }
+  },
+  {
+   "task": "color",
+   "near_far": "far",
+   "parent": "L33N8271",
+   "parent_effect": -1.1731529235839844,
+   "parent_src": "dla",
+   "eval_cls": "yellow",
+   "child": "L57N8271",
+   "cl": 57,
+   "cn": 8271,
+   "slot": "old",
+   "sign": -1,
+   "primary": true,
+   "weights": {
+    "gate": {
+     "cos": 0.7645387649536133,
+     "z": 53.96010208129883
+    },
+    "up": {
+     "cos": 0.8125354647636414,
+     "z": 56.6608772277832
+    },
+    "down": {
+     "cos": 0.840380072593689,
+     "z": 52.61565017700195
+    }
+   }
+  },
+  {
+   "task": "color",
+   "near_far": "far",
+   "parent": "L34N9998",
+   "parent_effect": -3.199224090576172,
+   "parent_src": "dla",
+   "eval_cls": "white",
+   "child": "L58N9998",
+   "cl": 58,
+   "cn": 9998,
+   "slot": "old",
+   "sign": -1,
+   "primary": true,
+   "weights": {
+    "gate": {
+     "cos": 0.8746326565742493,
+     "z": 54.33982849121094
+    },
+    "up": {
+     "cos": 0.8874285221099854,
+     "z": 62.61979675292969
+    },
+    "down": {
+     "cos": 0.894193708896637,
+     "z": 63.225894927978516
+    }
+   }
+  },
+  {
+   "task": "color",
+   "near_far": "far",
+   "parent": "L34N7339",
+   "parent_effect": -1.2824832916259765,
+   "parent_src": "dla",
+   "eval_cls": "yellow",
+   "child": "L58N7339",
+   "cl": 58,
+   "cn": 7339,
+   "slot": "old",
+   "sign": -1,
+   "primary": true,
+   "weights": {
+    "gate": {
+     "cos": 0.6463485360145569,
+     "z": 46.061336517333984
+    },
+    "up": {
+     "cos": 0.7217298150062561,
+     "z": 50.85515213012695
+    },
+    "down": {
+     "cos": 0.7096140384674072,
+     "z": 49.04138946533203
+    }
+   }
+  },
+  {
+   "task": "color",
+   "near_far": "far",
+   "parent": "L34N8362",
+   "parent_effect": -1.163586974143982,
+   "parent_src": "dla",
+   "eval_cls": "blue",
+   "child": "L58N8362",
+   "cl": 58,
+   "cn": 8362,
+   "slot": "old",
+   "sign": -1,
+   "primary": true,
+   "weights": {
+    "gate": {
+     "cos": 0.8202197551727295,
+     "z": 54.91006088256836
+    },
+    "up": {
+     "cos": 0.8607873320579529,
+     "z": 60.17774963378906
+    },
+    "down": {
+     "cos": 0.8749411106109619,
+     "z": 59.99994659423828
+    }
+   }
+  },
+  {
+   "task": "emotion",
+   "near_far": "far",
+   "parent": "L32N13225",
+   "parent_effect": -0.8347313602765402,
+   "parent_src": "dla",
+   "eval_cls": "happy",
+   "child": "L56N13225",
+   "cl": 56,
+   "cn": 13225,
+   "slot": "old",
+   "sign": -1,
+   "primary": true,
+   "weights": {
+    "gate": {
+     "cos": 0.7842546701431274,
+     "z": 50.69900131225586
+    },
+    "up": {
+     "cos": 0.7517522573471069,
+     "z": 51.66770553588867
+    },
+    "down": {
+     "cos": 0.8067267537117004,
+     "z": 57.571773529052734
+    }
+   }
+  },
+  {
+   "task": "emotion",
+   "near_far": "far",
+   "parent": "L34N16847",
+   "parent_effect": -0.9306741654872894,
+   "parent_src": "dla",
+   "eval_cls": "sad",
+   "child": "L58N16847",
+   "cl": 58,
+   "cn": 16847,
+   "slot": "old",
+   "sign": -1,
+   "primary": true,
+   "weights": {
+    "gate": {
+     "cos": 0.7612987756729126,
+     "z": 55.4635124206543
+    },
+    "up": {
+     "cos": 0.787124514579773,
+     "z": 53.04391860961914
+    },
+    "down": {
+     "cos": 0.8163094520568848,
+     "z": 53.65044403076172
+    }
+   }
+  },
+  {
+   "task": "emotion",
+   "near_far": "far",
+   "parent": "L39N9615",
+   "parent_effect": 0.3678334554036458,
+   "parent_src": "dla",
+   "eval_cls": null,
+   "child": "L63N9615",
+   "cl": 63,
+   "cn": 9615,
+   "slot": "old",
+   "sign": 1,
+   "primary": true,
+   "weights": {
+    "gate": {
+     "cos": 0.815837025642395,
+     "z": 41.80280685424805
+    },
+    "up": {
+     "cos": 0.7319324612617493,
+     "z": 36.823551177978516
+    },
+    "down": {
+     "cos": 0.7396738529205322,
+     "z": 53.69120788574219
+    }
+   }
+  },
+  {
+   "task": "emotion",
+   "near_far": "far",
+   "parent": "L39N8830",
+   "parent_effect": 1.2954468329747517,
+   "parent_src": "dla",
+   "eval_cls": "sad",
+   "child": "L63N8830",
+   "cl": 63,
+   "cn": 8830,
+   "slot": "old",
+   "sign": 1,
+   "primary": true,
+   "weights": {
+    "gate": {
+     "cos": 0.8393456339836121,
+     "z": 50.10137939453125
+    },
+    "up": {
+     "cos": 0.8356337547302246,
+     "z": 30.09729766845703
+    },
+    "down": {
+     "cos": 0.798514723777771,
+     "z": 55.524169921875
+    }
+   }
+  },
+  {
+   "task": "sva_has",
+   "near_far": "near",
+   "parent": "L38N2065",
+   "parent_effect": -0.26638493754646997,
+   "parent_src": "dla",
+   "eval_cls": "sg",
+   "child": "L62N2065",
+   "cl": 62,
+   "cn": 2065,
+   "slot": "old",
+   "sign": -1,
+   "primary": true,
+   "weights": {
+    "gate": {
+     "cos": 0.6425559520721436,
+     "z": 36.046592712402344
+    },
+    "up": {
+     "cos": 0.7062269449234009,
+     "z": 44.579280853271484
+    },
+    "down": {
+     "cos": 0.6700050830841064,
+     "z": 28.483543395996094
+    }
+   }
+  },
+  {
+   "task": "sva_has",
+   "near_far": "near",
+   "parent": "L38N26",
+   "parent_effect": -0.41360859687511736,
+   "parent_src": "dla",
+   "eval_cls": "pl",
+   "child": "L62N26",
+   "cl": 62,
+   "cn": 26,
+   "slot": "old",
+   "sign": -1,
+   "primary": true,
+   "weights": {
+    "gate": {
+     "cos": 0.7521597743034363,
+     "z": 49.205116271972656
+    },
+    "up": {
+     "cos": 0.7572512030601501,
+     "z": 42.754493713378906
+    },
+    "down": {
+     "cos": 0.68958580493927,
+     "z": 37.37295913696289
+    }
+   }
+  },
+  {
+   "task": "gender_noun_pronoun",
+   "near_far": "near",
+   "parent": "L34N12620",
+   "parent_effect": 0.25637214917403,
+   "parent_src": "dla",
+   "eval_cls": "female",
+   "child": "L58N12620",
+   "cl": 58,
+   "cn": 12620,
+   "slot": "old",
+   "sign": 1,
+   "primary": true,
+   "weights": {
+    "gate": {
+     "cos": 0.8847345113754272,
+     "z": 61.52898406982422
+    },
+    "up": {
+     "cos": 0.8692970871925354,
+     "z": 51.0968017578125
+    },
+    "down": {
+     "cos": 0.8533064723014832,
+     "z": 66.05062866210938
+    }
+   }
+  },
+  {
+   "task": "gender_noun_pronoun",
+   "near_far": "near",
+   "parent": "L35N11554",
+   "parent_effect": -0.2761917985402621,
+   "parent_src": "dla",
+   "eval_cls": "female",
+   "child": "L59N11554",
+   "cl": 59,
+   "cn": 11554,
+   "slot": "old",
+   "sign": -1,
+   "primary": true,
+   "weights": {
+    "gate": {
+     "cos": 0.8620008230209351,
+     "z": 62.788604736328125
+    },
+    "up": {
+     "cos": 0.9007236361503601,
+     "z": 68.47721862792969
+    },
+    "down": {
+     "cos": 0.881179690361023,
+     "z": 67.30010986328125
+    }
+   }
+  },
+  {
+   "task": "gender_noun_pronoun",
+   "near_far": "near",
+   "parent": "L39N12390",
+   "parent_effect": 0.5812469671169916,
+   "parent_src": "dla",
+   "eval_cls": null,
+   "child": "L63N12390",
+   "cl": 63,
+   "cn": 12390,
+   "slot": "old",
+   "sign": 1,
+   "primary": true,
+   "weights": {
+    "gate": {
+     "cos": 0.9226195812225342,
+     "z": 66.37924194335938
+    },
+    "up": {
+     "cos": 0.9471256732940674,
+     "z": 23.98940086364746
+    },
+    "down": {
+     "cos": 0.8925659656524658,
+     "z": 73.09322357177734
+    }
+   }
+  }
+ ],
+ "secondary": [
+  {
+   "task": "tense",
+   "near_far": "far",
+   "parent": "L39N2368",
+   "parent_effect": -0.4035504742672569,
+   "parent_src": "dla",
+   "eval_cls": "past",
+   "child": "L63N19776",
+   "cl": 63,
+   "cn": 19776,
+   "slot": "twin",
+   "sign": -1,
+   "primary": false,
+   "weights": {
+    "gate": {
+     "cos": 0.16928444802761078,
+     "z": 3.6649653911590576
+    },
+    "up": {
+     "cos": 0.20829324424266815,
+     "z": 11.878008842468262
+    },
+    "down": {
+     "cos": 0.23234856128692627,
+     "z": 4.531938076019287
+    }
+   }
+  },
+  {
+   "task": "tense",
+   "near_far": "far",
+   "parent": "L39N6665",
+   "parent_effect": -0.4011602237306792,
+   "parent_src": "dla",
+   "eval_cls": "present",
+   "child": "L63N24073",
+   "cl": 63,
+   "cn": 24073,
+   "slot": "twin",
+   "sign": -1,
+   "primary": false,
+   "weights": {
+    "gate": {
+     "cos": 0.7031897902488708,
+     "z": 37.94265365600586
+    },
+    "up": {
+     "cos": 0.7506071925163269,
+     "z": 16.878355026245117
+    },
+    "down": {
+     "cos": 0.3992796540260315,
+     "z": 22.75741958618164
+    }
+   }
+  },
+  {
+   "task": "color",
+   "near_far": "far",
+   "parent": "L34N7339",
+   "parent_effect": -1.2824832916259765,
+   "parent_src": "dla",
+   "eval_cls": "yellow",
+   "child": "L58N24747",
+   "cl": 58,
+   "cn": 24747,
+   "slot": "twin",
+   "sign": -1,
+   "primary": false,
+   "weights": {
+    "gate": {
+     "cos": 0.6574258208274841,
+     "z": 46.86717224121094
+    },
+    "up": {
+     "cos": 0.6944517493247986,
+     "z": 48.93318176269531
+    },
+    "down": {
+     "cos": 0.7322766184806824,
+     "z": 50.606327056884766
+    }
+   }
+  },
+  {
+   "task": "sva_has",
+   "near_far": "near",
+   "parent": "L38N2065",
+   "parent_effect": -0.26638493754646997,
+   "parent_src": "dla",
+   "eval_cls": "sg",
+   "child": "L62N19473",
+   "cl": 62,
+   "cn": 19473,
+   "slot": "twin",
+   "sign": -1,
+   "primary": false,
+   "weights": {
+    "gate": {
+     "cos": 0.4514167308807373,
+     "z": 25.473939895629883
+    },
+    "up": {
+     "cos": 0.43500804901123047,
+     "z": 27.42332649230957
+    },
+    "down": {
+     "cos": 0.4660373330116272,
+     "z": 19.78005027770996
+    }
+   }
+  },
+  {
+   "task": "sva_has",
+   "near_far": "near",
+   "parent": "L38N26",
+   "parent_effect": -0.41360859687511736,
+   "parent_src": "dla",
+   "eval_cls": "pl",
+   "child": "L62N17434",
+   "cl": 62,
+   "cn": 17434,
+   "slot": "twin",
+   "sign": -1,
+   "primary": false,
+   "weights": {
+    "gate": {
+     "cos": 0.5092884302139282,
+     "z": 33.336631774902344
+    },
+    "up": {
+     "cos": 0.5094809532165527,
+     "z": 28.778762817382812
+    },
+    "down": {
+     "cos": 0.4518406093120575,
+     "z": 24.434185028076172
+    }
+   }
+  },
+  {
+   "task": "tense",
+   "near_far": "far",
+   "parent": "L18N11647",
+   "parent_effect": 0.005149038214432566,
+   "parent_src": "con",
+   "eval_cls": "past",
+   "child": "L18N11647",
+   "cl": 18,
+   "cn": 11647,
+   "slot": "old_unconfirmed",
+   "sign": 1,
+   "primary": false,
+   "weights": {
+    "gate": {
+     "cos": 0.010396940633654594,
+     "z": 0.4046686589717865
+    },
+    "up": {
+     "cos": 0.4034211039543152,
+     "z": 25.522363662719727
+    },
+    "down": {
+     "cos": 0.38053277134895325,
+     "z": 27.624088287353516
+    }
+   }
+  },
+  {
+   "task": "tense",
+   "near_far": "far",
+   "parent": "L18N11647",
+   "parent_effect": 0.005149038214432566,
+   "parent_src": "con",
+   "eval_cls": "past",
+   "child": "L42N11647",
+   "cl": 42,
+   "cn": 11647,
+   "slot": "old_unconfirmed",
+   "sign": 1,
+   "primary": false,
+   "weights": {
+    "gate": {
+     "cos": 0.0877578854560852,
+     "z": 3.9522087574005127
+    },
+    "up": {
+     "cos": 0.9009552597999573,
+     "z": 62.4238166809082
+    },
+    "down": {
+     "cos": 0.8922815918922424,
+     "z": 61.12293243408203
+    }
+   }
+  },
+  {
+   "task": "tense",
+   "near_far": "far",
+   "parent": "L18N16587",
+   "parent_effect": 0.002222889348080284,
+   "parent_src": "con",
+   "eval_cls": "past",
+   "child": "L18N16587",
+   "cl": 18,
+   "cn": 16587,
+   "slot": "old_unconfirmed",
+   "sign": 1,
+   "primary": false,
+   "weights": {
+    "gate": {
+     "cos": -0.01914982683956623,
+     "z": -2.025653123855591
+    },
+    "up": {
+     "cos": 0.2388302981853485,
+     "z": 17.072158813476562
+    },
+    "down": {
+     "cos": 0.20892642438411713,
+     "z": 13.22399616241455
+    }
+   }
+  },
+  {
+   "task": "tense",
+   "near_far": "far",
+   "parent": "L18N16587",
+   "parent_effect": 0.002222889348080284,
+   "parent_src": "con",
+   "eval_cls": "past",
+   "child": "L42N16587",
+   "cl": 42,
+   "cn": 16587,
+   "slot": "old_unconfirmed",
+   "sign": 1,
+   "primary": false,
+   "weights": {
+    "gate": {
+     "cos": 0.12873505055904388,
+     "z": 6.177152156829834
+    },
+    "up": {
+     "cos": 0.8655450344085693,
+     "z": 13.594386100769043
+    },
+    "down": {
+     "cos": 0.8361192941665649,
+     "z": 13.656815528869629
+    }
+   }
+  },
+  {
+   "task": "tense",
+   "near_far": "far",
+   "parent": "L19N3992",
+   "parent_effect": 0.0022758935627184415,
+   "parent_src": "con",
+   "eval_cls": "past",
+   "child": "L19N3992",
+   "cl": 19,
+   "cn": 3992,
+   "slot": "old_unconfirmed",
+   "sign": 1,
+   "primary": false,
+   "weights": {
+    "gate": {
+     "cos": 0.1872955560684204,
+     "z": 12.435495376586914
+    },
+    "up": {
+     "cos": 0.35827580094337463,
+     "z": 28.006505966186523
+    },
+    "down": {
+     "cos": 0.3745145797729492,
+     "z": 27.886940002441406
+    }
+   }
+  },
+  {
+   "task": "tense",
+   "near_far": "far",
+   "parent": "L19N3992",
+   "parent_effect": 0.0022758935627184415,
+   "parent_src": "con",
+   "eval_cls": "past",
+   "child": "L43N3992",
+   "cl": 43,
+   "cn": 3992,
+   "slot": "old_unconfirmed",
+   "sign": 1,
+   "primary": false,
+   "weights": {
+    "gate": {
+     "cos": 0.38906529545783997,
+     "z": 23.9177188873291
+    },
+    "up": {
+     "cos": 0.7275564670562744,
+     "z": 58.777732849121094
+    },
+    "down": {
+     "cos": 0.7207407355308533,
+     "z": 62.18400573730469
+    }
+   }
+  },
+  {
+   "task": "tense",
+   "near_far": "far",
+   "parent": "L19N141",
+   "parent_effect": 0.007359103152626439,
+   "parent_src": "con",
+   "eval_cls": "past",
+   "child": "L19N141",
+   "cl": 19,
+   "cn": 141,
+   "slot": "old_unconfirmed",
+   "sign": 1,
+   "primary": false,
+   "weights": {
+    "gate": {
+     "cos": 0.01215114165097475,
+     "z": 0.33272886276245117
+    },
+    "up": {
+     "cos": 0.2380400449037552,
+     "z": 14.869331359863281
+    },
+    "down": {
+     "cos": 0.18254628777503967,
+     "z": 10.820093154907227
+    }
+   }
+  },
+  {
+   "task": "tense",
+   "near_far": "far",
+   "parent": "L19N141",
+   "parent_effect": 0.007359103152626439,
+   "parent_src": "con",
+   "eval_cls": "past",
+   "child": "L43N141",
+   "cl": 43,
+   "cn": 141,
+   "slot": "old_unconfirmed",
+   "sign": 1,
+   "primary": false,
+   "weights": {
+    "gate": {
+     "cos": 0.11392106860876083,
+     "z": 5.8617024421691895
+    },
+    "up": {
+     "cos": 0.8394958972930908,
+     "z": 56.32725143432617
+    },
+    "down": {
+     "cos": 0.7856169939041138,
+     "z": 47.73464584350586
+    }
+   }
+  },
+  {
+   "task": "tense",
+   "near_far": "far",
+   "parent": "L38N6569",
+   "parent_effect": -0.12443070576108735,
+   "parent_src": "dla",
+   "eval_cls": "present",
+   "child": "L62N6569",
+   "cl": 62,
+   "cn": 6569,
+   "slot": "old_unconfirmed",
+   "sign": -1,
+   "primary": false,
+   "weights": {
+    "gate": {
+     "cos": 0.707665741443634,
+     "z": 48.603511810302734
+    },
+    "up": {
+     "cos": 0.7948915958404541,
+     "z": 46.467533111572266
+    },
+    "down": {
+     "cos": 0.6971197128295898,
+     "z": 50.43967819213867
+    }
+   }
+  },
+  {
+   "task": "plural_after_num",
+   "near_far": "far",
+   "parent": "L19N10643",
+   "parent_effect": -0.0017386312070100205,
+   "parent_src": "con",
+   "eval_cls": "pl",
+   "child": "L19N10643",
+   "cl": 19,
+   "cn": 10643,
+   "slot": "old_unconfirmed",
+   "sign": -1,
+   "primary": false,
+   "weights": {
+    "gate": {
+     "cos": -0.008160002529621124,
+     "z": -1.0378820896148682
+    },
+    "up": {
+     "cos": 0.2916626036167145,
+     "z": 21.791757583618164
+    },
+    "down": {
+     "cos": 0.2411317378282547,
+     "z": 16.213973999023438
+    }
+   }
+  },
+  {
+   "task": "plural_after_num",
+   "near_far": "far",
+   "parent": "L19N10643",
+   "parent_effect": -0.0017386312070100205,
+   "parent_src": "con",
+   "eval_cls": "pl",
+   "child": "L43N10643",
+   "cl": 43,
+   "cn": 10643,
+   "slot": "old_unconfirmed",
+   "sign": -1,
+   "primary": false,
+   "weights": {
+    "gate": {
+     "cos": 0.2365611344575882,
+     "z": 12.319428443908691
+    },
+    "up": {
+     "cos": 0.849057137966156,
+     "z": 69.5340805053711
+    },
+    "down": {
+     "cos": 0.7888648509979248,
+     "z": 48.76291275024414
+    }
+   }
+  },
+  {
+   "task": "plural_after_num",
+   "near_far": "far",
+   "parent": "L19N2172",
+   "parent_effect": -0.00072357177734375,
+   "parent_src": "con",
+   "eval_cls": "sg",
+   "child": "L19N2172",
+   "cl": 19,
+   "cn": 2172,
+   "slot": "old_unconfirmed",
+   "sign": -1,
+   "primary": false,
+   "weights": {
+    "gate": {
+     "cos": -0.012751747854053974,
+     "z": -1.3165149688720703
+    },
+    "up": {
+     "cos": 0.31599220633506775,
+     "z": 20.801801681518555
+    },
+    "down": {
+     "cos": 0.25280481576919556,
+     "z": 17.512603759765625
+    }
+   }
+  },
+  {
+   "task": "plural_after_num",
+   "near_far": "far",
+   "parent": "L19N2172",
+   "parent_effect": -0.00072357177734375,
+   "parent_src": "con",
+   "eval_cls": "sg",
+   "child": "L43N2172",
+   "cl": 43,
+   "cn": 2172,
+   "slot": "old_unconfirmed",
+   "sign": -1,
+   "primary": false,
+   "weights": {
+    "gate": {
+     "cos": 0.09509729593992233,
+     "z": 4.6110944747924805
+    },
+    "up": {
+     "cos": 0.8593234419822693,
+     "z": 63.035011291503906
+    },
+    "down": {
+     "cos": 0.779288113117218,
+     "z": 50.598304748535156
+    }
+   }
+  },
+  {
+   "task": "plural_after_num",
+   "near_far": "far",
+   "parent": "L34N9524",
+   "parent_effect": -0.10828797713569972,
+   "parent_src": "dla",
+   "eval_cls": "pl",
+   "child": "L58N9524",
+   "cl": 58,
+   "cn": 9524,
+   "slot": "old_unconfirmed",
+   "sign": -1,
+   "primary": false,
+   "weights": {
+    "gate": {
+     "cos": 0.8288925886154175,
+     "z": 42.17997360229492
+    },
+    "up": {
+     "cos": 0.8374946713447571,
+     "z": 63.217201232910156
+    },
+    "down": {
+     "cos": 0.8664222359657288,
+     "z": 55.028385162353516
+    }
+   }
+  },
+  {
+   "task": "plural_after_num",
+   "near_far": "far",
+   "parent": "L35N10709",
+   "parent_effect": 0.01179330245308254,
+   "parent_src": "dla",
+   "eval_cls": "pl",
+   "child": "L59N10709",
+   "cl": 59,
+   "cn": 10709,
+   "slot": "old_unconfirmed",
+   "sign": 1,
+   "primary": false,
+   "weights": {
+    "gate": {
+     "cos": 0.7841933369636536,
+     "z": 53.72126388549805
+    },
+    "up": {
+     "cos": 0.7797464728355408,
+     "z": 58.43215560913086
+    },
+    "down": {
+     "cos": 0.8568562865257263,
+     "z": 62.06142044067383
+    }
+   }
+  },
+  {
+   "task": "plural_after_num",
+   "near_far": "far",
+   "parent": "L36N7814",
+   "parent_effect": -3.658294677734375e-05,
+   "parent_src": "con",
+   "eval_cls": "sg",
+   "child": "L60N7814",
+   "cl": 60,
+   "cn": 7814,
+   "slot": "old_unconfirmed",
+   "sign": -1,
+   "primary": false,
+   "weights": {
+    "gate": {
+     "cos": 0.7664958834648132,
+     "z": 46.11819839477539
+    },
+    "up": {
+     "cos": 0.8944942951202393,
+     "z": 70.36628723144531
+    },
+    "down": {
+     "cos": 0.7918922901153564,
+     "z": 56.96379852294922
+    }
+   }
+  },
+  {
+   "task": "plural_after_num",
+   "near_far": "far",
+   "parent": "L38N16212",
+   "parent_effect": 0.1287972408792247,
+   "parent_src": "dla",
+   "eval_cls": "pl",
+   "child": "L62N16212",
+   "cl": 62,
+   "cn": 16212,
+   "slot": "old_unconfirmed",
+   "sign": 1,
+   "primary": false,
+   "weights": {
+    "gate": {
+     "cos": 0.8553382158279419,
+     "z": 57.785484313964844
+    },
+    "up": {
+     "cos": 0.8372146487236023,
+     "z": 39.47960662841797
+    },
+    "down": {
+     "cos": 0.8410756587982178,
+     "z": 62.36881637573242
+    }
+   }
+  },
+  {
+   "task": "plural_after_num",
+   "near_far": "far",
+   "parent": "L38N8046",
+   "parent_effect": -0.2475648548292077,
+   "parent_src": "dla",
+   "eval_cls": "pl",
+   "child": "L62N8046",
+   "cl": 62,
+   "cn": 8046,
+   "slot": "old_unconfirmed",
+   "sign": -1,
+   "primary": false,
+   "weights": {
+    "gate": {
+     "cos": 0.7318205833435059,
+     "z": 51.97439193725586
+    },
+    "up": {
+     "cos": 0.6936848163604736,
+     "z": 40.49827194213867
+    },
+    "down": {
+     "cos": 0.7469185590744019,
+     "z": 49.871559143066406
+    }
+   }
+  },
+  {
+   "task": "plural_after_num",
+   "near_far": "far",
+   "parent": "L38N9877",
+   "parent_effect": 0.00013623030289359715,
+   "parent_src": "con",
+   "eval_cls": "pl",
+   "child": "L62N9877",
+   "cl": 62,
+   "cn": 9877,
+   "slot": "old_unconfirmed",
+   "sign": 1,
+   "primary": false,
+   "weights": {
+    "gate": {
+     "cos": 0.8653724193572998,
+     "z": 54.696922302246094
+    },
+    "up": {
+     "cos": 0.9201131463050842,
+     "z": 67.9000473022461
+    },
+    "down": {
+     "cos": 0.8418291807174683,
+     "z": 58.59751510620117
+    }
+   }
+  },
+  {
+   "task": "antonym",
+   "near_far": "far",
+   "parent": "L34N16805",
+   "parent_effect": -0.011571645736694336,
+   "parent_src": "dla",
+   "eval_cls": "down",
+   "child": "L58N16805",
+   "cl": 58,
+   "cn": 16805,
+   "slot": "old_unconfirmed",
+   "sign": -1,
+   "primary": false,
+   "weights": {
+    "gate": {
+     "cos": 0.910257875919342,
+     "z": 49.81327438354492
+    },
+    "up": {
+     "cos": 0.838150143623352,
+     "z": 39.31072235107422
+    },
+    "down": {
+     "cos": 0.906914234161377,
+     "z": 60.28622817993164
+    }
+   }
+  },
+  {
+   "task": "antonym",
+   "near_far": "far",
+   "parent": "L35N13521",
+   "parent_effect": -0.020835161209106445,
+   "parent_src": "dla",
+   "eval_cls": "below",
+   "child": "L59N13521",
+   "cl": 59,
+   "cn": 13521,
+   "slot": "old_unconfirmed",
+   "sign": -1,
+   "primary": false,
+   "weights": {
+    "gate": {
+     "cos": 0.8706644773483276,
+     "z": 52.90363693237305
+    },
+    "up": {
+     "cos": 0.7988419532775879,
+     "z": 49.123905181884766
+    },
+    "down": {
+     "cos": 0.8605549335479736,
+     "z": 59.80378341674805
+    }
+   }
+  },
+  {
+   "task": "antonym",
+   "near_far": "far",
+   "parent": "L35N1112",
+   "parent_effect": -0.01088857650756836,
+   "parent_src": "dla",
+   "eval_cls": "dead",
+   "child": "L59N1112",
+   "cl": 59,
+   "cn": 1112,
+   "slot": "old_unconfirmed",
+   "sign": -1,
+   "primary": false,
+   "weights": {
+    "gate": {
+     "cos": 0.7813924551010132,
+     "z": 46.501522064208984
+    },
+    "up": {
+     "cos": 0.7257779240608215,
+     "z": 42.51663589477539
+    },
+    "down": {
+     "cos": 0.7400399446487427,
+     "z": 48.50361251831055
+    }
+   }
+  },
+  {
+   "task": "antonym",
+   "near_far": "far",
+   "parent": "L37N17198",
+   "parent_effect": 0.12223625183105469,
+   "parent_src": "dla",
+   "eval_cls": "empty",
+   "child": "L61N17198",
+   "cl": 61,
+   "cn": 17198,
+   "slot": "old_unconfirmed",
+   "sign": 1,
+   "primary": false,
+   "weights": {
+    "gate": {
+     "cos": 0.7534758448600769,
+     "z": 48.563899993896484
+    },
+    "up": {
+     "cos": 0.8372688293457031,
+     "z": 55.04732894897461
+    },
+    "down": {
+     "cos": 0.8439664840698242,
+     "z": 62.02775192260742
+    }
+   }
+  },
+  {
+   "task": "language",
+   "near_far": "far",
+   "parent": "L33N3567",
+   "parent_effect": 0.08234806060791015,
+   "parent_src": "dla",
+   "eval_cls": "Armenian",
+   "child": "L57N3567",
+   "cl": 57,
+   "cn": 3567,
+   "slot": "old_unconfirmed",
+   "sign": 1,
+   "primary": false,
+   "weights": {
+    "gate": {
+     "cos": 0.7222536206245422,
+     "z": 41.0274658203125
+    },
+    "up": {
+     "cos": 0.6282060742378235,
+     "z": 39.63296890258789
+    },
+    "down": {
+     "cos": 0.7922916412353516,
+     "z": 52.772216796875
+    }
+   }
+  },
+  {
+   "task": "language",
+   "near_far": "far",
+   "parent": "L36N14325",
+   "parent_effect": -0.09372119903564453,
+   "parent_src": "dla",
+   "eval_cls": "Spanish",
+   "child": "L60N14325",
+   "cl": 60,
+   "cn": 14325,
+   "slot": "old_unconfirmed",
+   "sign": -1,
+   "primary": false,
+   "weights": {
+    "gate": {
+     "cos": 0.9106593132019043,
+     "z": 54.98367691040039
+    },
+    "up": {
+     "cos": 0.8552355170249939,
+     "z": 48.8994255065918
+    },
+    "down": {
+     "cos": 0.8877928256988525,
+     "z": 52.96574783325195
+    }
+   }
+  },
+  {
+   "task": "emotion",
+   "near_far": "far",
+   "parent": "L19N10643",
+   "parent_effect": -0.005470414956410726,
+   "parent_src": "con",
+   "eval_cls": "sad",
+   "child": "L19N10643",
+   "cl": 19,
+   "cn": 10643,
+   "slot": "old_unconfirmed",
+   "sign": -1,
+   "primary": false,
+   "weights": {
+    "gate": {
+     "cos": -0.008160002529621124,
+     "z": -1.0378820896148682
+    },
+    "up": {
+     "cos": 0.2916626036167145,
+     "z": 21.791757583618164
+    },
+    "down": {
+     "cos": 0.2411317378282547,
+     "z": 16.213973999023438
+    }
+   }
+  },
+  {
+   "task": "emotion",
+   "near_far": "far",
+   "parent": "L19N10643",
+   "parent_effect": -0.005470414956410726,
+   "parent_src": "con",
+   "eval_cls": "sad",
+   "child": "L43N10643",
+   "cl": 43,
+   "cn": 10643,
+   "slot": "old_unconfirmed",
+   "sign": -1,
+   "primary": false,
+   "weights": {
+    "gate": {
+     "cos": 0.2365611344575882,
+     "z": 12.319428443908691
+    },
+    "up": {
+     "cos": 0.849057137966156,
+     "z": 69.5340805053711
+    },
+    "down": {
+     "cos": 0.7888648509979248,
+     "z": 48.76291275024414
+    }
+   }
+  },
+  {
+   "task": "emotion",
+   "near_far": "far",
+   "parent": "L34N10669",
+   "parent_effect": -0.002497255802154541,
+   "parent_src": "con",
+   "eval_cls": "happy",
+   "child": "L58N10669",
+   "cl": 58,
+   "cn": 10669,
+   "slot": "old_unconfirmed",
+   "sign": -1,
+   "primary": false,
+   "weights": {
+    "gate": {
+     "cos": 0.8829033970832825,
+     "z": 57.994346618652344
+    },
+    "up": {
+     "cos": 0.8366064429283142,
+     "z": 59.50384521484375
+    },
+    "down": {
+     "cos": 0.7705637216567993,
+     "z": 53.19944381713867
+    }
+   }
+  },
+  {
+   "task": "emotion",
+   "near_far": "far",
+   "parent": "L35N12154",
+   "parent_effect": -0.00048726797103881836,
+   "parent_src": "con",
+   "eval_cls": "sad",
+   "child": "L59N12154",
+   "cl": 59,
+   "cn": 12154,
+   "slot": "old_unconfirmed",
+   "sign": -1,
+   "primary": false,
+   "weights": {
+    "gate": {
+     "cos": 0.8606109023094177,
+     "z": 53.529754638671875
+    },
+    "up": {
+     "cos": 0.873226523399353,
+     "z": 58.8433723449707
+    },
+    "down": {
+     "cos": 0.8420588374137878,
+     "z": 58.8253059387207
+    }
+   }
+  },
+  {
+   "task": "emotion",
+   "near_far": "far",
+   "parent": "L35N1936",
+   "parent_effect": 0.00032716989517211914,
+   "parent_src": "con",
+   "eval_cls": "happy",
+   "child": "L59N1936",
+   "cl": 59,
+   "cn": 1936,
+   "slot": "old_unconfirmed",
+   "sign": 1,
+   "primary": false,
+   "weights": {
+    "gate": {
+     "cos": 0.7483494281768799,
+     "z": 46.843502044677734
+    },
+    "up": {
+     "cos": 0.6353325247764587,
+     "z": 40.016136169433594
+    },
+    "down": {
+     "cos": 0.7500285506248474,
+     "z": 46.72467041015625
+    }
+   }
+  },
+  {
+   "task": "sva_has",
+   "near_far": "near",
+   "parent": "L0N10584",
+   "parent_effect": 0.08769761432300914,
+   "parent_src": "con",
+   "eval_cls": "sg",
+   "child": "L0N10584",
+   "cl": 0,
+   "cn": 10584,
+   "slot": "old_unconfirmed",
+   "sign": 1,
+   "primary": false,
+   "weights": {
+    "gate": {
+     "cos": 0.7913418412208557,
+     "z": 27.5478515625
+    },
+    "up": {
+     "cos": 0.8544778227806091,
+     "z": 27.15495491027832
+    },
+    "down": {
+     "cos": 0.8754293322563171,
+     "z": 42.055030822753906
+    }
+   }
+  },
+  {
+   "task": "sva_has",
+   "near_far": "near",
+   "parent": "L29N12520",
+   "parent_effect": 0.0030989922009981596,
+   "parent_src": "con",
+   "eval_cls": "pl",
+   "child": "L29N12520",
+   "cl": 29,
+   "cn": 12520,
+   "slot": "old_unconfirmed",
+   "sign": 1,
+   "primary": false,
+   "weights": {
+    "gate": {
+     "cos": 0.14777043461799622,
+     "z": 10.230354309082031
+    },
+    "up": {
+     "cos": 0.18973155319690704,
+     "z": 13.939465522766113
+    },
+    "down": {
+     "cos": 0.17459538578987122,
+     "z": 12.537347793579102
+    }
+   }
+  },
+  {
+   "task": "sva_has",
+   "near_far": "near",
+   "parent": "L29N12520",
+   "parent_effect": 0.0030989922009981596,
+   "parent_src": "con",
+   "eval_cls": "pl",
+   "child": "L53N12520",
+   "cl": 53,
+   "cn": 12520,
+   "slot": "old_unconfirmed",
+   "sign": 1,
+   "primary": false,
+   "weights": {
+    "gate": {
+     "cos": 0.729008674621582,
+     "z": 51.34061050415039
+    },
+    "up": {
+     "cos": 0.8025965690612793,
+     "z": 63.737037658691406
+    },
+    "down": {
+     "cos": 0.7826732993125916,
+     "z": 58.668701171875
+    }
+   }
+  },
+  {
+   "task": "sva_has",
+   "near_far": "near",
+   "parent": "L29N13317",
+   "parent_effect": 0.0022017222184401294,
+   "parent_src": "con",
+   "eval_cls": "pl",
+   "child": "L29N13317",
+   "cl": 29,
+   "cn": 13317,
+   "slot": "old_unconfirmed",
+   "sign": 1,
+   "primary": false,
+   "weights": {
+    "gate": {
+     "cos": 0.45606422424316406,
+     "z": 32.77363586425781
+    },
+    "up": {
+     "cos": 0.4464849829673767,
+     "z": 34.69048309326172
+    },
+    "down": {
+     "cos": 0.3238914906978607,
+     "z": 23.184492111206055
+    }
+   }
+  },
+  {
+   "task": "sva_has",
+   "near_far": "near",
+   "parent": "L29N13317",
+   "parent_effect": 0.0022017222184401294,
+   "parent_src": "con",
+   "eval_cls": "pl",
+   "child": "L53N13317",
+   "cl": 53,
+   "cn": 13317,
+   "slot": "old_unconfirmed",
+   "sign": 1,
+   "primary": false,
+   "weights": {
+    "gate": {
+     "cos": 0.8122118711471558,
+     "z": 41.9286994934082
+    },
+    "up": {
+     "cos": 0.8184259533882141,
+     "z": 62.406288146972656
+    },
+    "down": {
+     "cos": 0.8017098903656006,
+     "z": 53.642784118652344
+    }
+   }
+  },
+  {
+   "task": "sva_has",
+   "near_far": "near",
+   "parent": "L35N7461",
+   "parent_effect": -0.13831009314610407,
+   "parent_src": "dla",
+   "eval_cls": "pl",
+   "child": "L59N7461",
+   "cl": 59,
+   "cn": 7461,
+   "slot": "old_unconfirmed",
+   "sign": -1,
+   "primary": false,
+   "weights": {
+    "gate": {
+     "cos": 0.7590301036834717,
+     "z": 36.250213623046875
+    },
+    "up": {
+     "cos": 0.7342596650123596,
+     "z": 56.73558807373047
+    },
+    "down": {
+     "cos": 0.7505857944488525,
+     "z": 55.25644302368164
+    }
+   }
+  },
+  {
+   "task": "sva_has",
+   "near_far": "near",
+   "parent": "L37N10222",
+   "parent_effect": 0.0016221133145419035,
+   "parent_src": "con",
+   "eval_cls": "sg",
+   "child": "L61N10222",
+   "cl": 61,
+   "cn": 10222,
+   "slot": "old_unconfirmed",
+   "sign": 1,
+   "primary": false,
+   "weights": {
+    "gate": {
+     "cos": 0.8734704256057739,
+     "z": 49.78533172607422
+    },
+    "up": {
+     "cos": 0.8990980982780457,
+     "z": 55.115478515625
+    },
+    "down": {
+     "cos": 0.9007509350776672,
+     "z": 23.33816909790039
+    }
+   }
+  },
+  {
+   "task": "sva_has",
+   "near_far": "near",
+   "parent": "L38N15699",
+   "parent_effect": -0.24766745350577615,
+   "parent_src": "dla",
+   "eval_cls": "sg",
+   "child": "L62N15699",
+   "cl": 62,
+   "cn": 15699,
+   "slot": "old_unconfirmed",
+   "sign": -1,
+   "primary": false,
+   "weights": {
+    "gate": {
+     "cos": 0.8289318680763245,
+     "z": 50.30711364746094
+    },
+    "up": {
+     "cos": 0.8404214382171631,
+     "z": 54.99594497680664
+    },
+    "down": {
+     "cos": 0.850809633731842,
+     "z": 62.356685638427734
+    }
+   }
+  },
+  {
+   "task": "gender_noun_pronoun",
+   "near_far": "near",
+   "parent": "L12N899",
+   "parent_effect": 0.0007558248259804466,
+   "parent_src": "con",
+   "eval_cls": "male",
+   "child": "L12N899",
+   "cl": 12,
+   "cn": 899,
+   "slot": "old_unconfirmed",
+   "sign": 1,
+   "primary": false,
+   "weights": {
+    "gate": {
+     "cos": 0.16530106961727142,
+     "z": 10.169530868530273
+    },
+    "up": {
+     "cos": 0.4277535378932953,
+     "z": 29.224994659423828
+    },
+    "down": {
+     "cos": 0.4396637976169586,
+     "z": 34.09098434448242
+    }
+   }
+  },
+  {
+   "task": "gender_noun_pronoun",
+   "near_far": "near",
+   "parent": "L12N899",
+   "parent_effect": 0.0007558248259804466,
+   "parent_src": "con",
+   "eval_cls": "male",
+   "child": "L36N899",
+   "cl": 36,
+   "cn": 899,
+   "slot": "old_unconfirmed",
+   "sign": 1,
+   "primary": false,
+   "weights": {
+    "gate": {
+     "cos": 0.4066382348537445,
+     "z": 23.996122360229492
+    },
+    "up": {
+     "cos": 0.6072114109992981,
+     "z": 52.01908493041992
+    },
+    "down": {
+     "cos": 0.6251603364944458,
+     "z": 48.24020004272461
+    }
+   }
+  },
+  {
+   "task": "gender_noun_pronoun",
+   "near_far": "near",
+   "parent": "L33N8522",
+   "parent_effect": 0.017670677258418158,
+   "parent_src": "con",
+   "eval_cls": "female",
+   "child": "L57N8522",
+   "cl": 57,
+   "cn": 8522,
+   "slot": "old_unconfirmed",
+   "sign": 1,
+   "primary": false,
+   "weights": {
+    "gate": {
+     "cos": 0.8078376650810242,
+     "z": 59.487937927246094
+    },
+    "up": {
+     "cos": 0.8234112858772278,
+     "z": 62.433570861816406
+    },
+    "down": {
+     "cos": 0.850884199142456,
+     "z": 67.15702056884766
+    }
+   }
+  },
+  {
+   "task": "gender_noun_pronoun",
+   "near_far": "near",
+   "parent": "L33N6670",
+   "parent_effect": 0.005206947143261249,
+   "parent_src": "con",
+   "eval_cls": "female",
+   "child": "L57N6670",
+   "cl": 57,
+   "cn": 6670,
+   "slot": "old_unconfirmed",
+   "sign": 1,
+   "primary": false,
+   "weights": {
+    "gate": {
+     "cos": 0.7121099829673767,
+     "z": 44.706695556640625
+    },
+    "up": {
+     "cos": 0.6759178042411804,
+     "z": 49.10379409790039
+    },
+    "down": {
+     "cos": 0.7916053533554077,
+     "z": 58.60432052612305
+    }
+   }
+  },
+  {
+   "task": "gender_noun_pronoun",
+   "near_far": "near",
+   "parent": "L33N9995",
+   "parent_effect": 0.0011856935241005638,
+   "parent_src": "con",
+   "eval_cls": "male",
+   "child": "L57N9995",
+   "cl": 57,
+   "cn": 9995,
+   "slot": "old_unconfirmed",
+   "sign": 1,
+   "primary": false,
+   "weights": {
+    "gate": {
+     "cos": 0.7731409668922424,
+     "z": 51.60647964477539
+    },
+    "up": {
+     "cos": 0.7112758159637451,
+     "z": 50.11589050292969
+    },
+    "down": {
+     "cos": 0.8237009644508362,
+     "z": 57.812400817871094
+    }
+   }
+  },
+  {
+   "task": "gender_noun_pronoun",
+   "near_far": "near",
+   "parent": "L38N16840",
+   "parent_effect": -0.17257676216272208,
+   "parent_src": "dla",
+   "eval_cls": "female",
+   "child": "L62N16840",
+   "cl": 62,
+   "cn": 16840,
+   "slot": "old_unconfirmed",
+   "sign": -1,
+   "primary": false,
+   "weights": {
+    "gate": {
+     "cos": 0.8893854022026062,
+     "z": 66.14356994628906
+    },
+    "up": {
+     "cos": 0.8906002640724182,
+     "z": 32.394508361816406
+    },
+    "down": {
+     "cos": 0.8525797128677368,
+     "z": 62.205406188964844
+    }
+   }
+  }
+ ],
+ "controls": {
+  "emotion|L56N13225": {
+   "matched": [
+    "L56N19259",
+    "L56N22780",
+    "L56N18672",
+    "L56N22344"
+   ],
+   "position": [
+    "L55N13225",
+    "L57N13225"
+   ]
+  },
+  "color|L57N8271": {
+   "matched": [
+    "L57N21205",
+    "L57N24787",
+    "L57N11987",
+    "L57N24506"
+   ],
+   "position": [
+    "L56N8271",
+    "L58N8271"
+   ]
+  },
+  "color|L58N9998": {
+   "matched": [
+    "L58N22048",
+    "L58N16368",
+    "L58N11314",
+    "L58N18669"
+   ],
+   "position": [
+    "L57N9998",
+    "L59N9998"
+   ]
+  },
+  "color|L58N7339": {
+   "matched": [
+    "L58N19690",
+    "L58N17525",
+    "L58N20362",
+    "L58N12148"
+   ],
+   "position": [
+    "L57N7339",
+    "L59N7339"
+   ]
+  },
+  "color|L58N8362": {
+   "matched": [
+    "L58N19160",
+    "L58N21093",
+    "L58N14433",
+    "L58N15681"
+   ],
+   "position": [
+    "L57N8362",
+    "L59N8362"
+   ]
+  },
+  "emotion|L58N16847": {
+   "matched": [
+    "L58N7303",
+    "L58N603",
+    "L58N5186",
+    "L58N1410"
+   ],
+   "position": [
+    "L57N16847",
+    "L59N16847"
+   ]
+  },
+  "gender_noun_pronoun|L58N12620": {
+   "matched": [
+    "L58N3883",
+    "L58N3514",
+    "L58N16108",
+    "L58N9981"
+   ],
+   "position": [
+    "L57N12620",
+    "L59N12620"
+   ]
+  },
+  "gender_noun_pronoun|L59N11554": {
+   "matched": [
+    "L59N18358",
+    "L59N18808",
+    "L59N8954",
+    "L59N17078"
+   ],
+   "position": [
+    "L58N11554",
+    "L60N11554"
+   ]
+  },
+  "tense|L62N14037": {
+   "matched": [
+    "L62N20356",
+    "L62N19878",
+    "L62N17413",
+    "L62N5753"
+   ],
+   "position": [
+    "L61N14037",
+    "L63N14037"
+   ]
+  },
+  "sva_has|L62N2065": {
+   "matched": [
+    "L62N24831",
+    "L62N19798",
+    "L62N10555",
+    "L62N7107"
+   ],
+   "position": [
+    "L61N2065",
+    "L63N2065"
+   ]
+  },
+  "sva_has|L62N26": {
+   "matched": [
+    "L62N1675",
+    "L62N12170",
+    "L62N12193",
+    "L62N2087"
+   ],
+   "position": [
+    "L61N26",
+    "L63N26"
+   ]
+  },
+  "tense|L63N2368": {
+   "matched": [
+    "L63N8028",
+    "L63N11620",
+    "L63N15264",
+    "L63N3861"
+   ],
+   "position": [
+    "L62N2368"
+   ]
+  },
+  "tense|L63N6665": {
+   "matched": [
+    "L63N9085",
+    "L63N21131",
+    "L63N15344",
+    "L63N24098"
+   ],
+   "position": [
+    "L62N6665"
+   ]
+  },
+  "language|L63N11407": {
+   "matched": [
+    "L63N15800",
+    "L63N2187",
+    "L63N24340",
+    "L63N1742"
+   ],
+   "position": [
+    "L62N11407"
+   ]
+  },
+  "language|L63N15859": {
+   "matched": [
+    "L63N13747",
+    "L63N4476",
+    "L63N13052",
+    "L63N6050"
+   ],
+   "position": [
+    "L62N15859"
+   ]
+  },
+  "emotion|L63N9615": {
+   "matched": [
+    "L63N446",
+    "L63N1712",
+    "L63N15913",
+    "L63N115"
+   ],
+   "position": [
+    "L62N9615"
+   ]
+  },
+  "emotion|L63N8830": {
+   "matched": [
+    "L63N11860",
+    "L63N24610",
+    "L63N3903",
+    "L63N3263"
+   ],
+   "position": [
+    "L62N8830"
+   ]
+  },
+  "gender_noun_pronoun|L63N12390": {
+   "matched": [
+    "L63N8009",
+    "L63N8456",
+    "L63N14174",
+    "L63N2398"
+   ],
+   "position": [
+    "L62N12390"
+   ]
+  }
+ },
+ "random_cells": {
+  "emotion|L56": [
+   "L56N3806",
+   "L56N13881",
+   "L56N5492",
+   "L56N2430",
+   "L56N7912",
+   "L56N20383",
+   "L56N5509",
+   "L56N6852",
+   "L56N7864",
+   "L56N18975"
+  ],
+  "color|L57": [
+   "L57N11725",
+   "L57N6903",
+   "L57N23847",
+   "L57N18844",
+   "L57N18694",
+   "L57N2298",
+   "L57N11606",
+   "L57N16650",
+   "L57N10389",
+   "L57N4009"
+  ],
+  "color|L58": [
+   "L58N16371",
+   "L58N23443",
+   "L58N4201",
+   "L58N11387",
+   "L58N20192",
+   "L58N21085",
+   "L58N15511",
+   "L58N2257",
+   "L58N2224",
+   "L58N9904"
+  ],
+  "emotion|L58": [
+   "L58N2851",
+   "L58N10533",
+   "L58N18592",
+   "L58N4213",
+   "L58N23516",
+   "L58N2549",
+   "L58N1516",
+   "L58N12688",
+   "L58N3488",
+   "L58N13600"
+  ],
+  "gender_noun_pronoun|L58": [
+   "L58N10448",
+   "L58N20546",
+   "L58N5845",
+   "L58N173",
+   "L58N3984",
+   "L58N25302",
+   "L58N19848",
+   "L58N7978",
+   "L58N13522",
+   "L58N10783"
+  ],
+  "gender_noun_pronoun|L59": [
+   "L59N15912",
+   "L59N24353",
+   "L59N8026",
+   "L59N6776",
+   "L59N19287",
+   "L59N14853",
+   "L59N23379",
+   "L59N6395",
+   "L59N20004",
+   "L59N2889"
+  ],
+  "tense|L62": [
+   "L62N509",
+   "L62N4354",
+   "L62N21186",
+   "L62N15237",
+   "L62N2308",
+   "L62N527",
+   "L62N6840",
+   "L62N9470",
+   "L62N23166",
+   "L62N14308"
+  ],
+  "sva_has|L62": [
+   "L62N20019",
+   "L62N17351",
+   "L62N7143",
+   "L62N19880",
+   "L62N21571",
+   "L62N11408",
+   "L62N8429",
+   "L62N5721",
+   "L62N22167",
+   "L62N824"
+  ],
+  "tense|L63": [
+   "L63N6451",
+   "L63N20466",
+   "L63N9755",
+   "L63N23738",
+   "L63N14754",
+   "L63N2440",
+   "L63N22198",
+   "L63N17685",
+   "L63N5127",
+   "L63N13329"
+  ],
+  "language|L63": [
+   "L63N14790",
+   "L63N1083",
+   "L63N22188",
+   "L63N1187",
+   "L63N22687",
+   "L63N4978",
+   "L63N8930",
+   "L63N5648",
+   "L63N18678",
+   "L63N16994"
+  ],
+  "emotion|L63": [
+   "L63N20364",
+   "L63N3776",
+   "L63N6992",
+   "L63N19436",
+   "L63N17640",
+   "L63N781",
+   "L63N17934",
+   "L63N15475",
+   "L63N16600",
+   "L63N14798"
+  ],
+  "gender_noun_pronoun|L63": [
+   "L63N18614",
+   "L63N14078",
+   "L63N13293",
+   "L63N11110",
+   "L63N21794",
+   "L63N21670",
+   "L63N23879",
+   "L63N1937",
+   "L63N4894",
+   "L63N21623"
+  ]
+ },
+ "criteria": {
+  "effect": "mean change of log p(pos)-log p(neg) margin, last-token zero ablation of the down_proj input, TEST rows of the task",
+  "unit_bootstrap": "lexical block (r[\"block\"]) of the v3 battery; B=2000, seed 0",
+  "hit": "prediction p is a HIT iff (a) sign(eff_p)==predicted sign, (b) one-sided block-bootstrap p-value of s*(eff_p - mean eff of the 10 random controls of its (task, child layer)) <= 0, Holm-corrected over ALL primary predictions, <0.05, and (c) |eff_p| > max |eff| over those random controls",
+  "control_hit_rate": "the same rule applied to every random control c of a (task, layer) cell, with the sign of the prediction(s) of that cell, its own leave-one-out control pool, and Holm over the same number of tests as the primary family",
+  "eval_rows": "neuron confirmed by the pooled atlas branch: all TEST rows of the task; confirmed only by the per-class branch: TEST rows of its dominant class (eval_cls), sign = sign of that class effect (review H1)",
+  "primary_gate": "I_SUPPORTED iff n_primary >= 6 AND precision = hits/n_primary >= 0.5 AND one-sided Fisher exact test of hits vs random-control hits p < 0.05 AND precision > hit rate of position controls AND precision > hit rate of ||w_down||-matched controls; every control family = replicates with one control per prediction, Holm family size <= n_primary (review H4)",
+  "far_only": "same gate on FAR tasks only = pre-registered co-primary report verdict_far; NEAR reported separately (review M2)",
+  "wording": "a HIT is weaker than the atlas confirmation rule; report as \"prediction exceeds same-layer controls\" (review M1)",
+  "underpowered": "n_primary < 6 -> verdict UNDERPOWERED (no claim either way)",
+  "negative": "n_primary >= 6 and gate false -> I_NOT_SUPPORTED on held-out tasks (reported as such)",
+  "recall": "recall = fraction of neurons CONFIRMED by the independent 32B atlas (stream_atlas.main on the same held-out rows, K=4) that are primary predictions (same task, layer, index); also fraction that are any mapped 14B index (old slot, any candidate)",
+  "dla_baseline": "confirmation rate (atlas rule) of the independent 32B DLA/CON screen candidates vs of the primary predictions, both under the atlas rule |eff|>=0.25 and >=10x control max; screen candidates with the 5 atlas controls of step A, predictions with the 10 random controls of their cell (descriptive; different control counts are reported)",
+  "cost": "seconds of 14B atlas (prediction) vs seconds of 32B screen pass; number of 32B ablation variants needed",
+  "secondary": [
+   "twin slot hit rate",
+   "sign accuracy (sign only, no size condition)",
+   "near vs far tasks separately",
+   "weight cos vs hit"
+  ]
+ },
+ "code": {
+  "heavy_I3_predict.py": "f9f802f7c1a0610afb72e1d3d0b54008486ea11e8229d80f01e6f9c3e209e424",
+  "heavy_I3_test.py": "2b443663ccce219231dd1a62053a48fbb055eaa3a0ecb10d1472c3d4890ea05c",
+  "heavy_I3_common.py": "d4602b31df2bd19ed50874e08b33729f21331764911a1f2f3eaa914855fcb388",
+  "stream_atlas.py": "5b2d677a50b39457cdf071bb422b190b99cbfcb118eddf982a7901916cbb2cbc",
+  "stream_atlas_q3.py": "a251c3f80b18f9fd2e65631f4f5c0c6670f40d3b2bcba67be92f701de2d462eb",
+  "tasks.py": "a8dc3ada1ad1722dfe31bf05b76987abc39206991e8929d0c6b87453c82db82e",
+  "stream_redundancy.py": "bda909178bf1da664388a1805a34774cb264555283938f404e37bf89f20e7a55"
+ },
+ "frozen_at": "2026-11-15 07:01:18",
+ "child_forwards": 0,
+ "verdict": "frozen (18 primary predictions)",
+ "sha256": "1d0bba7f7ea84aa5530885c22cfdd238317d5839869f80d02a7024fdeca0ad11"
+}

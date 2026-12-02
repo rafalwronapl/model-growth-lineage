@@ -1,0 +1,618 @@
+{
+ "meta": {
+  "script": "analysis/atlas_transfer_full_20261118/stageA_2pairs.py",
+  "unit": "(task, child neuron); confirmation rule from atlas/stream_atlas.py l.201",
+  "note": "atlas = per-task candidate screen (52 candidates, 8 held-out tasks), not all model functions"
+ },
+ "pairs": {
+  "Qwen2.5_14B_to_32B": {
+   "parent": "Qwen2.5-14B",
+   "child": "Qwen2.5-32B",
+   "files": {
+    "parent_atlas": "analysis/atlas/heavy_1110/I/Qwen2.5-14B_atlasI.json",
+    "child_atlas": "analysis/atlas/heavy_1110/I/Qwen2.5-32B_atlasI.json",
+    "result": "analysis/atlas/heavy_1110/I/result.json",
+    "prediction": "analysis/atlas/heavy_1110/I/prediction.json"
+   },
+   "map_rule": "every 14B neuron confirmed by the stream_atlas rule on a held-out task -> same index at child_layers(l) ('0-15:0;16-31:0,16;32-47:16'), sign of the 14B ablation effect",
+   "comparability": {
+    "same_tasks": true,
+    "same_rows_digest_parent_child": "rows digest frozen in prediction.json, both atlases per_task=48 split=hash battery=3",
+    "params_parent": {
+     "K": 4,
+     "n_ctrl": 5,
+     "per_task": 48,
+     "split": "hash",
+     "battery": 3
+    },
+    "params_child": {
+     "K": 4,
+     "n_ctrl": 5,
+     "per_task": 48,
+     "split": "hash",
+     "battery": 3
+    },
+    "split_info_equal": true
+   },
+   "n_parent_confirmed": 15,
+   "P_primary": {
+    "n_P": 15,
+    "n_C": 12,
+    "n_PC": 3,
+    "precision_vs_C": 0.2,
+    "recall_C_by_P": 0.25,
+    "sign_agree_PC": 1.0,
+    "sign_agree_PC_counts": [
+     3,
+     3
+    ],
+    "P_in_child_candidate_list": 4,
+    "P_passing_atlas_size_rule_in_TestI": 5,
+    "P_hit_TestI": 15,
+    "intersection": [
+     "color|L62N3560",
+     "gender_noun_pronoun|L63N8413",
+     "sva_has|L63N6806"
+    ],
+    "C_minus_P": [
+     {
+      "task": "emotion",
+      "neuron": "L62N16794",
+      "effect": 0.6906430795788765,
+      "by_class": {
+       "happy": -0.46397699415683746,
+       "sad": 1.8452631533145905
+      },
+      "src": "dla"
+     },
+     {
+      "task": "emotion",
+      "neuron": "L54N18284",
+      "effect": -0.21156470477581024,
+      "by_class": {
+       "happy": 0.13312426209449768,
+       "sad": -0.5562536716461182
+      },
+      "src": "dla"
+     },
+     {
+      "task": "color",
+      "neuron": "L62N3839",
+      "effect": 0.2101814200480779,
+      "by_class": {
+       "green": -0.18088386058807374,
+       "brown": -0.058353424072265625,
+       "red": -0.08761829800075954,
+       "yellow": 3.02276611328125,
+       "white": -0.043230962753295896,
+       "orange": -0.3760994434356689,
+       "black": -0.023400115966796874,
+       "blue": 0.019425153732299805
+      },
+      "src": "dla"
+     },
+     {
+      "task": "tense",
+      "neuron": "L62N18229",
+      "effect": -0.17546475927035013,
+      "by_class": {
+       "past": 0.03943450827347605,
+       "present": -0.31626083110940867
+      },
+      "src": "dla"
+     },
+     {
+      "task": "sva_has",
+      "neuron": "L63N12529",
+      "effect": 0.16662480433781943,
+      "by_class": {
+       "pl": 0.3760108764354999,
+       "sg": -0.0808314626867121
+      },
+      "src": "dla"
+     },
+     {
+      "task": "language",
+      "neuron": "L63N1423",
+      "effect": 0.09778593480587006,
+      "by_class": {
+       "Spanish": 0.9203285217285156,
+       "German": 0.0004547119140625,
+       "Chinese": 0.0012056350708007813,
+       "Armenian": 0.00976104736328125,
+       "Arabic": 7.243156433105469e-05,
+       "Croatian": 0.0007166862487792969,
+       "French": -0.0002231597900390625,
+       "English": 0.0032154083251953124,
+       "Dutch": 0.004689216613769531,
+       "Greek": -0.0006721019744873047
+      },
+      "src": "dla"
+     },
+     {
+      "task": "color",
+      "neuron": "L62N22045",
+      "effect": 0.09037001430988312,
+      "by_class": {
+       "green": 0.007982730865478516,
+       "brown": -0.03969554901123047,
+       "red": -0.008639441596137153,
+       "yellow": -0.000553131103515625,
+       "white": 0.009622955322265625,
+       "orange": 0.8924314498901367,
+       "black": 0.0008808612823486328,
+       "blue": 0.005563855171203613
+      },
+      "src": "dla"
+     },
+     {
+      "task": "emotion",
+      "neuron": "L55N9568",
+      "effect": -0.06851681570212047,
+      "by_class": {
+       "happy": -0.27830609679222107,
+       "sad": 0.14127246538798013
+      },
+      "src": "dla"
+     },
+     {
+      "task": "language",
+      "neuron": "L59N10465",
+      "effect": -0.051056794822216034,
+      "by_class": {
+       "Spanish": -0.4592133522033691,
+       "German": 0.0007993698120117188,
+       "Chinese": -0.005900955200195313,
+       "Armenian": -0.006054115295410156,
+       "Arabic": -0.004615426063537598,
+       "Croatian": -7.20977783203125e-05,
+       "French": -0.003211784362792969,
+       "English": -0.005133819580078125,
+       "Dutch": -0.0061991214752197266,
+       "Greek": -0.0022296905517578125
+      },
+      "src": "dla"
+     }
+    ],
+    "per_task": {
+     "antonym": {
+      "P": 0,
+      "C": 0,
+      "PC": 0
+     },
+     "color": {
+      "P": 4,
+      "C": 3,
+      "PC": 1
+     },
+     "emotion": {
+      "P": 3,
+      "C": 3,
+      "PC": 0
+     },
+     "gender_noun_pronoun": {
+      "P": 2,
+      "C": 1,
+      "PC": 1
+     },
+     "language": {
+      "P": 1,
+      "C": 2,
+      "PC": 0
+     },
+     "plural_after_num": {
+      "P": 0,
+      "C": 0,
+      "PC": 0
+     },
+     "sva_has": {
+      "P": 3,
+      "C": 2,
+      "PC": 1
+     },
+     "tense": {
+      "P": 2,
+      "C": 1,
+      "PC": 0
+     }
+    }
+   },
+   "P_plus_twins": {
+    "n_P": 30,
+    "n_C": 12,
+    "n_PC": 5,
+    "precision_vs_C": 0.16666666666666666,
+    "recall_C_by_P": 0.4166666666666667,
+    "sign_agree_PC": 1.0,
+    "sign_agree_PC_counts": [
+     5,
+     5
+    ],
+    "P_in_child_candidate_list": 7,
+    "P_passing_atlas_size_rule_in_TestI": 8,
+    "P_hit_TestI": 29,
+    "intersection": [
+     "color|L62N3560",
+     "emotion|L54N18284",
+     "emotion|L62N16794",
+     "gender_noun_pronoun|L63N8413",
+     "sva_has|L63N6806"
+    ],
+    "C_minus_P": [
+     {
+      "task": "color",
+      "neuron": "L62N3839",
+      "effect": 0.2101814200480779,
+      "by_class": {
+       "green": -0.18088386058807374,
+       "brown": -0.058353424072265625,
+       "red": -0.08761829800075954,
+       "yellow": 3.02276611328125,
+       "white": -0.043230962753295896,
+       "orange": -0.3760994434356689,
+       "black": -0.023400115966796874,
+       "blue": 0.019425153732299805
+      },
+      "src": "dla"
+     },
+     {
+      "task": "tense",
+      "neuron": "L62N18229",
+      "effect": -0.17546475927035013,
+      "by_class": {
+       "past": 0.03943450827347605,
+       "present": -0.31626083110940867
+      },
+      "src": "dla"
+     },
+     {
+      "task": "sva_has",
+      "neuron": "L63N12529",
+      "effect": 0.16662480433781943,
+      "by_class": {
+       "pl": 0.3760108764354999,
+       "sg": -0.0808314626867121
+      },
+      "src": "dla"
+     },
+     {
+      "task": "language",
+      "neuron": "L63N1423",
+      "effect": 0.09778593480587006,
+      "by_class": {
+       "Spanish": 0.9203285217285156,
+       "German": 0.0004547119140625,
+       "Chinese": 0.0012056350708007813,
+       "Armenian": 0.00976104736328125,
+       "Arabic": 7.243156433105469e-05,
+       "Croatian": 0.0007166862487792969,
+       "French": -0.0002231597900390625,
+       "English": 0.0032154083251953124,
+       "Dutch": 0.004689216613769531,
+       "Greek": -0.0006721019744873047
+      },
+      "src": "dla"
+     },
+     {
+      "task": "color",
+      "neuron": "L62N22045",
+      "effect": 0.09037001430988312,
+      "by_class": {
+       "green": 0.007982730865478516,
+       "brown": -0.03969554901123047,
+       "red": -0.008639441596137153,
+       "yellow": -0.000553131103515625,
+       "white": 0.009622955322265625,
+       "orange": 0.8924314498901367,
+       "black": 0.0008808612823486328,
+       "blue": 0.005563855171203613
+      },
+      "src": "dla"
+     },
+     {
+      "task": "emotion",
+      "neuron": "L55N9568",
+      "effect": -0.06851681570212047,
+      "by_class": {
+       "happy": -0.27830609679222107,
+       "sad": 0.14127246538798013
+      },
+      "src": "dla"
+     },
+     {
+      "task": "language",
+      "neuron": "L59N10465",
+      "effect": -0.051056794822216034,
+      "by_class": {
+       "Spanish": -0.4592133522033691,
+       "German": 0.0007993698120117188,
+       "Chinese": -0.005900955200195313,
+       "Armenian": -0.006054115295410156,
+       "Arabic": -0.004615426063537598,
+       "Croatian": -7.20977783203125e-05,
+       "French": -0.003211784362792969,
+       "English": -0.005133819580078125,
+       "Dutch": -0.0061991214752197266,
+       "Greek": -0.0022296905517578125
+      },
+      "src": "dla"
+     }
+    ],
+    "per_task": {
+     "antonym": {
+      "P": 0,
+      "C": 0,
+      "PC": 0
+     },
+     "color": {
+      "P": 8,
+      "C": 3,
+      "PC": 1
+     },
+     "emotion": {
+      "P": 6,
+      "C": 3,
+      "PC": 2
+     },
+     "gender_noun_pronoun": {
+      "P": 4,
+      "C": 1,
+      "PC": 1
+     },
+     "language": {
+      "P": 2,
+      "C": 2,
+      "PC": 0
+     },
+     "plural_after_num": {
+      "P": 0,
+      "C": 0,
+      "PC": 0
+     },
+     "sva_has": {
+      "P": 6,
+      "C": 2,
+      "PC": 1
+     },
+     "tense": {
+      "P": 4,
+      "C": 1,
+      "PC": 0
+     }
+    }
+   },
+   "cost": {
+    "status": "not comparably measured",
+    "recorded": {
+     "atlas14_seconds": 12031.348946332932,
+     "atlas32_seconds": 1076.7761154174805,
+     "ablation_seconds": 10070.200279712677,
+     "n_variants_child": 259,
+     "child_forwards_for_selection": 0
+    },
+    "reason": "atlas*_seconds = last stream_atlas call time.time()-t0, may cover only last resume; sleep 22790 s errata (docs/audyty_2026-11-15/ERRATA_I3_predykcja.md); forward_calls.jsonl not parsed (Stage C)"
+   }
+  },
+  "Qwen3_14B_to_32B": {
+   "parent": "Qwen3-14B",
+   "child": "Qwen3-32B",
+   "files": {
+    "parent_atlas": "analysis/atlas/heavy_1110/I_qwen3/Qwen3-14B_atlasI.json",
+    "child_atlas": "analysis/atlas/heavy_1110/I_qwen3/Qwen3-32B_atlasI.json",
+    "result": "analysis/atlas/heavy_1110/I_qwen3/result.json",
+    "prediction": "analysis/atlas/heavy_1110/I_qwen3/prediction.json"
+   },
+   "map_rule": "every Qwen3-14B neuron confirmed by the stream_atlas rule on a held-out task -> same index at child_layers(l) ('0-7:0;8-31:0,24;32-39:24'), sign of the 14B ablation effect",
+   "comparability": {
+    "same_tasks": true,
+    "same_rows_digest_parent_child": "rows digest frozen in prediction.json, both atlases per_task=48 split=hash battery=3",
+    "params_parent": {
+     "K": 4,
+     "n_ctrl": 5,
+     "per_task": 48,
+     "split": "hash",
+     "battery": 3
+    },
+    "params_child": {
+     "K": 4,
+     "n_ctrl": 5,
+     "per_task": 48,
+     "split": "hash",
+     "battery": 3
+    },
+    "split_info_equal": true
+   },
+   "n_parent_confirmed": 18,
+   "P_primary": {
+    "n_P": 18,
+    "n_C": 15,
+    "n_PC": 13,
+    "precision_vs_C": 0.7222222222222222,
+    "recall_C_by_P": 0.8666666666666667,
+    "sign_agree_PC": 1.0,
+    "sign_agree_PC_counts": [
+     13,
+     13
+    ],
+    "P_in_child_candidate_list": 14,
+    "P_passing_atlas_size_rule_in_TestI": 14,
+    "P_hit_TestI": 17,
+    "intersection": [
+     "color|L57N8271",
+     "color|L58N7339",
+     "color|L58N8362",
+     "color|L58N9998",
+     "emotion|L56N13225",
+     "emotion|L63N8830",
+     "emotion|L63N9615",
+     "gender_noun_pronoun|L58N12620",
+     "gender_noun_pronoun|L63N12390",
+     "language|L63N15859",
+     "sva_has|L62N26",
+     "tense|L62N14037",
+     "tense|L63N2368"
+    ],
+    "C_minus_P": [
+     {
+      "task": "tense",
+      "neuron": "L63N24073",
+      "effect": -0.2657533586025238,
+      "by_class": {
+       "past": 0.04692067598041735,
+       "present": -0.47060876057065765
+      },
+      "src": "dla"
+     },
+     {
+      "task": "gender_noun_pronoun",
+      "neuron": "L57N5762",
+      "effect": -0.11460022379954656,
+      "by_class": {
+       "female": -0.27067010219280535,
+       "male": 0.0698459961197593
+      },
+      "src": "dla"
+     }
+    ],
+    "per_task": {
+     "antonym": {
+      "P": 0,
+      "C": 0,
+      "PC": 0
+     },
+     "color": {
+      "P": 4,
+      "C": 4,
+      "PC": 4
+     },
+     "emotion": {
+      "P": 4,
+      "C": 3,
+      "PC": 3
+     },
+     "gender_noun_pronoun": {
+      "P": 3,
+      "C": 3,
+      "PC": 2
+     },
+     "language": {
+      "P": 2,
+      "C": 1,
+      "PC": 1
+     },
+     "plural_after_num": {
+      "P": 0,
+      "C": 0,
+      "PC": 0
+     },
+     "sva_has": {
+      "P": 2,
+      "C": 1,
+      "PC": 1
+     },
+     "tense": {
+      "P": 3,
+      "C": 3,
+      "PC": 2
+     }
+    }
+   },
+   "P_plus_twins": {
+    "n_P": 23,
+    "n_C": 15,
+    "n_PC": 14,
+    "precision_vs_C": 0.6086956521739131,
+    "recall_C_by_P": 0.9333333333333333,
+    "sign_agree_PC": 1.0,
+    "sign_agree_PC_counts": [
+     14,
+     14
+    ],
+    "P_in_child_candidate_list": 15,
+    "P_passing_atlas_size_rule_in_TestI": 16,
+    "P_hit_TestI": 20,
+    "intersection": [
+     "color|L57N8271",
+     "color|L58N7339",
+     "color|L58N8362",
+     "color|L58N9998",
+     "emotion|L56N13225",
+     "emotion|L63N8830",
+     "emotion|L63N9615",
+     "gender_noun_pronoun|L58N12620",
+     "gender_noun_pronoun|L63N12390",
+     "language|L63N15859",
+     "sva_has|L62N26",
+     "tense|L62N14037",
+     "tense|L63N2368",
+     "tense|L63N24073"
+    ],
+    "C_minus_P": [
+     {
+      "task": "gender_noun_pronoun",
+      "neuron": "L57N5762",
+      "effect": -0.11460022379954656,
+      "by_class": {
+       "female": -0.27067010219280535,
+       "male": 0.0698459961197593
+      },
+      "src": "dla"
+     }
+    ],
+    "per_task": {
+     "antonym": {
+      "P": 0,
+      "C": 0,
+      "PC": 0
+     },
+     "color": {
+      "P": 5,
+      "C": 4,
+      "PC": 4
+     },
+     "emotion": {
+      "P": 4,
+      "C": 3,
+      "PC": 3
+     },
+     "gender_noun_pronoun": {
+      "P": 3,
+      "C": 3,
+      "PC": 2
+     },
+     "language": {
+      "P": 2,
+      "C": 1,
+      "PC": 1
+     },
+     "plural_after_num": {
+      "P": 0,
+      "C": 0,
+      "PC": 0
+     },
+     "sva_has": {
+      "P": 4,
+      "C": 1,
+      "PC": 1
+     },
+     "tense": {
+      "P": 5,
+      "C": 3,
+      "PC": 3
+     }
+    }
+   },
+   "cost": {
+    "status": "not comparably measured",
+    "recorded": {
+     "atlas14_seconds": 29881.18963074684,
+     "atlas32_seconds": 40433.57367229462,
+     "ablation_seconds": 9884.490364551544,
+     "n_variants_child": 247,
+     "child_forwards_for_selection": 0
+    },
+    "reason": "atlas*_seconds = last stream_atlas call time.time()-t0, may cover only last resume; sleep 22790 s errata (docs/audyty_2026-11-15/ERRATA_I3_predykcja.md); forward_calls.jsonl not parsed (Stage C)"
+   }
+  }
+ }
+}

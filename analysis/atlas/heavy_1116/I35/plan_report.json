@@ -1,0 +1,19 @@
+{
+ "n_variants": 339,
+ "n_passes": 1,
+ "max_h_gb": 3.0,
+ "n_test_rows": 362,
+ "sec_per_layer_assumed": 90.0,
+ "eta_hours_rough": 28.72,
+ "note": "ETA zgrubna: przebiegi x warstwy x s/warstwę (odczyt) x narzut batcha; zmierzyć na smoke 9B/27B",
+ "by_kind": {
+  "cp|": 19,
+  "rand|": 180,
+  "pos|": 30,
+  "match|": 68,
+  "hc|": 34,
+  "tw|": 6,
+  "joint|": 1,
+  "jointrand|": 1
+ }
+}

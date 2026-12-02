@@ -1,0 +1,1268 @@
+{
+ "test": "I held-out atlas inheritance",
+ "prediction_sha256": "d050c1ed37fa33f4784846dfe8ca21cc278aa6c5b8f792b7aba32526cca9cad5",
+ "parent": "Qwen2.5-14B",
+ "child": "Qwen2.5-32B",
+ "smoke": false,
+ "small": false,
+ "criteria": {
+  "effect": "mean change of log p(pos)-log p(neg) margin, last-token zero ablation of the down_proj input, TEST rows of the task",
+  "unit_bootstrap": "lexical block (r[\"block\"]) of the v3 battery; B=2000, seed 0",
+  "hit": "prediction p is a HIT iff (a) sign(eff_p)==predicted sign, (b) one-sided block-bootstrap p-value of s*(eff_p - mean eff of the 10 random controls of its (task, child layer)) <= 0, Holm-corrected over ALL primary predictions, <0.05, and (c) |eff_p| > max |eff| over those random controls",
+  "control_hit_rate": "the same rule applied to every random control c of a (task, layer) cell, with the sign of the prediction(s) of that cell, its own leave-one-out control pool, and Holm over the same number of tests as the primary family",
+  "eval_rows": "neuron confirmed by the pooled atlas branch: all TEST rows of the task; confirmed only by the per-class branch: TEST rows of its dominant class (eval_cls), sign = sign of that class effect (review H1)",
+  "primary_gate": "I_SUPPORTED iff n_primary >= 6 AND precision = hits/n_primary >= 0.5 AND one-sided Fisher exact test of hits vs random-control hits p < 0.05 AND precision > hit rate of position controls AND precision > hit rate of ||w_down||-matched controls; every control family = replicates with one control per prediction, Holm family size <= n_primary (review H4)",
+  "far_only": "same gate on FAR tasks only = pre-registered co-primary report verdict_far; NEAR reported separately (review M2)",
+  "wording": "a HIT is weaker than the atlas confirmation rule; report as \"prediction exceeds same-layer controls\" (review M1)",
+  "underpowered": "n_primary < 6 -> verdict UNDERPOWERED (no claim either way)",
+  "negative": "n_primary >= 6 and gate false -> I_NOT_SUPPORTED on held-out tasks (reported as such)",
+  "recall": "recall = fraction of neurons CONFIRMED by the independent 32B atlas (stream_atlas.main on the same held-out rows, K=4) that are primary predictions (same task, layer, index); also fraction that are any mapped 14B index (old slot, any candidate)",
+  "dla_baseline": "confirmation rate (atlas rule) of the independent 32B DLA/CON screen candidates vs of the primary predictions, both under the atlas rule |eff|>=0.25 and >=10x control max; screen candidates with the 5 atlas controls of step A, predictions with the 10 random controls of their cell (descriptive; different control counts are reported)",
+  "cost": "seconds of 14B atlas (prediction) vs seconds of 32B screen pass; number of 32B ablation variants needed",
+  "secondary": [
+   "twin slot hit rate",
+   "sign accuracy (sign only, no size condition)",
+   "near vs far tasks separately",
+   "weight cos vs hit"
+  ]
+ },
+ "primary": [
+  {
+   "task": "tense",
+   "near_far": "far",
+   "parent": "L47N9438",
+   "parent_effect": -0.5430862527144583,
+   "parent_src": "dla",
+   "eval_cls": "past",
+   "child": "L63N9438",
+   "cl": 63,
+   "cn": 9438,
+   "slot": "old",
+   "sign": -1,
+   "primary": true,
+   "weights": {
+    "gate": {
+     "cos": 0.6087172627449036,
+     "z": 36.89744567871094
+    },
+    "up": {
+     "cos": 0.5988256335258484,
+     "z": 22.561246871948242
+    },
+    "down": {
+     "cos": 0.4597609043121338,
+     "z": 26.590229034423828
+    }
+   },
+   "eff": -0.1283435821533203,
+   "ctrl_max": 0.001201604541979338,
+   "p": 0.0004997501249375312,
+   "sign_ok": true,
+   "size_ok": true,
+   "holm": true,
+   "hit": true
+  },
+  {
+   "task": "tense",
+   "near_far": "far",
+   "parent": "L47N557",
+   "parent_effect": -0.3369697630405426,
+   "parent_src": "dla",
+   "eval_cls": null,
+   "child": "L63N557",
+   "cl": 63,
+   "cn": 557,
+   "slot": "old",
+   "sign": -1,
+   "primary": true,
+   "weights": {
+    "gate": {
+     "cos": 0.4835461974143982,
+     "z": 27.85318374633789
+    },
+    "up": {
+     "cos": 0.5104358196258545,
+     "z": 9.976236343383789
+    },
+    "down": {
+     "cos": 0.21262921392917633,
+     "z": 12.963921546936035
+    }
+   },
+   "eff": -0.00842087467511495,
+   "ctrl_max": 0.0019248028596242268,
+   "p": 0.0004997501249375312,
+   "sign_ok": true,
+   "size_ok": true,
+   "holm": true,
+   "hit": true
+  },
+  {
+   "task": "language",
+   "near_far": "far",
+   "parent": "L41N1357",
+   "parent_effect": -0.9200020790100097,
+   "parent_src": "dla",
+   "eval_cls": "Arabic",
+   "child": "L57N1357",
+   "cl": 57,
+   "cn": 1357,
+   "slot": "old",
+   "sign": -1,
+   "primary": true,
+   "weights": {
+    "gate": {
+     "cos": 0.6764193773269653,
+     "z": 43.16032028198242
+    },
+    "up": {
+     "cos": 0.6678169369697571,
+     "z": 46.63582229614258
+    },
+    "down": {
+     "cos": 0.7035490274429321,
+     "z": 53.23576354980469
+    }
+   },
+   "eff": -0.04099295139312744,
+   "ctrl_max": 0.0010990619659423829,
+   "p": 0.0004997501249375312,
+   "sign_ok": true,
+   "size_ok": true,
+   "holm": true,
+   "hit": true
+  },
+  {
+   "task": "color",
+   "near_far": "far",
+   "parent": "L38N9718",
+   "parent_effect": -0.7528249621391296,
+   "parent_src": "dla",
+   "eval_cls": "blue",
+   "child": "L54N9718",
+   "cl": 54,
+   "cn": 9718,
+   "slot": "old",
+   "sign": -1,
+   "primary": true,
+   "weights": {
+    "gate": {
+     "cos": 0.6111330986022949,
+     "z": 45.24712371826172
+    },
+    "up": {
+     "cos": 0.6187631487846375,
+     "z": 44.049591064453125
+    },
+    "down": {
+     "cos": 0.6752013564109802,
+     "z": 46.377906799316406
+    }
+   },
+   "eff": -0.50327467918396,
+   "ctrl_max": 0.0007638931274414062,
+   "p": 0.0004997501249375312,
+   "sign_ok": true,
+   "size_ok": true,
+   "holm": true,
+   "hit": true
+  },
+  {
+   "task": "color",
+   "near_far": "far",
+   "parent": "L41N2092",
+   "parent_effect": -0.7361962795257568,
+   "parent_src": "dla",
+   "eval_cls": "green",
+   "child": "L57N2092",
+   "cl": 57,
+   "cn": 2092,
+   "slot": "old",
+   "sign": -1,
+   "primary": true,
+   "weights": {
+    "gate": {
+     "cos": 0.5492852330207825,
+     "z": 36.69755935668945
+    },
+    "up": {
+     "cos": 0.6099766492843628,
+     "z": 42.41290283203125
+    },
+    "down": {
+     "cos": 0.6398531794548035,
+     "z": 45.030635833740234
+    }
+   },
+   "eff": -0.16596975326538085,
+   "ctrl_max": 0.0003825187683105469,
+   "p": 0.0004997501249375312,
+   "sign_ok": true,
+   "size_ok": true,
+   "holm": true,
+   "hit": true
+  },
+  {
+   "task": "color",
+   "near_far": "far",
+   "parent": "L42N201",
+   "parent_effect": -0.8681230545043945,
+   "parent_src": "dla",
+   "eval_cls": "white",
+   "child": "L58N201",
+   "cl": 58,
+   "cn": 201,
+   "slot": "old",
+   "sign": -1,
+   "primary": true,
+   "weights": {
+    "gate": {
+     "cos": 0.6164950728416443,
+     "z": 42.018463134765625
+    },
+    "up": {
+     "cos": 0.6981239914894104,
+     "z": 50.532020568847656
+    },
+    "down": {
+     "cos": 0.6979725956916809,
+     "z": 47.19804763793945
+    }
+   },
+   "eff": -0.5469597816467285,
+   "ctrl_max": 0.0010769367218017578,
+   "p": 0.0004997501249375312,
+   "sign_ok": true,
+   "size_ok": true,
+   "holm": true,
+   "hit": true
+  },
+  {
+   "task": "color",
+   "near_far": "far",
+   "parent": "L46N3560",
+   "parent_effect": 2.0789329409599304,
+   "parent_src": "dla",
+   "eval_cls": "blue",
+   "child": "L62N3560",
+   "cl": 62,
+   "cn": 3560,
+   "slot": "old",
+   "sign": 1,
+   "primary": true,
+   "weights": {
+    "gate": {
+     "cos": 0.8839259147644043,
+     "z": 48.480098724365234
+    },
+    "up": {
+     "cos": 0.648867130279541,
+     "z": 26.862775802612305
+    },
+    "down": {
+     "cos": 0.6849223971366882,
+     "z": 47.10626220703125
+    }
+   },
+   "eff": 1.9970018863677979,
+   "ctrl_max": 0.0009744167327880859,
+   "p": 0.0004997501249375312,
+   "sign_ok": true,
+   "size_ok": true,
+   "holm": true,
+   "hit": true
+  },
+  {
+   "task": "emotion",
+   "near_far": "far",
+   "parent": "L38N4460",
+   "parent_effect": -0.816646933555603,
+   "parent_src": "dla",
+   "eval_cls": "sad",
+   "child": "L54N4460",
+   "cl": 54,
+   "cn": 4460,
+   "slot": "old",
+   "sign": -1,
+   "primary": true,
+   "weights": {
+    "gate": {
+     "cos": 0.6178178787231445,
+     "z": 38.36988067626953
+    },
+    "up": {
+     "cos": 0.6249181628227234,
+     "z": 45.855350494384766
+    },
+    "down": {
+     "cos": 0.6931753754615784,
+     "z": 51.01608657836914
+    }
+   },
+   "eff": -0.15716020266215006,
+   "ctrl_max": 0.0006226897239685059,
+   "p": 0.0004997501249375312,
+   "sign_ok": true,
+   "size_ok": true,
+   "holm": true,
+   "hit": true
+  },
+  {
+   "task": "emotion",
+   "near_far": "far",
+   "parent": "L46N2970",
+   "parent_effect": 1.8873603641986847,
+   "parent_src": "dla",
+   "eval_cls": "sad",
+   "child": "L62N2970",
+   "cl": 62,
+   "cn": 2970,
+   "slot": "old",
+   "sign": 1,
+   "primary": true,
+   "weights": {
+    "gate": {
+     "cos": 0.6039464473724365,
+     "z": 33.26108932495117
+    },
+    "up": {
+     "cos": 0.40708085894584656,
+     "z": 23.50234031677246
+    },
+    "down": {
+     "cos": 0.5595030188560486,
+     "z": 38.47669219970703
+    }
+   },
+   "eff": 0.0825650046269099,
+   "ctrl_max": 0.0012695292631785076,
+   "p": 0.0014992503748125937,
+   "sign_ok": true,
+   "size_ok": true,
+   "holm": true,
+   "hit": true
+  },
+  {
+   "task": "emotion",
+   "near_far": "far",
+   "parent": "L47N8437",
+   "parent_effect": 1.4808078110218048,
+   "parent_src": "dla",
+   "eval_cls": "happy",
+   "child": "L63N8437",
+   "cl": 63,
+   "cn": 8437,
+   "slot": "old",
+   "sign": 1,
+   "primary": true,
+   "weights": {
+    "gate": {
+     "cos": 0.7433741092681885,
+     "z": 32.8204345703125
+    },
+    "up": {
+     "cos": 0.7516580820083618,
+     "z": 36.70169448852539
+    },
+    "down": {
+     "cos": 0.5871769785881042,
+     "z": 44.51526641845703
+    }
+   },
+   "eff": 0.8763300627470016,
+   "ctrl_max": 0.0017672628164291382,
+   "p": 0.0004997501249375312,
+   "sign_ok": true,
+   "size_ok": true,
+   "holm": true,
+   "hit": true
+  },
+  {
+   "task": "sva_has",
+   "near_far": "near",
+   "parent": "L44N4140",
+   "parent_effect": -0.2811813900868098,
+   "parent_src": "dla",
+   "eval_cls": null,
+   "child": "L60N4140",
+   "cl": 60,
+   "cn": 4140,
+   "slot": "old",
+   "sign": -1,
+   "primary": true,
+   "weights": {
+    "gate": {
+     "cos": 0.8042300939559937,
+     "z": 71.4850082397461
+    },
+    "up": {
+     "cos": 0.6454110145568848,
+     "z": 37.001625061035156
+    },
+    "down": {
+     "cos": 0.6218538284301758,
+     "z": 48.357486724853516
+    }
+   },
+   "eff": -0.06224368015925089,
+   "ctrl_max": 0.00022149582703908285,
+   "p": 0.0004997501249375312,
+   "sign_ok": true,
+   "size_ok": true,
+   "holm": true,
+   "hit": true
+  },
+  {
+   "task": "sva_has",
+   "near_far": "near",
+   "parent": "L46N4580",
+   "parent_effect": -0.2701429220346304,
+   "parent_src": "dla",
+   "eval_cls": "pl",
+   "child": "L62N4580",
+   "cl": 62,
+   "cn": 4580,
+   "slot": "old",
+   "sign": -1,
+   "primary": true,
+   "weights": {
+    "gate": {
+     "cos": 0.7498224973678589,
+     "z": 44.23635482788086
+    },
+    "up": {
+     "cos": 0.6990482211112976,
+     "z": 18.30780792236328
+    },
+    "down": {
+     "cos": 0.4698554575443268,
+     "z": 30.486751556396484
+    }
+   },
+   "eff": -0.11403523958646335,
+   "ctrl_max": 0.0004189656330988957,
+   "p": 0.0004997501249375312,
+   "sign_ok": true,
+   "size_ok": true,
+   "holm": true,
+   "hit": true
+  },
+  {
+   "task": "sva_has",
+   "near_far": "near",
+   "parent": "L47N6806",
+   "parent_effect": 0.3019435952107112,
+   "parent_src": "dla",
+   "eval_cls": null,
+   "child": "L63N6806",
+   "cl": 63,
+   "cn": 6806,
+   "slot": "old",
+   "sign": 1,
+   "primary": true,
+   "weights": {
+    "gate": {
+     "cos": 0.810033917427063,
+     "z": 53.98843002319336
+    },
+    "up": {
+     "cos": 0.7833080887794495,
+     "z": 18.498329162597656
+    },
+    "down": {
+     "cos": 0.7349190711975098,
+     "z": 45.126991271972656
+    }
+   },
+   "eff": 0.20519067347049713,
+   "ctrl_max": 0.00011584162712097168,
+   "p": 0.0004997501249375312,
+   "sign_ok": true,
+   "size_ok": true,
+   "holm": true,
+   "hit": true
+  },
+  {
+   "task": "gender_noun_pronoun",
+   "near_far": "near",
+   "parent": "L40N1814",
+   "parent_effect": -0.30115000406901044,
+   "parent_src": "dla",
+   "eval_cls": null,
+   "child": "L56N1814",
+   "cl": 56,
+   "cn": 1814,
+   "slot": "old",
+   "sign": -1,
+   "primary": true,
+   "weights": {
+    "gate": {
+     "cos": 0.6334865093231201,
+     "z": 50.65871047973633
+    },
+    "up": {
+     "cos": 0.6309217810630798,
+     "z": 48.37498474121094
+    },
+    "down": {
+     "cos": 0.7284116744995117,
+     "z": 57.78984832763672
+    }
+   },
+   "eff": -0.16270431131124496,
+   "ctrl_max": 0.0002079010009765625,
+   "p": 0.0004997501249375312,
+   "sign_ok": true,
+   "size_ok": true,
+   "holm": true,
+   "hit": true
+  },
+  {
+   "task": "gender_noun_pronoun",
+   "near_far": "near",
+   "parent": "L47N8413",
+   "parent_effect": 1.1594507808868701,
+   "parent_src": "dla",
+   "eval_cls": "female",
+   "child": "L63N8413",
+   "cl": 63,
+   "cn": 8413,
+   "slot": "old",
+   "sign": 1,
+   "primary": true,
+   "weights": {
+    "gate": {
+     "cos": 0.8852079510688782,
+     "z": 53.101478576660156
+    },
+    "up": {
+     "cos": 0.7157968878746033,
+     "z": 18.658174514770508
+    },
+    "down": {
+     "cos": 0.7253620624542236,
+     "z": 58.01660919189453
+    }
+   },
+   "eff": 0.9819916440890386,
+   "ctrl_max": 0.0007095978810237005,
+   "p": 0.0004997501249375312,
+   "sign_ok": true,
+   "size_ok": true,
+   "holm": true,
+   "hit": true
+  }
+ ],
+ "secondary": [
+  {
+   "task": "tense",
+   "near_far": "far",
+   "parent": "L47N9438",
+   "parent_effect": -0.5430862527144583,
+   "parent_src": "dla",
+   "eval_cls": "past",
+   "child": "L63N23262",
+   "cl": 63,
+   "cn": 23262,
+   "slot": "twin",
+   "sign": -1,
+   "primary": false,
+   "weights": {
+    "gate": {
+     "cos": 0.4848812222480774,
+     "z": 29.321544647216797
+    },
+    "up": {
+     "cos": 0.42689424753189087,
+     "z": 16.07001495361328
+    },
+    "down": {
+     "cos": 0.4533829987049103,
+     "z": 26.221288681030273
+    }
+   },
+   "eff": -0.06141293676275956,
+   "ctrl_max": 0.001201604541979338,
+   "p": 0.0004997501249375312,
+   "sign_ok": true,
+   "size_ok": true,
+   "hit_noholm": true
+  },
+  {
+   "task": "tense",
+   "near_far": "far",
+   "parent": "L47N557",
+   "parent_effect": -0.3369697630405426,
+   "parent_src": "dla",
+   "eval_cls": null,
+   "child": "L63N14381",
+   "cl": 63,
+   "cn": 14381,
+   "slot": "twin",
+   "sign": -1,
+   "primary": false,
+   "weights": {
+    "gate": {
+     "cos": 0.5201095938682556,
+     "z": 29.987022399902344
+    },
+    "up": {
+     "cos": 0.6131510138511658,
+     "z": 11.998363494873047
+    },
+    "down": {
+     "cos": 0.3009135127067566,
+     "z": 18.33697509765625
+    }
+   },
+   "eff": -0.13852681716283163,
+   "ctrl_max": 0.0019248028596242268,
+   "p": 0.0004997501249375312,
+   "sign_ok": true,
+   "size_ok": true,
+   "hit_noholm": true
+  },
+  {
+   "task": "language",
+   "near_far": "far",
+   "parent": "L41N1357",
+   "parent_effect": -0.9200020790100097,
+   "parent_src": "dla",
+   "eval_cls": "Arabic",
+   "child": "L57N15181",
+   "cl": 57,
+   "cn": 15181,
+   "slot": "twin",
+   "sign": -1,
+   "primary": false,
+   "weights": {
+    "gate": {
+     "cos": 0.6333519816398621,
+     "z": 40.39012145996094
+    },
+    "up": {
+     "cos": 0.5937659740447998,
+     "z": 41.469635009765625
+    },
+    "down": {
+     "cos": 0.6635631918907166,
+     "z": 50.206138610839844
+    }
+   },
+   "eff": -0.058484673500061035,
+   "ctrl_max": 0.0010990619659423829,
+   "p": 0.0004997501249375312,
+   "sign_ok": true,
+   "size_ok": true,
+   "hit_noholm": true
+  },
+  {
+   "task": "color",
+   "near_far": "far",
+   "parent": "L38N9718",
+   "parent_effect": -0.7528249621391296,
+   "parent_src": "dla",
+   "eval_cls": "blue",
+   "child": "L54N23542",
+   "cl": 54,
+   "cn": 23542,
+   "slot": "twin",
+   "sign": -1,
+   "primary": false,
+   "weights": {
+    "gate": {
+     "cos": 0.5353914499282837,
+     "z": 39.561683654785156
+    },
+    "up": {
+     "cos": 0.5852677822113037,
+     "z": 41.67152404785156
+    },
+    "down": {
+     "cos": 0.6185481548309326,
+     "z": 42.47016143798828
+    }
+   },
+   "eff": -0.2119065523147583,
+   "ctrl_max": 0.0007638931274414062,
+   "p": 0.0004997501249375312,
+   "sign_ok": true,
+   "size_ok": true,
+   "hit_noholm": true
+  },
+  {
+   "task": "color",
+   "near_far": "far",
+   "parent": "L41N2092",
+   "parent_effect": -0.7361962795257568,
+   "parent_src": "dla",
+   "eval_cls": "green",
+   "child": "L57N15916",
+   "cl": 57,
+   "cn": 15916,
+   "slot": "twin",
+   "sign": -1,
+   "primary": false,
+   "weights": {
+    "gate": {
+     "cos": 0.5395289659500122,
+     "z": 36.03366470336914
+    },
+    "up": {
+     "cos": 0.6192550659179688,
+     "z": 43.05752182006836
+    },
+    "down": {
+     "cos": 0.6460039615631104,
+     "z": 45.46327209472656
+    }
+   },
+   "eff": -0.44663524627685547,
+   "ctrl_max": 0.0003825187683105469,
+   "p": 0.0004997501249375312,
+   "sign_ok": true,
+   "size_ok": true,
+   "hit_noholm": true
+  },
+  {
+   "task": "color",
+   "near_far": "far",
+   "parent": "L42N201",
+   "parent_effect": -0.8681230545043945,
+   "parent_src": "dla",
+   "eval_cls": "white",
+   "child": "L58N14025",
+   "cl": 58,
+   "cn": 14025,
+   "slot": "twin",
+   "sign": -1,
+   "primary": false,
+   "weights": {
+    "gate": {
+     "cos": 0.5161810517311096,
+     "z": 35.08896255493164
+    },
+    "up": {
+     "cos": 0.58644038438797,
+     "z": 42.469459533691406
+    },
+    "down": {
+     "cos": 0.5750963687896729,
+     "z": 38.90351486206055
+    }
+   },
+   "eff": -0.23795065879821778,
+   "ctrl_max": 0.0010769367218017578,
+   "p": 0.0004997501249375312,
+   "sign_ok": true,
+   "size_ok": true,
+   "hit_noholm": true
+  },
+  {
+   "task": "color",
+   "near_far": "far",
+   "parent": "L46N3560",
+   "parent_effect": 2.0789329409599304,
+   "parent_src": "dla",
+   "eval_cls": "blue",
+   "child": "L62N17384",
+   "cl": 62,
+   "cn": 17384,
+   "slot": "twin",
+   "sign": 1,
+   "primary": false,
+   "weights": {
+    "gate": {
+     "cos": 0.7435647249221802,
+     "z": 40.63767623901367
+    },
+    "up": {
+     "cos": 0.43136999011039734,
+     "z": 17.856826782226562
+    },
+    "down": {
+     "cos": 0.4635768234729767,
+     "z": 31.86480140686035
+    }
+   },
+   "eff": 0.09070801734924316,
+   "ctrl_max": 0.0009744167327880859,
+   "p": 0.0004997501249375312,
+   "sign_ok": true,
+   "size_ok": true,
+   "hit_noholm": true
+  },
+  {
+   "task": "emotion",
+   "near_far": "far",
+   "parent": "L38N4460",
+   "parent_effect": -0.816646933555603,
+   "parent_src": "dla",
+   "eval_cls": "sad",
+   "child": "L54N18284",
+   "cl": 54,
+   "cn": 18284,
+   "slot": "twin",
+   "sign": -1,
+   "primary": false,
+   "weights": {
+    "gate": {
+     "cos": 0.5123559832572937,
+     "z": 31.754180908203125
+    },
+    "up": {
+     "cos": 0.4875083565711975,
+     "z": 35.73178482055664
+    },
+    "down": {
+     "cos": 0.5602279305458069,
+     "z": 41.24800491333008
+    }
+   },
+   "eff": -0.5562540292739868,
+   "ctrl_max": 0.0006226897239685059,
+   "p": 0.0004997501249375312,
+   "sign_ok": true,
+   "size_ok": true,
+   "hit_noholm": true
+  },
+  {
+   "task": "emotion",
+   "near_far": "far",
+   "parent": "L46N2970",
+   "parent_effect": 1.8873603641986847,
+   "parent_src": "dla",
+   "eval_cls": "sad",
+   "child": "L62N16794",
+   "cl": 62,
+   "cn": 16794,
+   "slot": "twin",
+   "sign": 1,
+   "primary": false,
+   "weights": {
+    "gate": {
+     "cos": 0.6536705493927002,
+     "z": 36.0544548034668
+    },
+    "up": {
+     "cos": 0.5927780270576477,
+     "z": 34.288482666015625
+    },
+    "down": {
+     "cos": 0.4966372549533844,
+     "z": 34.156105041503906
+    }
+   },
+   "eff": 1.8452630738417308,
+   "ctrl_max": 0.0012695292631785076,
+   "p": 0.0004997501249375312,
+   "sign_ok": true,
+   "size_ok": true,
+   "hit_noholm": true
+  },
+  {
+   "task": "emotion",
+   "near_far": "far",
+   "parent": "L47N8437",
+   "parent_effect": 1.4808078110218048,
+   "parent_src": "dla",
+   "eval_cls": "happy",
+   "child": "L63N22261",
+   "cl": 63,
+   "cn": 22261,
+   "slot": "twin",
+   "sign": 1,
+   "primary": false,
+   "weights": {
+    "gate": {
+     "cos": 0.6044008135795593,
+     "z": 26.55489158630371
+    },
+    "up": {
+     "cos": 0.3632033169269562,
+     "z": 17.81466293334961
+    },
+    "down": {
+     "cos": 0.5574793815612793,
+     "z": 42.26426696777344
+    }
+   },
+   "eff": 0.12320135533809662,
+   "ctrl_max": 0.0017672628164291382,
+   "p": 0.0004997501249375312,
+   "sign_ok": true,
+   "size_ok": true,
+   "hit_noholm": true
+  },
+  {
+   "task": "sva_has",
+   "near_far": "near",
+   "parent": "L44N4140",
+   "parent_effect": -0.2811813900868098,
+   "parent_src": "dla",
+   "eval_cls": null,
+   "child": "L60N17964",
+   "cl": 60,
+   "cn": 17964,
+   "slot": "twin",
+   "sign": -1,
+   "primary": false,
+   "weights": {
+    "gate": {
+     "cos": 0.739392101764679,
+     "z": 65.66907501220703
+    },
+    "up": {
+     "cos": 0.5897163152694702,
+     "z": 33.817848205566406
+    },
+    "down": {
+     "cos": 0.6187427639961243,
+     "z": 48.11526107788086
+    }
+   },
+   "eff": -0.08967643479506175,
+   "ctrl_max": 0.00022149582703908285,
+   "p": 0.0004997501249375312,
+   "sign_ok": true,
+   "size_ok": true,
+   "hit_noholm": true
+  },
+  {
+   "task": "sva_has",
+   "near_far": "near",
+   "parent": "L46N4580",
+   "parent_effect": -0.2701429220346304,
+   "parent_src": "dla",
+   "eval_cls": "pl",
+   "child": "L62N18404",
+   "cl": 62,
+   "cn": 18404,
+   "slot": "twin",
+   "sign": -1,
+   "primary": false,
+   "weights": {
+    "gate": {
+     "cos": 0.5789300203323364,
+     "z": 34.05070877075195
+    },
+    "up": {
+     "cos": 0.4405001401901245,
+     "z": 11.525041580200195
+    },
+    "down": {
+     "cos": 0.31839558482170105,
+     "z": 20.709030151367188
+    }
+   },
+   "eff": -0.018678454252389762,
+   "ctrl_max": 0.0004189656330988957,
+   "p": 0.0004997501249375312,
+   "sign_ok": true,
+   "size_ok": true,
+   "hit_noholm": true
+  },
+  {
+   "task": "sva_has",
+   "near_far": "near",
+   "parent": "L47N6806",
+   "parent_effect": 0.3019435952107112,
+   "parent_src": "dla",
+   "eval_cls": null,
+   "child": "L63N20630",
+   "cl": 63,
+   "cn": 20630,
+   "slot": "twin",
+   "sign": 1,
+   "primary": false,
+   "weights": {
+    "gate": {
+     "cos": 0.43964704871177673,
+     "z": 29.182392120361328
+    },
+    "up": {
+     "cos": 0.19769242405891418,
+     "z": 4.699472904205322
+    },
+    "down": {
+     "cos": 0.3774718642234802,
+     "z": 23.17242431640625
+    }
+   },
+   "eff": 0.00959975520769755,
+   "ctrl_max": 0.00011584162712097168,
+   "p": 0.0004997501249375312,
+   "sign_ok": true,
+   "size_ok": true,
+   "hit_noholm": true
+  },
+  {
+   "task": "gender_noun_pronoun",
+   "near_far": "near",
+   "parent": "L40N1814",
+   "parent_effect": -0.30115000406901044,
+   "parent_src": "dla",
+   "eval_cls": null,
+   "child": "L56N15638",
+   "cl": 56,
+   "cn": 15638,
+   "slot": "twin",
+   "sign": -1,
+   "primary": false,
+   "weights": {
+    "gate": {
+     "cos": 0.45146968960762024,
+     "z": 36.04453659057617
+    },
+    "up": {
+     "cos": 0.4216056168079376,
+     "z": 32.33763122558594
+    },
+    "down": {
+     "cos": 0.3682665228843689,
+     "z": 29.253673553466797
+    }
+   },
+   "eff": -0.005741742750008901,
+   "ctrl_max": 0.0002079010009765625,
+   "p": 0.0074962518740629685,
+   "sign_ok": true,
+   "size_ok": true,
+   "hit_noholm": true
+  },
+  {
+   "task": "gender_noun_pronoun",
+   "near_far": "near",
+   "parent": "L47N8413",
+   "parent_effect": 1.1594507808868701,
+   "parent_src": "dla",
+   "eval_cls": "female",
+   "child": "L63N22237",
+   "cl": 63,
+   "cn": 22237,
+   "slot": "twin",
+   "sign": 1,
+   "primary": false,
+   "weights": {
+    "gate": {
+     "cos": 0.5498359799385071,
+     "z": 32.68812561035156
+    },
+    "up": {
+     "cos": 0.36621326208114624,
+     "z": 9.640984535217285
+    },
+    "down": {
+     "cos": 0.41328927874565125,
+     "z": 33.02611541748047
+    }
+   },
+   "eff": 0.007072013158064622,
+   "ctrl_max": 0.0007095978810237005,
+   "p": 0.08545727136431784,
+   "sign_ok": true,
+   "size_ok": true,
+   "hit_noholm": false
+  },
+  {
+   "task": "tense",
+   "near_far": "far",
+   "parent": "L47N6046",
+   "parent_effect": -0.19384346510234632,
+   "parent_src": "dla",
+   "eval_cls": "past",
+   "child": "L63N6046",
+   "cl": 63,
+   "cn": 6046,
+   "slot": "old_unconfirmed",
+   "sign": -1,
+   "primary": false,
+   "weights": {
+    "gate": {
+     "cos": 0.6487617492675781,
+     "z": 19.788921356201172
+    },
+    "up": {
+     "cos": 0.5403732061386108,
+     "z": 32.653072357177734
+    },
+    "down": {
+     "cos": 0.5417385101318359,
+     "z": 13.648551940917969
+    }
+   },
+   "eff": 0.11677433315076326,
+   "ctrl_max": 0.001201604541979338,
+   "p": 1.0,
+   "sign_ok": false,
+   "size_ok": true,
+   "hit_noholm": false
+  },
+  {
+   "task": "emotion",
+   "near_far": "far",
+   "parent": "L46N8366",
+   "parent_effect": 0.18846716483434042,
+   "parent_src": "dla",
+   "eval_cls": "happy",
+   "child": "L62N8366",
+   "cl": 62,
+   "cn": 8366,
+   "slot": "old_unconfirmed",
+   "sign": 1,
+   "primary": false,
+   "weights": {
+    "gate": {
+     "cos": 0.7571495771408081,
+     "z": 47.80643081665039
+    },
+    "up": {
+     "cos": 0.6995573043823242,
+     "z": 21.10712242126465
+    },
+    "down": {
+     "cos": 0.7137714624404907,
+     "z": 46.73133087158203
+    }
+   },
+   "eff": 0.08670092622439067,
+   "ctrl_max": 0.00124436616897583,
+   "p": 0.0004997501249375312,
+   "sign_ok": true,
+   "size_ok": true,
+   "hit_noholm": true
+  },
+  {
+   "task": "sva_has",
+   "near_far": "near",
+   "parent": "L46N12441",
+   "parent_effect": -0.24095300110903653,
+   "parent_src": "dla",
+   "eval_cls": "sg",
+   "child": "L62N12441",
+   "cl": 62,
+   "cn": 12441,
+   "slot": "old_unconfirmed",
+   "sign": -1,
+   "primary": false,
+   "weights": {
+    "gate": {
+     "cos": 0.5196359157562256,
+     "z": 33.88132858276367
+    },
+    "up": {
+     "cos": 0.2948043644428253,
+     "z": 9.386648178100586
+    },
+    "down": {
+     "cos": 0.25178614258766174,
+     "z": 18.17986488342285
+    }
+   },
+   "eff": -0.012168754230846058,
+   "ctrl_max": 0.00011388822035356002,
+   "p": 0.0004997501249375312,
+   "sign_ok": true,
+   "size_ok": true,
+   "hit_noholm": true
+  },
+  {
+   "task": "sva_has",
+   "near_far": "near",
+   "parent": "L47N5931",
+   "parent_effect": 0.0011655525727705522,
+   "parent_src": "con",
+   "eval_cls": "sg",
+   "child": "L63N5931",
+   "cl": 63,
+   "cn": 5931,
+   "slot": "old_unconfirmed",
+   "sign": 1,
+   "primary": false,
+   "weights": {
+    "gate": {
+     "cos": 0.5244146585464478,
+     "z": 31.010961532592773
+    },
+    "up": {
+     "cos": 0.4851338565349579,
+     "z": 29.374496459960938
+    },
+    "down": {
+     "cos": 0.6423172354698181,
+     "z": 40.6599006652832
+    }
+   },
+   "eff": 6.0482458634810015e-05,
+   "ctrl_max": 0.0005794221704656428,
+   "p": 0.3808095952023988,
+   "sign_ok": true,
+   "size_ok": false,
+   "hit_noholm": false
+  }
+ ],
+ "controls": {},
+ "summary": {
+  "n_primary": 15,
+  "hits": 15,
+  "precision": 1.0,
+  "control_hits": 5,
+  "control_tests": 150,
+  "control_hit_rate": 0.03333333333333333,
+  "fisher_p": 2.13562134972672e-17,
+  "position_hits": 5,
+  "position_tests": 25,
+  "position_hit_rate": 0.2,
+  "matched_hits": 8,
+  "matched_tests": 60,
+  "sign_accuracy": 1.0,
+  "near_far": {
+   "near": {
+    "n": 5,
+    "hits": 5
+   },
+   "far": {
+    "n": 10,
+    "hits": 10
+   }
+  },
+  "recall": {
+   "confirmed_32B": 12,
+   "in_primary": 3,
+   "in_any_mapped": 3,
+   "recall_primary": 0.25
+  },
+  "dla_screen": {
+   "candidates": 52,
+   "confirmed": 12,
+   "rate": 0.23076923076923078
+  },
+  "predictions_atlas_rule": {
+   "confirmed": 5,
+   "rate": 0.3333333333333333
+  },
+  "cost": {
+   "atlas14_seconds": 12031.348946332932,
+   "atlas32_seconds": 1076.7761154174805,
+   "ablation_seconds": 10070.200279712677,
+   "n_variants_child": 259,
+   "child_forwards_for_selection": 0
+  },
+  "matched_hit_rate": 0.13333333333333333
+ },
+ "gate": {
+  "verdict": "I_SUPPORTED",
+  "verdict_far": {
+   "verdict": "I_SUPPORTED",
+   "n": 10,
+   "hits": 10
+  },
+  "rule": "I_SUPPORTED iff n_primary >= 6 AND precision = hits/n_primary >= 0.5 AND one-sided Fisher exact test of hits vs random-control hits p < 0.05 AND precision > hit rate of position controls AND precision > hit rate of ||w_down||-matched controls; every control family = replicates with one control per prediction, Holm family size <= n_primary (review H4)"
+ },
+ "verdict": "I_SUPPORTED",
+ "finished": "2026-11-12 14:42:31",
+ "code_sha": "6af36edc0362c2aef908bd99b48445dc252c8aec13f1576094b6136651008005",
+ "meta": {
+  "script_sha": "6af36edc0362"
+ }
+}

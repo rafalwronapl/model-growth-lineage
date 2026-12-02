@@ -1,0 +1,3002 @@
+{
+ "test": "I35: dziedziczenie znaku efektu przy pogłębieniu Qwen3.5-9B -> Qwen3.5-27B",
+ "prediction_sha256": "2473214dbb312feb328e121ca8866d4ac7d4307d46a13fdd46de21965198ac2d",
+ "parent": "Qwen3.5-9B",
+ "child": "Qwen3.5-27B",
+ "pair": "post",
+ "smoke": false,
+ "small": false,
+ "criteria": {
+  "effect": "zmiana marginesu log p(pos)-log p(neg), zero wejścia down_proj na ostatnim tokenie, wiersze TEST zadania (eval_cls: tylko wiersze tej klasy)",
+  "unit_bootstrap": "blok leksykalny r[\"block\"] baterii v3; B=2000, seed 0",
+  "hit": "predykcja p TRAFIONA wtw (a) sign(eff_p)==znak przewidziany, (b) jednostronne p bootstrapu bloków dla s*(eff_p - średnia 10 kontroli losowych komórki (zadanie, warstwa dziecka)) po Holmie w rodzinie pierwszorzędnej < 0.05, (c) |eff_p| > max |eff| kontroli losowych, (d) |eff_p| >= 0.1 logita (próg absolutny, NOWE)",
+  "control_hit_rate": "ta sama reguła (a-d) dla kontroli: replika r = r-ta kontrola każdej predykcji, znak predykcji, Holm o rozmiarze rodziny; losowe z pulą leave-one-out; rodziny: losowe, pozycyjne, dopasowane normą, wysoki-cos-bez-funkcji (hc)",
+  "cell": "jednostka niezależności = komórka (zadanie x eval_cls|ALL); komórka trafiona wtw >= 50% jej predykcji H1 trafionych; ocenialna wtw >= 5 bloków leksykalnych w jej wierszach TEST",
+  "primary_gate": "I35_SUPPORTED wtw n_komórek >= 6 i >= 4 zadania; odsetek trafionych komórek >= 0.5; precyzja predykcji > odsetka trafień każdej rodziny kontroli (losowe, pozycyjne, dopasowane, hc); Fisher jednostronny (predykcje) p<0.05 wobec losowych i wobec hc. COPY_NOT_FUNCTION: wszystko poza warunkami hc spełnione. UNDERPOWERED: za mało komórek/zadań. Inaczej I35_NOT_SUPPORTED. Liczone na wszystkich komórkach i na ocenialnych (>=5 bloków); obowiązuje słabszy (porządek NOT_SUPPORTED < COPY_NOT_FUNCTION < UNDERPOWERED < SUPPORTED)",
+  "far": "ta sama bramka tylko na zadaniach FAR = werdykt współgłówny verdict_far",
+  "atlas_rule": "współgłówna miara: |eff| >= 0.25 i >= 10x max kontroli losowych i zgodny znak; raportowana obok precyzji",
+  "H2": "każda kopia L8-23 osobno (offset 0/16/32), reguła trafienia (a-d) z Holmem w rodzinie H2; tercyle cos(down) wszystkich kopii H2, Cochran-Armitage jednostronny (trend rosnący) p<0.05 -> GRADIENT_COS, inaczej NO_GRADIENT; < 6 kopii -> UNDERPOWERED. Prognoza: +32 > +16 > 0",
+  "H3": "opisowo: suma efektów pojedynczych kopii vs ablacja łączna trzech kopii; kontrola: 3 losowe neurony z tych samych warstw",
+  "H4": "opisowo: bliźniak szerokości n+12288 (n<5120) w slocie H1, reguła trafienia bez Holma",
+  "underpowered_S2": "< 6 ocenialnych komórek w atlasie 9B -> UNDERPOWERED bez forwardu 27B; zadań nie dokładamy post hoc"
+ },
+ "verdict": "I35_SUPPORTED",
+ "verdict_far": "UNDERPOWERED",
+ "verdict_sens_no_copyroles": "UNDERPOWERED",
+ "gate": {
+  "all": {
+   "verdict": "I35_SUPPORTED",
+   "n_pred": 17,
+   "hits": 13,
+   "precision": 0.7647058823529411,
+   "n_cells": 11,
+   "n_tasks": 6,
+   "cell_hits": {
+    "copy_seq|p2": false,
+    "animal_sound|bark": false,
+    "animal_sound|sing": true,
+    "numbers|eleven": true,
+    "numbers|nine": true,
+    "sva_that|ALL": true,
+    "sva_that|pl": true,
+    "sva_that|sg": true,
+    "pronoun_his|ALL": true,
+    "truefalse|ALL": true,
+    "truefalse|false": true
+   },
+   "cell_hit_rate": 0.8181818181818182,
+   "controls": {
+    "random": {
+     "cell_rate": 0.0,
+     "n_cells": 11,
+     "n_reps": 10,
+     "pred_cell_rate_same_cells": 0.8181818181818182,
+     "perm_p": 4.24097618372485e-10,
+     "hits": 0,
+     "n": 170,
+     "rate": 0.0,
+     "fisher_predictions_descriptive": 6.641139416849401e-17
+    },
+    "position": {
+     "cell_rate": 0.0,
+     "n_cells": 11,
+     "n_reps": 3,
+     "pred_cell_rate_same_cells": 0.8181818181818182,
+     "perm_p": 5.71559213534522e-05,
+     "hits": 0,
+     "n": 30,
+     "rate": 0.0,
+     "fisher_predictions_descriptive": 1.691820670073158e-08
+    },
+    "matched": {
+     "cell_rate": 0.0,
+     "n_cells": 11,
+     "n_reps": 4,
+     "pred_cell_rate_same_cells": 0.8181818181818182,
+     "perm_p": 5.120000000000002e-07,
+     "hits": 0,
+     "n": 68,
+     "rate": 0.0,
+     "fisher_predictions_descriptive": 3.2214415534826955e-12
+    },
+    "highcos": {
+     "cell_rate": 0.0,
+     "n_cells": 11,
+     "n_reps": 2,
+     "pred_cell_rate_same_cells": 0.8181818181818182,
+     "perm_p": 5.080526342529084e-05,
+     "hits": 0,
+     "n": 34,
+     "rate": 0.0,
+     "fisher_predictions_descriptive": 4.9972686179051685e-09
+    }
+   },
+   "base_ok": true,
+   "highcos_ok": true,
+   "highcos_power": true,
+   "hc_shortfall_preds": 0,
+   "atlas_rule": {
+    "hits": 6,
+    "rate": 0.35294117647058826
+   },
+   "tasks_with_hit": [
+    "animal_sound",
+    "numbers",
+    "pronoun_his",
+    "sva_that",
+    "truefalse"
+   ],
+   "primary": [
+    {
+     "task": "copy_seq",
+     "near_far": "far",
+     "parent": "L31N4787",
+     "pl": 31,
+     "cn": 4787,
+     "parent_effect": 0.3315414234443947,
+     "parent_src": "dla",
+     "eval_cls": "p2",
+     "cell": "copy_seq|p2",
+     "n_blocks": 10,
+     "evaluable": true,
+     "sign": 1,
+     "slots": [
+      {
+       "cl": 63,
+       "offset": 32,
+       "weights": {
+        "gate": {
+         "cos": 0.5094168782234192,
+         "z": 22.129383087158203
+        },
+        "up": {
+         "cos": 0.5367010831832886,
+         "z": 9.577951431274414
+        },
+        "down": {
+         "cos": 0.4170992970466614,
+         "z": 23.738313674926758
+        }
+       }
+      }
+     ],
+     "smoke_forced": false,
+     "primary_cl": 63,
+     "child": "L63N4787",
+     "eff": 0.09119022554821438,
+     "ctrl_max": 0.0016063517994350856,
+     "p": 0.04047976011994003,
+     "sign_ok": true,
+     "size_ok": true,
+     "abs_ok": false,
+     "holm": false,
+     "hit": false
+    },
+    {
+     "task": "animal_sound",
+     "near_far": "far",
+     "parent": "L27N5895",
+     "pl": 27,
+     "cn": 5895,
+     "parent_effect": -0.3319532871246338,
+     "parent_src": "dla",
+     "eval_cls": "bark",
+     "cell": "animal_sound|bark",
+     "n_blocks": 1,
+     "evaluable": false,
+     "sign": -1,
+     "slots": [
+      {
+       "cl": 59,
+       "offset": 32,
+       "weights": {
+        "gate": {
+         "cos": 0.44173476099967957,
+         "z": 23.495330810546875
+        },
+        "up": {
+         "cos": 0.3500433564186096,
+         "z": 23.225181579589844
+        },
+        "down": {
+         "cos": 0.5495220422744751,
+         "z": 30.43707275390625
+        }
+       }
+      }
+     ],
+     "smoke_forced": false,
+     "primary_cl": 59,
+     "child": "L59N5895",
+     "eff": 0.17786553502082825,
+     "ctrl_max": 0.01232987642288208,
+     "p": 1.0,
+     "sign_ok": false,
+     "size_ok": true,
+     "abs_ok": true,
+     "holm": false,
+     "hit": false
+    },
+    {
+     "task": "animal_sound",
+     "near_far": "far",
+     "parent": "L30N10585",
+     "pl": 30,
+     "cn": 10585,
+     "parent_effect": 1.4828424453735352,
+     "parent_src": "dla",
+     "eval_cls": "sing",
+     "cell": "animal_sound|sing",
+     "n_blocks": 1,
+     "evaluable": false,
+     "sign": 1,
+     "slots": [
+      {
+       "cl": 62,
+       "offset": 32,
+       "weights": {
+        "gate": {
+         "cos": 0.6682856678962708,
+         "z": 31.958419799804688
+        },
+        "up": {
+         "cos": 0.5108300447463989,
+         "z": 29.359079360961914
+        },
+        "down": {
+         "cos": 0.598537266254425,
+         "z": 37.02263641357422
+        }
+       }
+      }
+     ],
+     "smoke_forced": false,
+     "primary_cl": 62,
+     "child": "L62N10585",
+     "eff": 0.15471094846725464,
+     "ctrl_max": 0.0030321478843688965,
+     "p": 0.0004997501249375312,
+     "sign_ok": true,
+     "size_ok": true,
+     "abs_ok": true,
+     "holm": true,
+     "hit": true
+    },
+    {
+     "task": "numbers",
+     "near_far": "far",
+     "parent": "L28N596",
+     "pl": 28,
+     "cn": 596,
+     "parent_effect": 0.5018767833709716,
+     "parent_src": "dla",
+     "eval_cls": "eleven",
+     "cell": "numbers|eleven",
+     "n_blocks": 1,
+     "evaluable": false,
+     "sign": 1,
+     "slots": [
+      {
+       "cl": 60,
+       "offset": 32,
+       "weights": {
+        "gate": {
+         "cos": 0.7584478259086609,
+         "z": 34.190452575683594
+        },
+        "up": {
+         "cos": 0.3902178406715393,
+         "z": 18.081212997436523
+        },
+        "down": {
+         "cos": 0.5997570157051086,
+         "z": 37.72956085205078
+        }
+       }
+      }
+     ],
+     "smoke_forced": false,
+     "primary_cl": 60,
+     "child": "L60N596",
+     "eff": 0.29765777587890624,
+     "ctrl_max": 0.007938528060913086,
+     "p": 0.0004997501249375312,
+     "sign_ok": true,
+     "size_ok": true,
+     "abs_ok": true,
+     "holm": true,
+     "hit": true
+    },
+    {
+     "task": "numbers",
+     "near_far": "far",
+     "parent": "L31N7919",
+     "pl": 31,
+     "cn": 7919,
+     "parent_effect": -1.0668774247169495,
+     "parent_src": "dla",
+     "eval_cls": "nine",
+     "cell": "numbers|nine",
+     "n_blocks": 1,
+     "evaluable": false,
+     "sign": -1,
+     "slots": [
+      {
+       "cl": 63,
+       "offset": 32,
+       "weights": {
+        "gate": {
+         "cos": 0.7760375738143921,
+         "z": 35.626930236816406
+        },
+        "up": {
+         "cos": 0.7180213928222656,
+         "z": 19.880565643310547
+        },
+        "down": {
+         "cos": 0.6841946244239807,
+         "z": 45.35330581665039
+        }
+       }
+      }
+     ],
+     "smoke_forced": false,
+     "primary_cl": 63,
+     "child": "L63N7919",
+     "eff": -0.6152714490890503,
+     "ctrl_max": 0.0006713390350341797,
+     "p": 0.0004997501249375312,
+     "sign_ok": true,
+     "size_ok": true,
+     "abs_ok": true,
+     "holm": true,
+     "hit": true
+    },
+    {
+     "task": "sva_that",
+     "near_far": "near",
+     "parent": "L27N6160",
+     "pl": 27,
+     "cn": 6160,
+     "parent_effect": -0.3351223096251488,
+     "parent_src": "dla",
+     "eval_cls": null,
+     "cell": "sva_that|ALL",
+     "n_blocks": 18,
+     "evaluable": true,
+     "sign": -1,
+     "slots": [
+      {
+       "cl": 59,
+       "offset": 32,
+       "weights": {
+        "gate": {
+         "cos": 0.7913428544998169,
+         "z": 60.43625259399414
+        },
+        "up": {
+         "cos": 0.5943164229393005,
+         "z": 22.727092742919922
+        },
+        "down": {
+         "cos": 0.7289238572120667,
+         "z": 67.66084289550781
+        }
+       }
+      }
+     ],
+     "smoke_forced": false,
+     "primary_cl": 59,
+     "child": "L59N6160",
+     "eff": -0.13411342600981394,
+     "ctrl_max": 0.0002708981434504191,
+     "p": 0.0004997501249375312,
+     "sign_ok": true,
+     "size_ok": true,
+     "abs_ok": true,
+     "holm": true,
+     "hit": true
+    },
+    {
+     "task": "sva_that",
+     "near_far": "near",
+     "parent": "L29N7381",
+     "pl": 29,
+     "cn": 7381,
+     "parent_effect": -0.29828742043725376,
+     "parent_src": "dla",
+     "eval_cls": "pl",
+     "cell": "sva_that|pl",
+     "n_blocks": 15,
+     "evaluable": true,
+     "sign": -1,
+     "slots": [
+      {
+       "cl": 61,
+       "offset": 32,
+       "weights": {
+        "gate": {
+         "cos": 0.628078043460846,
+         "z": 38.87249755859375
+        },
+        "up": {
+         "cos": 0.6216049790382385,
+         "z": 40.99057388305664
+        },
+        "down": {
+         "cos": 0.6505482792854309,
+         "z": 40.83159255981445
+        }
+       }
+      }
+     ],
+     "smoke_forced": false,
+     "primary_cl": 61,
+     "child": "L61N7381",
+     "eff": -0.2408048284464869,
+     "ctrl_max": 0.0013965244950919315,
+     "p": 0.0004997501249375312,
+     "sign_ok": true,
+     "size_ok": true,
+     "abs_ok": true,
+     "holm": true,
+     "hit": true
+    },
+    {
+     "task": "sva_that",
+     "near_far": "near",
+     "parent": "L30N8394",
+     "pl": 30,
+     "cn": 8394,
+     "parent_effect": 0.2690952702572471,
+     "parent_src": "dla",
+     "eval_cls": "sg",
+     "cell": "sva_that|sg",
+     "n_blocks": 12,
+     "evaluable": true,
+     "sign": 1,
+     "slots": [
+      {
+       "cl": 62,
+       "offset": 32,
+       "weights": {
+        "gate": {
+         "cos": 0.7294350266456604,
+         "z": 38.12392044067383
+        },
+        "up": {
+         "cos": 0.7716282606124878,
+         "z": 33.822479248046875
+        },
+        "down": {
+         "cos": 0.6599228382110596,
+         "z": 41.95048141479492
+        }
+       }
+      }
+     ],
+     "smoke_forced": false,
+     "primary_cl": 62,
+     "child": "L62N8394",
+     "eff": 0.32391804143002156,
+     "ctrl_max": 0.0006700565940455386,
+     "p": 0.0004997501249375312,
+     "sign_ok": true,
+     "size_ok": true,
+     "abs_ok": true,
+     "holm": true,
+     "hit": true
+    },
+    {
+     "task": "sva_that",
+     "near_far": "near",
+     "parent": "L31N299",
+     "pl": 31,
+     "cn": 299,
+     "parent_effect": 0.6072836319605509,
+     "parent_src": "dla",
+     "eval_cls": null,
+     "cell": "sva_that|ALL",
+     "n_blocks": 18,
+     "evaluable": true,
+     "sign": 1,
+     "slots": [
+      {
+       "cl": 63,
+       "offset": 32,
+       "weights": {
+        "gate": {
+         "cos": 0.4999530017375946,
+         "z": 27.36138916015625
+        },
+        "up": {
+         "cos": 0.5821604132652283,
+         "z": 10.093236923217773
+        },
+        "down": {
+         "cos": 0.3496232032775879,
+         "z": 25.273481369018555
+        }
+       }
+      }
+     ],
+     "smoke_forced": false,
+     "primary_cl": 63,
+     "child": "L63N299",
+     "eff": 0.15727628767490387,
+     "ctrl_max": 0.0006313522656758627,
+     "p": 0.0004997501249375312,
+     "sign_ok": true,
+     "size_ok": true,
+     "abs_ok": true,
+     "holm": true,
+     "hit": true
+    },
+    {
+     "task": "pronoun_his",
+     "near_far": "near",
+     "parent": "L24N5494",
+     "pl": 24,
+     "cn": 5494,
+     "parent_effect": -0.28824719260720644,
+     "parent_src": "dla",
+     "eval_cls": null,
+     "cell": "pronoun_his|ALL",
+     "n_blocks": 34,
+     "evaluable": true,
+     "sign": -1,
+     "slots": [
+      {
+       "cl": 56,
+       "offset": 32,
+       "weights": {
+        "gate": {
+         "cos": 0.6719842553138733,
+         "z": 50.65153121948242
+        },
+        "up": {
+         "cos": 0.6489749550819397,
+         "z": 45.90565872192383
+        },
+        "down": {
+         "cos": 0.6946888566017151,
+         "z": 43.441688537597656
+        }
+       }
+      }
+     ],
+     "smoke_forced": false,
+     "primary_cl": 56,
+     "child": "L56N5494",
+     "eff": -0.23218993579640107,
+     "ctrl_max": 0.03328540745903464,
+     "p": 0.0004997501249375312,
+     "sign_ok": true,
+     "size_ok": true,
+     "abs_ok": true,
+     "holm": true,
+     "hit": true
+    },
+    {
+     "task": "pronoun_his",
+     "near_far": "near",
+     "parent": "L27N1256",
+     "pl": 27,
+     "cn": 1256,
+     "parent_effect": -0.5042450077393476,
+     "parent_src": "dla",
+     "eval_cls": null,
+     "cell": "pronoun_his|ALL",
+     "n_blocks": 34,
+     "evaluable": true,
+     "sign": -1,
+     "slots": [
+      {
+       "cl": 59,
+       "offset": 32,
+       "weights": {
+        "gate": {
+         "cos": 0.6079065203666687,
+         "z": 43.353271484375
+        },
+        "up": {
+         "cos": 0.38740888237953186,
+         "z": 28.127548217773438
+        },
+        "down": {
+         "cos": 0.5958164930343628,
+         "z": 43.17193603515625
+        }
+       }
+      }
+     ],
+     "smoke_forced": false,
+     "primary_cl": 59,
+     "child": "L59N1256",
+     "eff": -0.11267547046436983,
+     "ctrl_max": 0.0005167161717134364,
+     "p": 0.0004997501249375312,
+     "sign_ok": true,
+     "size_ok": true,
+     "abs_ok": true,
+     "holm": true,
+     "hit": true
+    },
+    {
+     "task": "pronoun_his",
+     "near_far": "near",
+     "parent": "L27N723",
+     "pl": 27,
+     "cn": 723,
+     "parent_effect": 0.3214198841768153,
+     "parent_src": "dla",
+     "eval_cls": null,
+     "cell": "pronoun_his|ALL",
+     "n_blocks": 34,
+     "evaluable": true,
+     "sign": 1,
+     "slots": [
+      {
+       "cl": 59,
+       "offset": 32,
+       "weights": {
+        "gate": {
+         "cos": 0.7525769472122192,
+         "z": 43.68178939819336
+        },
+        "up": {
+         "cos": 0.6529488563537598,
+         "z": 22.8437557220459
+        },
+        "down": {
+         "cos": 0.6763403415679932,
+         "z": 45.496055603027344
+        }
+       }
+      }
+     ],
+     "smoke_forced": false,
+     "primary_cl": 59,
+     "child": "L59N723",
+     "eff": 0.11023996156804702,
+     "ctrl_max": 0.0005167161717134364,
+     "p": 0.0004997501249375312,
+     "sign_ok": true,
+     "size_ok": true,
+     "abs_ok": true,
+     "holm": true,
+     "hit": true
+    },
+    {
+     "task": "pronoun_his",
+     "near_far": "near",
+     "parent": "L31N8545",
+     "pl": 31,
+     "cn": 8545,
+     "parent_effect": 1.0043315256343168,
+     "parent_src": "dla",
+     "eval_cls": null,
+     "cell": "pronoun_his|ALL",
+     "n_blocks": 34,
+     "evaluable": true,
+     "sign": 1,
+     "slots": [
+      {
+       "cl": 63,
+       "offset": 32,
+       "weights": {
+        "gate": {
+         "cos": 0.8061994910240173,
+         "z": 51.10594177246094
+        },
+        "up": {
+         "cos": 0.8445684909820557,
+         "z": 15.468167304992676
+        },
+        "down": {
+         "cos": 0.7791135311126709,
+         "z": 63.211585998535156
+        }
+       }
+      }
+     ],
+     "smoke_forced": false,
+     "primary_cl": 63,
+     "child": "L63N8545",
+     "eff": 1.020597535021165,
+     "ctrl_max": 0.004182535059311811,
+     "p": 0.0004997501249375312,
+     "sign_ok": true,
+     "size_ok": true,
+     "abs_ok": true,
+     "holm": true,
+     "hit": true
+    },
+    {
+     "task": "truefalse",
+     "near_far": "near",
+     "parent": "L23N340",
+     "pl": 23,
+     "cn": 340,
+     "parent_effect": -0.7558785105744997,
+     "parent_src": "dla",
+     "eval_cls": null,
+     "cell": "truefalse|ALL",
+     "n_blocks": 15,
+     "evaluable": true,
+     "sign": -1,
+     "slots": [
+      {
+       "cl": 23,
+       "offset": 0,
+       "weights": {
+        "gate": {
+         "cos": 0.06278151273727417,
+         "z": 3.5813562870025635
+        },
+        "up": {
+         "cos": 0.07003555446863174,
+         "z": 4.739133834838867
+        },
+        "down": {
+         "cos": 0.03146965056657791,
+         "z": 1.8977303504943848
+        }
+       }
+      },
+      {
+       "cl": 39,
+       "offset": 16,
+       "weights": {
+        "gate": {
+         "cos": 0.1505431979894638,
+         "z": 8.650337219238281
+        },
+        "up": {
+         "cos": 0.142351433634758,
+         "z": 9.29674243927002
+        },
+        "down": {
+         "cos": 0.09296198189258575,
+         "z": 5.4863667488098145
+        }
+       }
+      },
+      {
+       "cl": 55,
+       "offset": 32,
+       "weights": {
+        "gate": {
+         "cos": 0.3488364815711975,
+         "z": 21.80558204650879
+        },
+        "up": {
+         "cos": 0.3810955882072449,
+         "z": 25.831457138061523
+        },
+        "down": {
+         "cos": 0.4004969894886017,
+         "z": 26.1143798828125
+        }
+       }
+      }
+     ],
+     "smoke_forced": false,
+     "primary_cl": 55,
+     "child": "L55N340",
+     "eff": -0.07906366263826688,
+     "ctrl_max": 0.0007747610410054525,
+     "p": 0.0004997501249375312,
+     "sign_ok": true,
+     "size_ok": true,
+     "abs_ok": false,
+     "holm": true,
+     "hit": false
+    },
+    {
+     "task": "truefalse",
+     "near_far": "near",
+     "parent": "L24N9226",
+     "pl": 24,
+     "cn": 9226,
+     "parent_effect": -0.3088317108154297,
+     "parent_src": "dla",
+     "eval_cls": "false",
+     "cell": "truefalse|false",
+     "n_blocks": 14,
+     "evaluable": true,
+     "sign": -1,
+     "slots": [
+      {
+       "cl": 56,
+       "offset": 32,
+       "weights": {
+        "gate": {
+         "cos": 0.5997347831726074,
+         "z": 35.442588806152344
+        },
+        "up": {
+         "cos": 0.48077908158302307,
+         "z": 28.520578384399414
+        },
+        "down": {
+         "cos": 0.5661954879760742,
+         "z": 37.180877685546875
+        }
+       }
+      }
+     ],
+     "smoke_forced": false,
+     "primary_cl": 56,
+     "child": "L56N9226",
+     "eff": 0.07811522483825684,
+     "ctrl_max": 0.002887392044067383,
+     "p": 1.0,
+     "sign_ok": false,
+     "size_ok": true,
+     "abs_ok": false,
+     "holm": false,
+     "hit": false
+    },
+    {
+     "task": "truefalse",
+     "near_far": "near",
+     "parent": "L30N6381",
+     "pl": 30,
+     "cn": 6381,
+     "parent_effect": 1.8343863916397094,
+     "parent_src": "dla",
+     "eval_cls": "false",
+     "cell": "truefalse|false",
+     "n_blocks": 14,
+     "evaluable": true,
+     "sign": 1,
+     "slots": [
+      {
+       "cl": 62,
+       "offset": 32,
+       "weights": {
+        "gate": {
+         "cos": 0.7220227718353271,
+         "z": 31.967445373535156
+        },
+        "up": {
+         "cos": 0.56572425365448,
+         "z": 32.95448684692383
+        },
+        "down": {
+         "cos": 0.5598446726799011,
+         "z": 31.459354400634766
+        }
+       }
+      }
+     ],
+     "smoke_forced": false,
+     "primary_cl": 62,
+     "child": "L62N6381",
+     "eff": 2.444548840522766,
+     "ctrl_max": 0.0013499116897583007,
+     "p": 0.0004997501249375312,
+     "sign_ok": true,
+     "size_ok": true,
+     "abs_ok": true,
+     "holm": true,
+     "hit": true
+    },
+    {
+     "task": "truefalse",
+     "near_far": "near",
+     "parent": "L31N8838",
+     "pl": 31,
+     "cn": 8838,
+     "parent_effect": 0.5924347390731176,
+     "parent_src": "dla",
+     "eval_cls": null,
+     "cell": "truefalse|ALL",
+     "n_blocks": 15,
+     "evaluable": true,
+     "sign": 1,
+     "slots": [
+      {
+       "cl": 63,
+       "offset": 32,
+       "weights": {
+        "gate": {
+         "cos": 0.7268562912940979,
+         "z": 30.436498641967773
+        },
+        "up": {
+         "cos": 0.7388836741447449,
+         "z": 44.623390197753906
+        },
+        "down": {
+         "cos": 0.5791075229644775,
+         "z": 34.768558502197266
+        }
+       }
+      }
+     ],
+     "smoke_forced": false,
+     "primary_cl": 63,
+     "child": "L63N8838",
+     "eff": 0.885867907355229,
+     "ctrl_max": 0.0003482997417449951,
+     "p": 0.0004997501249375312,
+     "sign_ok": true,
+     "size_ok": true,
+     "abs_ok": true,
+     "holm": true,
+     "hit": true
+    }
+   ]
+  },
+  "robust": {
+   "verdict": "I35_SUPPORTED",
+   "n_pred": 13,
+   "hits": 10,
+   "precision": 0.7692307692307693,
+   "n_cells": 7,
+   "n_tasks": 4,
+   "cell_hits": {
+    "copy_seq|p2": false,
+    "sva_that|ALL": true,
+    "sva_that|pl": true,
+    "sva_that|sg": true,
+    "pronoun_his|ALL": true,
+    "truefalse|ALL": true,
+    "truefalse|false": true
+   },
+   "cell_hit_rate": 0.8571428571428571,
+   "controls": {
+    "random": {
+     "cell_rate": 0.0,
+     "n_cells": 7,
+     "n_reps": 10,
+     "pred_cell_rate_same_cells": 0.8571428571428571,
+     "perm_p": 5.644739300537775e-07,
+     "hits": 0,
+     "n": 130,
+     "rate": 0.0,
+     "fisher_predictions_descriptive": 4.0046596023129364e-13
+    },
+    "position": {
+     "cell_rate": 0.0,
+     "n_cells": 7,
+     "n_reps": 3,
+     "pred_cell_rate_same_cells": 0.8571428571428571,
+     "perm_p": 0.0010288065843621398,
+     "hits": 0,
+     "n": 23,
+     "rate": 0.0,
+     "fisher_predictions_descriptive": 1.125156526582948e-06
+    },
+    "matched": {
+     "cell_rate": 0.0,
+     "n_cells": 7,
+     "n_reps": 4,
+     "pred_cell_rate_same_cells": 0.8571428571428571,
+     "perm_p": 6.400000000000002e-05,
+     "hits": 0,
+     "n": 52,
+     "rate": 0.0,
+     "fisher_predictions_descriptive": 1.597642198945643e-09
+    },
+    "highcos": {
+     "cell_rate": 0.0,
+     "n_cells": 7,
+     "n_reps": 2,
+     "pred_cell_rate_same_cells": 0.8571428571428571,
+     "perm_p": 0.001371742112482853,
+     "hits": 0,
+     "n": 26,
+     "rate": 0.0,
+     "fisher_predictions_descriptive": 4.4986562513777134e-07
+    }
+   },
+   "base_ok": true,
+   "highcos_ok": true,
+   "highcos_power": true,
+   "hc_shortfall_preds": 0,
+   "atlas_rule": {
+    "hits": 4,
+    "rate": 0.3076923076923077
+   },
+   "tasks_with_hit": [
+    "pronoun_his",
+    "sva_that",
+    "truefalse"
+   ],
+   "primary": [
+    {
+     "task": "copy_seq",
+     "near_far": "far",
+     "parent": "L31N4787",
+     "pl": 31,
+     "cn": 4787,
+     "parent_effect": 0.3315414234443947,
+     "parent_src": "dla",
+     "eval_cls": "p2",
+     "cell": "copy_seq|p2",
+     "n_blocks": 10,
+     "evaluable": true,
+     "sign": 1,
+     "slots": [
+      {
+       "cl": 63,
+       "offset": 32,
+       "weights": {
+        "gate": {
+         "cos": 0.5094168782234192,
+         "z": 22.129383087158203
+        },
+        "up": {
+         "cos": 0.5367010831832886,
+         "z": 9.577951431274414
+        },
+        "down": {
+         "cos": 0.4170992970466614,
+         "z": 23.738313674926758
+        }
+       }
+      }
+     ],
+     "smoke_forced": false,
+     "primary_cl": 63,
+     "child": "L63N4787",
+     "eff": 0.09119022554821438,
+     "ctrl_max": 0.0016063517994350856,
+     "p": 0.04047976011994003,
+     "sign_ok": true,
+     "size_ok": true,
+     "abs_ok": false,
+     "holm": false,
+     "hit": false
+    },
+    {
+     "task": "sva_that",
+     "near_far": "near",
+     "parent": "L27N6160",
+     "pl": 27,
+     "cn": 6160,
+     "parent_effect": -0.3351223096251488,
+     "parent_src": "dla",
+     "eval_cls": null,
+     "cell": "sva_that|ALL",
+     "n_blocks": 18,
+     "evaluable": true,
+     "sign": -1,
+     "slots": [
+      {
+       "cl": 59,
+       "offset": 32,
+       "weights": {
+        "gate": {
+         "cos": 0.7913428544998169,
+         "z": 60.43625259399414
+        },
+        "up": {
+         "cos": 0.5943164229393005,
+         "z": 22.727092742919922
+        },
+        "down": {
+         "cos": 0.7289238572120667,
+         "z": 67.66084289550781
+        }
+       }
+      }
+     ],
+     "smoke_forced": false,
+     "primary_cl": 59,
+     "child": "L59N6160",
+     "eff": -0.13411342600981394,
+     "ctrl_max": 0.0002708981434504191,
+     "p": 0.0004997501249375312,
+     "sign_ok": true,
+     "size_ok": true,
+     "abs_ok": true,
+     "holm": true,
+     "hit": true
+    },
+    {
+     "task": "sva_that",
+     "near_far": "near",
+     "parent": "L29N7381",
+     "pl": 29,
+     "cn": 7381,
+     "parent_effect": -0.29828742043725376,
+     "parent_src": "dla",
+     "eval_cls": "pl",
+     "cell": "sva_that|pl",
+     "n_blocks": 15,
+     "evaluable": true,
+     "sign": -1,
+     "slots": [
+      {
+       "cl": 61,
+       "offset": 32,
+       "weights": {
+        "gate": {
+         "cos": 0.628078043460846,
+         "z": 38.87249755859375
+        },
+        "up": {
+         "cos": 0.6216049790382385,
+         "z": 40.99057388305664
+        },
+        "down": {
+         "cos": 0.6505482792854309,
+         "z": 40.83159255981445
+        }
+       }
+      }
+     ],
+     "smoke_forced": false,
+     "primary_cl": 61,
+     "child": "L61N7381",
+     "eff": -0.2408048284464869,
+     "ctrl_max": 0.0013965244950919315,
+     "p": 0.0004997501249375312,
+     "sign_ok": true,
+     "size_ok": true,
+     "abs_ok": true,
+     "holm": true,
+     "hit": true
+    },
+    {
+     "task": "sva_that",
+     "near_far": "near",
+     "parent": "L30N8394",
+     "pl": 30,
+     "cn": 8394,
+     "parent_effect": 0.2690952702572471,
+     "parent_src": "dla",
+     "eval_cls": "sg",
+     "cell": "sva_that|sg",
+     "n_blocks": 12,
+     "evaluable": true,
+     "sign": 1,
+     "slots": [
+      {
+       "cl": 62,
+       "offset": 32,
+       "weights": {
+        "gate": {
+         "cos": 0.7294350266456604,
+         "z": 38.12392044067383
+        },
+        "up": {
+         "cos": 0.7716282606124878,
+         "z": 33.822479248046875
+        },
+        "down": {
+         "cos": 0.6599228382110596,
+         "z": 41.95048141479492
+        }
+       }
+      }
+     ],
+     "smoke_forced": false,
+     "primary_cl": 62,
+     "child": "L62N8394",
+     "eff": 0.32391804143002156,
+     "ctrl_max": 0.0006700565940455386,
+     "p": 0.0004997501249375312,
+     "sign_ok": true,
+     "size_ok": true,
+     "abs_ok": true,
+     "holm": true,
+     "hit": true
+    },
+    {
+     "task": "sva_that",
+     "near_far": "near",
+     "parent": "L31N299",
+     "pl": 31,
+     "cn": 299,
+     "parent_effect": 0.6072836319605509,
+     "parent_src": "dla",
+     "eval_cls": null,
+     "cell": "sva_that|ALL",
+     "n_blocks": 18,
+     "evaluable": true,
+     "sign": 1,
+     "slots": [
+      {
+       "cl": 63,
+       "offset": 32,
+       "weights": {
+        "gate": {
+         "cos": 0.4999530017375946,
+         "z": 27.36138916015625
+        },
+        "up": {
+         "cos": 0.5821604132652283,
+         "z": 10.093236923217773
+        },
+        "down": {
+         "cos": 0.3496232032775879,
+         "z": 25.273481369018555
+        }
+       }
+      }
+     ],
+     "smoke_forced": false,
+     "primary_cl": 63,
+     "child": "L63N299",
+     "eff": 0.15727628767490387,
+     "ctrl_max": 0.0006313522656758627,
+     "p": 0.0004997501249375312,
+     "sign_ok": true,
+     "size_ok": true,
+     "abs_ok": true,
+     "holm": true,
+     "hit": true
+    },
+    {
+     "task": "pronoun_his",
+     "near_far": "near",
+     "parent": "L24N5494",
+     "pl": 24,
+     "cn": 5494,
+     "parent_effect": -0.28824719260720644,
+     "parent_src": "dla",
+     "eval_cls": null,
+     "cell": "pronoun_his|ALL",
+     "n_blocks": 34,
+     "evaluable": true,
+     "sign": -1,
+     "slots": [
+      {
+       "cl": 56,
+       "offset": 32,
+       "weights": {
+        "gate": {
+         "cos": 0.6719842553138733,
+         "z": 50.65153121948242
+        },
+        "up": {
+         "cos": 0.6489749550819397,
+         "z": 45.90565872192383
+        },
+        "down": {
+         "cos": 0.6946888566017151,
+         "z": 43.441688537597656
+        }
+       }
+      }
+     ],
+     "smoke_forced": false,
+     "primary_cl": 56,
+     "child": "L56N5494",
+     "eff": -0.23218993579640107,
+     "ctrl_max": 0.03328540745903464,
+     "p": 0.0004997501249375312,
+     "sign_ok": true,
+     "size_ok": true,
+     "abs_ok": true,
+     "holm": true,
+     "hit": true
+    },
+    {
+     "task": "pronoun_his",
+     "near_far": "near",
+     "parent": "L27N1256",
+     "pl": 27,
+     "cn": 1256,
+     "parent_effect": -0.5042450077393476,
+     "parent_src": "dla",
+     "eval_cls": null,
+     "cell": "pronoun_his|ALL",
+     "n_blocks": 34,
+     "evaluable": true,
+     "sign": -1,
+     "slots": [
+      {
+       "cl": 59,
+       "offset": 32,
+       "weights": {
+        "gate": {
+         "cos": 0.6079065203666687,
+         "z": 43.353271484375
+        },
+        "up": {
+         "cos": 0.38740888237953186,
+         "z": 28.127548217773438
+        },
+        "down": {
+         "cos": 0.5958164930343628,
+         "z": 43.17193603515625
+        }
+       }
+      }
+     ],
+     "smoke_forced": false,
+     "primary_cl": 59,
+     "child": "L59N1256",
+     "eff": -0.11267547046436983,
+     "ctrl_max": 0.0005167161717134364,
+     "p": 0.0004997501249375312,
+     "sign_ok": true,
+     "size_ok": true,
+     "abs_ok": true,
+     "holm": true,
+     "hit": true
+    },
+    {
+     "task": "pronoun_his",
+     "near_far": "near",
+     "parent": "L27N723",
+     "pl": 27,
+     "cn": 723,
+     "parent_effect": 0.3214198841768153,
+     "parent_src": "dla",
+     "eval_cls": null,
+     "cell": "pronoun_his|ALL",
+     "n_blocks": 34,
+     "evaluable": true,
+     "sign": 1,
+     "slots": [
+      {
+       "cl": 59,
+       "offset": 32,
+       "weights": {
+        "gate": {
+         "cos": 0.7525769472122192,
+         "z": 43.68178939819336
+        },
+        "up": {
+         "cos": 0.6529488563537598,
+         "z": 22.8437557220459
+        },
+        "down": {
+         "cos": 0.6763403415679932,
+         "z": 45.496055603027344
+        }
+       }
+      }
+     ],
+     "smoke_forced": false,
+     "primary_cl": 59,
+     "child": "L59N723",
+     "eff": 0.11023996156804702,
+     "ctrl_max": 0.0005167161717134364,
+     "p": 0.0004997501249375312,
+     "sign_ok": true,
+     "size_ok": true,
+     "abs_ok": true,
+     "holm": true,
+     "hit": true
+    },
+    {
+     "task": "pronoun_his",
+     "near_far": "near",
+     "parent": "L31N8545",
+     "pl": 31,
+     "cn": 8545,
+     "parent_effect": 1.0043315256343168,
+     "parent_src": "dla",
+     "eval_cls": null,
+     "cell": "pronoun_his|ALL",
+     "n_blocks": 34,
+     "evaluable": true,
+     "sign": 1,
+     "slots": [
+      {
+       "cl": 63,
+       "offset": 32,
+       "weights": {
+        "gate": {
+         "cos": 0.8061994910240173,
+         "z": 51.10594177246094
+        },
+        "up": {
+         "cos": 0.8445684909820557,
+         "z": 15.468167304992676
+        },
+        "down": {
+         "cos": 0.7791135311126709,
+         "z": 63.211585998535156
+        }
+       }
+      }
+     ],
+     "smoke_forced": false,
+     "primary_cl": 63,
+     "child": "L63N8545",
+     "eff": 1.020597535021165,
+     "ctrl_max": 0.004182535059311811,
+     "p": 0.0004997501249375312,
+     "sign_ok": true,
+     "size_ok": true,
+     "abs_ok": true,
+     "holm": true,
+     "hit": true
+    },
+    {
+     "task": "truefalse",
+     "near_far": "near",
+     "parent": "L23N340",
+     "pl": 23,
+     "cn": 340,
+     "parent_effect": -0.7558785105744997,
+     "parent_src": "dla",
+     "eval_cls": null,
+     "cell": "truefalse|ALL",
+     "n_blocks": 15,
+     "evaluable": true,
+     "sign": -1,
+     "slots": [
+      {
+       "cl": 23,
+       "offset": 0,
+       "weights": {
+        "gate": {
+         "cos": 0.06278151273727417,
+         "z": 3.5813562870025635
+        },
+        "up": {
+         "cos": 0.07003555446863174,
+         "z": 4.739133834838867
+        },
+        "down": {
+         "cos": 0.03146965056657791,
+         "z": 1.8977303504943848
+        }
+       }
+      },
+      {
+       "cl": 39,
+       "offset": 16,
+       "weights": {
+        "gate": {
+         "cos": 0.1505431979894638,
+         "z": 8.650337219238281
+        },
+        "up": {
+         "cos": 0.142351433634758,
+         "z": 9.29674243927002
+        },
+        "down": {
+         "cos": 0.09296198189258575,
+         "z": 5.4863667488098145
+        }
+       }
+      },
+      {
+       "cl": 55,
+       "offset": 32,
+       "weights": {
+        "gate": {
+         "cos": 0.3488364815711975,
+         "z": 21.80558204650879
+        },
+        "up": {
+         "cos": 0.3810955882072449,
+         "z": 25.831457138061523
+        },
+        "down": {
+         "cos": 0.4004969894886017,
+         "z": 26.1143798828125
+        }
+       }
+      }
+     ],
+     "smoke_forced": false,
+     "primary_cl": 55,
+     "child": "L55N340",
+     "eff": -0.07906366263826688,
+     "ctrl_max": 0.0007747610410054525,
+     "p": 0.0004997501249375312,
+     "sign_ok": true,
+     "size_ok": true,
+     "abs_ok": false,
+     "holm": true,
+     "hit": false
+    },
+    {
+     "task": "truefalse",
+     "near_far": "near",
+     "parent": "L24N9226",
+     "pl": 24,
+     "cn": 9226,
+     "parent_effect": -0.3088317108154297,
+     "parent_src": "dla",
+     "eval_cls": "false",
+     "cell": "truefalse|false",
+     "n_blocks": 14,
+     "evaluable": true,
+     "sign": -1,
+     "slots": [
+      {
+       "cl": 56,
+       "offset": 32,
+       "weights": {
+        "gate": {
+         "cos": 0.5997347831726074,
+         "z": 35.442588806152344
+        },
+        "up": {
+         "cos": 0.48077908158302307,
+         "z": 28.520578384399414
+        },
+        "down": {
+         "cos": 0.5661954879760742,
+         "z": 37.180877685546875
+        }
+       }
+      }
+     ],
+     "smoke_forced": false,
+     "primary_cl": 56,
+     "child": "L56N9226",
+     "eff": 0.07811522483825684,
+     "ctrl_max": 0.002887392044067383,
+     "p": 1.0,
+     "sign_ok": false,
+     "size_ok": true,
+     "abs_ok": false,
+     "holm": false,
+     "hit": false
+    },
+    {
+     "task": "truefalse",
+     "near_far": "near",
+     "parent": "L30N6381",
+     "pl": 30,
+     "cn": 6381,
+     "parent_effect": 1.8343863916397094,
+     "parent_src": "dla",
+     "eval_cls": "false",
+     "cell": "truefalse|false",
+     "n_blocks": 14,
+     "evaluable": true,
+     "sign": 1,
+     "slots": [
+      {
+       "cl": 62,
+       "offset": 32,
+       "weights": {
+        "gate": {
+         "cos": 0.7220227718353271,
+         "z": 31.967445373535156
+        },
+        "up": {
+         "cos": 0.56572425365448,
+         "z": 32.95448684692383
+        },
+        "down": {
+         "cos": 0.5598446726799011,
+         "z": 31.459354400634766
+        }
+       }
+      }
+     ],
+     "smoke_forced": false,
+     "primary_cl": 62,
+     "child": "L62N6381",
+     "eff": 2.444548840522766,
+     "ctrl_max": 0.0013499116897583007,
+     "p": 0.0004997501249375312,
+     "sign_ok": true,
+     "size_ok": true,
+     "abs_ok": true,
+     "holm": true,
+     "hit": true
+    },
+    {
+     "task": "truefalse",
+     "near_far": "near",
+     "parent": "L31N8838",
+     "pl": 31,
+     "cn": 8838,
+     "parent_effect": 0.5924347390731176,
+     "parent_src": "dla",
+     "eval_cls": null,
+     "cell": "truefalse|ALL",
+     "n_blocks": 15,
+     "evaluable": true,
+     "sign": 1,
+     "slots": [
+      {
+       "cl": 63,
+       "offset": 32,
+       "weights": {
+        "gate": {
+         "cos": 0.7268562912940979,
+         "z": 30.436498641967773
+        },
+        "up": {
+         "cos": 0.7388836741447449,
+         "z": 44.623390197753906
+        },
+        "down": {
+         "cos": 0.5791075229644775,
+         "z": 34.768558502197266
+        }
+       }
+      }
+     ],
+     "smoke_forced": false,
+     "primary_cl": 63,
+     "child": "L63N8838",
+     "eff": 0.885867907355229,
+     "ctrl_max": 0.0003482997417449951,
+     "p": 0.0004997501249375312,
+     "sign_ok": true,
+     "size_ok": true,
+     "abs_ok": true,
+     "holm": true,
+     "hit": true
+    }
+   ]
+  }
+ },
+ "gate_far": {
+  "all": {
+   "verdict": "UNDERPOWERED",
+   "n_pred": 5,
+   "hits": 3,
+   "precision": 0.6,
+   "n_cells": 5,
+   "n_tasks": 3,
+   "cell_hits": {
+    "copy_seq|p2": false,
+    "animal_sound|bark": false,
+    "animal_sound|sing": true,
+    "numbers|eleven": true,
+    "numbers|nine": true
+   },
+   "cell_hit_rate": 0.6,
+   "controls": {
+    "random": {
+     "cell_rate": 0.0,
+     "n_cells": 5,
+     "n_reps": 10,
+     "pred_cell_rate_same_cells": 0.6,
+     "perm_p": 0.0007513148009015778,
+     "hits": 0,
+     "n": 50,
+     "rate": 0.0,
+     "fisher_predictions_descriptive": 0.0003811701924909472
+    },
+    "position": {
+     "cell_rate": 0.0,
+     "n_cells": 5,
+     "n_reps": 2,
+     "pred_cell_rate_same_cells": 0.6,
+     "perm_p": 0.05555555555555555,
+     "hits": 0,
+     "n": 8,
+     "rate": 0.0,
+     "fisher_predictions_descriptive": 0.03496503496503497
+    },
+    "matched": {
+     "cell_rate": 0.0,
+     "n_cells": 5,
+     "n_reps": 4,
+     "pred_cell_rate_same_cells": 0.6,
+     "perm_p": 0.008000000000000002,
+     "hits": 0,
+     "n": 20,
+     "rate": 0.0,
+     "fisher_predictions_descriptive": 0.004347826086956522
+    },
+    "highcos": {
+     "cell_rate": 0.0,
+     "n_cells": 5,
+     "n_reps": 2,
+     "pred_cell_rate_same_cells": 0.6,
+     "perm_p": 0.037037037037037035,
+     "hits": 0,
+     "n": 10,
+     "rate": 0.0,
+     "fisher_predictions_descriptive": 0.02197802197802198
+    }
+   },
+   "base_ok": true,
+   "highcos_ok": true,
+   "highcos_power": true,
+   "hc_shortfall_preds": 0,
+   "atlas_rule": {
+    "hits": 2,
+    "rate": 0.4
+   },
+   "tasks_with_hit": [
+    "animal_sound",
+    "numbers"
+   ],
+   "primary": [
+    {
+     "task": "copy_seq",
+     "near_far": "far",
+     "parent": "L31N4787",
+     "pl": 31,
+     "cn": 4787,
+     "parent_effect": 0.3315414234443947,
+     "parent_src": "dla",
+     "eval_cls": "p2",
+     "cell": "copy_seq|p2",
+     "n_blocks": 10,
+     "evaluable": true,
+     "sign": 1,
+     "slots": [
+      {
+       "cl": 63,
+       "offset": 32,
+       "weights": {
+        "gate": {
+         "cos": 0.5094168782234192,
+         "z": 22.129383087158203
+        },
+        "up": {
+         "cos": 0.5367010831832886,
+         "z": 9.577951431274414
+        },
+        "down": {
+         "cos": 0.4170992970466614,
+         "z": 23.738313674926758
+        }
+       }
+      }
+     ],
+     "smoke_forced": false,
+     "primary_cl": 63,
+     "child": "L63N4787",
+     "eff": 0.09119022554821438,
+     "ctrl_max": 0.0016063517994350856,
+     "p": 0.04047976011994003,
+     "sign_ok": true,
+     "size_ok": true,
+     "abs_ok": false,
+     "holm": false,
+     "hit": false
+    },
+    {
+     "task": "animal_sound",
+     "near_far": "far",
+     "parent": "L27N5895",
+     "pl": 27,
+     "cn": 5895,
+     "parent_effect": -0.3319532871246338,
+     "parent_src": "dla",
+     "eval_cls": "bark",
+     "cell": "animal_sound|bark",
+     "n_blocks": 1,
+     "evaluable": false,
+     "sign": -1,
+     "slots": [
+      {
+       "cl": 59,
+       "offset": 32,
+       "weights": {
+        "gate": {
+         "cos": 0.44173476099967957,
+         "z": 23.495330810546875
+        },
+        "up": {
+         "cos": 0.3500433564186096,
+         "z": 23.225181579589844
+        },
+        "down": {
+         "cos": 0.5495220422744751,
+         "z": 30.43707275390625
+        }
+       }
+      }
+     ],
+     "smoke_forced": false,
+     "primary_cl": 59,
+     "child": "L59N5895",
+     "eff": 0.17786553502082825,
+     "ctrl_max": 0.01232987642288208,
+     "p": 1.0,
+     "sign_ok": false,
+     "size_ok": true,
+     "abs_ok": true,
+     "holm": false,
+     "hit": false
+    },
+    {
+     "task": "animal_sound",
+     "near_far": "far",
+     "parent": "L30N10585",
+     "pl": 30,
+     "cn": 10585,
+     "parent_effect": 1.4828424453735352,
+     "parent_src": "dla",
+     "eval_cls": "sing",
+     "cell": "animal_sound|sing",
+     "n_blocks": 1,
+     "evaluable": false,
+     "sign": 1,
+     "slots": [
+      {
+       "cl": 62,
+       "offset": 32,
+       "weights": {
+        "gate": {
+         "cos": 0.6682856678962708,
+         "z": 31.958419799804688
+        },
+        "up": {
+         "cos": 0.5108300447463989,
+         "z": 29.359079360961914
+        },
+        "down": {
+         "cos": 0.598537266254425,
+         "z": 37.02263641357422
+        }
+       }
+      }
+     ],
+     "smoke_forced": false,
+     "primary_cl": 62,
+     "child": "L62N10585",
+     "eff": 0.15471094846725464,
+     "ctrl_max": 0.0030321478843688965,
+     "p": 0.0004997501249375312,
+     "sign_ok": true,
+     "size_ok": true,
+     "abs_ok": true,
+     "holm": true,
+     "hit": true
+    },
+    {
+     "task": "numbers",
+     "near_far": "far",
+     "parent": "L28N596",
+     "pl": 28,
+     "cn": 596,
+     "parent_effect": 0.5018767833709716,
+     "parent_src": "dla",
+     "eval_cls": "eleven",
+     "cell": "numbers|eleven",
+     "n_blocks": 1,
+     "evaluable": false,
+     "sign": 1,
+     "slots": [
+      {
+       "cl": 60,
+       "offset": 32,
+       "weights": {
+        "gate": {
+         "cos": 0.7584478259086609,
+         "z": 34.190452575683594
+        },
+        "up": {
+         "cos": 0.3902178406715393,
+         "z": 18.081212997436523
+        },
+        "down": {
+         "cos": 0.5997570157051086,
+         "z": 37.72956085205078
+        }
+       }
+      }
+     ],
+     "smoke_forced": false,
+     "primary_cl": 60,
+     "child": "L60N596",
+     "eff": 0.29765777587890624,
+     "ctrl_max": 0.007938528060913086,
+     "p": 0.0004997501249375312,
+     "sign_ok": true,
+     "size_ok": true,
+     "abs_ok": true,
+     "holm": true,
+     "hit": true
+    },
+    {
+     "task": "numbers",
+     "near_far": "far",
+     "parent": "L31N7919",
+     "pl": 31,
+     "cn": 7919,
+     "parent_effect": -1.0668774247169495,
+     "parent_src": "dla",
+     "eval_cls": "nine",
+     "cell": "numbers|nine",
+     "n_blocks": 1,
+     "evaluable": false,
+     "sign": -1,
+     "slots": [
+      {
+       "cl": 63,
+       "offset": 32,
+       "weights": {
+        "gate": {
+         "cos": 0.7760375738143921,
+         "z": 35.626930236816406
+        },
+        "up": {
+         "cos": 0.7180213928222656,
+         "z": 19.880565643310547
+        },
+        "down": {
+         "cos": 0.6841946244239807,
+         "z": 45.35330581665039
+        }
+       }
+      }
+     ],
+     "smoke_forced": false,
+     "primary_cl": 63,
+     "child": "L63N7919",
+     "eff": -0.6152714490890503,
+     "ctrl_max": 0.0006713390350341797,
+     "p": 0.0004997501249375312,
+     "sign_ok": true,
+     "size_ok": true,
+     "abs_ok": true,
+     "holm": true,
+     "hit": true
+    }
+   ]
+  },
+  "robust": {
+   "verdict": "UNDERPOWERED",
+   "n_pred": 1,
+   "hits": 0,
+   "precision": 0.0,
+   "n_cells": 1,
+   "n_tasks": 1,
+   "cell_hits": {
+    "copy_seq|p2": false
+   },
+   "cell_hit_rate": 0.0,
+   "controls": {
+    "random": {
+     "cell_rate": 0.0,
+     "n_cells": 1,
+     "n_reps": 10,
+     "pred_cell_rate_same_cells": 0.0,
+     "perm_p": 1.0,
+     "hits": 0,
+     "n": 10,
+     "rate": 0.0,
+     "fisher_predictions_descriptive": 1.0
+    },
+    "position": {
+     "cell_rate": 0.0,
+     "n_cells": 1,
+     "n_reps": 1,
+     "pred_cell_rate_same_cells": 0.0,
+     "perm_p": 1.0,
+     "hits": 0,
+     "n": 1,
+     "rate": 0.0,
+     "fisher_predictions_descriptive": 1.0
+    },
+    "matched": {
+     "cell_rate": 0.0,
+     "n_cells": 1,
+     "n_reps": 4,
+     "pred_cell_rate_same_cells": 0.0,
+     "perm_p": 1.0,
+     "hits": 0,
+     "n": 4,
+     "rate": 0.0,
+     "fisher_predictions_descriptive": 1.0
+    },
+    "highcos": {
+     "cell_rate": 0.0,
+     "n_cells": 1,
+     "n_reps": 2,
+     "pred_cell_rate_same_cells": 0.0,
+     "perm_p": 1.0,
+     "hits": 0,
+     "n": 2,
+     "rate": 0.0,
+     "fisher_predictions_descriptive": 1.0
+    }
+   },
+   "base_ok": false,
+   "highcos_ok": false,
+   "highcos_power": true,
+   "hc_shortfall_preds": 0,
+   "atlas_rule": {
+    "hits": 0,
+    "rate": 0.0
+   },
+   "tasks_with_hit": [],
+   "primary": [
+    {
+     "task": "copy_seq",
+     "near_far": "far",
+     "parent": "L31N4787",
+     "pl": 31,
+     "cn": 4787,
+     "parent_effect": 0.3315414234443947,
+     "parent_src": "dla",
+     "eval_cls": "p2",
+     "cell": "copy_seq|p2",
+     "n_blocks": 10,
+     "evaluable": true,
+     "sign": 1,
+     "slots": [
+      {
+       "cl": 63,
+       "offset": 32,
+       "weights": {
+        "gate": {
+         "cos": 0.5094168782234192,
+         "z": 22.129383087158203
+        },
+        "up": {
+         "cos": 0.5367010831832886,
+         "z": 9.577951431274414
+        },
+        "down": {
+         "cos": 0.4170992970466614,
+         "z": 23.738313674926758
+        }
+       }
+      }
+     ],
+     "smoke_forced": false,
+     "primary_cl": 63,
+     "child": "L63N4787",
+     "eff": 0.09119022554821438,
+     "ctrl_max": 0.0016063517994350856,
+     "p": 0.04047976011994003,
+     "sign_ok": true,
+     "size_ok": true,
+     "abs_ok": false,
+     "holm": true,
+     "hit": false
+    }
+   ]
+  }
+ },
+ "gate_sens": {
+  "all": {
+   "verdict": "I35_SUPPORTED",
+   "n_pred": 9,
+   "hits": 7,
+   "precision": 0.7777777777777778,
+   "n_cells": 8,
+   "n_tasks": 4,
+   "cell_hits": {
+    "copy_seq|p2": false,
+    "animal_sound|bark": false,
+    "animal_sound|sing": true,
+    "numbers|eleven": true,
+    "numbers|nine": true,
+    "sva_that|ALL": true,
+    "sva_that|pl": true,
+    "sva_that|sg": true
+   },
+   "cell_hit_rate": 0.75,
+   "controls": {
+    "random": {
+     "cell_rate": 0.0,
+     "n_cells": 8,
+     "n_reps": 10,
+     "pred_cell_rate_same_cells": 0.75,
+     "perm_p": 5.644739300537775e-07,
+     "hits": 0,
+     "n": 90,
+     "rate": 0.0,
+     "fisher_predictions_descriptive": 2.41821211257588e-09
+    },
+    "position": {
+     "cell_rate": 0.0,
+     "n_cells": 8,
+     "n_reps": 2,
+     "pred_cell_rate_same_cells": 0.75,
+     "perm_p": 0.0020576131687242796,
+     "hits": 0,
+     "n": 15,
+     "rate": 0.0,
+     "fisher_predictions_descriptive": 0.00010401497815685458
+    },
+    "matched": {
+     "cell_rate": 0.0,
+     "n_cells": 8,
+     "n_reps": 4,
+     "pred_cell_rate_same_cells": 0.75,
+     "perm_p": 6.400000000000002e-05,
+     "hits": 0,
+     "n": 36,
+     "rate": 0.0,
+     "fisher_predictions_descriptive": 7.933076566088477e-07
+    },
+    "highcos": {
+     "cell_rate": 0.0,
+     "n_cells": 8,
+     "n_reps": 2,
+     "pred_cell_rate_same_cells": 0.75,
+     "perm_p": 0.001371742112482853,
+     "hits": 0,
+     "n": 18,
+     "rate": 0.0,
+     "fisher_predictions_descriptive": 4.053917097395358e-05
+    }
+   },
+   "base_ok": true,
+   "highcos_ok": true,
+   "highcos_power": true,
+   "hc_shortfall_preds": 0,
+   "atlas_rule": {
+    "hits": 3,
+    "rate": 0.3333333333333333
+   },
+   "tasks_with_hit": [
+    "animal_sound",
+    "numbers",
+    "sva_that"
+   ],
+   "primary": [
+    {
+     "task": "copy_seq",
+     "near_far": "far",
+     "parent": "L31N4787",
+     "pl": 31,
+     "cn": 4787,
+     "parent_effect": 0.3315414234443947,
+     "parent_src": "dla",
+     "eval_cls": "p2",
+     "cell": "copy_seq|p2",
+     "n_blocks": 10,
+     "evaluable": true,
+     "sign": 1,
+     "slots": [
+      {
+       "cl": 63,
+       "offset": 32,
+       "weights": {
+        "gate": {
+         "cos": 0.5094168782234192,
+         "z": 22.129383087158203
+        },
+        "up": {
+         "cos": 0.5367010831832886,
+         "z": 9.577951431274414
+        },
+        "down": {
+         "cos": 0.4170992970466614,
+         "z": 23.738313674926758
+        }
+       }
+      }
+     ],
+     "smoke_forced": false,
+     "primary_cl": 63,
+     "child": "L63N4787",
+     "eff": 0.09119022554821438,
+     "ctrl_max": 0.0016063517994350856,
+     "p": 0.04047976011994003,
+     "sign_ok": true,
+     "size_ok": true,
+     "abs_ok": false,
+     "holm": false,
+     "hit": false
+    },
+    {
+     "task": "animal_sound",
+     "near_far": "far",
+     "parent": "L27N5895",
+     "pl": 27,
+     "cn": 5895,
+     "parent_effect": -0.3319532871246338,
+     "parent_src": "dla",
+     "eval_cls": "bark",
+     "cell": "animal_sound|bark",
+     "n_blocks": 1,
+     "evaluable": false,
+     "sign": -1,
+     "slots": [
+      {
+       "cl": 59,
+       "offset": 32,
+       "weights": {
+        "gate": {
+         "cos": 0.44173476099967957,
+         "z": 23.495330810546875
+        },
+        "up": {
+         "cos": 0.3500433564186096,
+         "z": 23.225181579589844
+        },
+        "down": {
+         "cos": 0.5495220422744751,
+         "z": 30.43707275390625
+        }
+       }
+      }
+     ],
+     "smoke_forced": false,
+     "primary_cl": 59,
+     "child": "L59N5895",
+     "eff": 0.17786553502082825,
+     "ctrl_max": 0.01232987642288208,
+     "p": 1.0,
+     "sign_ok": false,
+     "size_ok": true,
+     "abs_ok": true,
+     "holm": false,
+     "hit": false
+    },
+    {
+     "task": "animal_sound",
+     "near_far": "far",
+     "parent": "L30N10585",
+     "pl": 30,
+     "cn": 10585,
+     "parent_effect": 1.4828424453735352,
+     "parent_src": "dla",
+     "eval_cls": "sing",
+     "cell": "animal_sound|sing",
+     "n_blocks": 1,
+     "evaluable": false,
+     "sign": 1,
+     "slots": [
+      {
+       "cl": 62,
+       "offset": 32,
+       "weights": {
+        "gate": {
+         "cos": 0.6682856678962708,
+         "z": 31.958419799804688
+        },
+        "up": {
+         "cos": 0.5108300447463989,
+         "z": 29.359079360961914
+        },
+        "down": {
+         "cos": 0.598537266254425,
+         "z": 37.02263641357422
+        }
+       }
+      }
+     ],
+     "smoke_forced": false,
+     "primary_cl": 62,
+     "child": "L62N10585",
+     "eff": 0.15471094846725464,
+     "ctrl_max": 0.0030321478843688965,
+     "p": 0.0004997501249375312,
+     "sign_ok": true,
+     "size_ok": true,
+     "abs_ok": true,
+     "holm": true,
+     "hit": true
+    },
+    {
+     "task": "numbers",
+     "near_far": "far",
+     "parent": "L28N596",
+     "pl": 28,
+     "cn": 596,
+     "parent_effect": 0.5018767833709716,
+     "parent_src": "dla",
+     "eval_cls": "eleven",
+     "cell": "numbers|eleven",
+     "n_blocks": 1,
+     "evaluable": false,
+     "sign": 1,
+     "slots": [
+      {
+       "cl": 60,
+       "offset": 32,
+       "weights": {
+        "gate": {
+         "cos": 0.7584478259086609,
+         "z": 34.190452575683594
+        },
+        "up": {
+         "cos": 0.3902178406715393,
+         "z": 18.081212997436523
+        },
+        "down": {
+         "cos": 0.5997570157051086,
+         "z": 37.72956085205078
+        }
+       }
+      }
+     ],
+     "smoke_forced": false,
+     "primary_cl": 60,
+     "child": "L60N596",
+     "eff": 0.29765777587890624,
+     "ctrl_max": 0.007938528060913086,
+     "p": 0.0004997501249375312,
+     "sign_ok": true,
+     "size_ok": true,
+     "abs_ok": true,
+     "holm": true,
+     "hit": true
+    },
+    {
+     "task": "numbers",
+     "near_far": "far",
+     "parent": "L31N7919",
+     "pl": 31,
+     "cn": 7919,
+     "parent_effect": -1.0668774247169495,
+     "parent_src": "dla",
+     "eval_cls": "nine",
+     "cell": "numbers|nine",
+     "n_blocks": 1,
+     "evaluable": false,
+     "sign": -1,
+     "slots": [
+      {
+       "cl": 63,
+       "offset": 32,
+       "weights": {
+        "gate": {
+         "cos": 0.7760375738143921,
+         "z": 35.626930236816406
+        },
+        "up": {
+         "cos": 0.7180213928222656,
+         "z": 19.880565643310547
+        },
+        "down": {
+         "cos": 0.6841946244239807,
+         "z": 45.35330581665039
+        }
+       }
+      }
+     ],
+     "smoke_forced": false,
+     "primary_cl": 63,
+     "child": "L63N7919",
+     "eff": -0.6152714490890503,
+     "ctrl_max": 0.0006713390350341797,
+     "p": 0.0004997501249375312,
+     "sign_ok": true,
+     "size_ok": true,
+     "abs_ok": true,
+     "holm": true,
+     "hit": true
+    },
+    {
+     "task": "sva_that",
+     "near_far": "near",
+     "parent": "L27N6160",
+     "pl": 27,
+     "cn": 6160,
+     "parent_effect": -0.3351223096251488,
+     "parent_src": "dla",
+     "eval_cls": null,
+     "cell": "sva_that|ALL",
+     "n_blocks": 18,
+     "evaluable": true,
+     "sign": -1,
+     "slots": [
+      {
+       "cl": 59,
+       "offset": 32,
+       "weights": {
+        "gate": {
+         "cos": 0.7913428544998169,
+         "z": 60.43625259399414
+        },
+        "up": {
+         "cos": 0.5943164229393005,
+         "z": 22.727092742919922
+        },
+        "down": {
+         "cos": 0.7289238572120667,
+         "z": 67.66084289550781
+        }
+       }
+      }
+     ],
+     "smoke_forced": false,
+     "primary_cl": 59,
+     "child": "L59N6160",
+     "eff": -0.13411342600981394,
+     "ctrl_max": 0.0002708981434504191,
+     "p": 0.0004997501249375312,
+     "sign_ok": true,
+     "size_ok": true,
+     "abs_ok": true,
+     "holm": true,
+     "hit": true
+    },
+    {
+     "task": "sva_that",
+     "near_far": "near",
+     "parent": "L29N7381",
+     "pl": 29,
+     "cn": 7381,
+     "parent_effect": -0.29828742043725376,
+     "parent_src": "dla",
+     "eval_cls": "pl",
+     "cell": "sva_that|pl",
+     "n_blocks": 15,
+     "evaluable": true,
+     "sign": -1,
+     "slots": [
+      {
+       "cl": 61,
+       "offset": 32,
+       "weights": {
+        "gate": {
+         "cos": 0.628078043460846,
+         "z": 38.87249755859375
+        },
+        "up": {
+         "cos": 0.6216049790382385,
+         "z": 40.99057388305664
+        },
+        "down": {
+         "cos": 0.6505482792854309,
+         "z": 40.83159255981445
+        }
+       }
+      }
+     ],
+     "smoke_forced": false,
+     "primary_cl": 61,
+     "child": "L61N7381",
+     "eff": -0.2408048284464869,
+     "ctrl_max": 0.0013965244950919315,
+     "p": 0.0004997501249375312,
+     "sign_ok": true,
+     "size_ok": true,
+     "abs_ok": true,
+     "holm": true,
+     "hit": true
+    },
+    {
+     "task": "sva_that",
+     "near_far": "near",
+     "parent": "L30N8394",
+     "pl": 30,
+     "cn": 8394,
+     "parent_effect": 0.2690952702572471,
+     "parent_src": "dla",
+     "eval_cls": "sg",
+     "cell": "sva_that|sg",
+     "n_blocks": 12,
+     "evaluable": true,
+     "sign": 1,
+     "slots": [
+      {
+       "cl": 62,
+       "offset": 32,
+       "weights": {
+        "gate": {
+         "cos": 0.7294350266456604,
+         "z": 38.12392044067383
+        },
+        "up": {
+         "cos": 0.7716282606124878,
+         "z": 33.822479248046875
+        },
+        "down": {
+         "cos": 0.6599228382110596,
+         "z": 41.95048141479492
+        }
+       }
+      }
+     ],
+     "smoke_forced": false,
+     "primary_cl": 62,
+     "child": "L62N8394",
+     "eff": 0.32391804143002156,
+     "ctrl_max": 0.0006700565940455386,
+     "p": 0.0004997501249375312,
+     "sign_ok": true,
+     "size_ok": true,
+     "abs_ok": true,
+     "holm": true,
+     "hit": true
+    },
+    {
+     "task": "sva_that",
+     "near_far": "near",
+     "parent": "L31N299",
+     "pl": 31,
+     "cn": 299,
+     "parent_effect": 0.6072836319605509,
+     "parent_src": "dla",
+     "eval_cls": null,
+     "cell": "sva_that|ALL",
+     "n_blocks": 18,
+     "evaluable": true,
+     "sign": 1,
+     "slots": [
+      {
+       "cl": 63,
+       "offset": 32,
+       "weights": {
+        "gate": {
+         "cos": 0.4999530017375946,
+         "z": 27.36138916015625
+        },
+        "up": {
+         "cos": 0.5821604132652283,
+         "z": 10.093236923217773
+        },
+        "down": {
+         "cos": 0.3496232032775879,
+         "z": 25.273481369018555
+        }
+       }
+      }
+     ],
+     "smoke_forced": false,
+     "primary_cl": 63,
+     "child": "L63N299",
+     "eff": 0.15727628767490387,
+     "ctrl_max": 0.0006313522656758627,
+     "p": 0.0004997501249375312,
+     "sign_ok": true,
+     "size_ok": true,
+     "abs_ok": true,
+     "holm": true,
+     "hit": true
+    }
+   ]
+  },
+  "robust": {
+   "verdict": "UNDERPOWERED",
+   "n_pred": 5,
+   "hits": 4,
+   "precision": 0.8,
+   "n_cells": 4,
+   "n_tasks": 2,
+   "cell_hits": {
+    "copy_seq|p2": false,
+    "sva_that|ALL": true,
+    "sva_that|pl": true,
+    "sva_that|sg": true
+   },
+   "cell_hit_rate": 0.75,
+   "controls": {
+    "random": {
+     "cell_rate": 0.0,
+     "n_cells": 4,
+     "n_reps": 10,
+     "pred_cell_rate_same_cells": 0.75,
+     "perm_p": 0.0007513148009015778,
+     "hits": 0,
+     "n": 50,
+     "rate": 0.0,
+     "fisher_predictions_descriptive": 1.4660392018882585e-05
+    },
+    "position": {
+     "cell_rate": 0.0,
+     "n_cells": 4,
+     "n_reps": 2,
+     "pred_cell_rate_same_cells": 0.75,
+     "perm_p": 0.037037037037037035,
+     "hits": 0,
+     "n": 8,
+     "rate": 0.0,
+     "fisher_predictions_descriptive": 0.006993006993006993
+    },
+    "matched": {
+     "cell_rate": 0.0,
+     "n_cells": 4,
+     "n_reps": 4,
+     "pred_cell_rate_same_cells": 0.75,
+     "perm_p": 0.008000000000000002,
+     "hits": 0,
+     "n": 20,
+     "rate": 0.0,
+     "fisher_predictions_descriptive": 0.0003952569169960474
+    },
+    "highcos": {
+     "cell_rate": 0.0,
+     "n_cells": 4,
+     "n_reps": 2,
+     "pred_cell_rate_same_cells": 0.75,
+     "perm_p": 0.037037037037037035,
+     "hits": 0,
+     "n": 10,
+     "rate": 0.0,
+     "fisher_predictions_descriptive": 0.003663003663003663
+    }
+   },
+   "base_ok": true,
+   "highcos_ok": true,
+   "highcos_power": true,
+   "hc_shortfall_preds": 0,
+   "atlas_rule": {
+    "hits": 1,
+    "rate": 0.2
+   },
+   "tasks_with_hit": [
+    "sva_that"
+   ],
+   "primary": [
+    {
+     "task": "copy_seq",
+     "near_far": "far",
+     "parent": "L31N4787",
+     "pl": 31,
+     "cn": 4787,
+     "parent_effect": 0.3315414234443947,
+     "parent_src": "dla",
+     "eval_cls": "p2",
+     "cell": "copy_seq|p2",
+     "n_blocks": 10,
+     "evaluable": true,
+     "sign": 1,
+     "slots": [
+      {
+       "cl": 63,
+       "offset": 32,
+       "weights": {
+        "gate": {
+         "cos": 0.5094168782234192,
+         "z": 22.129383087158203
+        },
+        "up": {
+         "cos": 0.5367010831832886,
+         "z": 9.577951431274414
+        },
+        "down": {
+         "cos": 0.4170992970466614,
+         "z": 23.738313674926758
+        }
+       }
+      }
+     ],
+     "smoke_forced": false,
+     "primary_cl": 63,
+     "child": "L63N4787",
+     "eff": 0.09119022554821438,
+     "ctrl_max": 0.0016063517994350856,
+     "p": 0.04047976011994003,
+     "sign_ok": true,
+     "size_ok": true,
+     "abs_ok": false,
+     "holm": true,
+     "hit": false
+    },
+    {
+     "task": "sva_that",
+     "near_far": "near",
+     "parent": "L27N6160",
+     "pl": 27,
+     "cn": 6160,
+     "parent_effect": -0.3351223096251488,
+     "parent_src": "dla",
+     "eval_cls": null,
+     "cell": "sva_that|ALL",
+     "n_blocks": 18,
+     "evaluable": true,
+     "sign": -1,
+     "slots": [
+      {
+       "cl": 59,
+       "offset": 32,
+       "weights": {
+        "gate": {
+         "cos": 0.7913428544998169,
+         "z": 60.43625259399414
+        },
+        "up": {
+         "cos": 0.5943164229393005,
+         "z": 22.727092742919922
+        },
+        "down": {
+         "cos": 0.7289238572120667,
+         "z": 67.66084289550781
+        }
+       }
+      }
+     ],
+     "smoke_forced": false,
+     "primary_cl": 59,
+     "child": "L59N6160",
+     "eff": -0.13411342600981394,
+     "ctrl_max": 0.0002708981434504191,
+     "p": 0.0004997501249375312,
+     "sign_ok": true,
+     "size_ok": true,
+     "abs_ok": true,
+     "holm": true,
+     "hit": true
+    },
+    {
+     "task": "sva_that",
+     "near_far": "near",
+     "parent": "L29N7381",
+     "pl": 29,
+     "cn": 7381,
+     "parent_effect": -0.29828742043725376,
+     "parent_src": "dla",
+     "eval_cls": "pl",
+     "cell": "sva_that|pl",
+     "n_blocks": 15,
+     "evaluable": true,
+     "sign": -1,
+     "slots": [
+      {
+       "cl": 61,
+       "offset": 32,
+       "weights": {
+        "gate": {
+         "cos": 0.628078043460846,
+         "z": 38.87249755859375
+        },
+        "up": {
+         "cos": 0.6216049790382385,
+         "z": 40.99057388305664
+        },
+        "down": {
+         "cos": 0.6505482792854309,
+         "z": 40.83159255981445
+        }
+       }
+      }
+     ],
+     "smoke_forced": false,
+     "primary_cl": 61,
+     "child": "L61N7381",
+     "eff": -0.2408048284464869,
+     "ctrl_max": 0.0013965244950919315,
+     "p": 0.0004997501249375312,
+     "sign_ok": true,
+     "size_ok": true,
+     "abs_ok": true,
+     "holm": true,
+     "hit": true
+    },
+    {
+     "task": "sva_that",
+     "near_far": "near",
+     "parent": "L30N8394",
+     "pl": 30,
+     "cn": 8394,
+     "parent_effect": 0.2690952702572471,
+     "parent_src": "dla",
+     "eval_cls": "sg",
+     "cell": "sva_that|sg",
+     "n_blocks": 12,
+     "evaluable": true,
+     "sign": 1,
+     "slots": [
+      {
+       "cl": 62,
+       "offset": 32,
+       "weights": {
+        "gate": {
+         "cos": 0.7294350266456604,
+         "z": 38.12392044067383
+        },
+        "up": {
+         "cos": 0.7716282606124878,
+         "z": 33.822479248046875
+        },
+        "down": {
+         "cos": 0.6599228382110596,
+         "z": 41.95048141479492
+        }
+       }
+      }
+     ],
+     "smoke_forced": false,
+     "primary_cl": 62,
+     "child": "L62N8394",
+     "eff": 0.32391804143002156,
+     "ctrl_max": 0.0006700565940455386,
+     "p": 0.0004997501249375312,
+     "sign_ok": true,
+     "size_ok": true,
+     "abs_ok": true,
+     "holm": true,
+     "hit": true
+    },
+    {
+     "task": "sva_that",
+     "near_far": "near",
+     "parent": "L31N299",
+     "pl": 31,
+     "cn": 299,
+     "parent_effect": 0.6072836319605509,
+     "parent_src": "dla",
+     "eval_cls": null,
+     "cell": "sva_that|ALL",
+     "n_blocks": 18,
+     "evaluable": true,
+     "sign": 1,
+     "slots": [
+      {
+       "cl": 63,
+       "offset": 32,
+       "weights": {
+        "gate": {
+         "cos": 0.4999530017375946,
+         "z": 27.36138916015625
+        },
+        "up": {
+         "cos": 0.5821604132652283,
+         "z": 10.093236923217773
+        },
+        "down": {
+         "cos": 0.3496232032775879,
+         "z": 25.273481369018555
+        }
+       }
+      }
+     ],
+     "smoke_forced": false,
+     "primary_cl": 63,
+     "child": "L63N299",
+     "eff": 0.15727628767490387,
+     "ctrl_max": 0.0006313522656758627,
+     "p": 0.0004997501249375312,
+     "sign_ok": true,
+     "size_ok": true,
+     "abs_ok": true,
+     "holm": true,
+     "hit": true
+    }
+   ]
+  }
+ },
+ "H2": {
+  "verdict": "UNDERPOWERED",
+  "n_neurons": 1,
+  "sign_test": {
+   "n_nonzero": 1,
+   "positive": 1,
+   "p": 0.5
+  },
+  "within": [
+   {
+    "task": "truefalse",
+    "parent": "L23N340",
+    "tau_num": 3.0
+   }
+  ],
+  "n": 3,
+  "by_offset": {
+   "0": {
+    "n": 1,
+    "hits": 0,
+    "rate": 0.0
+   },
+   "16": {
+    "n": 1,
+    "hits": 0,
+    "rate": 0.0
+   },
+   "32": {
+    "n": 1,
+    "hits": 0,
+    "rate": 0.0
+   }
+  },
+  "tercile_hits": null,
+  "tercile_n": null,
+  "ca_z_descriptive": null,
+  "ca_p_descriptive": null,
+  "forecast_order_holds_descriptive": false,
+  "units": [
+   {
+    "task": "truefalse",
+    "parent": "L23N340",
+    "cl": 23,
+    "offset": 0,
+    "cos_down": 0.03146965056657791,
+    "primary": false,
+    "eff": -0.0002836187680562337,
+    "ctrl_max": 0.0029013616343339286,
+    "p": 0.8290854572713643,
+    "sign_ok": true,
+    "size_ok": false,
+    "abs_ok": false,
+    "holm": false,
+    "hit": false
+   },
+   {
+    "task": "truefalse",
+    "parent": "L23N340",
+    "cl": 39,
+    "offset": 16,
+    "cos_down": 0.09296198189258575,
+    "primary": false,
+    "eff": -0.0038743726909160614,
+    "ctrl_max": 0.0005250461399555206,
+    "p": 0.0004997501249375312,
+    "sign_ok": true,
+    "size_ok": true,
+    "abs_ok": false,
+    "holm": true,
+    "hit": false
+   },
+   {
+    "task": "truefalse",
+    "parent": "L23N340",
+    "cl": 55,
+    "offset": 32,
+    "cos_down": 0.4004969894886017,
+    "primary": true,
+    "eff": -0.07906366263826688,
+    "ctrl_max": 0.0007747610410054525,
+    "p": 0.0004997501249375312,
+    "sign_ok": true,
+    "size_ok": true,
+    "abs_ok": false,
+    "holm": true,
+    "hit": false
+   }
+  ]
+ },
+ "H3": [
+  {
+   "task": "truefalse",
+   "parent": "L23N340",
+   "joint": -0.0830756388604641,
+   "sum_single": -0.08322165409723917,
+   "joint_random": -3.851577639579773e-05,
+   "sign": -1
+  }
+ ],
+ "H4": [
+  {
+   "task": "copy_seq",
+   "parent": "L31N4787",
+   "twin": "L63N17075",
+   "eff": 0.1700836662892942,
+   "ctrl_max": 0.0016063517994350856,
+   "p": 0.011494252873563218,
+   "sign_ok": true,
+   "size_ok": true,
+   "abs_ok": true,
+   "hit_noholm": true
+  },
+  {
+   "task": "numbers",
+   "parent": "L28N596",
+   "twin": "L60N12884",
+   "eff": -0.003812074661254883,
+   "ctrl_max": 0.007938528060913086,
+   "p": 1.0,
+   "sign_ok": false,
+   "size_ok": false,
+   "abs_ok": false,
+   "hit_noholm": false
+  },
+  {
+   "task": "sva_that",
+   "parent": "L31N299",
+   "twin": "L63N12587",
+   "eff": 0.40473761161168414,
+   "ctrl_max": 0.0006313522656758627,
+   "p": 0.0004997501249375312,
+   "sign_ok": true,
+   "size_ok": true,
+   "abs_ok": true,
+   "hit_noholm": true
+  },
+  {
+   "task": "pronoun_his",
+   "parent": "L27N1256",
+   "twin": "L59N13544",
+   "eff": -0.25180404326495004,
+   "ctrl_max": 0.0005167161717134364,
+   "p": 0.0004997501249375312,
+   "sign_ok": true,
+   "size_ok": true,
+   "abs_ok": true,
+   "hit_noholm": true
+  },
+  {
+   "task": "pronoun_his",
+   "parent": "L27N723",
+   "twin": "L59N13011",
+   "eff": 0.0011740782681633445,
+   "ctrl_max": 0.0005167161717134364,
+   "p": 0.4752623688155922,
+   "sign_ok": true,
+   "size_ok": true,
+   "abs_ok": false,
+   "hit_noholm": false
+  },
+  {
+   "task": "truefalse",
+   "parent": "L23N340",
+   "twin": "L55N12628",
+   "eff": -0.3667021257181962,
+   "ctrl_max": 0.0007747610410054525,
+   "p": 0.0004997501249375312,
+   "sign_ok": true,
+   "size_ok": true,
+   "abs_ok": true,
+   "hit_noholm": true
+  }
+ ],
+ "recall": null,
+ "cost": {
+  "ablation_seconds_last_segment": 3789.0410239696503,
+  "wall_incl_pauses": 8953.346635818481,
+  "n_variants": 339,
+  "atlas9_seconds": 4736.828975439072,
+  "child_forwards_for_selection": 0
+ },
+ "sign_accuracy": 0.8823529411764706,
+ "verdict_text": "I35_SUPPORTED",
+ "finished": "2026-11-19 13:58:44",
+ "code_sha": "17474363f73f4e992fd92cd4678d10c887e6081f437c6f910ced23af246bae1a"
+}

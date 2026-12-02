@@ -1,0 +1,1416 @@
+{
+ "model": "Qwen3-14B",
+ "candidates": {
+  "tense": [
+   [
+    "con",
+    "L18N11647",
+    4.89732622306076
+   ],
+   [
+    "con",
+    "L18N16587",
+    5.059921101698582
+   ],
+   [
+    "con",
+    "L19N3992",
+    5.06319718553611
+   ],
+   [
+    "con",
+    "L19N141",
+    5.099974604528299
+   ],
+   [
+    "dla",
+    "L38N6569",
+    2.5274513165156045
+   ],
+   [
+    "dla",
+    "L38N14037",
+    4.640054702758789
+   ],
+   [
+    "dla",
+    "L39N2368",
+    4.25534454981486
+   ],
+   [
+    "dla",
+    "L39N6665",
+    4.348502010727922
+   ]
+  ],
+  "plural_after_num": [
+   [
+    "con",
+    "L19N10643",
+    5.7038811987630975
+   ],
+   [
+    "con",
+    "L19N2172",
+    5.69194989116885
+   ],
+   [
+    "dla",
+    "L34N9524",
+    5.759111404418945
+   ],
+   [
+    "dla",
+    "L35N10709",
+    4.564279556274414
+   ],
+   [
+    "con",
+    "L36N7814",
+    5.765418411758894
+   ],
+   [
+    "dla",
+    "L38N16212",
+    -4.736164093017578
+   ],
+   [
+    "dla",
+    "L38N8046",
+    4.660012880961101
+   ],
+   [
+    "con",
+    "L38N9877",
+    5.443723291808634
+   ]
+  ],
+  "antonym": [
+   [
+    "dla",
+    "L34N16805",
+    6.634660720825195
+   ],
+   [
+    "dla",
+    "L35N13521",
+    7.463714599609375
+   ],
+   [
+    "dla",
+    "L35N1112",
+    7.809449513753255
+   ],
+   [
+    "dla",
+    "L37N17198",
+    9.41244125366211
+   ]
+  ],
+  "language": [
+   [
+    "dla",
+    "L33N3567",
+    7.841611226399739
+   ],
+   [
+    "dla",
+    "L36N14325",
+    10.204903284708658
+   ],
+   [
+    "dla",
+    "L39N11407",
+    -5.5923411051432295
+   ],
+   [
+    "dla",
+    "L39N15859",
+    -6.894045511881511
+   ]
+  ],
+  "color": [
+   [
+    "dla",
+    "L33N8271",
+    15.201165676116943
+   ],
+   [
+    "dla",
+    "L34N9998",
+    19.120484173297882
+   ],
+   [
+    "dla",
+    "L34N7339",
+    18.415735753873985
+   ],
+   [
+    "dla",
+    "L34N8362",
+    12.416905721028646
+   ]
+  ],
+  "emotion": [
+   [
+    "con",
+    "L19N10643",
+    4.275821817871825
+   ],
+   [
+    "dla",
+    "L32N13225",
+    18.62456528345744
+   ],
+   [
+    "dla",
+    "L34N16847",
+    14.432166013866663
+   ],
+   [
+    "con",
+    "L34N10669",
+    4.488945301953948
+   ],
+   [
+    "con",
+    "L35N12154",
+    4.464305177444807
+   ],
+   [
+    "con",
+    "L35N1936",
+    4.318917239948577
+   ],
+   [
+    "dla",
+    "L39N9615",
+    -15.4058096408844
+   ],
+   [
+    "dla",
+    "L39N8830",
+    -19.14123664176384
+   ]
+  ],
+  "sva_has": [
+   [
+    "con",
+    "L0N10584",
+    3.927126332216112
+   ],
+   [
+    "con",
+    "L29N12520",
+    3.9714645299071885
+   ],
+   [
+    "con",
+    "L29N13317",
+    3.9699747663586242
+   ],
+   [
+    "dla",
+    "L35N7461",
+    5.194047311941783
+   ],
+   [
+    "con",
+    "L37N10222",
+    4.035264633331076
+   ],
+   [
+    "dla",
+    "L38N2065",
+    5.881481250127156
+   ],
+   [
+    "dla",
+    "L38N15699",
+    5.37795368830363
+   ],
+   [
+    "dla",
+    "L38N26",
+    5.722553610801697
+   ]
+  ],
+  "gender_noun_pronoun": [
+   [
+    "con",
+    "L12N899",
+    3.816754850515394
+   ],
+   [
+    "con",
+    "L33N8522",
+    3.7225094636560083
+   ],
+   [
+    "con",
+    "L33N6670",
+    3.940757334868176
+   ],
+   [
+    "con",
+    "L33N9995",
+    3.7102683668104905
+   ],
+   [
+    "dla",
+    "L34N12620",
+    -13.870221455891928
+   ],
+   [
+    "dla",
+    "L35N11554",
+    12.71362559000651
+   ],
+   [
+    "dla",
+    "L38N16840",
+    -22.45897674560547
+   ],
+   [
+    "dla",
+    "L39N12390",
+    -21.560885111490887
+   ]
+  ]
+ },
+ "results": {
+  "tense|L18N11647|con": {
+   "task": "tense",
+   "effect": 0.0025066137313842773,
+   "by_class": {
+    "past": 0.005149038214432566,
+    "present": 0.0007753701045595366
+   },
+   "sign_agree": 0.5833333333333334,
+   "ctrl_max": 0.0014204879601796467,
+   "blank_before": 0.00031515648918064204,
+   "blank_after": 0.0003150851514917008,
+   "confirmed": false
+  },
+  "tense|L18N16587|con": {
+   "task": "tense",
+   "effect": 0.0020097394784291587,
+   "by_class": {
+    "past": 0.002222889348080284,
+    "present": 0.0018700895638301455
+   },
+   "sign_agree": 0.5625,
+   "ctrl_max": 0.0014204879601796467,
+   "blank_before": 0.00031515648918064204,
+   "blank_after": 0.00031606627277961746,
+   "confirmed": false
+  },
+  "tense|L19N3992|con": {
+   "task": "tense",
+   "effect": 0.0008590420087178549,
+   "by_class": {
+    "past": 0.0022758935627184415,
+    "present": -6.924004390321928e-05
+   },
+   "sign_agree": 0.4791666666666667,
+   "ctrl_max": 0.0014204879601796467,
+   "blank_before": 0.00031515648918064204,
+   "blank_after": 0.00031160070200660545,
+   "confirmed": false
+  },
+  "tense|L19N141|con": {
+   "task": "tense",
+   "effect": 0.002921919027964274,
+   "by_class": {
+    "past": 0.007359103152626439,
+    "present": 1.479839456492457e-05
+   },
+   "sign_agree": 0.5208333333333334,
+   "ctrl_max": 0.0014204879601796467,
+   "blank_before": 0.00031515648918064204,
+   "blank_after": 0.0003146290701382763,
+   "confirmed": false
+  },
+  "tense|L38N6569|dla": {
+   "task": "tense",
+   "effect": -0.059196273485819496,
+   "by_class": {
+    "past": 0.04037207051327354,
+    "present": -0.12443070576108735
+   },
+   "sign_agree": 0.625,
+   "ctrl_max": 0.0014204879601796467,
+   "blank_before": 0.00031515648918064204,
+   "blank_after": 0.0003307154484050538,
+   "confirmed": false
+  },
+  "tense|L38N14037|dla": {
+   "task": "tense",
+   "effect": -0.0006338357925415039,
+   "by_class": {
+    "past": -0.3445238063209935,
+    "present": 0.2246733862778236
+   },
+   "sign_agree": 0.6041666666666666,
+   "ctrl_max": 0.0014204879601796467,
+   "blank_before": 0.00031515648918064204,
+   "blank_after": 0.0003131990503698982,
+   "confirmed": true
+  },
+  "tense|L39N2368|dla": {
+   "task": "tense",
+   "effect": -0.2016881008942922,
+   "by_class": {
+    "past": -0.4035504742672569,
+    "present": -0.06943344247752223
+   },
+   "sign_agree": 0.8958333333333334,
+   "ctrl_max": 0.0014204879601796467,
+   "blank_before": 0.00031515648918064204,
+   "blank_after": 0.0003289068034047678,
+   "confirmed": true
+  },
+  "tense|L39N6665|dla": {
+   "task": "tense",
+   "effect": -0.23860525091489157,
+   "by_class": {
+    "past": 0.009504970751310649,
+    "present": -0.4011602237306792
+   },
+   "sign_agree": 0.875,
+   "ctrl_max": 0.0014204879601796467,
+   "blank_before": 0.00031515648918064204,
+   "blank_after": 0.0004135449847323021,
+   "confirmed": true
+  },
+  "plural_after_num|L19N10643|con": {
+   "task": "plural_after_num",
+   "effect": -0.0015530188878377278,
+   "by_class": {
+    "sg": -0.0013822555541992188,
+    "pl": -0.0017386312070100205
+   },
+   "sign_agree": 0.7083333333333334,
+   "ctrl_max": 0.0002899368604024251,
+   "blank_before": 0.0034972916951877173,
+   "blank_after": 0.003500000391189436,
+   "confirmed": false
+  },
+  "plural_after_num|L19N2172|con": {
+   "task": "plural_after_num",
+   "effect": -0.00031116604804992676,
+   "by_class": {
+    "sg": -0.00072357177734375,
+    "pl": 0.00013710104900857678
+   },
+   "sign_agree": 0.4583333333333333,
+   "ctrl_max": 0.0002899368604024251,
+   "blank_before": 0.0034972916951877173,
+   "blank_after": 0.003485489029875074,
+   "confirmed": false
+  },
+  "plural_after_num|L34N9524|dla": {
+   "task": "plural_after_num",
+   "effect": -0.08377551039059956,
+   "by_class": {
+    "sg": -0.06122404098510742,
+    "pl": -0.10828797713569972
+   },
+   "sign_agree": 0.8125,
+   "ctrl_max": 0.0002899368604024251,
+   "blank_before": 0.0034972916951877173,
+   "blank_after": 0.003498851295489658,
+   "confirmed": false
+  },
+  "plural_after_num|L35N10709|dla": {
+   "task": "plural_after_num",
+   "effect": 0.003569275140762329,
+   "by_class": {
+    "sg": -0.003996829986572265,
+    "pl": 0.01179330245308254
+   },
+   "sign_agree": 0.5208333333333334,
+   "ctrl_max": 0.0002899368604024251,
+   "blank_before": 0.0034972916951877173,
+   "blank_after": 0.0034979129949685253,
+   "confirmed": false
+  },
+  "plural_after_num|L36N7814|con": {
+   "task": "plural_after_num",
+   "effect": -3.0279159545898438e-05,
+   "by_class": {
+    "sg": -3.658294677734375e-05,
+    "pl": -2.3427216903023098e-05
+   },
+   "sign_agree": 0.75,
+   "ctrl_max": 0.0002899368604024251,
+   "blank_before": 0.0034972916951877173,
+   "blank_after": 0.0034972354706042097,
+   "confirmed": false
+  },
+  "plural_after_num|L38N16212|dla": {
+   "task": "plural_after_num",
+   "effect": 0.05170675118764242,
+   "by_class": {
+    "sg": -0.01921649932861328,
+    "pl": 0.1287972408792247
+   },
+   "sign_agree": 0.4791666666666667,
+   "ctrl_max": 0.0002899368604024251,
+   "blank_before": 0.0034972916951877173,
+   "blank_after": 0.003473699227849162,
+   "confirmed": false
+  },
+  "plural_after_num|L38N8046|dla": {
+   "task": "plural_after_num",
+   "effect": -0.1820845603942871,
+   "by_class": {
+    "sg": -0.12184268951416016,
+    "pl": -0.2475648548292077
+   },
+   "sign_agree": 0.9583333333333334,
+   "ctrl_max": 0.0002899368604024251,
+   "blank_before": 0.0034972916951877173,
+   "blank_after": 0.0035125639024803,
+   "confirmed": false
+  },
+  "plural_after_num|L38N9877|con": {
+   "task": "plural_after_num",
+   "effect": 2.6474396387736004e-05,
+   "by_class": {
+    "sg": -7.450103759765625e-05,
+    "pl": 0.00013623030289359715
+   },
+   "sign_agree": 0.5833333333333334,
+   "ctrl_max": 0.0002899368604024251,
+   "blank_before": 0.0034972916951877173,
+   "blank_after": 0.0034972729596726517,
+   "confirmed": false
+  },
+  "antonym|L34N16805|dla": {
+   "task": "antonym",
+   "effect": -0.0013971726099650066,
+   "by_class": {
+    "closed": -0.0004992485046386719,
+    "down": -0.011571645736694336,
+    "after": -0.003183603286743164,
+    "light": -0.0015974044799804688,
+    "dead": -7.62939453125e-06,
+    "dry": 0.006461143493652344,
+    "bottom": -0.0007264614105224609,
+    "below": 0.00037097930908203125,
+    "end": -0.0013768672943115234,
+    "bad": -0.0025625228881835938,
+    "cold": -0.0016951560974121094,
+    "empty": -0.000377655029296875
+   },
+   "sign_agree": 0.7708333333333334,
+   "ctrl_max": 0.0022093753019968667,
+   "blank_before": 0.04865120234899223,
+   "blank_after": 0.04866862987789015,
+   "confirmed": false
+  },
+  "antonym|L35N13521|dla": {
+   "task": "antonym",
+   "effect": -0.003921677668889363,
+   "by_class": {
+    "closed": -0.007311105728149414,
+    "down": -0.0001575946807861328,
+    "after": -0.0036826133728027344,
+    "light": -0.014616847038269043,
+    "dead": 2.1457672119140625e-06,
+    "dry": 0.0002205371856689453,
+    "bottom": -0.0006153583526611328,
+    "below": -0.020835161209106445,
+    "end": -0.00015664100646972656,
+    "bad": -0.0001423358917236328,
+    "cold": -0.000316619873046875,
+    "empty": 0.0005514621734619141
+   },
+   "sign_agree": 0.4166666666666667,
+   "ctrl_max": 0.0022093753019968667,
+   "blank_before": 0.04865120234899223,
+   "blank_after": 0.04863284551538527,
+   "confirmed": false
+  },
+  "antonym|L35N1112|dla": {
+   "task": "antonym",
+   "effect": -0.0016381541887919109,
+   "by_class": {
+    "closed": 7.486343383789062e-05,
+    "down": -0.0006208419799804688,
+    "after": -0.000110626220703125,
+    "light": -7.62939453125e-05,
+    "dead": -0.01088857650756836,
+    "dry": 0.0014104843139648438,
+    "bottom": -0.008537054061889648,
+    "below": 5.555152893066406e-05,
+    "end": 0.0005097389221191406,
+    "bad": -0.0010025501251220703,
+    "cold": 0.0005199909210205078,
+    "empty": -0.0009925365447998047
+   },
+   "sign_agree": 0.4791666666666667,
+   "ctrl_max": 0.0022093753019968667,
+   "blank_before": 0.04865120234899223,
+   "blank_after": 0.04863115741560856,
+   "confirmed": false
+  },
+  "antonym|L37N17198|dla": {
+   "task": "antonym",
+   "effect": 0.014380176862080893,
+   "by_class": {
+    "closed": -0.00017690658569335938,
+    "down": 0.00019407272338867188,
+    "after": -4.649162292480469e-05,
+    "light": -0.0032749176025390625,
+    "dead": 0.0037806034088134766,
+    "dry": -0.007198810577392578,
+    "bottom": 3.5762786865234375e-06,
+    "below": 1.049041748046875e-05,
+    "end": 5.4836273193359375e-05,
+    "bad": -0.0014216899871826172,
+    "cold": 0.05840110778808594,
+    "empty": 0.12223625183105469
+   },
+   "sign_agree": 0.4791666666666667,
+   "ctrl_max": 0.0022093753019968667,
+   "blank_before": 0.04865120234899223,
+   "blank_after": 0.04873126978054643,
+   "confirmed": false
+  },
+  "language|L33N3567|dla": {
+   "task": "language",
+   "effect": 0.0063962588707606,
+   "by_class": {
+    "Spanish": -0.0008649826049804688,
+    "German": 0.0006689071655273437,
+    "Chinese": -0.0027776718139648437,
+    "Armenian": 0.08234806060791015,
+    "Arabic": -0.01087641716003418,
+    "Croatian": -0.0008578300476074219,
+    "French": -0.0051136016845703125,
+    "English": 0.0017333984375,
+    "Dutch": -0.002037644386291504,
+    "Greek": -0.0015320777893066406
+   },
+   "sign_agree": 0.3541666666666667,
+   "ctrl_max": 0.0010359932978947957,
+   "blank_before": 0.03820651108010983,
+   "blank_after": 0.03821125560595343,
+   "confirmed": false
+  },
+  "language|L36N14325|dla": {
+   "task": "language",
+   "effect": -0.012747620542844137,
+   "by_class": {
+    "Spanish": -0.09372119903564453,
+    "German": -3.814697265625e-07,
+    "Chinese": -0.008214187622070313,
+    "Armenian": -0.013795280456542968,
+    "Arabic": -0.002618551254272461,
+    "Croatian": -0.0002762794494628906,
+    "French": 0.0009317398071289062,
+    "English": -0.001853179931640625,
+    "Dutch": -0.0049408674240112305,
+    "Greek": 0.0014035701751708984
+   },
+   "sign_agree": 0.5833333333333334,
+   "ctrl_max": 0.0010359932978947957,
+   "blank_before": 0.03820651108010983,
+   "blank_after": 0.03802585460167999,
+   "confirmed": false
+  },
+  "language|L39N11407|dla": {
+   "task": "language",
+   "effect": 0.06445762018362682,
+   "by_class": {
+    "Spanish": 0.5687431335449219,
+    "German": 0.002056884765625,
+    "Chinese": 0.009015083312988281,
+    "Armenian": 0.007380485534667969,
+    "Arabic": 0.0008799076080322265,
+    "Croatian": 0.000885009765625,
+    "French": -0.00014896392822265624,
+    "English": 0.021100997924804688,
+    "Dutch": 0.011042356491088867,
+    "Greek": 5.841255187988281e-05
+   },
+   "sign_agree": 0.7708333333333334,
+   "ctrl_max": 0.0010359932978947957,
+   "blank_before": 0.03820651108010983,
+   "blank_after": 0.03669154867141818,
+   "confirmed": true
+  },
+  "language|L39N15859|dla": {
+   "task": "language",
+   "effect": 0.11800197760264079,
+   "by_class": {
+    "Spanish": 1.119232177734375,
+    "German": 6.7138671875e-05,
+    "Chinese": 0.0018787384033203125,
+    "Armenian": 0.005083274841308594,
+    "Arabic": 0.00014896392822265624,
+    "Croatian": 0.00010004043579101563,
+    "French": -0.0008546829223632813,
+    "English": 0.006733322143554687,
+    "Dutch": 0.0020505189895629883,
+    "Greek": -0.0015130043029785156
+   },
+   "sign_agree": 0.6041666666666666,
+   "ctrl_max": 0.0010359932978947957,
+   "blank_before": 0.03820651108010983,
+   "blank_after": 0.03571590525098145,
+   "confirmed": true
+  },
+  "color|L33N8271|dla": {
+   "task": "color",
+   "effect": -0.19341714680194855,
+   "by_class": {
+    "green": -0.17747058868408203,
+    "brown": 0.07219114303588867,
+    "red": -0.4843844837612576,
+    "yellow": -1.1731529235839844,
+    "white": 0.1456157684326172,
+    "orange": 0.3550607204437256,
+    "black": -0.02613239288330078,
+    "blue": -0.004442095756530762
+   },
+   "sign_agree": 0.5416666666666666,
+   "ctrl_max": 0.0006784225503603617,
+   "blank_before": 0.018326936609810218,
+   "blank_after": 0.018210140813607723,
+   "confirmed": true
+  },
+  "color|L34N9998|dla": {
+   "task": "color",
+   "effect": -0.43651818732420605,
+   "by_class": {
+    "green": -0.32165846824645994,
+    "brown": -0.011244583129882812,
+    "red": -0.10334889094034831,
+    "yellow": -0.11279220581054687,
+    "white": -3.199224090576172,
+    "orange": -0.033830118179321286,
+    "black": -0.06244335174560547,
+    "blue": 0.07288086414337158
+   },
+   "sign_agree": 0.5,
+   "ctrl_max": 0.0006784225503603617,
+   "blank_before": 0.018326936609810218,
+   "blank_after": 0.020732429654647905,
+   "confirmed": true
+  },
+  "color|L34N7339|dla": {
+   "task": "color",
+   "effect": -0.23438253005345663,
+   "by_class": {
+    "green": 0.0026838183403015137,
+    "brown": -0.00691986083984375,
+    "red": -0.049712181091308594,
+    "yellow": -1.2824832916259765,
+    "white": -0.0027400970458984373,
+    "orange": -0.146325945854187,
+    "black": -0.04537258148193359,
+    "blue": -0.8526452779769897
+   },
+   "sign_agree": 0.5625,
+   "ctrl_max": 0.0006784225503603617,
+   "blank_before": 0.018326936609810218,
+   "blank_after": 0.01822754950262606,
+   "confirmed": true
+  },
+  "color|L34N8362|dla": {
+   "task": "color",
+   "effect": -0.16903720299402872,
+   "by_class": {
+    "green": -0.31110267639160155,
+    "brown": -0.09634943008422851,
+    "red": 0.023920589023166232,
+    "yellow": -0.17521839141845702,
+    "white": 0.004841041564941406,
+    "orange": 0.20842933654785156,
+    "black": -0.05444183349609375,
+    "blue": -1.163586974143982
+   },
+   "sign_agree": 0.5833333333333334,
+   "ctrl_max": 0.0006784225503603617,
+   "blank_before": 0.018326936609810218,
+   "blank_after": 0.018740916799288243,
+   "confirmed": true
+  },
+  "emotion|L19N10643|con": {
+   "task": "emotion",
+   "effect": -0.0043722887833913164,
+   "by_class": {
+    "happy": -0.0032741626103719077,
+    "sad": -0.005470414956410726
+   },
+   "sign_agree": 0.8333333333333334,
+   "ctrl_max": 0.00047916173934936523,
+   "blank_before": 0.09726846462581307,
+   "blank_after": 0.09744064490466069,
+   "confirmed": false
+  },
+  "emotion|L32N13225|dla": {
+   "task": "emotion",
+   "effect": -0.23901748657226562,
+   "by_class": {
+    "happy": -0.8347313602765402,
+    "sad": 0.35669638713200885
+   },
+   "sign_agree": 0.5,
+   "ctrl_max": 0.00047916173934936523,
+   "blank_before": 0.09726846462581307,
+   "blank_after": 0.09947406690722953,
+   "confirmed": true
+  },
+  "emotion|L34N16847|dla": {
+   "task": "emotion",
+   "effect": -0.4494791279236476,
+   "by_class": {
+    "happy": 0.0317159096399943,
+    "sad": -0.9306741654872894
+   },
+   "sign_agree": 0.7083333333333334,
+   "ctrl_max": 0.00047916173934936523,
+   "blank_before": 0.09726846462581307,
+   "blank_after": 0.09889892108427982,
+   "confirmed": true
+  },
+  "emotion|L34N10669|con": {
+   "task": "emotion",
+   "effect": -0.0010887781778971355,
+   "by_class": {
+    "happy": -0.002497255802154541,
+    "sad": 0.0003196994463602702
+   },
+   "sign_agree": 0.5,
+   "ctrl_max": 0.00047916173934936523,
+   "blank_before": 0.09726846462581307,
+   "blank_after": 0.0972847690184911,
+   "confirmed": false
+  },
+  "emotion|L35N12154|con": {
+   "task": "emotion",
+   "effect": -0.0003997981548309326,
+   "by_class": {
+    "happy": -0.0003123283386230469,
+    "sad": -0.00048726797103881836
+   },
+   "sign_agree": 0.9166666666666666,
+   "ctrl_max": 0.00047916173934936523,
+   "blank_before": 0.09726846462581307,
+   "blank_after": 0.09727694179552297,
+   "confirmed": false
+  },
+  "emotion|L35N1936|con": {
+   "task": "emotion",
+   "effect": 0.00014147162437438965,
+   "by_class": {
+    "happy": 0.00032716989517211914,
+    "sad": -4.4226646423339844e-05
+   },
+   "sign_agree": 0.5625,
+   "ctrl_max": 0.00047916173934936523,
+   "blank_before": 0.09726846462581307,
+   "blank_after": 0.09726729290559888,
+   "confirmed": false
+  },
+  "emotion|L39N9615|dla": {
+   "task": "emotion",
+   "effect": 0.3678334554036458,
+   "by_class": {
+    "happy": 0.7298374176025391,
+    "sad": 0.0058294932047526045
+   },
+   "sign_agree": 0.875,
+   "ctrl_max": 0.00047916173934936523,
+   "blank_before": 0.09726846462581307,
+   "blank_after": 0.09060043293963342,
+   "confirmed": true
+  },
+  "emotion|L39N8830|dla": {
+   "task": "emotion",
+   "effect": 0.6433880825837454,
+   "by_class": {
+    "happy": -0.008670667807261149,
+    "sad": 1.2954468329747517
+   },
+   "sign_agree": 0.5416666666666666,
+   "ctrl_max": 0.00047916173934936523,
+   "blank_before": 0.09726846462581307,
+   "blank_after": 0.07535254726341616,
+   "confirmed": true
+  },
+  "sva_has|L0N10584|con": {
+   "task": "sva_has",
+   "effect": 0.03991171717643738,
+   "by_class": {
+    "pl": -0.0005225034860464243,
+    "sg": 0.08769761432300914
+   },
+   "sign_agree": 0.625,
+   "ctrl_max": 6.916125615437825e-05,
+   "blank_before": 0.002643085494734502,
+   "blank_after": 0.0026897784327957197,
+   "confirmed": false
+  },
+  "sva_has|L29N12520|con": {
+   "task": "sva_has",
+   "effect": 0.002234766880671183,
+   "by_class": {
+    "pl": 0.0030989922009981596,
+    "sg": 0.0012134096839211204
+   },
+   "sign_agree": 0.8333333333333334,
+   "ctrl_max": 6.916125615437825e-05,
+   "blank_before": 0.002643085494734502,
+   "blank_after": 0.0026426647730962336,
+   "confirmed": false
+  },
+  "sva_has|L29N13317|con": {
+   "task": "sva_has",
+   "effect": 0.0009062091509501139,
+   "by_class": {
+    "pl": 0.0022017222184401294,
+    "sg": -0.0006248517469926314
+   },
+   "sign_agree": 0.5833333333333334,
+   "ctrl_max": 6.916125615437825e-05,
+   "blank_before": 0.002643085494734502,
+   "blank_after": 0.002640501914659884,
+   "confirmed": false
+  },
+  "sva_has|L35N7461|dla": {
+   "task": "sva_has",
+   "effect": -0.1016638974348704,
+   "by_class": {
+    "pl": -0.13831009314610407,
+    "sg": -0.058354757048866966
+   },
+   "sign_agree": 1.0,
+   "ctrl_max": 6.916125615437825e-05,
+   "blank_before": 0.002643085494734502,
+   "blank_after": 0.0026568743402701025,
+   "confirmed": false
+  },
+  "sva_has|L37N10222|con": {
+   "task": "sva_has",
+   "effect": 0.0004078199466069539,
+   "by_class": {
+    "pl": -0.000619659057030311,
+    "sg": 0.0016221133145419035
+   },
+   "sign_agree": 0.5208333333333334,
+   "ctrl_max": 6.916125615437825e-05,
+   "blank_before": 0.002643085494734502,
+   "blank_after": 0.0026434611606115745,
+   "confirmed": false
+  },
+  "sva_has|L38N2065|dla": {
+   "task": "sva_has",
+   "effect": -0.13988834619522095,
+   "by_class": {
+    "pl": -0.032852768898010254,
+    "sg": -0.26638493754646997
+   },
+   "sign_agree": 0.9791666666666666,
+   "ctrl_max": 6.916125615437825e-05,
+   "blank_before": 0.002643085494734502,
+   "blank_after": 0.0026587970120696505,
+   "confirmed": true
+  },
+  "sva_has|L38N15699|dla": {
+   "task": "sva_has",
+   "effect": -0.12850954631964365,
+   "by_class": {
+    "pl": -0.02768362485445463,
+    "sg": -0.24766745350577615
+   },
+   "sign_agree": 0.75,
+   "ctrl_max": 6.916125615437825e-05,
+   "blank_before": 0.002643085494734502,
+   "blank_after": 0.0026419234282002435,
+   "confirmed": false
+  },
+  "sva_has|L38N26|dla": {
+   "task": "sva_has",
+   "effect": -0.23756377895673117,
+   "by_class": {
+    "pl": -0.41360859687511736,
+    "sg": -0.029510812325911087
+   },
+   "sign_agree": 1.0,
+   "ctrl_max": 6.916125615437825e-05,
+   "blank_before": 0.002643085494734502,
+   "blank_after": 0.0026217927185522663,
+   "confirmed": true
+  },
+  "gender_noun_pronoun|L12N899|con": {
+   "task": "gender_noun_pronoun",
+   "effect": 0.0002614458401997884,
+   "by_class": {
+    "female": -0.0001568748400761531,
+    "male": 0.0007558248259804466
+   },
+   "sign_agree": 0.6875,
+   "ctrl_max": 0.00018647809823354086,
+   "blank_before": 0.005787244089636563,
+   "blank_after": 0.005785957851306496,
+   "confirmed": false
+  },
+  "gender_noun_pronoun|L33N8522|con": {
+   "task": "gender_noun_pronoun",
+   "effect": 0.016240763167540233,
+   "by_class": {
+    "female": 0.017670677258418158,
+    "male": 0.014550864696502686
+   },
+   "sign_agree": 0.9791666666666666,
+   "ctrl_max": 0.00018647809823354086,
+   "blank_before": 0.005787244089636563,
+   "blank_after": 0.005782897305834922,
+   "confirmed": false
+  },
+  "gender_noun_pronoun|L33N6670|con": {
+   "task": "gender_noun_pronoun",
+   "effect": 0.0014889587958653767,
+   "by_class": {
+    "female": 0.005206947143261249,
+    "male": -0.0029050274328752
+   },
+   "sign_agree": 0.6666666666666666,
+   "ctrl_max": 0.00018647809823354086,
+   "blank_before": 0.005787244089636563,
+   "blank_after": 0.0057825479216262465,
+   "confirmed": false
+  },
+  "gender_noun_pronoun|L33N9995|con": {
+   "task": "gender_noun_pronoun",
+   "effect": 0.0005632067720095316,
+   "by_class": {
+    "female": 3.6487212547889125e-05,
+    "male": 0.0011856935241005638
+   },
+   "sign_agree": 0.7291666666666666,
+   "ctrl_max": 0.00018647809823354086,
+   "blank_before": 0.005787244089636563,
+   "blank_after": 0.005786235570970651,
+   "confirmed": false
+  },
+  "gender_noun_pronoun|L34N12620|dla": {
+   "task": "gender_noun_pronoun",
+   "effect": 0.22852384795745215,
+   "by_class": {
+    "female": 0.25637214917403,
+    "male": 0.19561221924695102
+   },
+   "sign_agree": 0.875,
+   "ctrl_max": 0.00018647809823354086,
+   "blank_before": 0.005787244089636563,
+   "blank_after": 0.00575255545663822,
+   "confirmed": true
+  },
+  "gender_noun_pronoun|L35N11554|dla": {
+   "task": "gender_noun_pronoun",
+   "effect": -0.19128982971111932,
+   "by_class": {
+    "female": -0.2761917985402621,
+    "male": -0.09095113927667792
+   },
+   "sign_agree": 0.9583333333333334,
+   "ctrl_max": 0.00018647809823354086,
+   "blank_before": 0.005787244089636563,
+   "blank_after": 0.005860978295459063,
+   "confirmed": true
+  },
+  "gender_noun_pronoun|L38N16840|dla": {
+   "task": "gender_noun_pronoun",
+   "effect": -0.054940136770407356,
+   "by_class": {
+    "female": -0.17257676216272208,
+    "male": 0.08408496596596458
+   },
+   "sign_agree": 0.5,
+   "ctrl_max": 0.00018647809823354086,
+   "blank_before": 0.005787244089636563,
+   "blank_after": 0.0057764409721130505,
+   "confirmed": false
+  },
+  "gender_noun_pronoun|L39N12390|dla": {
+   "task": "gender_noun_pronoun",
+   "effect": 0.5812469671169916,
+   "by_class": {
+    "female": 0.8977288420383747,
+    "male": 0.2072229331189936
+   },
+   "sign_agree": 0.8958333333333334,
+   "ctrl_max": 0.00018647809823354086,
+   "blank_before": 0.005787244089636563,
+   "blank_after": 0.004891556107395445,
+   "confirmed": true
+  }
+ },
+ "seconds": 29881.18963074684,
+ "split_mode": "hash",
+ "battery_version": 3,
+ "split_info": {
+  "tense": {
+   "n_fit": 48,
+   "n_test": 48,
+   "fit_blocks": [
+    "clean",
+    "cook",
+    "fix",
+    "help",
+    "kick",
+    "laugh",
+    "learn",
+    "look",
+    "paint",
+    "play",
+    "pull",
+    "start",
+    "turn",
+    "wait",
+    "work"
+   ],
+   "test_blocks": [
+    "call",
+    "climb",
+    "jump",
+    "listen",
+    "open",
+    "push",
+    "talk",
+    "visit",
+    "walk",
+    "watch"
+   ],
+   "shared_blocks": [],
+   "test_rows_from_FIT_hash": 0
+  },
+  "plural_after_num": {
+   "n_fit": 48,
+   "n_test": 48,
+   "fit_blocks": [
+    "bike",
+    "bird",
+    "book",
+    "box",
+    "car",
+    "card",
+    "cat",
+    "coin",
+    "key",
+    "nut",
+    "shell",
+    "ship",
+    "shoe",
+    "toy"
+   ],
+   "test_blocks": [
+    "apple",
+    "ball",
+    "chair",
+    "cup",
+    "dog",
+    "egg",
+    "flower",
+    "pen",
+    "plant",
+    "stone"
+   ],
+   "shared_blocks": [],
+   "test_rows_from_FIT_hash": 0
+  },
+  "antonym": {
+   "n_fit": 48,
+   "n_test": 48,
+   "fit_blocks": [
+    "always",
+    "big",
+    "black",
+    "buy",
+    "dark",
+    "deep",
+    "early",
+    "east",
+    "fast",
+    "first",
+    "happy",
+    "hard",
+    "high",
+    "inside",
+    "long",
+    "loud",
+    "love",
+    "more",
+    "near",
+    "north",
+    "old",
+    "push",
+    "rich",
+    "strong",
+    "thick",
+    "win"
+   ],
+   "test_blocks": [
+    "above",
+    "alive",
+    "before",
+    "begin",
+    "full",
+    "good",
+    "heavy",
+    "hot",
+    "open",
+    "top",
+    "up",
+    "wet"
+   ],
+   "shared_blocks": [],
+   "test_rows_from_FIT_hash": 0
+  },
+  "language": {
+   "n_fit": 48,
+   "n_test": 48,
+   "fit_blocks": [
+    "Argentina",
+    "Austria",
+    "Chile",
+    "Iceland",
+    "India",
+    "Iran",
+    "Ireland",
+    "Israel",
+    "Italy",
+    "Japan",
+    "Korea",
+    "Malaysia",
+    "Peru",
+    "Poland",
+    "Portugal",
+    "Romania",
+    "Russia",
+    "Serbia",
+    "Sweden",
+    "Thailand",
+    "Turkey",
+    "Ukraine",
+    "Vietnam"
+   ],
+   "test_blocks": [
+    "Armenia",
+    "China",
+    "Croatia",
+    "Egypt",
+    "England",
+    "France",
+    "Germany",
+    "Greece",
+    "Netherlands",
+    "Spain"
+   ],
+   "shared_blocks": [],
+   "test_rows_from_FIT_hash": 0
+  },
+  "color": {
+   "n_fit": 48,
+   "n_test": 48,
+   "fit_blocks": [
+    "ash",
+    "banana",
+    "butter",
+    "carrot",
+    "cherry",
+    "chocolate",
+    "coal",
+    "emerald",
+    "ivory",
+    "lavender",
+    "lettuce",
+    "lime",
+    "night",
+    "orange",
+    "ruby",
+    "sapphire",
+    "sky",
+    "snow",
+    "strawberry",
+    "sun"
+   ],
+   "test_blocks": [
+    "blood",
+    "charcoal",
+    "grass",
+    "leaf",
+    "lemon",
+    "milk",
+    "mud",
+    "ocean",
+    "pumpkin",
+    "tomato"
+   ],
+   "shared_blocks": [],
+   "test_rows_from_FIT_hash": 0
+  },
+  "emotion": {
+   "n_fit": 48,
+   "n_test": 48,
+   "fit_blocks": [
+    "broke his leg",
+    "crashed the car",
+    "failed the test",
+    "found a puppy",
+    "got a new bike",
+    "lost the game",
+    "met an old friend",
+    "missed the train",
+    "passed the exam",
+    "won the lottery"
+   ],
+   "test_blocks": [
+    "dropped the cake",
+    "fixed the car",
+    "got a promotion",
+    "lost her keys",
+    "lost the money",
+    "lost the wallet",
+    "missed the party",
+    "received a gift",
+    "won the award",
+    "won the race"
+   ],
+   "shared_blocks": [],
+   "test_rows_from_FIT_hash": 0
+  },
+  "sva_has": {
+   "n_fit": 48,
+   "n_test": 48,
+   "fit_blocks": [
+    "author",
+    "baker",
+    "banker",
+    "boxer",
+    "broker",
+    "child",
+    "clerk",
+    "coach",
+    "composer",
+    "cook",
+    "cyclist",
+    "dancer",
+    "designer",
+    "doctor",
+    "driver",
+    "engineer",
+    "farmer",
+    "friend",
+    "guard",
+    "hiker",
+    "inspector",
+    "juror",
+    "librarian",
+    "man",
+    "manager",
+    "merchant",
+    "miner",
+    "nurse",
+    "painter",
+    "pilot",
+    "potter",
+    "professor",
+    "reporter",
+    "runner",
+    "scholar",
+    "singer",
+    "soldier",
+    "teacher",
+    "trainer",
+    "visitor",
+    "worker"
+   ],
+   "test_blocks": [
+    "bishop",
+    "boy",
+    "climber",
+    "diver",
+    "editor",
+    "gardener",
+    "girl",
+    "hunter",
+    "knight",
+    "lawyer",
+    "neighbor",
+    "officer",
+    "player",
+    "student",
+    "swimmer",
+    "tourist",
+    "woman",
+    "writer"
+   ],
+   "shared_blocks": [],
+   "test_rows_from_FIT_hash": 0
+  },
+  "gender_noun_pronoun": {
+   "n_fit": 48,
+   "n_test": 48,
+   "fit_blocks": [
+    "actress",
+    "aunt",
+    "boy",
+    "bride",
+    "brother",
+    "cock",
+    "daddy",
+    "daughter",
+    "doe",
+    "gal",
+    "gentleman",
+    "girl",
+    "groom",
+    "guy",
+    "hen",
+    "king",
+    "lady",
+    "male",
+    "man",
+    "nephew",
+    "nun",
+    "prince",
+    "queen",
+    "sister",
+    "son",
+    "spokesman",
+    "spokeswoman",
+    "stag",
+    "wife",
+    "woman"
+   ],
+   "test_blocks": [
+    "actor",
+    "father",
+    "female",
+    "grandfather",
+    "grandmother",
+    "husband",
+    "mommy",
+    "monk",
+    "mother",
+    "niece",
+    "princess",
+    "uncle",
+    "waiter",
+    "waitress"
+   ],
+   "shared_blocks": [],
+   "test_rows_from_FIT_hash": 0
+  }
+ },
+ "K": 4,
+ "n_ctrl": 5,
+ "per_task": 48
+}

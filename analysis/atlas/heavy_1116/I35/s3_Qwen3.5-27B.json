@@ -1,0 +1,49 @@
+{
+ "model": "Qwen3.5-27B",
+ "n_layers": 4,
+ "vocab_subset": 271,
+ "rows": [
+  {
+   "maxdiff": 4.291534423828125e-06,
+   "argmax_same": true
+  },
+  {
+   "maxdiff": 3.5762786865234375e-06,
+   "argmax_same": true
+  },
+  {
+   "maxdiff": 3.814697265625e-06,
+   "argmax_same": true
+  },
+  {
+   "maxdiff": 5.245208740234375e-06,
+   "argmax_same": true
+  }
+ ],
+ "tol": 0.01,
+ "run_variants_maxdiff": 9.5367431640625e-07,
+ "sa_capture_diff": 0.0,
+ "sa_hidden_maxdiff": 0.0,
+ "variants": [
+  [
+   "s3",
+   "gdn",
+   {
+    "0": [
+     5
+    ]
+   }
+  ],
+  [
+   "s3",
+   "full",
+   {
+    "3": [
+     7
+    ]
+   }
+  ]
+ ],
+ "PASS": true,
+ "code_sha_stream": "4de1320844a7317e8687170c5308750cc52fc8cb2fb2f0b0189e1d12ab6eee61"
+}

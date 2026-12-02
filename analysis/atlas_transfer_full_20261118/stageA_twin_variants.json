@@ -1,0 +1,201 @@
+{
+ "status": "POST HOC",
+ "script": "analysis/atlas_transfer_full_20261118/stageA_twin_variants.py",
+ "pairs": {
+  "Qwen2.5_14B_to_32B": {
+   "variants": {
+    "a_old": {
+     "n_mapped": 15,
+     "hits": 3,
+     "n_C": 12,
+     "recall": 0.25,
+     "recovered": [
+      "color|L62N3560",
+      "gender_noun_pronoun|L63N8413",
+      "sva_has|L63N6806"
+     ]
+    },
+    "b_old_twin": {
+     "n_mapped": 30,
+     "hits": 5,
+     "n_C": 12,
+     "recall": 0.4166666666666667,
+     "recovered": [
+      "color|L62N3560",
+      "emotion|L54N18284",
+      "emotion|L62N16794",
+      "gender_noun_pronoun|L63N8413",
+      "sva_has|L63N6806"
+     ]
+    },
+    "c_plus_unconfirmed": {
+     "n_mapped": 128,
+     "hits": 6,
+     "n_C": 12,
+     "recall": 0.5,
+     "recovered": [
+      "color|L62N3560",
+      "emotion|L54N18284",
+      "emotion|L62N16794",
+      "gender_noun_pronoun|L63N8413",
+      "sva_has|L63N6806",
+      "tense|L62N18229"
+     ]
+    }
+   },
+   "missed_under_b": [
+    {
+     "task": "color",
+     "neuron": "L62N3839",
+     "effect": 0.2101814200480779,
+     "slot": "old",
+     "parent_index": [
+      "L46N3839"
+     ],
+     "cls": "index not among parent candidates"
+    },
+    {
+     "task": "tense",
+     "neuron": "L62N18229",
+     "effect": -0.17546475927035013,
+     "slot": "twin",
+     "parent_index": [
+      "L46N4405"
+     ],
+     "cls": "parent candidate, not confirmed"
+    },
+    {
+     "task": "sva_has",
+     "neuron": "L63N12529",
+     "effect": 0.16662480433781943,
+     "slot": "old",
+     "parent_index": [
+      "L47N12529"
+     ],
+     "cls": "index not among parent candidates"
+    },
+    {
+     "task": "language",
+     "neuron": "L63N1423",
+     "effect": 0.09778593480587006,
+     "slot": "old",
+     "parent_index": [
+      "L47N1423"
+     ],
+     "cls": "index not among parent candidates"
+    },
+    {
+     "task": "color",
+     "neuron": "L62N22045",
+     "effect": 0.09037001430988312,
+     "slot": "twin",
+     "parent_index": [
+      "L46N8221"
+     ],
+     "cls": "index not among parent candidates"
+    },
+    {
+     "task": "emotion",
+     "neuron": "L55N9568",
+     "effect": -0.06851681570212047,
+     "slot": "old",
+     "parent_index": [
+      "L39N9568"
+     ],
+     "cls": "index not among parent candidates"
+    },
+    {
+     "task": "language",
+     "neuron": "L59N10465",
+     "effect": -0.051056794822216034,
+     "slot": "old",
+     "parent_index": [
+      "L43N10465"
+     ],
+     "cls": "index not among parent candidates"
+    }
+   ]
+  },
+  "Qwen3_14B_to_32B": {
+   "variants": {
+    "a_old": {
+     "n_mapped": 18,
+     "hits": 13,
+     "n_C": 15,
+     "recall": 0.8666666666666667,
+     "recovered": [
+      "color|L57N8271",
+      "color|L58N7339",
+      "color|L58N8362",
+      "color|L58N9998",
+      "emotion|L56N13225",
+      "emotion|L63N8830",
+      "emotion|L63N9615",
+      "gender_noun_pronoun|L58N12620",
+      "gender_noun_pronoun|L63N12390",
+      "language|L63N15859",
+      "sva_has|L62N26",
+      "tense|L62N14037",
+      "tense|L63N2368"
+     ]
+    },
+    "b_old_twin": {
+     "n_mapped": 23,
+     "hits": 14,
+     "n_C": 15,
+     "recall": 0.9333333333333333,
+     "recovered": [
+      "color|L57N8271",
+      "color|L58N7339",
+      "color|L58N8362",
+      "color|L58N9998",
+      "emotion|L56N13225",
+      "emotion|L63N8830",
+      "emotion|L63N9615",
+      "gender_noun_pronoun|L58N12620",
+      "gender_noun_pronoun|L63N12390",
+      "language|L63N15859",
+      "sva_has|L62N26",
+      "tense|L62N14037",
+      "tense|L63N2368",
+      "tense|L63N24073"
+     ]
+    },
+    "c_plus_unconfirmed": {
+     "n_mapped": 83,
+     "hits": 14,
+     "n_C": 15,
+     "recall": 0.9333333333333333,
+     "recovered": [
+      "color|L57N8271",
+      "color|L58N7339",
+      "color|L58N8362",
+      "color|L58N9998",
+      "emotion|L56N13225",
+      "emotion|L63N8830",
+      "emotion|L63N9615",
+      "gender_noun_pronoun|L58N12620",
+      "gender_noun_pronoun|L63N12390",
+      "language|L63N15859",
+      "sva_has|L62N26",
+      "tense|L62N14037",
+      "tense|L63N2368",
+      "tense|L63N24073"
+     ]
+    }
+   },
+   "missed_under_b": [
+    {
+     "task": "gender_noun_pronoun",
+     "neuron": "L57N5762",
+     "effect": -0.11460022379954656,
+     "slot": "old",
+     "parent_index": [
+      "L33N5762"
+     ],
+     "cls": "index not among parent candidates"
+    }
+   ]
+  }
+ }
+}

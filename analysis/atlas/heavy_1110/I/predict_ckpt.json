@@ -1,0 +1,2000 @@
+{
+ "meta": {
+  "parent": "Qwen2.5-14B",
+  "child": "Qwen2.5-32B",
+  "heldout": [
+   "tense",
+   "plural_after_num",
+   "antonym",
+   "language",
+   "color",
+   "emotion",
+   "sva_has",
+   "gender_noun_pronoun"
+  ],
+  "per_task": 48,
+  "K": 4,
+  "smoke": 0,
+  "small": false,
+  "script_sha_runs": [
+   "bd54c8af1436"
+  ]
+ },
+ "steps": {
+  "exposure": {
+   "files": [
+    "analysis\\atlas\\heavy_1110\\L4\\count_v3.json",
+    "analysis\\atlas\\heavy_1110\\L5\\decomp_child_Qwen2.5-32B.json",
+    "analysis\\atlas\\heavy_1110\\L5\\decomp_parent_Qwen2.5-14B.json",
+    "analysis\\atlas\\heavy_1110\\L5\\result.json",
+    "analysis\\atlas\\heavy_1110\\X1\\result.json",
+    "analysis\\atlas\\lineage\\copy_fate_Qwen_Qwen2.5-14B__Qwen_Qwen2.5-32B.json",
+    "analysis\\atlas\\lineage\\copy_fate_Qwen_Qwen2.5-14B__Qwen_Qwen2.5-32B_mid.json",
+    "analysis\\atlas\\remote\\Qwen__Qwen2.5-14B.json",
+    "analysis\\atlas\\remote\\Qwen__Qwen2.5-14B_even2.json",
+    "analysis\\atlas\\remote\\Qwen__Qwen2.5-14B_mid.json",
+    "analysis\\atlas\\remote\\Qwen__Qwen2.5-32B.json",
+    "analysis\\atlas\\remote\\Qwen__Qwen2.5-32B_even4.json",
+    "analysis\\atlas\\stream_atlas\\Qwen2.5-14B.json",
+    "analysis\\atlas\\stream_atlas\\Qwen2.5-14B_v3.json",
+    "analysis\\atlas\\stream_atlas\\Qwen2.5-32B.json",
+    "analysis\\atlas\\stream_atlas\\Qwen2.5-32B_v3.json",
+    "analysis\\atlas\\stream_redundancy\\Qwen2.5-0.5B.json",
+    "analysis\\atlas\\stream_redundancy\\Qwen2.5-14B.json",
+    "analysis\\atlas\\stream_redundancy\\Qwen2.5-14B_pron.json",
+    "analysis\\atlas\\stream_redundancy\\Qwen2.5-32B.json",
+    "analysis\\atlas\\stream_redundancy\\Qwen2.5-32B_pron.json",
+    "analysis\\atlas\\stream_redundancy\\act_sign.json",
+    "analysis\\atlas\\stream_redundancy\\decomp_pron.json",
+    "analysis\\atlas\\stream_redundancy\\decomp_pron_0.5B_c10.json",
+    "analysis\\atlas\\stream_redundancy\\decomp_pron_predictions.json",
+    "analysis\\atlas\\stream_redundancy\\decomp_smoke.json",
+    "analysis\\atlas\\stream_redundancy\\decomp_smoke2.json",
+    "analysis\\atlas\\stream_redundancy\\decomp_smoke_full.json",
+    "analysis\\atlas\\stream_redundancy\\takeover.json",
+    "analysis\\atlas\\todo_model\\54\\result.json",
+    "analysis\\atlas\\todo_model\\56_58\\result.json",
+    "analysis\\atlas\\todo_model\\57\\result.json",
+    "analysis\\atlas\\todo_model\\59\\result.json",
+    "analysis\\atlas\\todo_model\\60\\result.json",
+    "analysis\\atlas\\todo_model\\66\\result.json",
+    "analysis\\atlas\\todo_model\\67\\result.json",
+    "analysis\\atlas\\todo_model\\74\\result.json",
+    "analysis\\atlas\\todo_model\\76_77\\result.json",
+    "analysis\\atlas\\todo_model\\78\\result.json",
+    "analysis\\atlas\\todo_model\\M12b\\result.json",
+    "analysis\\atlas\\todo_model\\M13\\result.json",
+    "analysis\\atlas\\todo_model\\M15\\result.json",
+    "analysis\\atlas\\todo_model\\M15b\\result.json",
+    "analysis\\atlas\\todo_model\\M18b\\result.json",
+    "analysis\\atlas\\todo_model\\M1\\result.json",
+    "analysis\\atlas\\todo_model\\M20\\result.json",
+    "analysis\\atlas\\todo_model\\M21\\result.json",
+    "analysis\\atlas\\todo_model\\M22\\result.json",
+    "analysis\\atlas\\todo_model\\M23\\result.json",
+    "analysis\\atlas\\todo_model\\M24a\\result.json",
+    "analysis\\atlas\\todo_model\\M24b\\result.json",
+    "analysis\\atlas\\todo_model\\M25\\result.json",
+    "analysis\\atlas\\todo_model\\M26\\result.json",
+    "analysis\\atlas\\todo_model\\M29\\result.json",
+    "analysis\\atlas\\todo_model\\M2\\result.json",
+    "analysis\\atlas\\todo_model\\M30\\result.json",
+    "analysis\\atlas\\todo_model\\M3\\result.json",
+    "analysis\\atlas\\todo_model\\M4\\result.json",
+    "analysis\\atlas\\todo_model\\M5\\result.json",
+    "analysis\\atlas\\todo_model\\M6\\result.json",
+    "analysis\\atlas\\todo_model\\M7\\result.json",
+    "analysis\\atlas\\todo_model\\M9\\result.json",
+    "analysis\\atlas\\todo_model\\M9b\\result.json",
+    "analysis\\atlas\\yesno_massive\\Qwen2.5-0.5B-Instruct.json",
+    "analysis\\atlas\\yesno_massive\\Qwen2.5-0.5B-Instruct__chat.json",
+    "analysis\\atlas\\yesno_massive\\Qwen2.5-0.5B.json",
+    "analysis\\atlas\\yesno_massive\\Qwen2.5-0.5B__chat.json",
+    "analysis\\atlas\\yesno_massive\\Qwen3-0.6B-Instruct.json",
+    "analysis\\atlas\\yesno_massive\\Qwen3-0.6B-Instruct__chat.json",
+    "analysis\\atlas\\yesno_massive\\Qwen3-0.6B-Instruct__chat_instrspace.json",
+    "analysis\\atlas\\yesno_massive\\Qwen3-0.6B-Instruct__chat_tplonly.json",
+    "analysis\\atlas\\yesno_massive\\Qwen3-0.6B-Instruct__chat_tplspace.json",
+    "analysis\\atlas\\yesno_massive\\Qwen3-1.7B-Base.json",
+    "analysis\\atlas\\yesno_massive\\Qwen3-1.7B-Base__pairs.json",
+    "analysis\\atlas\\yesno_massive\\atp_by_act.json",
+    "analysis\\atlas\\yesno_massive\\qwen3-0.6b.json",
+    "analysis\\atlas\\yesno_massive\\qwen3-0.6b__chat.json",
+    "analysis\\atlas\\yesno_massive\\summary.json",
+    "analysis\\atlas\\yesno_massive\\weights_crossmodel.json",
+    "data\\paper_L\\blank.json",
+    "data\\paper_L\\capital.json",
+    "data\\paper_L\\decomp_smoke_spec_0.5B.json",
+    "data\\paper_L\\decomp_smoke_spec_0.5B_full.json",
+    "data\\paper_L\\decomp_spec_14B_32B.json",
+    "data\\paper_L\\frozen_neurons.json",
+    "data\\paper_L\\gender_analogy.json",
+    "data\\paper_L\\manifest.json",
+    "data\\paper_L\\pronoun_so.json",
+    "data\\paper_L\\reflexive.json",
+    "data\\paper_L\\sentiment.json",
+    "data\\paper_L\\smoke_spec_0.5B.json",
+    "data\\paper_L\\sva.json",
+    "data\\paper_L\\yesno.json"
+   ],
+   "hits": {},
+   "n_files": 93,
+   "positive_control": {
+    "pronoun_so": 11,
+    "sva_was": 6,
+    "yesno": 6
+   }
+  },
+  "rows": {
+   "digest": {
+    "tense": {
+     "fit": "32ea3524a559802ce1cd47b51ba20a3f293788bd5cde34f3993dc0fa83129454",
+     "test": "210e68e0d993e3a50662ffc2dfc1b6fc1804b8bdc4a639cb84d9f8c95aea91a3",
+     "n_fit": 48,
+     "n_test": 48
+    },
+    "plural_after_num": {
+     "fit": "c5e89ba9f16e762c76a5fd3587ed617c9f8d5c296385147772f63a570935dbab",
+     "test": "c0ccaf045cca0d377e9d159764c79969b912ae206094879d404f26e344f77827",
+     "n_fit": 48,
+     "n_test": 48
+    },
+    "antonym": {
+     "fit": "f939fff32f5251e19a1bae7ea5e34a7f10912ab323a4e8f30aa215d5c6250bb9",
+     "test": "d0a7dd8d3e4d4e740a3c05474e76026bce7c94a0111de9a59b7eeb23b763e58f",
+     "n_fit": 48,
+     "n_test": 48
+    },
+    "language": {
+     "fit": "615e65ef92c4a6cc5a0f63d3c8387afb335f278f3c0f3453827713bc7319eb08",
+     "test": "6c8af621532526bc0089a3469ee850bb0732d33cd6f0cc13287b623f0b52f19e",
+     "n_fit": 48,
+     "n_test": 48
+    },
+    "color": {
+     "fit": "a997907534c25edf2e58441bc87302b782b19b223430aec7398b7c41971d4b5e",
+     "test": "4c4d877690e95081cbd090f3e0ba1c4d6dcf6d7a40c52ab2317715829be71ab1",
+     "n_fit": 48,
+     "n_test": 48
+    },
+    "emotion": {
+     "fit": "b8340ebe1fde643d68fb8518f054c86177bc722081313a0b076d5ae4dfb7aa50",
+     "test": "e8c0075698a32971f67d9fa6396fdeb4c29b7b96f9469f0689b85210b322086d",
+     "n_fit": 48,
+     "n_test": 48
+    },
+    "sva_has": {
+     "fit": "94d46ada0c0056fc4f06c55e838311943b388796938ed3ed26b8026d0fd10dfe",
+     "test": "9e9c53532a88c9c79eb247970696c62cb75f040041fb830bcd26eed5371b4e8a",
+     "n_fit": 48,
+     "n_test": 48
+    },
+    "gender_noun_pronoun": {
+     "fit": "cfee892169cf4273787b97776de17554c3dc1b836424dc84c25d87f436833b79",
+     "test": "812d3b40df71d2b6328c18be6a535aa9c14a41a9c3ff470cdcbded4caa6f4fb2",
+     "n_fit": 48,
+     "n_test": 48
+    }
+   },
+   "split_info": {
+    "tense": {
+     "n_fit": 48,
+     "n_test": 48,
+     "fit_blocks": [
+      "clean",
+      "cook",
+      "fix",
+      "help",
+      "kick",
+      "laugh",
+      "learn",
+      "look",
+      "paint",
+      "play",
+      "pull",
+      "start",
+      "turn",
+      "wait",
+      "work"
+     ],
+     "test_blocks": [
+      "call",
+      "climb",
+      "jump",
+      "listen",
+      "open",
+      "push",
+      "talk",
+      "visit",
+      "walk",
+      "watch"
+     ],
+     "shared_blocks": [],
+     "test_rows_from_FIT_hash": 0
+    },
+    "plural_after_num": {
+     "n_fit": 48,
+     "n_test": 48,
+     "fit_blocks": [
+      "bike",
+      "bird",
+      "book",
+      "box",
+      "car",
+      "card",
+      "cat",
+      "coin",
+      "key",
+      "nut",
+      "shell",
+      "ship",
+      "shoe",
+      "toy"
+     ],
+     "test_blocks": [
+      "apple",
+      "ball",
+      "chair",
+      "cup",
+      "dog",
+      "egg",
+      "flower",
+      "pen",
+      "plant",
+      "stone"
+     ],
+     "shared_blocks": [],
+     "test_rows_from_FIT_hash": 0
+    },
+    "antonym": {
+     "n_fit": 48,
+     "n_test": 48,
+     "fit_blocks": [
+      "always",
+      "big",
+      "black",
+      "buy",
+      "dark",
+      "deep",
+      "early",
+      "east",
+      "fast",
+      "first",
+      "happy",
+      "hard",
+      "high",
+      "inside",
+      "long",
+      "loud",
+      "love",
+      "more",
+      "near",
+      "north",
+      "old",
+      "push",
+      "rich",
+      "strong",
+      "thick",
+      "win"
+     ],
+     "test_blocks": [
+      "above",
+      "alive",
+      "before",
+      "begin",
+      "full",
+      "good",
+      "heavy",
+      "hot",
+      "open",
+      "top",
+      "up",
+      "wet"
+     ],
+     "shared_blocks": [],
+     "test_rows_from_FIT_hash": 0
+    },
+    "language": {
+     "n_fit": 48,
+     "n_test": 48,
+     "fit_blocks": [
+      "Argentina",
+      "Austria",
+      "Chile",
+      "Iceland",
+      "India",
+      "Iran",
+      "Ireland",
+      "Israel",
+      "Italy",
+      "Japan",
+      "Korea",
+      "Malaysia",
+      "Peru",
+      "Poland",
+      "Portugal",
+      "Romania",
+      "Russia",
+      "Serbia",
+      "Sweden",
+      "Thailand",
+      "Turkey",
+      "Ukraine",
+      "Vietnam"
+     ],
+     "test_blocks": [
+      "Armenia",
+      "China",
+      "Croatia",
+      "Egypt",
+      "England",
+      "France",
+      "Germany",
+      "Greece",
+      "Netherlands",
+      "Spain"
+     ],
+     "shared_blocks": [],
+     "test_rows_from_FIT_hash": 0
+    },
+    "color": {
+     "n_fit": 48,
+     "n_test": 48,
+     "fit_blocks": [
+      "ash",
+      "banana",
+      "butter",
+      "carrot",
+      "cherry",
+      "chocolate",
+      "coal",
+      "emerald",
+      "ivory",
+      "lavender",
+      "lettuce",
+      "lime",
+      "night",
+      "orange",
+      "ruby",
+      "sapphire",
+      "sky",
+      "snow",
+      "strawberry",
+      "sun"
+     ],
+     "test_blocks": [
+      "blood",
+      "charcoal",
+      "grass",
+      "leaf",
+      "lemon",
+      "milk",
+      "mud",
+      "ocean",
+      "pumpkin",
+      "tomato"
+     ],
+     "shared_blocks": [],
+     "test_rows_from_FIT_hash": 0
+    },
+    "emotion": {
+     "n_fit": 48,
+     "n_test": 48,
+     "fit_blocks": [
+      "broke his leg",
+      "crashed the car",
+      "failed the test",
+      "found a puppy",
+      "got a new bike",
+      "lost the game",
+      "met an old friend",
+      "missed the train",
+      "passed the exam",
+      "won the lottery"
+     ],
+     "test_blocks": [
+      "dropped the cake",
+      "fixed the car",
+      "got a promotion",
+      "lost her keys",
+      "lost the money",
+      "lost the wallet",
+      "missed the party",
+      "received a gift",
+      "won the award",
+      "won the race"
+     ],
+     "shared_blocks": [],
+     "test_rows_from_FIT_hash": 0
+    },
+    "sva_has": {
+     "n_fit": 48,
+     "n_test": 48,
+     "fit_blocks": [
+      "author",
+      "baker",
+      "banker",
+      "boxer",
+      "broker",
+      "child",
+      "clerk",
+      "coach",
+      "composer",
+      "cook",
+      "cyclist",
+      "dancer",
+      "designer",
+      "doctor",
+      "driver",
+      "engineer",
+      "farmer",
+      "friend",
+      "guard",
+      "hiker",
+      "inspector",
+      "juror",
+      "librarian",
+      "man",
+      "manager",
+      "merchant",
+      "miner",
+      "nurse",
+      "painter",
+      "pilot",
+      "potter",
+      "professor",
+      "reporter",
+      "runner",
+      "scholar",
+      "singer",
+      "soldier",
+      "teacher",
+      "trainer",
+      "visitor",
+      "worker"
+     ],
+     "test_blocks": [
+      "bishop",
+      "boy",
+      "climber",
+      "diver",
+      "editor",
+      "gardener",
+      "girl",
+      "hunter",
+      "knight",
+      "lawyer",
+      "neighbor",
+      "officer",
+      "player",
+      "student",
+      "swimmer",
+      "tourist",
+      "woman",
+      "writer"
+     ],
+     "shared_blocks": [],
+     "test_rows_from_FIT_hash": 0
+    },
+    "gender_noun_pronoun": {
+     "n_fit": 48,
+     "n_test": 48,
+     "fit_blocks": [
+      "actress",
+      "aunt",
+      "boy",
+      "bride",
+      "brother",
+      "cock",
+      "daddy",
+      "daughter",
+      "doe",
+      "gal",
+      "gentleman",
+      "girl",
+      "groom",
+      "guy",
+      "hen",
+      "king",
+      "lady",
+      "male",
+      "man",
+      "nephew",
+      "nun",
+      "prince",
+      "queen",
+      "sister",
+      "son",
+      "spokesman",
+      "spokeswoman",
+      "stag",
+      "wife",
+      "woman"
+     ],
+     "test_blocks": [
+      "actor",
+      "father",
+      "female",
+      "grandfather",
+      "grandmother",
+      "husband",
+      "mommy",
+      "monk",
+      "mother",
+      "niece",
+      "princess",
+      "uncle",
+      "waiter",
+      "waitress"
+     ],
+     "shared_blocks": [],
+     "test_rows_from_FIT_hash": 0
+    }
+   }
+  },
+  "atlas14": {
+   "file": "analysis\\atlas\\heavy_1110\\I\\Qwen2.5-14B_atlasI.json",
+   "sha256": "fbf71bc93e51d9c7d1f289f16992906d1474ccfe7e68f85d9d217998bdee189c",
+   "seconds": 12062.824081420898,
+   "atlas_seconds": 12031.348946332932
+  },
+  "weights": {
+   "weights": {
+    "tense|L13N1947|old_unconfirmed": {
+     "gate": {
+      "cos": 0.28862711787223816,
+      "z": 21.449539184570312
+     },
+     "up": {
+      "cos": 0.685196578502655,
+      "z": 47.853126525878906
+     },
+     "down": {
+      "cos": 0.713687539100647,
+      "z": 54.105838775634766
+     }
+    },
+    "plural_after_num|L16N487|old_unconfirmed": {
+     "gate": {
+      "cos": 0.07850281149148941,
+      "z": 4.748942852020264
+     },
+     "up": {
+      "cos": 0.7437516450881958,
+      "z": 63.90232467651367
+     },
+     "down": {
+      "cos": 0.7402759790420532,
+      "z": 58.176578521728516
+     }
+    },
+    "emotion|L16N487|old_unconfirmed": {
+     "gate": {
+      "cos": 0.07850281149148941,
+      "z": 4.748942852020264
+     },
+     "up": {
+      "cos": 0.7437516450881958,
+      "z": 63.90232467651367
+     },
+     "down": {
+      "cos": 0.7402759790420532,
+      "z": 58.176578521728516
+     }
+    },
+    "plural_after_num|L18N10419|old_unconfirmed": {
+     "gate": {
+      "cos": 0.0835249125957489,
+      "z": 4.990266799926758
+     },
+     "up": {
+      "cos": 0.7172752022743225,
+      "z": 49.589420318603516
+     },
+     "down": {
+      "cos": 0.7051849365234375,
+      "z": 56.025306701660156
+     }
+    },
+    "emotion|L19N9372|old_unconfirmed": {
+     "gate": {
+      "cos": 0.11119137704372406,
+      "z": 7.410841464996338
+     },
+     "up": {
+      "cos": 0.6243501901626587,
+      "z": 38.75342559814453
+     },
+     "down": {
+      "cos": 0.5783543586730957,
+      "z": 34.33418655395508
+     }
+    },
+    "emotion|L19N1770|old_unconfirmed": {
+     "gate": {
+      "cos": 0.13238298892974854,
+      "z": 7.8428730964660645
+     },
+     "up": {
+      "cos": 0.6789220571517944,
+      "z": 47.905460357666016
+     },
+     "down": {
+      "cos": 0.6677097082138062,
+      "z": 43.63567352294922
+     }
+    },
+    "tense|L20N7263|old_unconfirmed": {
+     "gate": {
+      "cos": 0.06343287229537964,
+      "z": 3.868195056915283
+     },
+     "up": {
+      "cos": 0.6168956756591797,
+      "z": 48.048805236816406
+     },
+     "down": {
+      "cos": 0.6022215485572815,
+      "z": 42.154075622558594
+     }
+    },
+    "tense|L20N9582|old_unconfirmed": {
+     "gate": {
+      "cos": 0.06550425291061401,
+      "z": 4.0312652587890625
+     },
+     "up": {
+      "cos": 0.6478093862533569,
+      "z": 42.562835693359375
+     },
+     "down": {
+      "cos": 0.6230190396308899,
+      "z": 38.852622985839844
+     }
+    },
+    "tense|L27N4694|old_unconfirmed": {
+     "gate": {
+      "cos": 0.3819480836391449,
+      "z": 26.909149169921875
+     },
+     "up": {
+      "cos": 0.3894560933113098,
+      "z": 26.02417755126953
+     },
+     "down": {
+      "cos": 0.3356855809688568,
+      "z": 25.101932525634766
+     }
+    },
+    "sva_has|L28N1550|old_unconfirmed": {
+     "gate": {
+      "cos": 0.7620105743408203,
+      "z": 59.63180160522461
+     },
+     "up": {
+      "cos": 0.49272873997688293,
+      "z": 28.540292739868164
+     },
+     "down": {
+      "cos": 0.6689063310623169,
+      "z": 70.19237518310547
+     }
+    },
+    "gender_noun_pronoun|L29N1609|old_unconfirmed": {
+     "gate": {
+      "cos": 0.3369331359863281,
+      "z": 23.324329376220703
+     },
+     "up": {
+      "cos": 0.5014275312423706,
+      "z": 42.146942138671875
+     },
+     "down": {
+      "cos": 0.4160083830356598,
+      "z": 31.770666122436523
+     }
+    },
+    "gender_noun_pronoun|L30N9595|old_unconfirmed": {
+     "gate": {
+      "cos": 0.36734673380851746,
+      "z": 28.22759437561035
+     },
+     "up": {
+      "cos": 0.49428850412368774,
+      "z": 37.30564880371094
+     },
+     "down": {
+      "cos": 0.3895649015903473,
+      "z": 31.530223846435547
+     }
+    },
+    "gender_noun_pronoun|L31N11072|old_unconfirmed": {
+     "gate": {
+      "cos": 0.3077971041202545,
+      "z": 19.725860595703125
+     },
+     "up": {
+      "cos": 0.40263235569000244,
+      "z": 28.79518699645996
+     },
+     "down": {
+      "cos": 0.28234100341796875,
+      "z": 17.71171760559082
+     }
+    },
+    "plural_after_num|L32N487|old_unconfirmed": {
+     "gate": {
+      "cos": 0.061557333916425705,
+      "z": 2.6097500324249268
+     },
+     "up": {
+      "cos": 0.7121642827987671,
+      "z": 44.53071212768555
+     },
+     "down": {
+      "cos": 0.6457642912864685,
+      "z": 47.52062225341797
+     }
+    },
+    "emotion|L32N487|old_unconfirmed": {
+     "gate": {
+      "cos": 0.061557333916425705,
+      "z": 2.6097500324249268
+     },
+     "up": {
+      "cos": 0.7121642827987671,
+      "z": 44.53071212768555
+     },
+     "down": {
+      "cos": 0.6457642912864685,
+      "z": 47.52062225341797
+     }
+    },
+    "plural_after_num|L34N10419|old_unconfirmed": {
+     "gate": {
+      "cos": 0.06653445959091187,
+      "z": 3.280740976333618
+     },
+     "up": {
+      "cos": 0.8077805638313293,
+      "z": 54.162479400634766
+     },
+     "down": {
+      "cos": 0.7685700058937073,
+      "z": 60.47045135498047
+     }
+    },
+    "emotion|L35N9372|old_unconfirmed": {
+     "gate": {
+      "cos": 0.10660100728273392,
+      "z": 5.9015631675720215
+     },
+     "up": {
+      "cos": 0.7858739495277405,
+      "z": 46.949066162109375
+     },
+     "down": {
+      "cos": 0.7278145551681519,
+      "z": 52.98117446899414
+     }
+    },
+    "emotion|L35N1770|old_unconfirmed": {
+     "gate": {
+      "cos": 0.22159026563167572,
+      "z": 14.436050415039062
+     },
+     "up": {
+      "cos": 0.7741352319717407,
+      "z": 48.463138580322266
+     },
+     "down": {
+      "cos": 0.7606015801429749,
+      "z": 46.521446228027344
+     }
+    },
+    "tense|L36N7263|old_unconfirmed": {
+     "gate": {
+      "cos": 0.08332643657922745,
+      "z": 3.5945842266082764
+     },
+     "up": {
+      "cos": 0.7777867317199707,
+      "z": 55.16815948486328
+     },
+     "down": {
+      "cos": 0.7532209753990173,
+      "z": 56.18489074707031
+     }
+    },
+    "tense|L36N9582|old_unconfirmed": {
+     "gate": {
+      "cos": 0.09313011169433594,
+      "z": 3.9686548709869385
+     },
+     "up": {
+      "cos": 0.802869439125061,
+      "z": 55.52897644042969
+     },
+     "down": {
+      "cos": 0.7832675576210022,
+      "z": 50.38643264770508
+     }
+    },
+    "tense|L43N4694|old_unconfirmed": {
+     "gate": {
+      "cos": 0.58668452501297,
+      "z": 39.21927261352539
+     },
+     "up": {
+      "cos": 0.6087580919265747,
+      "z": 36.653446197509766
+     },
+     "down": {
+      "cos": 0.5930586457252502,
+      "z": 42.27524948120117
+     }
+    },
+    "sva_has|L44N1550|old_unconfirmed": {
+     "gate": {
+      "cos": 0.7719181776046753,
+      "z": 72.9631118774414
+     },
+     "up": {
+      "cos": 0.6725451946258545,
+      "z": 40.66316604614258
+     },
+     "down": {
+      "cos": 0.7608820199966431,
+      "z": 75.67305755615234
+     }
+    },
+    "gender_noun_pronoun|L45N1609|old_unconfirmed": {
+     "gate": {
+      "cos": 0.5684769153594971,
+      "z": 36.34495544433594
+     },
+     "up": {
+      "cos": 0.6960530281066895,
+      "z": 52.73234939575195
+     },
+     "down": {
+      "cos": 0.6951392292976379,
+      "z": 54.0800666809082
+     }
+    },
+    "gender_noun_pronoun|L46N9595|old_unconfirmed": {
+     "gate": {
+      "cos": 0.5473145246505737,
+      "z": 34.038490295410156
+     },
+     "up": {
+      "cos": 0.6501944065093994,
+      "z": 51.47860336303711
+     },
+     "down": {
+      "cos": 0.7007153034210205,
+      "z": 54.992618560791016
+     }
+    },
+    "gender_noun_pronoun|L47N11072|old_unconfirmed": {
+     "gate": {
+      "cos": 0.5624847412109375,
+      "z": 40.2296257019043
+     },
+     "up": {
+      "cos": 0.6549160480499268,
+      "z": 56.024539947509766
+     },
+     "down": {
+      "cos": 0.6481818556785583,
+      "z": 49.54123306274414
+     }
+    },
+    "color|L54N9718|old": {
+     "gate": {
+      "cos": 0.6111330986022949,
+      "z": 45.24712371826172
+     },
+     "up": {
+      "cos": 0.6187631487846375,
+      "z": 44.049591064453125
+     },
+     "down": {
+      "cos": 0.6752013564109802,
+      "z": 46.377906799316406
+     }
+    },
+    "emotion|L54N4460|old": {
+     "gate": {
+      "cos": 0.6178178787231445,
+      "z": 38.36988067626953
+     },
+     "up": {
+      "cos": 0.6249181628227234,
+      "z": 45.855350494384766
+     },
+     "down": {
+      "cos": 0.6931753754615784,
+      "z": 51.01608657836914
+     }
+    },
+    "color|L54N23542|twin": {
+     "gate": {
+      "cos": 0.5353914499282837,
+      "z": 39.561683654785156
+     },
+     "up": {
+      "cos": 0.5852677822113037,
+      "z": 41.67152404785156
+     },
+     "down": {
+      "cos": 0.6185481548309326,
+      "z": 42.47016143798828
+     }
+    },
+    "emotion|L54N18284|twin": {
+     "gate": {
+      "cos": 0.5123559832572937,
+      "z": 31.754180908203125
+     },
+     "up": {
+      "cos": 0.4875083565711975,
+      "z": 35.73178482055664
+     },
+     "down": {
+      "cos": 0.5602279305458069,
+      "z": 41.24800491333008
+     }
+    },
+    "antonym|L55N12887|old_unconfirmed": {
+     "gate": {
+      "cos": 0.6439598798751831,
+      "z": 43.54560470581055
+     },
+     "up": {
+      "cos": 0.5885907411575317,
+      "z": 41.0023307800293
+     },
+     "down": {
+      "cos": 0.645940899848938,
+      "z": 47.09607696533203
+     }
+    },
+    "gender_noun_pronoun|L56N1814|old": {
+     "gate": {
+      "cos": 0.6334865093231201,
+      "z": 50.65871047973633
+     },
+     "up": {
+      "cos": 0.6309217810630798,
+      "z": 48.37498474121094
+     },
+     "down": {
+      "cos": 0.7284116744995117,
+      "z": 57.78984832763672
+     }
+    },
+    "gender_noun_pronoun|L56N15638|twin": {
+     "gate": {
+      "cos": 0.45146968960762024,
+      "z": 36.04453659057617
+     },
+     "up": {
+      "cos": 0.4216056168079376,
+      "z": 32.33763122558594
+     },
+     "down": {
+      "cos": 0.3682665228843689,
+      "z": 29.253673553466797
+     }
+    },
+    "language|L57N1357|old": {
+     "gate": {
+      "cos": 0.6764193773269653,
+      "z": 43.16032028198242
+     },
+     "up": {
+      "cos": 0.6678169369697571,
+      "z": 46.63582229614258
+     },
+     "down": {
+      "cos": 0.7035490274429321,
+      "z": 53.23576354980469
+     }
+    },
+    "color|L57N2092|old": {
+     "gate": {
+      "cos": 0.5492852330207825,
+      "z": 36.69755935668945
+     },
+     "up": {
+      "cos": 0.6099766492843628,
+      "z": 42.41290283203125
+     },
+     "down": {
+      "cos": 0.6398531794548035,
+      "z": 45.030635833740234
+     }
+    },
+    "language|L57N15181|twin": {
+     "gate": {
+      "cos": 0.6333519816398621,
+      "z": 40.39012145996094
+     },
+     "up": {
+      "cos": 0.5937659740447998,
+      "z": 41.469635009765625
+     },
+     "down": {
+      "cos": 0.6635631918907166,
+      "z": 50.206138610839844
+     }
+    },
+    "color|L57N15916|twin": {
+     "gate": {
+      "cos": 0.5395289659500122,
+      "z": 36.03366470336914
+     },
+     "up": {
+      "cos": 0.6192550659179688,
+      "z": 43.05752182006836
+     },
+     "down": {
+      "cos": 0.6460039615631104,
+      "z": 45.46327209472656
+     }
+    },
+    "color|L58N201|old": {
+     "gate": {
+      "cos": 0.6164950728416443,
+      "z": 42.018463134765625
+     },
+     "up": {
+      "cos": 0.6981239914894104,
+      "z": 50.532020568847656
+     },
+     "down": {
+      "cos": 0.6979725956916809,
+      "z": 47.19804763793945
+     }
+    },
+    "color|L58N14025|twin": {
+     "gate": {
+      "cos": 0.5161810517311096,
+      "z": 35.08896255493164
+     },
+     "up": {
+      "cos": 0.58644038438797,
+      "z": 42.469459533691406
+     },
+     "down": {
+      "cos": 0.5750963687896729,
+      "z": 38.90351486206055
+     }
+    },
+    "antonym|L58N4206|old_unconfirmed": {
+     "gate": {
+      "cos": 0.717018187046051,
+      "z": 54.20354461669922
+     },
+     "up": {
+      "cos": 0.6358634233474731,
+      "z": 41.60331726074219
+     },
+     "down": {
+      "cos": 0.6971762776374817,
+      "z": 44.72801971435547
+     }
+    },
+    "sva_has|L58N13117|old_unconfirmed": {
+     "gate": {
+      "cos": 0.6289017200469971,
+      "z": 43.571224212646484
+     },
+     "up": {
+      "cos": 0.587546169757843,
+      "z": 43.666709899902344
+     },
+     "down": {
+      "cos": 0.7156846523284912,
+      "z": 53.66798782348633
+     }
+    },
+    "plural_after_num|L59N3059|old_unconfirmed": {
+     "gate": {
+      "cos": 0.6619552373886108,
+      "z": 44.227569580078125
+     },
+     "up": {
+      "cos": 0.6902667880058289,
+      "z": 48.412139892578125
+     },
+     "down": {
+      "cos": 0.7646387815475464,
+      "z": 56.287845611572266
+     }
+    },
+    "antonym|L59N13706|old_unconfirmed": {
+     "gate": {
+      "cos": 0.5573359727859497,
+      "z": 34.96977615356445
+     },
+     "up": {
+      "cos": 0.6744372844696045,
+      "z": 47.44789505004883
+     },
+     "down": {
+      "cos": 0.7054993510246277,
+      "z": 49.084571838378906
+     }
+    },
+    "sva_has|L59N4763|old_unconfirmed": {
+     "gate": {
+      "cos": 0.5736310482025146,
+      "z": 35.887325286865234
+     },
+     "up": {
+      "cos": 0.5149957537651062,
+      "z": 34.747718811035156
+     },
+     "down": {
+      "cos": 0.6065565347671509,
+      "z": 44.45191192626953
+     }
+    },
+    "gender_noun_pronoun|L59N6629|old_unconfirmed": {
+     "gate": {
+      "cos": 0.5087549686431885,
+      "z": 31.267494201660156
+     },
+     "up": {
+      "cos": 0.569823682308197,
+      "z": 48.64826202392578
+     },
+     "down": {
+      "cos": 0.5773875117301941,
+      "z": 43.90713882446289
+     }
+    },
+    "gender_noun_pronoun|L59N4300|old_unconfirmed": {
+     "gate": {
+      "cos": 0.8514438271522522,
+      "z": 65.3332748413086
+     },
+     "up": {
+      "cos": 0.7636515498161316,
+      "z": 44.60753631591797
+     },
+     "down": {
+      "cos": 0.7461800575256348,
+      "z": 57.37358093261719
+     }
+    },
+    "sva_has|L60N4140|old": {
+     "gate": {
+      "cos": 0.8042300939559937,
+      "z": 71.4850082397461
+     },
+     "up": {
+      "cos": 0.6454110145568848,
+      "z": 37.001625061035156
+     },
+     "down": {
+      "cos": 0.6218538284301758,
+      "z": 48.357486724853516
+     }
+    },
+    "sva_has|L60N17964|twin": {
+     "gate": {
+      "cos": 0.739392101764679,
+      "z": 65.66907501220703
+     },
+     "up": {
+      "cos": 0.5897163152694702,
+      "z": 33.817848205566406
+     },
+     "down": {
+      "cos": 0.6187427639961243,
+      "z": 48.11526107788086
+     }
+    },
+    "plural_after_num|L60N8305|old_unconfirmed": {
+     "gate": {
+      "cos": 0.7289522886276245,
+      "z": 53.5987548828125
+     },
+     "up": {
+      "cos": 0.6792525053024292,
+      "z": 44.34255599975586
+     },
+     "down": {
+      "cos": 0.7517459988594055,
+      "z": 55.919349670410156
+     }
+    },
+    "plural_after_num|L60N11633|old_unconfirmed": {
+     "gate": {
+      "cos": 0.5359127521514893,
+      "z": 36.86083221435547
+     },
+     "up": {
+      "cos": 0.6995993256568909,
+      "z": 42.45471954345703
+     },
+     "down": {
+      "cos": 0.7223992347717285,
+      "z": 57.71356964111328
+     }
+    },
+    "plural_after_num|L61N4801|old_unconfirmed": {
+     "gate": {
+      "cos": 0.8286731243133545,
+      "z": 45.173458099365234
+     },
+     "up": {
+      "cos": 0.7169349789619446,
+      "z": 51.506038665771484
+     },
+     "down": {
+      "cos": 0.621171772480011,
+      "z": 23.118837356567383
+     }
+    },
+    "plural_after_num|L61N6788|old_unconfirmed": {
+     "gate": {
+      "cos": 0.6866740584373474,
+      "z": 47.15776443481445
+     },
+     "up": {
+      "cos": 0.6536948680877686,
+      "z": 32.29827117919922
+     },
+     "down": {
+      "cos": 0.6917673349380493,
+      "z": 49.45279312133789
+     }
+    },
+    "language|L61N2813|old_unconfirmed": {
+     "gate": {
+      "cos": 0.6891154050827026,
+      "z": 38.64992141723633
+     },
+     "up": {
+      "cos": 0.54160076379776,
+      "z": 20.112131118774414
+     },
+     "down": {
+      "cos": 0.7033010125160217,
+      "z": 50.85704803466797
+     }
+    },
+    "emotion|L61N10319|old_unconfirmed": {
+     "gate": {
+      "cos": 0.7667244672775269,
+      "z": 47.47863006591797
+     },
+     "up": {
+      "cos": 0.540205717086792,
+      "z": 35.426692962646484
+     },
+     "down": {
+      "cos": 0.5800274610519409,
+      "z": 40.689762115478516
+     }
+    },
+    "color|L62N3560|old": {
+     "gate": {
+      "cos": 0.8839259147644043,
+      "z": 48.480098724365234
+     },
+     "up": {
+      "cos": 0.648867130279541,
+      "z": 26.862775802612305
+     },
+     "down": {
+      "cos": 0.6849223971366882,
+      "z": 47.10626220703125
+     }
+    },
+    "emotion|L62N2970|old": {
+     "gate": {
+      "cos": 0.6039464473724365,
+      "z": 33.26108932495117
+     },
+     "up": {
+      "cos": 0.40708085894584656,
+      "z": 23.50234031677246
+     },
+     "down": {
+      "cos": 0.5595030188560486,
+      "z": 38.47669219970703
+     }
+    },
+    "sva_has|L62N4580|old": {
+     "gate": {
+      "cos": 0.7498224973678589,
+      "z": 44.23635482788086
+     },
+     "up": {
+      "cos": 0.6990482211112976,
+      "z": 18.30780792236328
+     },
+     "down": {
+      "cos": 0.4698554575443268,
+      "z": 30.486751556396484
+     }
+    },
+    "color|L62N17384|twin": {
+     "gate": {
+      "cos": 0.7435647249221802,
+      "z": 40.63767623901367
+     },
+     "up": {
+      "cos": 0.43136999011039734,
+      "z": 17.856826782226562
+     },
+     "down": {
+      "cos": 0.4635768234729767,
+      "z": 31.86480140686035
+     }
+    },
+    "emotion|L62N16794|twin": {
+     "gate": {
+      "cos": 0.6536705493927002,
+      "z": 36.0544548034668
+     },
+     "up": {
+      "cos": 0.5927780270576477,
+      "z": 34.288482666015625
+     },
+     "down": {
+      "cos": 0.4966372549533844,
+      "z": 34.156105041503906
+     }
+    },
+    "sva_has|L62N18404|twin": {
+     "gate": {
+      "cos": 0.5789300203323364,
+      "z": 34.05070877075195
+     },
+     "up": {
+      "cos": 0.4405001401901245,
+      "z": 11.525041580200195
+     },
+     "down": {
+      "cos": 0.31839558482170105,
+      "z": 20.709030151367188
+     }
+    },
+    "tense|L62N4405|old_unconfirmed": {
+     "gate": {
+      "cos": 0.3903360962867737,
+      "z": 25.888015747070312
+     },
+     "up": {
+      "cos": 0.17430196702480316,
+      "z": 5.292496204376221
+     },
+     "down": {
+      "cos": 0.2164115011692047,
+      "z": 12.430317878723145
+     }
+    },
+    "antonym|L62N10925|old_unconfirmed": {
+     "gate": {
+      "cos": 0.7413656711578369,
+      "z": 41.056976318359375
+     },
+     "up": {
+      "cos": 0.5083522796630859,
+      "z": 33.462432861328125
+     },
+     "down": {
+      "cos": 0.5069241523742676,
+      "z": 32.659812927246094
+     }
+    },
+    "language|L62N4859|old_unconfirmed": {
+     "gate": {
+      "cos": 0.6095402240753174,
+      "z": 37.2248420715332
+     },
+     "up": {
+      "cos": 0.4280504286289215,
+      "z": 28.500947952270508
+     },
+     "down": {
+      "cos": 0.5352282524108887,
+      "z": 37.81395721435547
+     }
+    },
+    "language|L62N4632|old_unconfirmed": {
+     "gate": {
+      "cos": 0.8445094227790833,
+      "z": 52.901309967041016
+     },
+     "up": {
+      "cos": 0.7118446826934814,
+      "z": 36.56422424316406
+     },
+     "down": {
+      "cos": 0.6074172258377075,
+      "z": 45.80377197265625
+     }
+    },
+    "emotion|L62N8366|old_unconfirmed": {
+     "gate": {
+      "cos": 0.7571495771408081,
+      "z": 47.80643081665039
+     },
+     "up": {
+      "cos": 0.6995573043823242,
+      "z": 21.10712242126465
+     },
+     "down": {
+      "cos": 0.7137714624404907,
+      "z": 46.73133087158203
+     }
+    },
+    "sva_has|L62N12441|old_unconfirmed": {
+     "gate": {
+      "cos": 0.5196359157562256,
+      "z": 33.88132858276367
+     },
+     "up": {
+      "cos": 0.2948043644428253,
+      "z": 9.386648178100586
+     },
+     "down": {
+      "cos": 0.25178614258766174,
+      "z": 18.17986488342285
+     }
+    },
+    "gender_noun_pronoun|L62N7698|old_unconfirmed": {
+     "gate": {
+      "cos": 0.864128053188324,
+      "z": 57.26472473144531
+     },
+     "up": {
+      "cos": 0.8627732992172241,
+      "z": 27.301239013671875
+     },
+     "down": {
+      "cos": 0.7812588214874268,
+      "z": 55.47208023071289
+     }
+    },
+    "tense|L63N9438|old": {
+     "gate": {
+      "cos": 0.6087172627449036,
+      "z": 36.89744567871094
+     },
+     "up": {
+      "cos": 0.5988256335258484,
+      "z": 22.561246871948242
+     },
+     "down": {
+      "cos": 0.4597609043121338,
+      "z": 26.590229034423828
+     }
+    },
+    "tense|L63N557|old": {
+     "gate": {
+      "cos": 0.4835461974143982,
+      "z": 27.85318374633789
+     },
+     "up": {
+      "cos": 0.5104358196258545,
+      "z": 9.976236343383789
+     },
+     "down": {
+      "cos": 0.21262921392917633,
+      "z": 12.963921546936035
+     }
+    },
+    "emotion|L63N8437|old": {
+     "gate": {
+      "cos": 0.7433741092681885,
+      "z": 32.8204345703125
+     },
+     "up": {
+      "cos": 0.7516580820083618,
+      "z": 36.70169448852539
+     },
+     "down": {
+      "cos": 0.5871769785881042,
+      "z": 44.51526641845703
+     }
+    },
+    "sva_has|L63N6806|old": {
+     "gate": {
+      "cos": 0.810033917427063,
+      "z": 53.98843002319336
+     },
+     "up": {
+      "cos": 0.7833080887794495,
+      "z": 18.498329162597656
+     },
+     "down": {
+      "cos": 0.7349190711975098,
+      "z": 45.126991271972656
+     }
+    },
+    "gender_noun_pronoun|L63N8413|old": {
+     "gate": {
+      "cos": 0.8852079510688782,
+      "z": 53.101478576660156
+     },
+     "up": {
+      "cos": 0.7157968878746033,
+      "z": 18.658174514770508
+     },
+     "down": {
+      "cos": 0.7253620624542236,
+      "z": 58.01660919189453
+     }
+    },
+    "tense|L63N23262|twin": {
+     "gate": {
+      "cos": 0.4848812222480774,
+      "z": 29.321544647216797
+     },
+     "up": {
+      "cos": 0.42689424753189087,
+      "z": 16.07001495361328
+     },
+     "down": {
+      "cos": 0.4533829987049103,
+      "z": 26.221288681030273
+     }
+    },
+    "tense|L63N14381|twin": {
+     "gate": {
+      "cos": 0.5201095938682556,
+      "z": 29.987022399902344
+     },
+     "up": {
+      "cos": 0.6131510138511658,
+      "z": 11.998363494873047
+     },
+     "down": {
+      "cos": 0.3009135127067566,
+      "z": 18.33697509765625
+     }
+    },
+    "emotion|L63N22261|twin": {
+     "gate": {
+      "cos": 0.6044008135795593,
+      "z": 26.55489158630371
+     },
+     "up": {
+      "cos": 0.3632033169269562,
+      "z": 17.81466293334961
+     },
+     "down": {
+      "cos": 0.5574793815612793,
+      "z": 42.26426696777344
+     }
+    },
+    "sva_has|L63N20630|twin": {
+     "gate": {
+      "cos": 0.43964704871177673,
+      "z": 29.182392120361328
+     },
+     "up": {
+      "cos": 0.19769242405891418,
+      "z": 4.699472904205322
+     },
+     "down": {
+      "cos": 0.3774718642234802,
+      "z": 23.17242431640625
+     }
+    },
+    "gender_noun_pronoun|L63N22237|twin": {
+     "gate": {
+      "cos": 0.5498359799385071,
+      "z": 32.68812561035156
+     },
+     "up": {
+      "cos": 0.36621326208114624,
+      "z": 9.640984535217285
+     },
+     "down": {
+      "cos": 0.41328927874565125,
+      "z": 33.02611541748047
+     }
+    },
+    "tense|L63N6046|old_unconfirmed": {
+     "gate": {
+      "cos": 0.6487617492675781,
+      "z": 19.788921356201172
+     },
+     "up": {
+      "cos": 0.5403732061386108,
+      "z": 32.653072357177734
+     },
+     "down": {
+      "cos": 0.5417385101318359,
+      "z": 13.648551940917969
+     }
+    },
+    "plural_after_num|L63N8505|old_unconfirmed": {
+     "gate": {
+      "cos": 0.22853361070156097,
+      "z": 10.700252532958984
+     },
+     "up": {
+      "cos": 0.1955031305551529,
+      "z": 6.62221097946167
+     },
+     "down": {
+      "cos": 0.19921858608722687,
+      "z": 10.366345405578613
+     }
+    },
+    "sva_has|L63N5931|old_unconfirmed": {
+     "gate": {
+      "cos": 0.5244146585464478,
+      "z": 31.010961532592773
+     },
+     "up": {
+      "cos": 0.4851338565349579,
+      "z": 29.374496459960938
+     },
+     "down": {
+      "cos": 0.6423172354698181,
+      "z": 40.6599006652832
+     }
+    }
+   },
+   "controls": {
+    "color|L54N9718": {
+     "matched": [
+      "L54N25647",
+      "L54N5573",
+      "L54N11239",
+      "L54N14426"
+     ],
+     "position": [
+      "L53N9718",
+      "L55N9718"
+     ]
+    },
+    "emotion|L54N4460": {
+     "matched": [
+      "L54N23849",
+      "L54N22915",
+      "L54N26836",
+      "L54N9057"
+     ],
+     "position": [
+      "L53N4460",
+      "L55N4460"
+     ]
+    },
+    "gender_noun_pronoun|L56N1814": {
+     "matched": [
+      "L56N16725",
+      "L56N1369",
+      "L56N6434",
+      "L56N10198"
+     ],
+     "position": [
+      "L55N1814",
+      "L57N1814"
+     ]
+    },
+    "language|L57N1357": {
+     "matched": [
+      "L57N11304",
+      "L57N11443",
+      "L57N24713",
+      "L57N7540"
+     ],
+     "position": [
+      "L56N1357",
+      "L58N1357"
+     ]
+    },
+    "color|L57N2092": {
+     "matched": [
+      "L57N2479",
+      "L57N20659",
+      "L57N20865",
+      "L57N894"
+     ],
+     "position": [
+      "L56N2092",
+      "L58N2092"
+     ]
+    },
+    "color|L58N201": {
+     "matched": [
+      "L58N4074",
+      "L58N20423",
+      "L58N17230",
+      "L58N18934"
+     ],
+     "position": [
+      "L57N201",
+      "L59N201"
+     ]
+    },
+    "sva_has|L60N4140": {
+     "matched": [
+      "L60N4272",
+      "L60N3193",
+      "L60N1194",
+      "L60N12277"
+     ],
+     "position": [
+      "L59N4140",
+      "L61N4140"
+     ]
+    },
+    "color|L62N3560": {
+     "matched": [
+      "L62N2830",
+      "L62N12844",
+      "L62N5483",
+      "L62N7835"
+     ],
+     "position": [
+      "L61N3560",
+      "L63N3560"
+     ]
+    },
+    "emotion|L62N2970": {
+     "matched": [
+      "L62N19383",
+      "L62N16247",
+      "L62N27222",
+      "L62N20504"
+     ],
+     "position": [
+      "L61N2970",
+      "L63N2970"
+     ]
+    },
+    "sva_has|L62N4580": {
+     "matched": [
+      "L62N14527",
+      "L62N27576",
+      "L62N9196",
+      "L62N1073"
+     ],
+     "position": [
+      "L61N4580",
+      "L63N4580"
+     ]
+    },
+    "tense|L63N9438": {
+     "matched": [
+      "L63N1097",
+      "L63N23116",
+      "L63N6092",
+      "L63N1541"
+     ],
+     "position": [
+      "L62N9438"
+     ]
+    },
+    "tense|L63N557": {
+     "matched": [
+      "L63N10454",
+      "L63N2982",
+      "L63N6374",
+      "L63N11295"
+     ],
+     "position": [
+      "L62N557"
+     ]
+    },
+    "emotion|L63N8437": {
+     "matched": [
+      "L63N8637",
+      "L63N331",
+      "L63N2994",
+      "L63N26872"
+     ],
+     "position": [
+      "L62N8437"
+     ]
+    },
+    "sva_has|L63N6806": {
+     "matched": [
+      "L63N6843",
+      "L63N5867",
+      "L63N17010",
+      "L63N1304"
+     ],
+     "position": [
+      "L62N6806"
+     ]
+    },
+    "gender_noun_pronoun|L63N8413": {
+     "matched": [
+      "L63N2330",
+      "L63N9851",
+      "L63N26975",
+      "L63N8843"
+     ],
+     "position": [
+      "L62N8413"
+     ]
+    }
+   },
+   "random_cells": {
+    "color|L54": [
+     "L54N19500",
+     "L54N4419",
+     "L54N15956",
+     "L54N21603",
+     "L54N15915",
+     "L54N22838",
+     "L54N14474",
+     "L54N18806",
+     "L54N22384",
+     "L54N13059"
+    ],
+    "emotion|L54": [
+     "L54N14291",
+     "L54N16165",
+     "L54N3481",
+     "L54N5105",
+     "L54N1887",
+     "L54N15563",
+     "L54N4904",
+     "L54N22361",
+     "L54N1826",
+     "L54N9191"
+    ],
+    "gender_noun_pronoun|L56": [
+     "L56N6554",
+     "L56N7076",
+     "L56N1117",
+     "L56N2717",
+     "L56N25161",
+     "L56N19341",
+     "L56N11706",
+     "L56N5513",
+     "L56N25487",
+     "L56N7070"
+    ],
+    "language|L57": [
+     "L57N17029",
+     "L57N27351",
+     "L57N2097",
+     "L57N24694",
+     "L57N23935",
+     "L57N5901",
+     "L57N20427",
+     "L57N25405",
+     "L57N21159",
+     "L57N22276"
+    ],
+    "color|L57": [
+     "L57N12666",
+     "L57N7460",
+     "L57N25757",
+     "L57N20353",
+     "L57N20190",
+     "L57N2486",
+     "L57N12537",
+     "L57N17984",
+     "L57N11223",
+     "L57N4333"
+    ],
+    "color|L58": [
+     "L58N17681",
+     "L58N25319",
+     "L58N4539",
+     "L58N12298",
+     "L58N21807",
+     "L58N22773",
+     "L58N16751",
+     "L58N2439",
+     "L58N2403",
+     "L58N10698"
+    ],
+    "sva_has|L60": [
+     "L60N20318",
+     "L60N9251",
+     "L60N26316",
+     "L60N27506",
+     "L60N6169",
+     "L60N27135",
+     "L60N19064",
+     "L60N24811",
+     "L60N26839",
+     "L60N254"
+    ],
+    "color|L62": [
+     "L62N16885",
+     "L62N14267",
+     "L62N3980",
+     "L62N1668",
+     "L62N20514",
+     "L62N21981",
+     "L62N27125",
+     "L62N15939",
+     "L62N14280",
+     "L62N26119"
+    ],
+    "emotion|L62": [
+     "L62N22127",
+     "L62N24033",
+     "L62N4075",
+     "L62N20460",
+     "L62N5729",
+     "L62N8644",
+     "L62N1062",
+     "L62N12237",
+     "L62N9282",
+     "L62N12724"
+    ],
+    "sva_has|L62": [
+     "L62N21621",
+     "L62N18740",
+     "L62N7715",
+     "L62N21471",
+     "L62N23297",
+     "L62N12322",
+     "L62N9104",
+     "L62N6181",
+     "L62N23941",
+     "L62N888"
+    ],
+    "tense|L63": [
+     "L63N6971",
+     "L63N22102",
+     "L63N10538",
+     "L63N25637",
+     "L63N15934",
+     "L63N2638",
+     "L63N23974",
+     "L63N19098",
+     "L63N5538",
+     "L63N14395"
+    ],
+    "emotion|L63": [
+     "L63N21992",
+     "L63N4077",
+     "L63N7551",
+     "L63N20990",
+     "L63N19050",
+     "L63N843",
+     "L63N19367",
+     "L63N16713",
+     "L63N17927",
+     "L63N15982"
+    ],
+    "sva_has|L63": [
+     "L63N25106",
+     "L63N16967",
+     "L63N11889",
+     "L63N15324",
+     "L63N11395",
+     "L63N7361",
+     "L63N11972",
+     "L63N6728",
+     "L63N10244",
+     "L63N5534"
+    ],
+    "gender_noun_pronoun|L63": [
+     "L63N20102",
+     "L63N15204",
+     "L63N14356",
+     "L63N12000",
+     "L63N23536",
+     "L63N23402",
+     "L63N25789",
+     "L63N2093",
+     "L63N5286",
+     "L63N23351"
+    ]
+   },
+   "seconds": 340.7724361419678
+  }
+ }
+}

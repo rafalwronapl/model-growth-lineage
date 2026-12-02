@@ -1,0 +1,316 @@
+{
+ "meta": {
+  "script": "analysis/atlas_transfer_full_20261118/stageA_sign_class.py",
+  "corrects": "stageA_2pairs.py l.38-40 (sign vs overall effect)"
+ },
+ "pairs": {
+  "Qwen2.5_14B_to_32B": {
+   "n_PC": 3,
+   "sign_overall": [
+    3,
+    3
+   ],
+   "sign_eval_cls": [
+    2,
+    2
+   ],
+   "sign_dom": [
+    3,
+    3
+   ],
+   "C_branch": {
+    "overall": 0,
+    "class": 12,
+    "both": 0
+   },
+   "C_class_only_share": 1.0,
+   "parent_confirmed_branch": {
+    "overall": 0,
+    "class": 11,
+    "both": 4
+   },
+   "PC_branch": {
+    "overall": 0,
+    "class": 3,
+    "both": 0
+   },
+   "PC_dom_margin_lt_0_10": 1,
+   "rows": [
+    {
+     "task": "color",
+     "child": "L62N3560",
+     "pred_sign": 1,
+     "eval_cls": "blue",
+     "branch_child": "class",
+     "overall": 0.16925631960233053,
+     "eval_cls_effect": 1.9970018863677979,
+     "dom_cls": "blue",
+     "dom_effect": 1.9970018863677979,
+     "sign_overall": true,
+     "sign_eval_cls": true,
+     "sign_dom": true,
+     "dom_margin_over_025": 1.7470018863677979
+    },
+    {
+     "task": "gender_noun_pronoun",
+     "child": "L63N8413",
+     "pred_sign": 1,
+     "eval_cls": "female",
+     "branch_child": "class",
+     "overall": 0.4549969732761383,
+     "eval_cls_effect": 0.9819916440890386,
+     "dom_cls": "female",
+     "dom_effect": 0.9819916440890386,
+     "sign_overall": true,
+     "sign_eval_cls": true,
+     "sign_dom": true,
+     "dom_margin_over_025": 0.7319916440890386
+    },
+    {
+     "task": "sva_has",
+     "child": "L63N6806",
+     "pred_sign": 1,
+     "eval_cls": null,
+     "branch_child": "class",
+     "overall": 0.20519057909647623,
+     "eval_cls_effect": null,
+     "dom_cls": "sg",
+     "dom_effect": 0.30701383677395905,
+     "sign_overall": true,
+     "sign_eval_cls": null,
+     "sign_dom": true,
+     "dom_margin_over_025": 0.05701383677395905
+    }
+   ]
+  },
+  "Qwen3_14B_to_32B": {
+   "n_PC": 13,
+   "sign_overall": [
+    13,
+    13
+   ],
+   "sign_eval_cls": [
+    11,
+    11
+   ],
+   "sign_dom": [
+    13,
+    13
+   ],
+   "C_branch": {
+    "overall": 0,
+    "class": 12,
+    "both": 3
+   },
+   "C_class_only_share": 0.8,
+   "parent_confirmed_branch": {
+    "overall": 0,
+    "class": 16,
+    "both": 2
+   },
+   "PC_branch": {
+    "overall": 0,
+    "class": 10,
+    "both": 3
+   },
+   "PC_dom_margin_lt_0_10": 1,
+   "rows": [
+    {
+     "task": "color",
+     "child": "L57N8271",
+     "pred_sign": -1,
+     "eval_cls": "yellow",
+     "branch_child": "class",
+     "overall": -0.4033813501397769,
+     "eval_cls_effect": -1.483151912689209,
+     "dom_cls": "yellow",
+     "dom_effect": -1.483151912689209,
+     "sign_overall": true,
+     "sign_eval_cls": true,
+     "sign_dom": true,
+     "dom_margin_over_025": 1.233151912689209
+    },
+    {
+     "task": "color",
+     "child": "L58N7339",
+     "pred_sign": -1,
+     "eval_cls": "yellow",
+     "branch_child": "class",
+     "overall": -0.1843995600938797,
+     "eval_cls_effect": -0.2725086212158203,
+     "dom_cls": "blue",
+     "dom_effect": -0.5915582180023193,
+     "sign_overall": true,
+     "sign_eval_cls": true,
+     "sign_dom": true,
+     "dom_margin_over_025": 0.34155821800231934
+    },
+    {
+     "task": "color",
+     "child": "L58N8362",
+     "pred_sign": -1,
+     "eval_cls": "blue",
+     "branch_child": "class",
+     "overall": -0.10856700440247853,
+     "eval_cls_effect": -1.3881709575653076,
+     "dom_cls": "blue",
+     "dom_effect": -1.3881709575653076,
+     "sign_overall": true,
+     "sign_eval_cls": true,
+     "sign_dom": true,
+     "dom_margin_over_025": 1.1381709575653076
+    },
+    {
+     "task": "color",
+     "child": "L58N9998",
+     "pred_sign": -1,
+     "eval_cls": "white",
+     "branch_child": "class",
+     "overall": -0.18838593363761902,
+     "eval_cls_effect": -1.2785560607910156,
+     "dom_cls": "white",
+     "dom_effect": -1.2785560607910156,
+     "sign_overall": true,
+     "sign_eval_cls": true,
+     "sign_dom": true,
+     "dom_margin_over_025": 1.0285560607910156
+    },
+    {
+     "task": "emotion",
+     "child": "L56N13225",
+     "pred_sign": -1,
+     "eval_cls": "happy",
+     "branch_child": "class",
+     "overall": -0.24040167530377707,
+     "eval_cls_effect": -0.8552009463310242,
+     "dom_cls": "happy",
+     "dom_effect": -0.8552009463310242,
+     "sign_overall": true,
+     "sign_eval_cls": true,
+     "sign_dom": true,
+     "dom_margin_over_025": 0.6052009463310242
+    },
+    {
+     "task": "emotion",
+     "child": "L63N8830",
+     "pred_sign": 1,
+     "eval_cls": "sad",
+     "branch_child": "class",
+     "overall": 0.9000117679437002,
+     "eval_cls_effect": 1.8048993746439617,
+     "dom_cls": "sad",
+     "dom_effect": 1.8048993746439617,
+     "sign_overall": true,
+     "sign_eval_cls": true,
+     "sign_dom": true,
+     "dom_margin_over_025": 1.5548993746439617
+    },
+    {
+     "task": "emotion",
+     "child": "L63N9615",
+     "pred_sign": 1,
+     "eval_cls": null,
+     "branch_child": "both",
+     "overall": 0.6362525175015131,
+     "eval_cls_effect": null,
+     "dom_cls": "happy",
+     "dom_effect": 1.2439370453357697,
+     "sign_overall": true,
+     "sign_eval_cls": null,
+     "sign_dom": true,
+     "dom_margin_over_025": 0.9939370453357697
+    },
+    {
+     "task": "gender_noun_pronoun",
+     "child": "L58N12620",
+     "pred_sign": 1,
+     "eval_cls": "female",
+     "branch_child": "class",
+     "overall": 0.22424108535051346,
+     "eval_cls_effect": 0.34730088252287644,
+     "dom_cls": "female",
+     "dom_effect": 0.34730088252287644,
+     "sign_overall": true,
+     "sign_eval_cls": true,
+     "sign_dom": true,
+     "dom_margin_over_025": 0.09730088252287644
+    },
+    {
+     "task": "gender_noun_pronoun",
+     "child": "L63N12390",
+     "pred_sign": 1,
+     "eval_cls": null,
+     "branch_child": "both",
+     "overall": 0.7152817770838737,
+     "eval_cls_effect": null,
+     "dom_cls": "female",
+     "dom_effect": 1.2768899477445161,
+     "sign_overall": true,
+     "sign_eval_cls": null,
+     "sign_dom": true,
+     "dom_margin_over_025": 1.0268899477445161
+    },
+    {
+     "task": "language",
+     "child": "L63N15859",
+     "pred_sign": 1,
+     "eval_cls": "Spanish",
+     "branch_child": "class",
+     "overall": 0.11877856651941936,
+     "eval_cls_effect": 1.1332647323608398,
+     "dom_cls": "Spanish",
+     "dom_effect": 1.1332647323608398,
+     "sign_overall": true,
+     "sign_eval_cls": true,
+     "sign_dom": true,
+     "dom_margin_over_025": 0.8832647323608398
+    },
+    {
+     "task": "sva_has",
+     "child": "L62N26",
+     "pred_sign": -1,
+     "eval_cls": "pl",
+     "branch_child": "both",
+     "overall": -0.25521935025850934,
+     "eval_cls_effect": -0.4539659298383273,
+     "dom_cls": "pl",
+     "dom_effect": -0.4539659298383273,
+     "sign_overall": true,
+     "sign_eval_cls": true,
+     "sign_dom": true,
+     "dom_margin_over_025": 0.2039659298383273
+    },
+    {
+     "task": "tense",
+     "child": "L62N14037",
+     "pred_sign": -1,
+     "eval_cls": "past",
+     "branch_child": "class",
+     "overall": -0.157653679450353,
+     "eval_cls_effect": -0.38559158224808543,
+     "dom_cls": "past",
+     "dom_effect": -0.38559158224808543,
+     "sign_overall": true,
+     "sign_eval_cls": true,
+     "sign_dom": true,
+     "dom_margin_over_025": 0.13559158224808543
+    },
+    {
+     "task": "tense",
+     "child": "L63N2368",
+     "pred_sign": -1,
+     "eval_cls": "past",
+     "branch_child": "class",
+     "overall": -0.16691713531812033,
+     "eval_cls_effect": -0.43902474955508586,
+     "dom_cls": "past",
+     "dom_effect": -0.43902474955508586,
+     "sign_overall": true,
+     "sign_eval_cls": true,
+     "sign_dom": true,
+     "dom_margin_over_025": 0.18902474955508586
+    }
+   ]
+  }
+ }
+}
