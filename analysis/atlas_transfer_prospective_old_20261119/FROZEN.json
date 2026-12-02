@@ -1,0 +1,71 @@
+{
+ "frozen_at": "2026-11-19T11:53:07",
+ "review": "REVIEW_FABLE.md: runda 1 CHANGES_REQUESTED (8 high, zamknięte), runda 2 CHANGES_REQUESTED wąsko (N1–N3); N1–N3 wdrożone z testami w selfteście; recenzent R2.4: po wdrożeniu można zamrażać bez kolejnej pełnej rundy, wystarczy przejście rozszerzonego selftestu",
+ "selftests": "analyze.py --selftest OK; select.py --selftest OK (Python 3.13.11)",
+ "files": {
+  "PREREG.md": "01ba2365a0daba7f181d5085139bcc3d77b7a7449a7041b304c8ad14998a6833",
+  "analyze.py": "9383bb4de6599621f08b73a8d27bbe9aeff2bba1bd65076b9ef9b3a30726597c",
+  "select.py": "86fc8206d42e81a6b6479242117bedc5431729c70b4be0658a495d7d9e7bf91a",
+  "tasks_new.py": "66912973da89437453ab5650c111cde05f74eeb2dcd87eff2a8a145ccb28fd93",
+  "tasks_new_dry.json": "6158b662aab6de6b9b630fdfcf481384df639d3d8eb941420081b92b98706189",
+  "inventory.py": "173260480763e370c29efb6d1a41b453d2a4a7a90d1785dadb3f1310610e04da",
+  "inventory.json": "51dd39e43e816626e4f1782ddb1cf0c6d137d05071481a75f706e03c34f2567f",
+  "PRE_RANKS_R_RULE.json": "09d8532e2b4ec027da7ac5b06851b682118ab9129cbba7b1ea2e3f914f87442f",
+  "REVIEW_FABLE.md": "b26e9d20d928529dd7f5673114fe320ad81fddfa7d396b1358057b017a538c39"
+ },
+ "conditions": {
+  "i35_result_exists": false,
+  "atlas27_exists": false,
+  "ancestor_ranks_result_exists": false
+ },
+ "i35_files_existing": {
+  "../atlas/heavy_1116/I35/lineage_post.json": {
+   "sha256": "96f17a8c2df7ce9a4aa38b36e55b280c326a9b8703ae4d5430a9feff57152105",
+   "mtime": "2026-11-16T13:18:32"
+  },
+  "../atlas/heavy_1116/I35/plan_report.json": {
+   "sha256": "0a03ba89ce319d68e810b375dba5aa452cb41b98b62024b8f54717180d41bfcd",
+   "mtime": "2026-11-19T11:26:34"
+  },
+  "../atlas/heavy_1116/I35/prediction.json": {
+   "sha256": "dac38684ae115913fe015f05301e7c30e943be5f58939699eb3ab545275d75f6",
+   "mtime": "2026-11-16T22:09:26"
+  },
+  "../atlas/heavy_1116/I35/prediction.sha256": {
+   "sha256": "0281408475737d8513b6e779cbd944933279b3fe040615026f99fb9c61efa174",
+   "mtime": "2026-11-16T22:09:26"
+  },
+  "../atlas/heavy_1116/I35/predict_ckpt.json": {
+   "sha256": "503f7e15dc60c9075f57b1920a234da1fc175c2db8e96db543a6e2012cf597da",
+   "mtime": "2026-11-16T22:09:24"
+  },
+  "../atlas/heavy_1116/I35/Qwen3.5-9B_atlasI35.json": {
+   "sha256": "a5ab003155f2f52c0c2a3404aa4e3e66ac168ab7c612fce011f38c63538cc397",
+   "mtime": "2026-11-16T20:50:58"
+  },
+  "../atlas/heavy_1116/I35/s3_Qwen3.5-27B.json": {
+   "sha256": "0fe61a1a09d611a4b4f471da62cf585afe914ddf6d2612208dc0149602040545",
+   "mtime": "2026-11-17T07:39:32"
+  },
+  "../atlas/heavy_1116/I35/s3_Qwen3.5-9B.json": {
+   "sha256": "f7c8879b90211665d524f7dc190f880dbbbdd12b7d74d501e9ac3cede00c77e3",
+   "mtime": "2026-11-16T16:01:46"
+  }
+ },
+ "pending": "run.py -> FROZEN_run.json (budowa pred, select_r ramienia R, test równoważności wariantu od swojej warstwy) przed przebiegiem 1 rodzica; FROZEN_pred_<pair>_<arm>.json przed pierwszym forwardem dziecka",
+ "aneksy": {
+  "DUP": {
+   "frozen_at": "2026-11-19T15:52:19",
+   "recenzent": "Opus 5.5 (zastępczo za Fable, niedostępny do 25.11)",
+   "review": "REVIEW_OPUS_DUP.md: APPROVED po drobnej poprawce (D_only_ppv_descr)",
+   "review_sha": "2b2828407aff8baf9b4cae4872acbadb76c51cd1e716636bd04c896de7b72de5",
+   "files": {
+    "PREREG_ANEKS_DUP.md": "8e37784e48b7d5c4e740d081b3132198790fd52d70535599580ac51a9b7bb16e",
+    "select_dup.py": "b2623e4ee002f2d83df6943d087de60a3e06463d8d0529632013048d4b6d549f",
+    "analyze_dup.py": "9d2ec172ff66b947c20dafae3cd1890381f545a2771c49aa30ca1c109381345b"
+   },
+   "run_py": "b248817b59e4ed0d3fa36fea3b5013676e4558dc8c2e9d47cc9550fcbf0838f1",
+   "selftests": "select_dup.py --selftest OK; analyze_dup.py --selftest OK"
+  }
+ }
+}

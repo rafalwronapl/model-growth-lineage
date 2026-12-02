@@ -1,0 +1,9 @@
+{
+ "after_layer": 7,
+ "task": "sva_that",
+ "sec_per_rowlayer": 0.07357935017595689,
+ "projected_ablation_h": 13.42026031084307,
+ "limit_h": 43.473686533659546,
+ "task_set": "FULL",
+ "at": "2026-11-21T05:40:42"
+}

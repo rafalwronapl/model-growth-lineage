@@ -1,0 +1,178 @@
+{
+ "task_set": "FULL",
+ "rows": [
+  {
+   "arm": "H-N1 (|C| atlasu dziecka)",
+   "n_available": null,
+   "n_required": 8,
+   "feasible": null,
+   "n_is_upper_bound": false,
+   "note": "|C| znane dopiero z atlasu dziecka; rodzic nie ogranicza"
+  },
+  {
+   "arm": "H-N1 info: |A| potwierdzonych rodzica",
+   "n_available": 21,
+   "n_required": 0,
+   "feasible": true,
+   "n_is_upper_bound": false,
+   "note": "opisowo (P)"
+  },
+  {
+   "arm": "H-N1r info: |A| potwierdzonych odpornie",
+   "n_available": 19,
+   "n_required": 0,
+   "feasible": true,
+   "n_is_upper_bound": false,
+   "note": "opisowo"
+  },
+  {
+   "arm": "L1 znak",
+   "n_available": 24,
+   "n_required": 10,
+   "feasible": true,
+   "n_is_upper_bound": true,
+   "note": "potwierdzeni rodzica A∪S; gorna granica (brak klasy u dziecka odpada)"
+  },
+  {
+   "arm": "L2 PPV",
+   "n_available": 24,
+   "n_required": 8,
+   "feasible": true,
+   "n_is_upper_bound": false,
+   "note": "potwierdzeni rodzica A∪S"
+  },
+  {
+   "arm": "L3 stopniowanie",
+   "n_available": 81,
+   "n_required": 20,
+   "feasible": true,
+   "n_is_upper_bound": true,
+   "note": "|eff_main|>=3·noise w zadaniach z >=4; gorna granica (filtr zgodnego znaku u dziecka)"
+  },
+  {
+   "arm": "L4 bliźniak: z bliźniakiem",
+   "n_available": 26,
+   "n_required": 10,
+   "feasible": true,
+   "n_is_upper_bound": true,
+   "note": "warstwy pojedyncze, base"
+  },
+  {
+   "arm": "L4 bliźniak: bez bliźniaka",
+   "n_available": 0,
+   "n_required": 10,
+   "feasible": false,
+   "n_is_upper_bound": true,
+   "note": "Qwen2.5: kazdy n ma bliźniaka -> 0 z konstrukcji"
+  },
+  {
+   "arm": "L5 joint",
+   "n_available": 1,
+   "n_required": 10,
+   "feasible": false,
+   "n_is_upper_bound": true,
+   "note": "gorna granica (pary niezerowe)"
+  },
+  {
+   "arm": "D-L2 (aneks DUP)",
+   "n_available": 1,
+   "n_required": 8,
+   "feasible": false,
+   "n_is_upper_bound": false,
+   "note": "grupa dup A∪S∪D"
+  },
+  {
+   "arm": "D-L1 (aneks DUP)",
+   "n_available": 1,
+   "n_required": 10,
+   "feasible": false,
+   "n_is_upper_bound": true,
+   "note": "grupa dup; gorna granica"
+  },
+  {
+   "arm": "H-R1/H-R2 (ramie R)",
+   "n_available": 0,
+   "n_required": 5,
+   "feasible": false,
+   "n_is_upper_bound": false,
+   "note": "brak pred_Qwen2.5_R.json -> ramie R niewykonane w tym biegu"
+  },
+  {
+   "arm": "A1 (rodowod vs DLA dziecka), P1",
+   "n_available": 24,
+   "n_required": 10,
+   "feasible": true,
+   "n_is_upper_bound": true,
+   "note": "n jednostek; werdykt wymaga >=10 PAR NIEZGODNYCH (zwykle << n) -> realnie NIEROZSTRZYGNIETE gdy oba ~0,9"
+  },
+  {
+   "arm": "A2 dup >=5x szumu rodzica",
+   "n_available": 17,
+   "n_required": 15,
+   "feasible": true,
+   "n_is_upper_bound": true,
+   "note": "gorna granica (zero u dziecka odpada)"
+  },
+  {
+   "arm": "A2 dup >=3x szumu rodzica",
+   "n_available": 23,
+   "n_required": 15,
+   "feasible": true,
+   "n_is_upper_bound": true,
+   "note": "wtorne"
+  }
+ ],
+ "per_task": {
+  "add1": {
+   "n_units": 24,
+   "parent_confirmed": 0,
+   "dup_units": 12,
+   "dup_ge5x": 0
+  },
+  "animal_sound": {
+   "n_units": 16,
+   "parent_confirmed": 3,
+   "dup_units": 5,
+   "dup_ge5x": 3
+  },
+  "cmp_num": {
+   "n_units": 18,
+   "parent_confirmed": 5,
+   "dup_units": 7,
+   "dup_ge5x": 3
+  },
+  "copy_seq": {
+   "n_units": 22,
+   "parent_confirmed": 2,
+   "dup_units": 16,
+   "dup_ge5x": 4
+  },
+  "ioi": {
+   "n_units": 15,
+   "parent_confirmed": 4,
+   "dup_units": 4,
+   "dup_ge5x": 2
+  },
+  "pronoun_his": {
+   "n_units": 24,
+   "parent_confirmed": 4,
+   "dup_units": 14,
+   "dup_ge5x": 0
+  },
+  "sva_that": {
+   "n_units": 24,
+   "parent_confirmed": 3,
+   "dup_units": 12,
+   "dup_ge5x": 2
+  },
+  "truefalse": {
+   "n_units": 22,
+   "parent_confirmed": 3,
+   "dup_units": 12,
+   "dup_ge5x": 3
+  }
+ },
+ "n_units_N": 165,
+ "n_units_D": 40,
+ "label": "EKSPLORACYJNE (A3, tylko dane rodzica)"
+}

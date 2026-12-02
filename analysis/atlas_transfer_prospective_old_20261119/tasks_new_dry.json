@@ -1,0 +1,462 @@
+{
+ "Qwen2.5-14B": {
+  "sva_that": {
+   "n_fit": 48,
+   "n_test": 48,
+   "test_blocks": 18,
+   "test_cls": {
+    "pl": 20,
+    "sg": 28
+   },
+   "digest_test": "d9c5f66f5c57a884"
+  },
+  "pronoun_his": {
+   "n_fit": 48,
+   "n_test": 34,
+   "test_blocks": 34,
+   "test_cls": {
+    "female": 17,
+    "male": 17
+   },
+   "digest_test": "c5d9ed27341fd825"
+  },
+  "truefalse": {
+   "n_fit": 48,
+   "n_test": 48,
+   "test_blocks": 15,
+   "test_cls": {
+    "false": 23,
+    "true": 25
+   },
+   "digest_test": "7200931d3322b418"
+  },
+  "cmp_num": {
+   "n_fit": 48,
+   "n_test": 48,
+   "test_blocks": 20,
+   "test_cls": {
+    "no": 21,
+    "yes": 27
+   },
+   "digest_test": "620d30184db9d382"
+  },
+  "animal_sound": {
+   "n_fit": 48,
+   "n_test": 48,
+   "test_blocks": 12,
+   "test_cls": null,
+   "digest_test": "773c402bd10f81b6"
+  },
+  "add1": {
+   "n_fit": 48,
+   "n_test": 48,
+   "test_blocks": 10,
+   "test_cls": {
+    "hi": 35,
+    "lo": 13
+   },
+   "digest_test": "4a674b9687763dc0"
+  },
+  "ioi": {
+   "n_fit": 48,
+   "n_test": 48,
+   "test_blocks": 10,
+   "test_cls": null,
+   "digest_test": "6166379a8f5cf1b1"
+  },
+  "copy_seq": {
+   "n_fit": 48,
+   "n_test": 48,
+   "test_blocks": 10,
+   "test_cls": {
+    "p2": 19,
+    "p3": 29
+   },
+   "digest_test": "c6c6b4245548b533"
+  }
+ },
+ "Qwen2.5-32B": {
+  "sva_that": {
+   "n_fit": 48,
+   "n_test": 48,
+   "test_blocks": 18,
+   "test_cls": {
+    "pl": 20,
+    "sg": 28
+   },
+   "digest_test": "d9c5f66f5c57a884"
+  },
+  "pronoun_his": {
+   "n_fit": 48,
+   "n_test": 34,
+   "test_blocks": 34,
+   "test_cls": {
+    "female": 17,
+    "male": 17
+   },
+   "digest_test": "c5d9ed27341fd825"
+  },
+  "truefalse": {
+   "n_fit": 48,
+   "n_test": 48,
+   "test_blocks": 15,
+   "test_cls": {
+    "false": 23,
+    "true": 25
+   },
+   "digest_test": "7200931d3322b418"
+  },
+  "cmp_num": {
+   "n_fit": 48,
+   "n_test": 48,
+   "test_blocks": 20,
+   "test_cls": {
+    "no": 21,
+    "yes": 27
+   },
+   "digest_test": "620d30184db9d382"
+  },
+  "animal_sound": {
+   "n_fit": 48,
+   "n_test": 48,
+   "test_blocks": 12,
+   "test_cls": null,
+   "digest_test": "773c402bd10f81b6"
+  },
+  "add1": {
+   "n_fit": 48,
+   "n_test": 48,
+   "test_blocks": 10,
+   "test_cls": {
+    "hi": 35,
+    "lo": 13
+   },
+   "digest_test": "4a674b9687763dc0"
+  },
+  "ioi": {
+   "n_fit": 48,
+   "n_test": 48,
+   "test_blocks": 10,
+   "test_cls": null,
+   "digest_test": "6166379a8f5cf1b1"
+  },
+  "copy_seq": {
+   "n_fit": 48,
+   "n_test": 48,
+   "test_blocks": 10,
+   "test_cls": {
+    "p2": 19,
+    "p3": 29
+   },
+   "digest_test": "c6c6b4245548b533"
+  }
+ },
+ "Qwen3-14B": {
+  "sva_that": {
+   "n_fit": 48,
+   "n_test": 48,
+   "test_blocks": 18,
+   "test_cls": {
+    "pl": 20,
+    "sg": 28
+   },
+   "digest_test": "d9c5f66f5c57a884"
+  },
+  "pronoun_his": {
+   "n_fit": 48,
+   "n_test": 34,
+   "test_blocks": 34,
+   "test_cls": {
+    "female": 17,
+    "male": 17
+   },
+   "digest_test": "c5d9ed27341fd825"
+  },
+  "truefalse": {
+   "n_fit": 48,
+   "n_test": 48,
+   "test_blocks": 15,
+   "test_cls": {
+    "false": 23,
+    "true": 25
+   },
+   "digest_test": "7200931d3322b418"
+  },
+  "cmp_num": {
+   "n_fit": 48,
+   "n_test": 48,
+   "test_blocks": 20,
+   "test_cls": {
+    "no": 21,
+    "yes": 27
+   },
+   "digest_test": "620d30184db9d382"
+  },
+  "animal_sound": {
+   "n_fit": 48,
+   "n_test": 48,
+   "test_blocks": 12,
+   "test_cls": null,
+   "digest_test": "773c402bd10f81b6"
+  },
+  "add1": {
+   "n_fit": 48,
+   "n_test": 48,
+   "test_blocks": 10,
+   "test_cls": {
+    "hi": 35,
+    "lo": 13
+   },
+   "digest_test": "4a674b9687763dc0"
+  },
+  "ioi": {
+   "n_fit": 48,
+   "n_test": 48,
+   "test_blocks": 10,
+   "test_cls": null,
+   "digest_test": "6166379a8f5cf1b1"
+  },
+  "copy_seq": {
+   "n_fit": 48,
+   "n_test": 48,
+   "test_blocks": 10,
+   "test_cls": {
+    "p2": 19,
+    "p3": 29
+   },
+   "digest_test": "c6c6b4245548b533"
+  }
+ },
+ "Qwen3-32B": {
+  "sva_that": {
+   "n_fit": 48,
+   "n_test": 48,
+   "test_blocks": 18,
+   "test_cls": {
+    "pl": 20,
+    "sg": 28
+   },
+   "digest_test": "d9c5f66f5c57a884"
+  },
+  "pronoun_his": {
+   "n_fit": 48,
+   "n_test": 34,
+   "test_blocks": 34,
+   "test_cls": {
+    "female": 17,
+    "male": 17
+   },
+   "digest_test": "c5d9ed27341fd825"
+  },
+  "truefalse": {
+   "n_fit": 48,
+   "n_test": 48,
+   "test_blocks": 15,
+   "test_cls": {
+    "false": 23,
+    "true": 25
+   },
+   "digest_test": "7200931d3322b418"
+  },
+  "cmp_num": {
+   "n_fit": 48,
+   "n_test": 48,
+   "test_blocks": 20,
+   "test_cls": {
+    "no": 21,
+    "yes": 27
+   },
+   "digest_test": "620d30184db9d382"
+  },
+  "animal_sound": {
+   "n_fit": 48,
+   "n_test": 48,
+   "test_blocks": 12,
+   "test_cls": null,
+   "digest_test": "773c402bd10f81b6"
+  },
+  "add1": {
+   "n_fit": 48,
+   "n_test": 48,
+   "test_blocks": 10,
+   "test_cls": {
+    "hi": 35,
+    "lo": 13
+   },
+   "digest_test": "4a674b9687763dc0"
+  },
+  "ioi": {
+   "n_fit": 48,
+   "n_test": 48,
+   "test_blocks": 10,
+   "test_cls": null,
+   "digest_test": "6166379a8f5cf1b1"
+  },
+  "copy_seq": {
+   "n_fit": 48,
+   "n_test": 48,
+   "test_blocks": 10,
+   "test_cls": {
+    "p2": 19,
+    "p3": 29
+   },
+   "digest_test": "c6c6b4245548b533"
+  }
+ },
+ "class_rows": {
+  "sva_that": {
+   "pl": [
+    12,
+    20
+   ],
+   "sg": [
+    14,
+    28
+   ]
+  },
+  "pronoun_his": {
+   "female": [
+    17,
+    17
+   ],
+   "male": [
+    17,
+    17
+   ]
+  },
+  "truefalse": {
+   "false": [
+    14,
+    23
+   ],
+   "true": [
+    13,
+    25
+   ]
+  },
+  "cmp_num": {
+   "no": [
+    10,
+    21
+   ],
+   "yes": [
+    11,
+    27
+   ]
+  },
+  "animal_sound": {
+   "bark": [
+    1,
+    4
+   ],
+   "buzz": [
+    2,
+    8
+   ],
+   "chatter": [
+    1,
+    4
+   ],
+   "click": [
+    1,
+    4
+   ],
+   "grunt": [
+    1,
+    4
+   ],
+   "moo": [
+    1,
+    4
+   ],
+   "neigh": [
+    1,
+    4
+   ],
+   "roar": [
+    2,
+    8
+   ],
+   "sing": [
+    1,
+    4
+   ],
+   "tweet": [
+    1,
+    4
+   ]
+  },
+  "add1": {
+   "hi": [
+    7,
+    35
+   ],
+   "lo": [
+    3,
+    13
+   ]
+  },
+  "ioi": {
+   "Anna": [
+    1,
+    5
+   ],
+   "Daniel": [
+    1,
+    5
+   ],
+   "David": [
+    1,
+    5
+   ],
+   "Emily": [
+    1,
+    5
+   ],
+   "Emma": [
+    1,
+    5
+   ],
+   "James": [
+    1,
+    5
+   ],
+   "Jessica": [
+    1,
+    5
+   ],
+   "John": [
+    1,
+    5
+   ],
+   "Julia": [
+    1,
+    4
+   ],
+   "Laura": [
+    1,
+    4
+   ]
+  },
+  "copy_seq": {
+   "p2": [
+    10,
+    19
+   ],
+   "p3": [
+    10,
+    29
+   ]
+  }
+ },
+ "same_rows_all_models": {
+  "sva_that": true,
+  "pronoun_his": true,
+  "truefalse": true,
+  "cmp_num": true,
+  "animal_sound": true,
+  "add1": true,
+  "ioi": true,
+  "copy_seq": true
+ }
+}

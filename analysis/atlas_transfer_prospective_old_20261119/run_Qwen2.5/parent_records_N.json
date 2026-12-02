@@ -1,0 +1,7589 @@
+{
+ "sva_that": {
+  "units": [
+   {
+    "task": "sva_that",
+    "parent_neuron": "L47N6875",
+    "stratum": "A",
+    "rank_band": "A",
+    "eff": 0.6019627998272578,
+    "eff_main": 0.8324626207351684,
+    "by_class": {
+     "sg": 0.4373200706073216,
+     "pl": 0.8324626207351684
+    },
+    "eval_cls": "pl",
+    "parent_ctrl_max": 0.0008419553438822428,
+    "parent_noise": 0.0013795665332249232,
+    "parent_confirmed": true,
+    "parent_confirmed_robust": true,
+    "parent_sign_agree": 1.0,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": true,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L63N6875",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L63N20699",
+      "slot": "twin",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "sva_that",
+    "parent_neuron": "L46N537",
+    "stratum": "A",
+    "rank_band": "A",
+    "eff": 0.15530622998873392,
+    "eff_main": 0.2123568534851074,
+    "by_class": {
+     "sg": 0.11455578463418144,
+     "pl": 0.2123568534851074
+    },
+    "eval_cls": "pl",
+    "parent_ctrl_max": 0.0008419553438822428,
+    "parent_noise": 0.0013795665332249232,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.9791666666666666,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L62N537",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L62N14361",
+      "slot": "twin",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "sva_that",
+    "parent_neuron": "L44N4140",
+    "stratum": "A",
+    "rank_band": "A",
+    "eff": -0.18476974219083786,
+    "eff_main": -0.3568628430366516,
+    "by_class": {
+     "sg": -0.061846098729542325,
+     "pl": -0.3568628430366516
+    },
+    "eval_cls": "pl",
+    "parent_ctrl_max": 0.0008419553438822428,
+    "parent_noise": 0.0013795665332249232,
+    "parent_confirmed": true,
+    "parent_confirmed_robust": true,
+    "parent_sign_agree": 1.0,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": true,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L60N4140",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L60N17964",
+      "slot": "twin",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "sva_that",
+    "parent_neuron": "L42N13418",
+    "stratum": "A",
+    "rank_band": "A",
+    "eff": -0.14191138247648874,
+    "eff_main": -0.2734945058822632,
+    "by_class": {
+     "sg": -0.04792343718664987,
+     "pl": -0.2734945058822632
+    },
+    "eval_cls": "pl",
+    "parent_ctrl_max": 0.0008419553438822428,
+    "parent_noise": 0.0013795665332249232,
+    "parent_confirmed": true,
+    "parent_confirmed_robust": true,
+    "parent_sign_agree": 0.9791666666666666,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L58N13418",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L58N27242",
+      "slot": "twin",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "sva_that",
+    "parent_neuron": "L13N4088",
+    "stratum": "A",
+    "rank_band": "A",
+    "eff": 0.00021090110143025717,
+    "eff_main": 0.0002669777188982282,
+    "by_class": {
+     "sg": 0.0002669777188982282,
+     "pl": 0.00013239383697509765
+    },
+    "eval_cls": "sg",
+    "parent_ctrl_max": 0.0010458379983901978,
+    "parent_noise": 0.0030602983066013883,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.4375,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L13N4088",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L13N17912",
+      "slot": "twin",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "sva_that",
+    "parent_neuron": "L43N4763",
+    "stratum": "A",
+    "rank_band": "A",
+    "eff": 0.0006634394327799479,
+    "eff_main": 0.0011101109640938894,
+    "by_class": {
+     "sg": 0.0011101109640938894,
+     "pl": 3.809928894042969e-05
+    },
+    "eval_cls": "sg",
+    "parent_ctrl_max": 0.0008419553438822428,
+    "parent_noise": 0.0013795665332249232,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.875,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": true,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L59N4763",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L59N18587",
+      "slot": "twin",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "sva_that",
+    "parent_neuron": "L42N3442",
+    "stratum": "A",
+    "rank_band": "A",
+    "eff": -0.1006482591231664,
+    "eff_main": -0.21317663192749023,
+    "by_class": {
+     "sg": -0.020270849977220808,
+     "pl": -0.21317663192749023
+    },
+    "eval_cls": "pl",
+    "parent_ctrl_max": 0.0008419553438822428,
+    "parent_noise": 0.0013795665332249232,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.75,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L58N3442",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L58N17266",
+      "slot": "twin",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "sva_that",
+    "parent_neuron": "L30N11248",
+    "stratum": "A",
+    "rank_band": "A",
+    "eff": 0.00041285157203674316,
+    "eff_main": 0.0010514974594116211,
+    "by_class": {
+     "sg": -4.332406180245536e-05,
+     "pl": 0.0010514974594116211
+    },
+    "eval_cls": "pl",
+    "parent_ctrl_max": 0.0009315113226572672,
+    "parent_noise": 0.001667754990713937,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.5625,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L30N11248",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L46N11248",
+      "slot": "old",
+      "dup_index": 1
+     },
+     {
+      "neuron": "L30N25072",
+      "slot": "twin",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "sva_that",
+    "parent_neuron": "L10N95",
+    "stratum": "S",
+    "rank_band": "R1",
+    "eff": -0.0031421780586242676,
+    "eff_main": -0.0057005030768258235,
+    "by_class": {
+     "sg": -0.0057005030768258235,
+     "pl": 0.00043947696685791015
+    },
+    "eval_cls": "sg",
+    "parent_ctrl_max": 0.00023146470387776694,
+    "parent_noise": 0.000567781925201416,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.75,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L10N95",
+      "slot": "old",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "sva_that",
+    "parent_neuron": "L10N6957",
+    "stratum": "S",
+    "rank_band": "R1",
+    "eff": -0.0005615601936976115,
+    "eff_main": -0.0011648416519165039,
+    "by_class": {
+     "sg": -0.0001306448663984026,
+     "pl": -0.0011648416519165039
+    },
+    "eval_cls": "pl",
+    "parent_ctrl_max": 0.00023146470387776694,
+    "parent_noise": 0.000567781925201416,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.6041666666666666,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L10N6957",
+      "slot": "old",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "sva_that",
+    "parent_neuron": "L4N1082",
+    "stratum": "S",
+    "rank_band": "R2",
+    "eff": 3.945330778757731e-05,
+    "eff_main": 8.073874882289342e-05,
+    "by_class": {
+     "sg": 8.073874882289342e-05,
+     "pl": -1.8346309661865235e-05
+    },
+    "eval_cls": "sg",
+    "parent_ctrl_max": 0.00023146470387776694,
+    "parent_noise": 0.000567781925201416,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.4791666666666667,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L4N1082",
+      "slot": "old",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "sva_that",
+    "parent_neuron": "L6N8618",
+    "stratum": "S",
+    "rank_band": "R2",
+    "eff": -0.0002453029155731201,
+    "eff_main": -0.0011955022811889649,
+    "by_class": {
+     "sg": 0.0004334109170096261,
+     "pl": -0.0011955022811889649
+    },
+    "eval_cls": "pl",
+    "parent_ctrl_max": 0.00023146470387776694,
+    "parent_noise": 0.000567781925201416,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.4791666666666667,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L6N8618",
+      "slot": "old",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "sva_that",
+    "parent_neuron": "L17N897",
+    "stratum": "S",
+    "rank_band": "R1",
+    "eff": -0.0012504905462265015,
+    "eff_main": -0.0027662038803100584,
+    "by_class": {
+     "sg": -0.00016783816473824636,
+     "pl": -0.0027662038803100584
+    },
+    "eval_cls": "pl",
+    "parent_ctrl_max": 0.0010458379983901978,
+    "parent_noise": 0.0030602983066013883,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.6458333333333334,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L17N897",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L33N897",
+      "slot": "old",
+      "dup_index": 1
+     }
+    ]
+   },
+   {
+    "task": "sva_that",
+    "parent_neuron": "L20N13332",
+    "stratum": "S",
+    "rank_band": "R1",
+    "eff": -0.00011073052883148193,
+    "eff_main": -0.00048758983612060545,
+    "by_class": {
+     "sg": 0.00015845469066074917,
+     "pl": -0.00048758983612060545
+    },
+    "eval_cls": "pl",
+    "parent_ctrl_max": 0.0010458379983901978,
+    "parent_noise": 0.0030602983066013883,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.5625,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L20N13332",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L36N13332",
+      "slot": "old",
+      "dup_index": 1
+     }
+    ]
+   },
+   {
+    "task": "sva_that",
+    "parent_neuron": "L17N75",
+    "stratum": "S",
+    "rank_band": "R2",
+    "eff": 0.0012867351373036702,
+    "eff_main": 0.001929926872253418,
+    "by_class": {
+     "sg": 0.0008273124694824219,
+     "pl": 0.001929926872253418
+    },
+    "eval_cls": "pl",
+    "parent_ctrl_max": 0.0010458379983901978,
+    "parent_noise": 0.0030602983066013883,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.75,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L17N75",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L33N75",
+      "slot": "old",
+      "dup_index": 1
+     }
+    ]
+   },
+   {
+    "task": "sva_that",
+    "parent_neuron": "L23N7391",
+    "stratum": "S",
+    "rank_band": "R2",
+    "eff": 0.00013668338457743326,
+    "eff_main": 0.0005924701690673828,
+    "by_class": {
+     "sg": -0.00018887860434395925,
+     "pl": 0.0005924701690673828
+    },
+    "eval_cls": "pl",
+    "parent_ctrl_max": 0.0010458379983901978,
+    "parent_noise": 0.0030602983066013883,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.5625,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L23N7391",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L39N7391",
+      "slot": "old",
+      "dup_index": 1
+     }
+    ]
+   },
+   {
+    "task": "sva_that",
+    "parent_neuron": "L32N4377",
+    "stratum": "S",
+    "rank_band": "R1",
+    "eff": 0.00022233029206593832,
+    "eff_main": 0.0002668074199131557,
+    "by_class": {
+     "sg": 0.0002668074199131557,
+     "pl": 0.000160062313079834
+    },
+    "eval_cls": "sg",
+    "parent_ctrl_max": 0.0009315113226572672,
+    "parent_noise": 0.001667754990713937,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.5833333333333334,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L48N4377",
+      "slot": "old",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "sva_that",
+    "parent_neuron": "L33N892",
+    "stratum": "S",
+    "rank_band": "R1",
+    "eff": -0.001937742034594218,
+    "eff_main": -0.0037536382675170898,
+    "by_class": {
+     "sg": -0.0006406732967921666,
+     "pl": -0.0037536382675170898
+    },
+    "eval_cls": "pl",
+    "parent_ctrl_max": 0.0009315113226572672,
+    "parent_noise": 0.001667754990713937,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.7083333333333334,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L49N892",
+      "slot": "old",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "sva_that",
+    "parent_neuron": "L30N9575",
+    "stratum": "S",
+    "rank_band": "R2",
+    "eff": -0.0008306950330734253,
+    "eff_main": -0.00210796594619751,
+    "by_class": {
+     "sg": 8.16413334437779e-05,
+     "pl": -0.00210796594619751
+    },
+    "eval_cls": "pl",
+    "parent_ctrl_max": 0.0009315113226572672,
+    "parent_noise": 0.001667754990713937,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.5833333333333334,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L30N9575",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L46N9575",
+      "slot": "old",
+      "dup_index": 1
+     }
+    ]
+   },
+   {
+    "task": "sva_that",
+    "parent_neuron": "L33N824",
+    "stratum": "S",
+    "rank_band": "R2",
+    "eff": 0.00013890365759531656,
+    "eff_main": 0.00024603605270385743,
+    "by_class": {
+     "sg": 6.238051823207311e-05,
+     "pl": 0.00024603605270385743
+    },
+    "eval_cls": "pl",
+    "parent_ctrl_max": 0.0009315113226572672,
+    "parent_noise": 0.001667754990713937,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.5208333333333334,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L49N824",
+      "slot": "old",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "sva_that",
+    "parent_neuron": "L45N13193",
+    "stratum": "S",
+    "rank_band": "R1",
+    "eff": -0.00025485952695210773,
+    "eff_main": -0.0007910370826721191,
+    "by_class": {
+     "sg": 0.00012812444141932895,
+     "pl": -0.0007910370826721191
+    },
+    "eval_cls": "pl",
+    "parent_ctrl_max": 0.0008419553438822428,
+    "parent_noise": 0.0013795665332249232,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.5416666666666666,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L61N13193",
+      "slot": "old",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "sva_that",
+    "parent_neuron": "L47N7295",
+    "stratum": "S",
+    "rank_band": "R1",
+    "eff": 0.0015112956364949544,
+    "eff_main": -0.09365303516387939,
+    "by_class": {
+     "sg": 0.06948581763676234,
+     "pl": -0.09365303516387939
+    },
+    "eval_cls": "pl",
+    "parent_ctrl_max": 0.0008419553438822428,
+    "parent_noise": 0.0013795665332249232,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.5625,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": true,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L63N7295",
+      "slot": "old",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "sva_that",
+    "parent_neuron": "L40N2661",
+    "stratum": "S",
+    "rank_band": "R2",
+    "eff": 0.006064628561337789,
+    "eff_main": 0.017577505111694335,
+    "by_class": {
+     "sg": -0.0021588546889168875,
+     "pl": 0.017577505111694335
+    },
+    "eval_cls": "pl",
+    "parent_ctrl_max": 0.0008419553438822428,
+    "parent_noise": 0.0013795665332249232,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.4375,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L56N2661",
+      "slot": "old",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "sva_that",
+    "parent_neuron": "L46N230",
+    "stratum": "S",
+    "rank_band": "R2",
+    "eff": -0.0003784596920013428,
+    "eff_main": -0.0007775766508919853,
+    "by_class": {
+     "sg": -0.0007775766508919853,
+     "pl": 0.00018030405044555664
+    },
+    "eval_cls": "sg",
+    "parent_ctrl_max": 0.0008419553438822428,
+    "parent_noise": 0.0013795665332249232,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.5208333333333334,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L62N230",
+      "slot": "old",
+      "dup_index": 0
+     }
+    ]
+   }
+  ],
+  "baseline": {
+   "mean_margin": 3.735555430253347,
+   "acc": 1.0
+  },
+  "controls": {
+   "0": [
+    {
+     "name": "ctrl|q0|L5N3383",
+     "effect": 4.311402638753255e-06,
+     "by_class": {
+      "sg": 4.002026149204799e-07,
+      "pl": 9.78708267211914e-06
+     },
+     "sign_agree": 0.5416666666666666,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q0|L3N9186",
+     "effect": 2.930561701456706e-07,
+     "by_class": {
+      "sg": 3.9168766566685266e-07,
+      "pl": 1.5497207641601563e-07
+     },
+     "sign_agree": 0.4166666666666667,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q0|L0N874",
+     "effect": 0.00010022521018981934,
+     "by_class": {
+      "sg": 0.00018425498689923967,
+      "pl": -1.741647720336914e-05
+     },
+     "sign_agree": 0.5416666666666666,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q0|L4N346",
+     "effect": -1.4901161193847656e-08,
+     "by_class": {
+      "sg": -2.4693352835518974e-06,
+      "pl": 3.421306610107422e-06
+     },
+     "sign_agree": 0.5,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q0|L2N4479",
+     "effect": 0.00023146470387776694,
+     "by_class": {
+      "sg": -8.761882781982422e-06,
+      "pl": 0.000567781925201416
+     },
+     "sign_agree": 0.5833333333333334,
+     "ctrl_max": 0.0
+    }
+   ],
+   "1": [
+    {
+     "name": "ctrl|q1|L15N2958",
+     "effect": -3.873805205027262e-05,
+     "by_class": {
+      "sg": -4.797322409493583e-05,
+      "pl": -2.580881118774414e-05
+     },
+     "sign_agree": 0.6041666666666666,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q1|L18N4994",
+     "effect": -0.00023636221885681152,
+     "by_class": {
+      "sg": 0.00028058460780552456,
+      "pl": -0.000960087776184082
+     },
+     "sign_agree": 0.5208333333333334,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q1|L20N9697",
+     "effect": -0.0010458379983901978,
+     "by_class": {
+      "sg": -0.0030602983066013883,
+      "pl": 0.0017744064331054687
+     },
+     "sign_agree": 0.6666666666666666,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q1|L18N11945",
+     "effect": 0.0002460579077402751,
+     "by_class": {
+      "sg": 0.0013323511396135604,
+      "pl": -0.0012747526168823242
+     },
+     "sign_agree": 0.5625,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q1|L19N9359",
+     "effect": -0.00012668470541636148,
+     "by_class": {
+      "sg": -0.00013056823185511997,
+      "pl": -0.00012124776840209961
+     },
+     "sign_agree": 0.5208333333333334,
+     "ctrl_max": 0.0
+    }
+   ],
+   "2": [
+    {
+     "name": "ctrl|q2|L25N11395",
+     "effect": 7.363657156626384e-05,
+     "by_class": {
+      "sg": -0.00013368470328194753,
+      "pl": 0.00036388635635375977
+     },
+     "sign_agree": 0.5833333333333334,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q2|L27N4904",
+     "effect": -0.0009315113226572672,
+     "by_class": {
+      "sg": -0.001667754990713937,
+      "pl": 9.922981262207031e-05
+     },
+     "sign_agree": 0.6666666666666666,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q2|L29N13646",
+     "effect": -0.0002634574969609578,
+     "by_class": {
+      "sg": -0.00016706330435616628,
+      "pl": -0.000398409366607666
+     },
+     "sign_agree": 0.5,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q2|L27N3169",
+     "effect": 0.00015713274478912354,
+     "by_class": {
+      "sg": 0.0002912708691188267,
+      "pl": -3.0660629272460936e-05
+     },
+     "sign_agree": 0.5416666666666666,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q2|L27N9488",
+     "effect": -0.0001767327388127645,
+     "by_class": {
+      "sg": -4.535061972481864e-05,
+      "pl": -0.00036066770553588867
+     },
+     "sign_agree": 0.6458333333333334,
+     "ctrl_max": 0.0
+    }
+   ],
+   "3": [
+    {
+     "name": "ctrl|q3|L37N2402",
+     "effect": 0.00021735827128092447,
+     "by_class": {
+      "sg": -0.00017379862921578542,
+      "pl": 0.0007649779319763184
+     },
+     "sign_agree": 0.4375,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q3|L42N1626",
+     "effect": 1.103679339090983e-05,
+     "by_class": {
+      "sg": 2.9274395533970426e-05,
+      "pl": -1.4495849609375e-05
+     },
+     "sign_agree": 0.4166666666666667,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q3|L39N4487",
+     "effect": 0.0008419553438822428,
+     "by_class": {
+      "sg": 0.0013795665332249232,
+      "pl": 8.929967880249024e-05
+     },
+     "sign_agree": 0.8125,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q3|L37N3813",
+     "effect": 0.00010905663172403972,
+     "by_class": {
+      "sg": 0.000173534665788923,
+      "pl": 1.8787384033203124e-05
+     },
+     "sign_agree": 0.6666666666666666,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q3|L43N4397",
+     "effect": 7.275740305582683e-05,
+     "by_class": {
+      "sg": 4.865442003522601e-05,
+      "pl": 0.00010650157928466797
+     },
+     "sign_agree": 0.6458333333333334,
+     "ctrl_max": 0.0
+    }
+   ]
+  }
+ },
+ "pronoun_his": {
+  "units": [
+   {
+    "task": "pronoun_his",
+    "parent_neuron": "L44N10697",
+    "stratum": "A",
+    "rank_band": "A",
+    "eff": -0.45132804968777823,
+    "eff_main": -0.8292252807056203,
+    "by_class": {
+     "female": -0.07343081866993624,
+     "male": -0.8292252807056203
+    },
+    "eval_cls": "male",
+    "parent_ctrl_max": 0.0007915566949283375,
+    "parent_noise": 0.003504767137415269,
+    "parent_confirmed": true,
+    "parent_confirmed_robust": true,
+    "parent_sign_agree": 1.0,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L60N10697",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L60N24521",
+      "slot": "twin",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "pronoun_his",
+    "parent_neuron": "L41N8753",
+    "stratum": "A",
+    "rank_band": "A",
+    "eff": -0.304226139012505,
+    "eff_main": -0.6172262360067928,
+    "by_class": {
+     "female": -0.6172262360067928,
+     "male": 0.008773957981782802
+    },
+    "eval_cls": "female",
+    "parent_ctrl_max": 0.0007915566949283375,
+    "parent_noise": 0.003504767137415269,
+    "parent_confirmed": true,
+    "parent_confirmed_robust": true,
+    "parent_sign_agree": 0.6764705882352942,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": true,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L57N8753",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L57N22577",
+      "slot": "twin",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "pronoun_his",
+    "parent_neuron": "L43N4300",
+    "stratum": "A",
+    "rank_band": "A",
+    "eff": 0.24463575026568243,
+    "eff_main": 0.47630057615392346,
+    "by_class": {
+     "female": 0.47630057615392346,
+     "male": 0.012970924377441406
+    },
+    "eval_cls": "female",
+    "parent_ctrl_max": 0.0007915566949283375,
+    "parent_noise": 0.003504767137415269,
+    "parent_confirmed": true,
+    "parent_confirmed_robust": true,
+    "parent_sign_agree": 0.8235294117647058,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": true,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L59N4300",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L59N18124",
+      "slot": "twin",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "pronoun_his",
+    "parent_neuron": "L46N3194",
+    "stratum": "A",
+    "rank_band": "A",
+    "eff": 0.2276928565081428,
+    "eff_main": 0.38913530461928425,
+    "by_class": {
+     "female": 0.38913530461928425,
+     "male": 0.06625040839700137
+    },
+    "eval_cls": "female",
+    "parent_ctrl_max": 0.0007915566949283375,
+    "parent_noise": 0.003504767137415269,
+    "parent_confirmed": true,
+    "parent_confirmed_robust": true,
+    "parent_sign_agree": 0.8235294117647058,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": true,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L62N3194",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L62N17018",
+      "slot": "twin",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "pronoun_his",
+    "parent_neuron": "L9N4104",
+    "stratum": "A",
+    "rank_band": "A",
+    "eff": -0.007204799091114718,
+    "eff_main": -0.012645637287813075,
+    "by_class": {
+     "female": -0.012645637287813075,
+     "male": -0.0017639608944163604
+    },
+    "eval_cls": "female",
+    "parent_ctrl_max": 0.001538543140186983,
+    "parent_noise": 0.004693311803481158,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.7058823529411765,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": true,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L9N4104",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L9N17928",
+      "slot": "twin",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "pronoun_his",
+    "parent_neuron": "L43N6629",
+    "stratum": "A",
+    "rank_band": "A",
+    "eff": 0.0049199917737175435,
+    "eff_main": 0.014003304874195772,
+    "by_class": {
+     "female": -0.004163321326760685,
+     "male": 0.014003304874195772
+    },
+    "eval_cls": "male",
+    "parent_ctrl_max": 0.0007915566949283375,
+    "parent_noise": 0.003504767137415269,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.5294117647058824,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": true,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L59N6629",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L59N20453",
+      "slot": "twin",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "pronoun_his",
+    "parent_neuron": "L8N7614",
+    "stratum": "A",
+    "rank_band": "A",
+    "eff": 0.0053747121025534235,
+    "eff_main": 0.008526858161477482,
+    "by_class": {
+     "female": 0.002222566043629366,
+     "male": 0.008526858161477482
+    },
+    "eval_cls": "male",
+    "parent_ctrl_max": 0.001538543140186983,
+    "parent_noise": 0.004693311803481158,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.5882352941176471,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L8N7614",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L8N21438",
+      "slot": "twin",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "pronoun_his",
+    "parent_neuron": "L26N8524",
+    "stratum": "A",
+    "rank_band": "A",
+    "eff": 0.00324554303113152,
+    "eff_main": 0.0036448450649485867,
+    "by_class": {
+     "female": 0.002846240997314453,
+     "male": 0.0036448450649485867
+    },
+    "eval_cls": "male",
+    "parent_ctrl_max": 0.001087658545550178,
+    "parent_noise": 0.001900168026194853,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.7352941176470589,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": true,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L26N8524",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L42N8524",
+      "slot": "old",
+      "dup_index": 1
+     },
+     {
+      "neuron": "L26N22348",
+      "slot": "twin",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "pronoun_his",
+    "parent_neuron": "L8N3360",
+    "stratum": "S",
+    "rank_band": "R1",
+    "eff": 0.00036357430850758273,
+    "eff_main": 0.0006178687600528493,
+    "by_class": {
+     "female": 0.0006178687600528493,
+     "male": 0.00010927985696231618
+    },
+    "eval_cls": "female",
+    "parent_ctrl_max": 0.001538543140186983,
+    "parent_noise": 0.004693311803481158,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.6764705882352942,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L8N3360",
+      "slot": "old",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "pronoun_his",
+    "parent_neuron": "L8N4478",
+    "stratum": "S",
+    "rank_band": "R1",
+    "eff": 0.0030644991818596333,
+    "eff_main": 0.003284314099480124,
+    "by_class": {
+     "female": 0.003284314099480124,
+     "male": 0.002844684264239143
+    },
+    "eval_cls": "female",
+    "parent_ctrl_max": 0.001538543140186983,
+    "parent_noise": 0.004693311803481158,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.6470588235294118,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L8N4478",
+      "slot": "old",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "pronoun_his",
+    "parent_neuron": "L9N1843",
+    "stratum": "S",
+    "rank_band": "R2",
+    "eff": 0.0013699882170733284,
+    "eff_main": 0.002146552590762868,
+    "by_class": {
+     "female": 0.002146552590762868,
+     "male": 0.0005934238433837891
+    },
+    "eval_cls": "female",
+    "parent_ctrl_max": 0.001538543140186983,
+    "parent_noise": 0.004693311803481158,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.5882352941176471,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L9N1843",
+      "slot": "old",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "pronoun_his",
+    "parent_neuron": "L10N9205",
+    "stratum": "S",
+    "rank_band": "R2",
+    "eff": 0.0005062748404110179,
+    "eff_main": 0.0009109272676355698,
+    "by_class": {
+     "female": 0.000101622413186466,
+     "male": 0.0009109272676355698
+    },
+    "eval_cls": "male",
+    "parent_ctrl_max": 0.001538543140186983,
+    "parent_noise": 0.004693311803481158,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.5882352941176471,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L10N9205",
+      "slot": "old",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "pronoun_his",
+    "parent_neuron": "L17N6023",
+    "stratum": "S",
+    "rank_band": "R1",
+    "eff": 0.0016956329345703125,
+    "eff_main": 0.003011759589700138,
+    "by_class": {
+     "female": 0.003011759589700138,
+     "male": 0.00037950627944048713
+    },
+    "eval_cls": "female",
+    "parent_ctrl_max": 0.005673113991232479,
+    "parent_noise": 0.007041538462919348,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.6764705882352942,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L17N6023",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L33N6023",
+      "slot": "old",
+      "dup_index": 1
+     }
+    ]
+   },
+   {
+    "task": "pronoun_his",
+    "parent_neuron": "L22N7428",
+    "stratum": "S",
+    "rank_band": "R1",
+    "eff": 0.002454245791715734,
+    "eff_main": 0.005613214829388787,
+    "by_class": {
+     "female": 0.005613214829388787,
+     "male": -0.0007047232459573185
+    },
+    "eval_cls": "female",
+    "parent_ctrl_max": 0.005673113991232479,
+    "parent_noise": 0.007041538462919348,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.6176470588235294,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L22N7428",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L38N7428",
+      "slot": "old",
+      "dup_index": 1
+     }
+    ]
+   },
+   {
+    "task": "pronoun_his",
+    "parent_neuron": "L17N11790",
+    "stratum": "S",
+    "rank_band": "R2",
+    "eff": 0.003854534205268411,
+    "eff_main": 0.005013914669261259,
+    "by_class": {
+     "female": 0.005013914669261259,
+     "male": 0.002695153741275563
+    },
+    "eval_cls": "female",
+    "parent_ctrl_max": 0.005673113991232479,
+    "parent_noise": 0.007041538462919348,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.8529411764705882,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L17N11790",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L33N11790",
+      "slot": "old",
+      "dup_index": 1
+     }
+    ]
+   },
+   {
+    "task": "pronoun_his",
+    "parent_neuron": "L21N3812",
+    "stratum": "S",
+    "rank_band": "R2",
+    "eff": 0.0023004447712617762,
+    "eff_main": 0.004957311293658088,
+    "by_class": {
+     "female": -0.00035642175113453586,
+     "male": 0.004957311293658088
+    },
+    "eval_cls": "male",
+    "parent_ctrl_max": 0.005673113991232479,
+    "parent_noise": 0.007041538462919348,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.7352941176470589,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L21N3812",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L37N3812",
+      "slot": "old",
+      "dup_index": 1
+     }
+    ]
+   },
+   {
+    "task": "pronoun_his",
+    "parent_neuron": "L25N12847",
+    "stratum": "S",
+    "rank_band": "R1",
+    "eff": -0.0031949281692504883,
+    "eff_main": -0.00742494358735926,
+    "by_class": {
+     "female": -0.00742494358735926,
+     "male": 0.0010350872488582834
+    },
+    "eval_cls": "female",
+    "parent_ctrl_max": 0.001087658545550178,
+    "parent_noise": 0.001900168026194853,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.6470588235294118,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L25N12847",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L41N12847",
+      "slot": "old",
+      "dup_index": 1
+     }
+    ]
+   },
+   {
+    "task": "pronoun_his",
+    "parent_neuron": "L26N3539",
+    "stratum": "S",
+    "rank_band": "R1",
+    "eff": 0.0005339243832756491,
+    "eff_main": 0.0013326196109547334,
+    "by_class": {
+     "female": 0.0013326196109547334,
+     "male": -0.0002647708444034352
+    },
+    "eval_cls": "female",
+    "parent_ctrl_max": 0.001087658545550178,
+    "parent_noise": 0.001900168026194853,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.4117647058823529,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L26N3539",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L42N3539",
+      "slot": "old",
+      "dup_index": 1
+     }
+    ]
+   },
+   {
+    "task": "pronoun_his",
+    "parent_neuron": "L30N2445",
+    "stratum": "S",
+    "rank_band": "R2",
+    "eff": -0.00022347534404081458,
+    "eff_main": -0.0010194918688605813,
+    "by_class": {
+     "female": 0.0005725411807789522,
+     "male": -0.0010194918688605813
+    },
+    "eval_cls": "male",
+    "parent_ctrl_max": 0.001087658545550178,
+    "parent_noise": 0.001900168026194853,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.5294117647058824,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L30N2445",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L46N2445",
+      "slot": "old",
+      "dup_index": 1
+     }
+    ]
+   },
+   {
+    "task": "pronoun_his",
+    "parent_neuron": "L32N8678",
+    "stratum": "S",
+    "rank_band": "R2",
+    "eff": 0.0013765727772432216,
+    "eff_main": 0.0018727919634650735,
+    "by_class": {
+     "female": 0.0018727919634650735,
+     "male": 0.0008803535910213695
+    },
+    "eval_cls": "female",
+    "parent_ctrl_max": 0.001087658545550178,
+    "parent_noise": 0.001900168026194853,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.6764705882352942,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L48N8678",
+      "slot": "old",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "pronoun_his",
+    "parent_neuron": "L38N3484",
+    "stratum": "S",
+    "rank_band": "R1",
+    "eff": -0.06733121591455796,
+    "eff_main": -0.12234760733211741,
+    "by_class": {
+     "female": -0.012314824496998507,
+     "male": -0.12234760733211741
+    },
+    "eval_cls": "male",
+    "parent_ctrl_max": 0.0007915566949283375,
+    "parent_noise": 0.003504767137415269,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.9117647058823529,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": true,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L54N3484",
+      "slot": "old",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "pronoun_his",
+    "parent_neuron": "L41N339",
+    "stratum": "S",
+    "rank_band": "R1",
+    "eff": -0.10745373894186581,
+    "eff_main": -0.18151103748994715,
+    "by_class": {
+     "female": -0.18151103748994715,
+     "male": -0.03339644039378447
+    },
+    "eval_cls": "female",
+    "parent_ctrl_max": 0.0007915566949283375,
+    "parent_noise": 0.003504767137415269,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.9705882352941176,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": true,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L57N339",
+      "slot": "old",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "pronoun_his",
+    "parent_neuron": "L36N65",
+    "stratum": "S",
+    "rank_band": "R2",
+    "eff": -0.0005683408064000747,
+    "eff_main": -0.0023860931396484375,
+    "by_class": {
+     "female": -0.0023860931396484375,
+     "male": 0.001249411526848288
+    },
+    "eval_cls": "female",
+    "parent_ctrl_max": 0.0007915566949283375,
+    "parent_noise": 0.003504767137415269,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.5588235294117647,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L52N65",
+      "slot": "old",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "pronoun_his",
+    "parent_neuron": "L44N7398",
+    "stratum": "S",
+    "rank_band": "R2",
+    "eff": 0.0025304065031163834,
+    "eff_main": 0.007280405829934513,
+    "by_class": {
+     "female": -0.0022195928237017464,
+     "male": 0.007280405829934513
+    },
+    "eval_cls": "male",
+    "parent_ctrl_max": 0.0007915566949283375,
+    "parent_noise": 0.003504767137415269,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.5882352941176471,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L60N7398",
+      "slot": "old",
+      "dup_index": 0
+     }
+    ]
+   }
+  ],
+  "baseline": {
+   "mean_margin": 5.177676930147059,
+   "acc": 1.0
+  },
+  "controls": {
+   "0": [
+    {
+     "name": "ctrl|q0|L10N2147",
+     "effect": -0.001538543140186983,
+     "by_class": {
+      "female": -0.004693311803481158,
+      "male": 0.001616225523107192
+     },
+     "sign_agree": 0.5,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q0|L3N6754",
+     "effect": -1.2271544512580424e-06,
+     "by_class": {
+      "female": -4.2073866900275734e-07,
+      "male": -2.033570233513327e-06
+     },
+     "sign_agree": 0.5294117647058824,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q0|L7N2536",
+     "effect": 0.0009340328328749713,
+     "by_class": {
+      "female": 0.0022251465741325825,
+      "male": -0.0003570809083826402
+     },
+     "sign_agree": 0.7647058823529411,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q0|L0N7176",
+     "effect": -4.550989936379826e-06,
+     "by_class": {
+      "female": -1.5735626220703125e-05,
+      "male": 6.633646347943474e-06
+     },
+     "sign_agree": 0.47058823529411764,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q0|L1N9637",
+     "effect": 1.7811270321116728e-06,
+     "by_class": {
+      "female": 2.8890721938189337e-06,
+      "male": 6.731818704044118e-07
+     },
+     "sign_agree": 0.6176470588235294,
+     "ctrl_max": 0.0
+    }
+   ],
+   "1": [
+    {
+     "name": "ctrl|q1|L16N4188",
+     "effect": -0.005673113991232479,
+     "by_class": {
+      "female": -0.004304689519545611,
+      "male": -0.007041538462919348
+     },
+     "sign_agree": 0.8823529411764706,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q1|L20N7092",
+     "effect": 0.001676489325130687,
+     "by_class": {
+      "female": 0.002582746393540326,
+      "male": 0.0007702322567210478
+     },
+     "sign_agree": 0.7647058823529411,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q1|L21N7064",
+     "effect": 0.0005868112339692958,
+     "by_class": {
+      "female": 2.6422388413373163e-05,
+      "male": 0.0011472000795252184
+     },
+     "sign_agree": 0.5294117647058824,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q1|L12N714",
+     "effect": -9.950469521915212e-05,
+     "by_class": {
+      "female": 7.573296042049632e-07,
+      "male": -0.0001997667200425092
+     },
+     "sign_agree": 0.5294117647058824,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q1|L14N10388",
+     "effect": -0.00013410343843347887,
+     "by_class": {
+      "female": -0.0004372877233168658,
+      "male": 0.00016908084644990808
+     },
+     "sign_agree": 0.6176470588235294,
+     "ctrl_max": 0.0
+    }
+   ],
+   "2": [
+    {
+     "name": "ctrl|q2|L26N2380",
+     "effect": 5.946439855238971e-06,
+     "by_class": {
+      "female": -3.7810381721047795e-05,
+      "male": 4.9703261431525735e-05
+     },
+     "sign_agree": 0.5294117647058824,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q2|L35N4053",
+     "effect": 7.750707514145794e-05,
+     "by_class": {
+      "female": 2.2944282082950367e-05,
+      "male": 0.00013206986819996555
+     },
+     "sign_agree": 0.5,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q2|L32N4368",
+     "effect": 0.001087658545550178,
+     "by_class": {
+      "female": 0.001900168026194853,
+      "male": 0.0002751490649055032
+     },
+     "sign_agree": 0.6470588235294118,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q2|L27N2532",
+     "effect": 1.3491686652688419e-05,
+     "by_class": {
+      "female": -0.00013284122242647058,
+      "male": 0.00015982459573184743
+     },
+     "sign_agree": 0.5,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q2|L33N192",
+     "effect": 0.0005255937576293945,
+     "by_class": {
+      "female": -0.000166472266702091,
+      "male": 0.00121765978196088
+     },
+     "sign_agree": 0.5294117647058824,
+     "ctrl_max": 0.0
+    }
+   ],
+   "3": [
+    {
+     "name": "ctrl|q3|L37N11736",
+     "effect": -0.00019613434286678538,
+     "by_class": {
+      "female": 3.982992733226103e-06,
+      "male": -0.0003962516784667969
+     },
+     "sign_agree": 0.6470588235294118,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q3|L38N10313",
+     "effect": 0.0007915566949283375,
+     "by_class": {
+      "female": -0.0019216537475585938,
+      "male": 0.003504767137415269
+     },
+     "sign_agree": 0.5882352941176471,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q3|L43N10888",
+     "effect": -0.0006264027427224552,
+     "by_class": {
+      "female": -0.001073612886316636,
+      "male": -0.00017919259912827436
+     },
+     "sign_agree": 0.6764705882352942,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q3|L41N5105",
+     "effect": -0.0002558161230648265,
+     "by_class": {
+      "female": -0.0008080706876866958,
+      "male": 0.0002964384415570427
+     },
+     "sign_agree": 0.4411764705882353,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q3|L46N7578",
+     "effect": -0.00061646629782284,
+     "by_class": {
+      "female": 7.685493020450368e-05,
+      "male": -0.001309787525850184
+     },
+     "sign_agree": 0.7058823529411765,
+     "ctrl_max": 0.0
+    }
+   ]
+  }
+ },
+ "truefalse": {
+  "units": [
+   {
+    "task": "truefalse",
+    "parent_neuron": "L47N5810",
+    "stratum": "A",
+    "rank_band": "A",
+    "eff": 1.162945417066415,
+    "eff_main": 4.103439818257871,
+    "by_class": {
+     "false": 4.103439818257871,
+     "true": -1.5423094320297241
+    },
+    "eval_cls": "false",
+    "parent_ctrl_max": 0.00020694981018702188,
+    "parent_noise": 0.0005839907604715098,
+    "parent_confirmed": true,
+    "parent_confirmed_robust": true,
+    "parent_sign_agree": 0.4791666666666667,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L63N5810",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L63N19634",
+      "slot": "twin",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "truefalse",
+    "parent_neuron": "L47N11143",
+    "stratum": "A",
+    "rank_band": "A",
+    "eff": 0.9602348903814951,
+    "eff_main": 1.98733323097229,
+    "by_class": {
+     "false": -0.15617634939110797,
+     "true": 1.98733323097229
+    },
+    "eval_cls": "true",
+    "parent_ctrl_max": 0.00020694981018702188,
+    "parent_noise": 0.0005839907604715098,
+    "parent_confirmed": true,
+    "parent_confirmed_robust": true,
+    "parent_sign_agree": 0.7291666666666666,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L63N11143",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L63N24967",
+      "slot": "twin",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "truefalse",
+    "parent_neuron": "L36N8426",
+    "stratum": "A",
+    "rank_band": "A",
+    "eff": -0.09591683248678844,
+    "eff_main": -0.20967200009719186,
+    "by_class": {
+     "false": -0.20967200009719186,
+     "true": 0.008737921714782715
+    },
+    "eval_cls": "false",
+    "parent_ctrl_max": 0.00020694981018702188,
+    "parent_noise": 0.0005839907604715098,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.7291666666666666,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L52N8426",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L52N22250",
+      "slot": "twin",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "truefalse",
+    "parent_neuron": "L37N10284",
+    "stratum": "A",
+    "rank_band": "A",
+    "eff": -0.2116349140803019,
+    "eff_main": -0.41765959366508154,
+    "by_class": {
+     "false": -0.41765959366508154,
+     "true": -0.022092208862304688
+    },
+    "eval_cls": "false",
+    "parent_ctrl_max": 0.00020694981018702188,
+    "parent_noise": 0.0005839907604715098,
+    "parent_confirmed": true,
+    "parent_confirmed_robust": true,
+    "parent_sign_agree": 0.9583333333333334,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L53N10284",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L53N24108",
+      "slot": "twin",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "truefalse",
+    "parent_neuron": "L45N13417",
+    "stratum": "A",
+    "rank_band": "A",
+    "eff": -0.00019652148087819418,
+    "eff_main": -0.00036644935607910156,
+    "by_class": {
+     "false": -0.00036644935607910156,
+     "true": -4.0187835693359376e-05
+    },
+    "eval_cls": "false",
+    "parent_ctrl_max": 0.00020694981018702188,
+    "parent_noise": 0.0005839907604715098,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.875,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": true,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L61N13417",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L61N27241",
+      "slot": "twin",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "truefalse",
+    "parent_neuron": "L32N6223",
+    "stratum": "A",
+    "rank_band": "A",
+    "eff": -0.0006122887134552002,
+    "eff_main": -0.0015973520278930663,
+    "by_class": {
+     "false": 0.0004584322804990022,
+     "true": -0.0015973520278930663
+    },
+    "eval_cls": "true",
+    "parent_ctrl_max": 0.0009088913599650065,
+    "parent_noise": 0.002473292350769043,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.6666666666666666,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L48N6223",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L48N20047",
+      "slot": "twin",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "truefalse",
+    "parent_neuron": "L44N10708",
+    "stratum": "A",
+    "rank_band": "A",
+    "eff": -0.00021541366974512735,
+    "eff_main": -0.0004082607186358908,
+    "by_class": {
+     "false": -0.0004082607186358908,
+     "true": -3.7994384765625e-05
+    },
+    "eval_cls": "false",
+    "parent_ctrl_max": 0.00020694981018702188,
+    "parent_noise": 0.0005839907604715098,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.8333333333333334,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L60N10708",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L60N24532",
+      "slot": "twin",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "truefalse",
+    "parent_neuron": "L44N2242",
+    "stratum": "A",
+    "rank_band": "A",
+    "eff": -0.00028425703446070355,
+    "eff_main": -0.0004772090911865234,
+    "by_class": {
+     "false": -7.452653801959494e-05,
+     "true": -0.0004772090911865234
+    },
+    "eval_cls": "true",
+    "parent_ctrl_max": 0.00020694981018702188,
+    "parent_noise": 0.0005839907604715098,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.875,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L60N2242",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L60N16066",
+      "slot": "twin",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "truefalse",
+    "parent_neuron": "L6N12467",
+    "stratum": "S",
+    "rank_band": "R2",
+    "eff": 0.006812828282515208,
+    "eff_main": 0.03458107036093007,
+    "by_class": {
+     "false": 0.03458107036093007,
+     "true": -0.018733954429626463
+    },
+    "eval_cls": "false",
+    "parent_ctrl_max": 7.3909759521484375e-06,
+    "parent_noise": 3.358592157778533e-05,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.5208333333333334,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L6N12467",
+      "slot": "old",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "truefalse",
+    "parent_neuron": "L11N7100",
+    "stratum": "S",
+    "rank_band": "R2",
+    "eff": -0.02087860306104024,
+    "eff_main": -0.049433417942212975,
+    "by_class": {
+     "false": -0.049433417942212975,
+     "true": 0.005391826629638672
+    },
+    "eval_cls": "false",
+    "parent_ctrl_max": 7.3909759521484375e-06,
+    "parent_noise": 3.358592157778533e-05,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.6041666666666666,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L11N7100",
+      "slot": "old",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "truefalse",
+    "parent_neuron": "L19N6019",
+    "stratum": "S",
+    "rank_band": "R1",
+    "eff": 0.00222121924161911,
+    "eff_main": 0.003417305324388587,
+    "by_class": {
+     "false": 0.003417305324388587,
+     "true": 0.0011208200454711915
+    },
+    "eval_cls": "false",
+    "parent_ctrl_max": 0.0006189694007237753,
+    "parent_noise": 0.001124739646911621,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.7916666666666666,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L19N6019",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L35N6019",
+      "slot": "old",
+      "dup_index": 1
+     }
+    ]
+   },
+   {
+    "task": "truefalse",
+    "parent_neuron": "L20N10448",
+    "stratum": "S",
+    "rank_band": "R1",
+    "eff": 0.004066375394662221,
+    "eff_main": 0.005247941017150879,
+    "by_class": {
+     "false": 0.0027820649354354196,
+     "true": 0.005247941017150879
+    },
+    "eval_cls": "true",
+    "parent_ctrl_max": 0.0006189694007237753,
+    "parent_noise": 0.001124739646911621,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.8125,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L20N10448",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L36N10448",
+      "slot": "old",
+      "dup_index": 1
+     }
+    ]
+   },
+   {
+    "task": "truefalse",
+    "parent_neuron": "L19N6167",
+    "stratum": "S",
+    "rank_band": "R2",
+    "eff": -0.0013446335991223652,
+    "eff_main": -0.0029129743576049804,
+    "by_class": {
+     "false": 0.0003600846166196077,
+     "true": -0.0029129743576049804
+    },
+    "eval_cls": "true",
+    "parent_ctrl_max": 0.0006189694007237753,
+    "parent_noise": 0.001124739646911621,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.6666666666666666,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L19N6167",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L35N6167",
+      "slot": "old",
+      "dup_index": 1
+     }
+    ]
+   },
+   {
+    "task": "truefalse",
+    "parent_neuron": "L19N12632",
+    "stratum": "S",
+    "rank_band": "R2",
+    "eff": -0.011189413567384085,
+    "eff_main": -0.013013548851013183,
+    "by_class": {
+     "false": -0.009206657824308975,
+     "true": -0.013013548851013183
+    },
+    "eval_cls": "true",
+    "parent_ctrl_max": 0.0006189694007237753,
+    "parent_noise": 0.001124739646911621,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.875,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L19N12632",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L35N12632",
+      "slot": "old",
+      "dup_index": 1
+     }
+    ]
+   },
+   {
+    "task": "truefalse",
+    "parent_neuron": "L29N689",
+    "stratum": "S",
+    "rank_band": "R1",
+    "eff": 0.0029929131269454956,
+    "eff_main": 0.004746785163879394,
+    "by_class": {
+     "false": 0.0010865304781043012,
+     "true": 0.004746785163879394
+    },
+    "eval_cls": "true",
+    "parent_ctrl_max": 0.0009088913599650065,
+    "parent_noise": 0.002473292350769043,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.6875,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L29N689",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L45N689",
+      "slot": "old",
+      "dup_index": 1
+     }
+    ]
+   },
+   {
+    "task": "truefalse",
+    "parent_neuron": "L34N5941",
+    "stratum": "S",
+    "rank_band": "R1",
+    "eff": 0.0011593128244082134,
+    "eff_main": 0.0029410538466080375,
+    "by_class": {
+     "false": 0.0029410538466080375,
+     "true": -0.000479888916015625
+    },
+    "eval_cls": "false",
+    "parent_ctrl_max": 0.0009088913599650065,
+    "parent_noise": 0.002473292350769043,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.5416666666666666,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L50N5941",
+      "slot": "old",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "truefalse",
+    "parent_neuron": "L29N12059",
+    "stratum": "S",
+    "rank_band": "R2",
+    "eff": 0.006769331792990367,
+    "eff_main": 0.013771134874095087,
+    "by_class": {
+     "false": 0.013771134874095087,
+     "true": 0.0003276729583740234
+    },
+    "eval_cls": "false",
+    "parent_ctrl_max": 0.0009088913599650065,
+    "parent_noise": 0.002473292350769043,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.7916666666666666,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L29N12059",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L45N12059",
+      "slot": "old",
+      "dup_index": 1
+     }
+    ]
+   },
+   {
+    "task": "truefalse",
+    "parent_neuron": "L32N10209",
+    "stratum": "S",
+    "rank_band": "R2",
+    "eff": 0.0006084119280179342,
+    "eff_main": 0.0030445289611816407,
+    "by_class": {
+     "false": -0.002039541368899138,
+     "true": 0.0030445289611816407
+    },
+    "eval_cls": "true",
+    "parent_ctrl_max": 0.0009088913599650065,
+    "parent_noise": 0.002473292350769043,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.5208333333333334,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L48N10209",
+      "slot": "old",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "truefalse",
+    "parent_neuron": "L43N4705",
+    "stratum": "S",
+    "rank_band": "R1",
+    "eff": -0.0043703243136405945,
+    "eff_main": -0.004875250484632409,
+    "by_class": {
+     "false": -0.004875250484632409,
+     "true": -0.003905792236328125
+    },
+    "eval_cls": "false",
+    "parent_ctrl_max": 0.00020694981018702188,
+    "parent_noise": 0.0005839907604715098,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.9791666666666666,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L59N4705",
+      "slot": "old",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "truefalse",
+    "parent_neuron": "L44N13098",
+    "stratum": "S",
+    "rank_band": "R1",
+    "eff": 0.004651002585887909,
+    "eff_main": 0.008631143569946289,
+    "by_class": {
+     "false": 0.0003247623858244523,
+     "true": 0.008631143569946289
+    },
+    "eval_cls": "true",
+    "parent_ctrl_max": 0.00020694981018702188,
+    "parent_noise": 0.0005839907604715098,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.625,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L60N13098",
+      "slot": "old",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "truefalse",
+    "parent_neuron": "L42N9960",
+    "stratum": "S",
+    "rank_band": "R2",
+    "eff": -0.0007740110158920288,
+    "eff_main": -0.0028879383335942807,
+    "by_class": {
+     "false": -0.0028879383335942807,
+     "true": 0.001170802116394043
+    },
+    "eval_cls": "false",
+    "parent_ctrl_max": 0.00020694981018702188,
+    "parent_noise": 0.0005839907604715098,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.5833333333333334,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L58N9960",
+      "slot": "old",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "truefalse",
+    "parent_neuron": "L46N2339",
+    "stratum": "S",
+    "rank_band": "R2",
+    "eff": -0.014428252975145975,
+    "eff_main": -0.0464903974533081,
+    "by_class": {
+     "false": 0.0204219040663346,
+     "true": -0.0464903974533081
+    },
+    "eval_cls": "true",
+    "parent_ctrl_max": 0.00020694981018702188,
+    "parent_noise": 0.0005839907604715098,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.5208333333333334,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L62N2339",
+      "slot": "old",
+      "dup_index": 0
+     }
+    ]
+   }
+  ],
+  "baseline": {
+   "mean_margin": 2.1154605075716972,
+   "acc": 0.9375
+  },
+  "controls": {
+   "0": [
+    {
+     "name": "ctrl|q0|L2N5716",
+     "effect": -5.190571149190267e-07,
+     "by_class": {
+      "false": -1.6585640285326086e-07,
+      "true": -8.440017700195313e-07
+     },
+     "sign_agree": 0.5,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q0|L3N5803",
+     "effect": -2.2103389104207358e-07,
+     "by_class": {
+      "false": -4.820201707922894e-07,
+      "true": 1.9073486328125e-08
+     },
+     "sign_agree": 0.4166666666666667,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q0|L7N7489",
+     "effect": 3.7377079327901206e-06,
+     "by_class": {
+      "false": 3.358592157778533e-05,
+      "true": -2.372264862060547e-05
+     },
+     "sign_agree": 0.4583333333333333,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q0|L2N12023",
+     "effect": 4.718701044718424e-08,
+     "by_class": {
+      "false": 9.847723919412364e-08,
+      "true": 0.0
+     },
+     "sign_agree": 0.3333333333333333,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q0|L5N13208",
+     "effect": -7.3909759521484375e-06,
+     "by_class": {
+      "false": -1.2936799422554348e-05,
+      "true": -2.288818359375e-06
+     },
+     "sign_agree": 0.6875,
+     "ctrl_max": 0.0
+    }
+   ],
+   "1": [
+    {
+     "name": "ctrl|q1|L20N3433",
+     "effect": -0.0003478477398554484,
+     "by_class": {
+      "false": -0.00022472505984099016,
+      "true": -0.00046112060546875
+     },
+     "sign_agree": 0.7083333333333334,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q1|L21N9665",
+     "effect": -0.0006189694007237753,
+     "by_class": {
+      "false": -0.001124739646911621,
+      "true": -0.00015366077423095703
+     },
+     "sign_agree": 0.7083333333333334,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q1|L14N3121",
+     "effect": 0.00017306208610534668,
+     "by_class": {
+      "false": -0.0003882594730543054,
+      "true": 0.0006894779205322266
+     },
+     "sign_agree": 0.6458333333333334,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q1|L19N3058",
+     "effect": 0.0003046691417694092,
+     "by_class": {
+      "false": 0.0004113290620886761,
+      "true": 0.00020654201507568358
+     },
+     "sign_agree": 0.625,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q1|L16N6342",
+     "effect": 2.9717882474263508e-05,
+     "by_class": {
+      "false": 5.364418029785156e-05,
+      "true": 7.7056884765625e-06
+     },
+     "sign_agree": 0.625,
+     "ctrl_max": 0.0
+    }
+   ],
+   "2": [
+    {
+     "name": "ctrl|q2|L26N2505",
+     "effect": 0.0009088913599650065,
+     "by_class": {
+      "false": -0.0007915444996045983,
+      "true": 0.002473292350769043
+     },
+     "sign_agree": 0.5833333333333334,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q2|L28N11761",
+     "effect": 6.003677845001221e-05,
+     "by_class": {
+      "false": -0.00016943786455237347,
+      "true": 0.000271153450012207
+     },
+     "sign_agree": 0.6041666666666666,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q2|L33N8671",
+     "effect": -1.8243988355000813e-05,
+     "by_class": {
+      "false": -0.0011831573818040931,
+      "true": 0.0010534763336181641
+     },
+     "sign_agree": 0.5,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q2|L33N2712",
+     "effect": -5.247443914413452e-05,
+     "by_class": {
+      "false": 8.0865362416143e-05,
+      "true": -0.00017514705657958984
+     },
+     "sign_agree": 0.5416666666666666,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q2|L25N11140",
+     "effect": -0.0001050606369972229,
+     "by_class": {
+      "false": -0.00017000799593718156,
+      "true": -4.5309066772460936e-05
+     },
+     "sign_agree": 0.5208333333333334,
+     "ctrl_max": 0.0
+    }
+   ],
+   "3": [
+    {
+     "name": "ctrl|q3|L42N3673",
+     "effect": 0.00020694981018702188,
+     "by_class": {
+      "false": 0.0005839907604715098,
+      "true": -0.00013992786407470703
+     },
+     "sign_agree": 0.5,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q3|L46N9850",
+     "effect": 5.666166543960571e-05,
+     "by_class": {
+      "false": 5.307923192563264e-05,
+      "true": 5.9957504272460935e-05
+     },
+     "sign_agree": 0.8125,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q3|L47N1661",
+     "effect": 2.0955999692281086e-05,
+     "by_class": {
+      "false": -3.5306681757387906e-05,
+      "true": 7.271766662597656e-05
+     },
+     "sign_agree": 0.5625,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q3|L45N6284",
+     "effect": -5.139162143071493e-05,
+     "by_class": {
+      "false": 7.246888202169667e-05,
+      "true": -0.0001653432846069336
+     },
+     "sign_agree": 0.5208333333333334,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q3|L45N7924",
+     "effect": 0.00010704497496287028,
+     "by_class": {
+      "false": 0.00024827148603356403,
+      "true": -2.288341522216797e-05
+     },
+     "sign_agree": 0.7083333333333334,
+     "ctrl_max": 0.0
+    }
+   ]
+  }
+ },
+ "cmp_num": {
+  "units": [
+   {
+    "task": "cmp_num",
+    "parent_neuron": "L43N10074",
+    "stratum": "A",
+    "rank_band": "A",
+    "eff": -0.3746344844500224,
+    "eff_main": -1.5075584479740687,
+    "by_class": {
+     "yes": 0.5065285982909026,
+     "no": -1.5075584479740687
+    },
+    "eval_cls": "no",
+    "parent_ctrl_max": 0.00025334954261779785,
+    "parent_noise": 0.0006909547028718171,
+    "parent_confirmed": true,
+    "parent_confirmed_robust": true,
+    "parent_sign_agree": 0.4375,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": true,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L59N10074",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L59N23898",
+      "slot": "twin",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "cmp_num",
+    "parent_neuron": "L46N8225",
+    "stratum": "A",
+    "rank_band": "A",
+    "eff": -0.6714390714963278,
+    "eff_main": -1.099332536969866,
+    "by_class": {
+     "yes": -0.33863304279468676,
+     "no": -1.099332536969866
+    },
+    "eval_cls": "no",
+    "parent_ctrl_max": 0.00025334954261779785,
+    "parent_noise": 0.0006909547028718171,
+    "parent_confirmed": true,
+    "parent_confirmed_robust": true,
+    "parent_sign_agree": 1.0,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": true,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L62N8225",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L62N22049",
+      "slot": "twin",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "cmp_num",
+    "parent_neuron": "L46N3233",
+    "stratum": "A",
+    "rank_band": "A",
+    "eff": 1.1930385641753674,
+    "eff_main": 3.080412855854741,
+    "by_class": {
+     "yes": 3.080412855854741,
+     "no": -1.2335855251266843
+    },
+    "eval_cls": "yes",
+    "parent_ctrl_max": 0.00025334954261779785,
+    "parent_noise": 0.0006909547028718171,
+    "parent_confirmed": true,
+    "parent_confirmed_robust": true,
+    "parent_sign_agree": 0.5625,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": true,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L62N3233",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L62N17057",
+      "slot": "twin",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "cmp_num",
+    "parent_neuron": "L45N2127",
+    "stratum": "A",
+    "rank_band": "A",
+    "eff": -0.4379171182711919,
+    "eff_main": -0.7077962469171595,
+    "by_class": {
+     "yes": -0.7077962469171595,
+     "no": -0.09092966715494792
+    },
+    "eval_cls": "yes",
+    "parent_ctrl_max": 0.00025334954261779785,
+    "parent_noise": 0.0006909547028718171,
+    "parent_confirmed": true,
+    "parent_confirmed_robust": true,
+    "parent_sign_agree": 1.0,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": true,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L61N2127",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L61N15951",
+      "slot": "twin",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "cmp_num",
+    "parent_neuron": "L45N13417",
+    "stratum": "A",
+    "rank_band": "A",
+    "eff": 4.292527834574381e-05,
+    "eff_main": 0.00010118030366443453,
+    "by_class": {
+     "yes": -2.384185791015625e-06,
+     "no": 0.00010118030366443453
+    },
+    "eval_cls": "no",
+    "parent_ctrl_max": 0.00025334954261779785,
+    "parent_noise": 0.0006909547028718171,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.6458333333333334,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": true,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L61N13417",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L61N27241",
+      "slot": "twin",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "cmp_num",
+    "parent_neuron": "L46N4669",
+    "stratum": "A",
+    "rank_band": "A",
+    "eff": -0.00016241768995920816,
+    "eff_main": -0.00026648385184151787,
+    "by_class": {
+     "yes": -8.147734182852286e-05,
+     "no": -0.00026648385184151787
+    },
+    "eval_cls": "no",
+    "parent_ctrl_max": 0.00025334954261779785,
+    "parent_noise": 0.0006909547028718171,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 1.0,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L62N4669",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L62N18493",
+      "slot": "twin",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "cmp_num",
+    "parent_neuron": "L44N10759",
+    "stratum": "A",
+    "rank_band": "A",
+    "eff": 0.00012561678886413574,
+    "eff_main": 0.00036785337660047744,
+    "by_class": {
+     "yes": 0.00036785337660047744,
+     "no": -0.00018583025251116072
+    },
+    "eval_cls": "yes",
+    "parent_ctrl_max": 0.00025334954261779785,
+    "parent_noise": 0.0006909547028718171,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.5625,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": true,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L60N10759",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L60N24583",
+      "slot": "twin",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "cmp_num",
+    "parent_neuron": "L44N6598",
+    "stratum": "A",
+    "rank_band": "A",
+    "eff": -0.0005147606134414673,
+    "eff_main": -0.0009845009556523076,
+    "by_class": {
+     "yes": -0.0009845009556523076,
+     "no": 8.919125511532738e-05
+    },
+    "eval_cls": "yes",
+    "parent_ctrl_max": 0.00025334954261779785,
+    "parent_noise": 0.0006909547028718171,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.5625,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L60N6598",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L60N20422",
+      "slot": "twin",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "cmp_num",
+    "parent_neuron": "L4N2830",
+    "stratum": "S",
+    "rank_band": "R2",
+    "eff": -0.013063778479894003,
+    "eff_main": -0.05571554325245045,
+    "by_class": {
+     "yes": -0.05571554325245045,
+     "no": 0.041774204799107144
+    },
+    "eval_cls": "yes",
+    "parent_ctrl_max": 0.0008389552434285482,
+    "parent_noise": 0.001388267234519676,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.5625,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L4N2830",
+      "slot": "old",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "cmp_num",
+    "parent_neuron": "L14N345",
+    "stratum": "S",
+    "rank_band": "R2",
+    "eff": -0.04013544321060181,
+    "eff_main": -0.05970958427146629,
+    "by_class": {
+     "yes": -0.05970958427146629,
+     "no": -0.014968690418061755
+    },
+    "eval_cls": "yes",
+    "parent_ctrl_max": 0.00326251486937205,
+    "parent_noise": 0.003291227199413158,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.7916666666666666,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L14N345",
+      "slot": "old",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "cmp_num",
+    "parent_neuron": "L28N4271",
+    "stratum": "S",
+    "rank_band": "R1",
+    "eff": 0.0015815198421478271,
+    "eff_main": 0.003197087181939019,
+    "by_class": {
+     "yes": 0.003197087181939019,
+     "no": -0.0004956381661551339
+    },
+    "eval_cls": "yes",
+    "parent_ctrl_max": 0.004913255572319031,
+    "parent_noise": 0.00699429158811216,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.5625,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L28N4271",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L44N4271",
+      "slot": "old",
+      "dup_index": 1
+     }
+    ]
+   },
+   {
+    "task": "cmp_num",
+    "parent_neuron": "L35N8272",
+    "stratum": "S",
+    "rank_band": "R1",
+    "eff": -0.31529351323843,
+    "eff_main": -0.5280260188238961,
+    "by_class": {
+     "yes": -0.1498348977830675,
+     "no": -0.5280260188238961
+    },
+    "eval_cls": "no",
+    "parent_ctrl_max": 0.004913255572319031,
+    "parent_noise": 0.00699429158811216,
+    "parent_confirmed": true,
+    "parent_confirmed_robust": true,
+    "parent_sign_agree": 1.0,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L51N8272",
+      "slot": "old",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "cmp_num",
+    "parent_neuron": "L34N1653",
+    "stratum": "S",
+    "rank_band": "R2",
+    "eff": -0.0003847082455952962,
+    "eff_main": -0.0005698431105840774,
+    "by_class": {
+     "yes": -0.0002407144617151331,
+     "no": -0.0005698431105840774
+    },
+    "eval_cls": "no",
+    "parent_ctrl_max": 0.004913255572319031,
+    "parent_noise": 0.00699429158811216,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 1.0,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L50N1653",
+      "slot": "old",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "cmp_num",
+    "parent_neuron": "L34N3030",
+    "stratum": "S",
+    "rank_band": "R2",
+    "eff": -0.0057513366142908735,
+    "eff_main": -0.01031982457196271,
+    "by_class": {
+     "yes": -0.01031982457196271,
+     "no": 0.0001224336170014881
+    },
+    "eval_cls": "yes",
+    "parent_ctrl_max": 0.004913255572319031,
+    "parent_noise": 0.00699429158811216,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.625,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L50N3030",
+      "slot": "old",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "cmp_num",
+    "parent_neuron": "L39N7446",
+    "stratum": "S",
+    "rank_band": "R1",
+    "eff": -0.003193030754725138,
+    "eff_main": -0.02147992451985677,
+    "by_class": {
+     "yes": 0.011030108840377242,
+     "no": -0.02147992451985677
+    },
+    "eval_cls": "no",
+    "parent_ctrl_max": 0.00025334954261779785,
+    "parent_noise": 0.0006909547028718171,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.4583333333333333,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": true,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L55N7446",
+      "slot": "old",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "cmp_num",
+    "parent_neuron": "L44N6020",
+    "stratum": "S",
+    "rank_band": "R1",
+    "eff": 0.0004811386267344157,
+    "eff_main": 0.0013263313858597368,
+    "by_class": {
+     "yes": 0.0013263313858597368,
+     "no": -0.0006055377778552827
+    },
+    "eval_cls": "yes",
+    "parent_ctrl_max": 0.00025334954261779785,
+    "parent_noise": 0.0006909547028718171,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.5625,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L60N6020",
+      "slot": "old",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "cmp_num",
+    "parent_neuron": "L44N685",
+    "stratum": "S",
+    "rank_band": "R2",
+    "eff": 0.00022638837496439615,
+    "eff_main": 0.00039837095472547744,
+    "by_class": {
+     "yes": 0.00039837095472547744,
+     "no": 5.267915271577381e-06
+    },
+    "eval_cls": "yes",
+    "parent_ctrl_max": 0.00025334954261779785,
+    "parent_noise": 0.0006909547028718171,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.8333333333333334,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L60N685",
+      "slot": "old",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "cmp_num",
+    "parent_neuron": "L44N11285",
+    "stratum": "S",
+    "rank_band": "R2",
+    "eff": -5.978842576344808e-05,
+    "eff_main": -0.0003863882135461878,
+    "by_class": {
+     "yes": -0.0003863882135461878,
+     "no": 0.0003601255871000744
+    },
+    "eval_cls": "yes",
+    "parent_ctrl_max": 0.00025334954261779785,
+    "parent_noise": 0.0006909547028718171,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.5625,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L60N11285",
+      "slot": "old",
+      "dup_index": 0
+     }
+    ]
+   }
+  ],
+  "baseline": {
+   "mean_margin": 3.405096714695295,
+   "acc": 1.0
+  },
+  "controls": {
+   "0": [
+    {
+     "name": "ctrl|q0|L1N3540",
+     "effect": 2.086162567138672e-07,
+     "by_class": {
+      "yes": -2.6490953233506946e-07,
+      "no": 8.174351283482142e-07
+     },
+     "sign_agree": 0.4166666666666667,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q0|L8N5317",
+     "effect": 0.0008389552434285482,
+     "by_class": {
+      "yes": 0.001388267234519676,
+      "no": 0.00013269696916852678
+     },
+     "sign_agree": 0.8333333333333334,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q0|L10N1593",
+     "effect": 0.00010247528553009033,
+     "by_class": {
+      "yes": 0.00032650099860297307,
+      "no": -0.00018555777413504465
+     },
+     "sign_agree": 0.5833333333333334,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q0|L7N1519",
+     "effect": -2.512832482655843e-05,
+     "by_class": {
+      "yes": -3.810282106752749e-05,
+      "no": -8.446829659598215e-06
+     },
+     "sign_agree": 0.9375,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q0|L8N6405",
+     "effect": -7.130205631256104e-05,
+     "by_class": {
+      "yes": -0.00011545640450936776,
+      "no": -1.4532180059523809e-05
+     },
+     "sign_agree": 0.7708333333333334,
+     "ctrl_max": 0.0
+    }
+   ],
+   "1": [
+    {
+     "name": "ctrl|q1|L20N7144",
+     "effect": -0.0019915997982025146,
+     "by_class": {
+      "yes": -0.002304094809072989,
+      "no": -0.0015898204985119048
+     },
+     "sign_agree": 1.0,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q1|L18N4882",
+     "effect": 0.0002694229284922282,
+     "by_class": {
+      "yes": 0.0007103990625452112,
+      "no": -0.00029754638671875
+     },
+     "sign_agree": 0.5625,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q1|L17N10482",
+     "effect": 0.0005072951316833496,
+     "by_class": {
+      "yes": 0.0001590516832139757,
+      "no": 0.0009550367082868304
+     },
+     "sign_agree": 0.7916666666666666,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q1|L13N8538",
+     "effect": -0.00326251486937205,
+     "by_class": {
+      "yes": -0.003291227199413158,
+      "no": -0.0032255990164620535
+     },
+     "sign_agree": 0.875,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q1|L12N11526",
+     "effect": 0.0017176220814387004,
+     "by_class": {
+      "yes": 0.003224787888703523,
+      "no": -0.00022016252790178572
+     },
+     "sign_agree": 0.8125,
+     "ctrl_max": 0.0
+    }
+   ],
+   "2": [
+    {
+     "name": "ctrl|q2|L24N11491",
+     "effect": -0.0039657602707544965,
+     "by_class": {
+      "yes": -0.00699429158811216,
+      "no": -7.193429129464286e-05
+     },
+     "sign_agree": 0.75,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q2|L27N4559",
+     "effect": -0.004913255572319031,
+     "by_class": {
+      "yes": -0.006169716517130534,
+      "no": -0.0032978057861328125
+     },
+     "sign_agree": 1.0,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q2|L31N7357",
+     "effect": -0.00022770464420318604,
+     "by_class": {
+      "yes": -0.00021689909475821036,
+      "no": -0.00024159749348958334
+     },
+     "sign_agree": 0.8958333333333334,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q2|L28N9961",
+     "effect": 0.0008826802174250284,
+     "by_class": {
+      "yes": 0.0011863973405626086,
+      "no": 0.000492186773390997
+     },
+     "sign_agree": 0.9375,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q2|L31N13246",
+     "effect": -0.00034632782141367596,
+     "by_class": {
+      "yes": -0.0004493307184290003,
+      "no": -0.00021389552525111606
+     },
+     "sign_agree": 0.9791666666666666,
+     "ctrl_max": 0.0
+    }
+   ],
+   "3": [
+    {
+     "name": "ctrl|q3|L38N1605",
+     "effect": 1.4707446098327637e-05,
+     "by_class": {
+      "yes": -0.00043712721930609807,
+      "no": 0.0005956377301897321
+     },
+     "sign_agree": 0.4375,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q3|L45N11944",
+     "effect": -8.374452590942383e-06,
+     "by_class": {
+      "yes": -0.00043514039781358506,
+      "no": 0.0005403246198381696
+     },
+     "sign_agree": 0.5625,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q3|L40N4696",
+     "effect": -0.00025334954261779785,
+     "by_class": {
+      "yes": -0.00043379818951642073,
+      "no": -2.1344139462425594e-05
+     },
+     "sign_agree": 0.8333333333333334,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q3|L39N4279",
+     "effect": -9.148319562276204e-05,
+     "by_class": {
+      "yes": -0.00016574506406430846,
+      "no": 3.996349516369048e-06
+     },
+     "sign_agree": 0.6875,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q3|L44N11882",
+     "effect": 0.00022554397583007812,
+     "by_class": {
+      "yes": 0.0006909547028718171,
+      "no": -0.00037284124465215775
+     },
+     "sign_agree": 0.5625,
+     "ctrl_max": 0.0
+    }
+   ]
+  }
+ },
+ "animal_sound": {
+  "units": [
+   {
+    "task": "animal_sound",
+    "parent_neuron": "L43N137",
+    "stratum": "A",
+    "rank_band": "A",
+    "eff": -0.09573066234588623,
+    "eff_main": -0.09573066234588623,
+    "by_class": {
+     "tweet": -0.0003800392150878906,
+     "chatter": -0.04232430458068848,
+     "bark": -0.03560662269592285,
+     "moo": 0.009934186935424805,
+     "roar": 0.0014809370040893555,
+     "neigh": -0.0010080337524414062,
+     "buzz": -0.4951092004776001,
+     "grunt": -0.03156757354736328,
+     "click": -0.023231029510498047,
+     "sing": -0.03732800483703613
+    },
+    "eval_cls": null,
+    "parent_ctrl_max": 0.0006189942359924316,
+    "parent_noise": 0.0006189942359924316,
+    "parent_confirmed": true,
+    "parent_confirmed_robust": true,
+    "parent_sign_agree": 0.7291666666666666,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L59N137",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L59N13961",
+      "slot": "twin",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "animal_sound",
+    "parent_neuron": "L45N10673",
+    "stratum": "A",
+    "rank_band": "A",
+    "eff": 0.08683102329572041,
+    "eff_main": 0.08683102329572041,
+    "by_class": {
+     "tweet": 0.004395484924316406,
+     "chatter": 0.0018489360809326172,
+     "bark": -0.02648329734802246,
+     "moo": 0.0012366771697998047,
+     "roar": -0.004839420318603516,
+     "neigh": -7.200241088867188e-05,
+     "buzz": 0.5437570214271545,
+     "grunt": 0.0017228126525878906,
+     "click": -6.246566772460938e-05,
+     "sing": -0.018449068069458008
+    },
+    "eval_cls": null,
+    "parent_ctrl_max": 0.0006189942359924316,
+    "parent_noise": 0.0006189942359924316,
+    "parent_confirmed": true,
+    "parent_confirmed_robust": true,
+    "parent_sign_agree": 0.5208333333333334,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L61N10673",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L61N24497",
+      "slot": "twin",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "animal_sound",
+    "parent_neuron": "L39N10350",
+    "stratum": "A",
+    "rank_band": "A",
+    "eff": -0.21000740925470987,
+    "eff_main": -0.21000740925470987,
+    "by_class": {
+     "tweet": -0.7783145904541016,
+     "chatter": -0.1385209560394287,
+     "bark": 0.11807537078857422,
+     "moo": 0.0670313835144043,
+     "roar": -0.29578351974487305,
+     "neigh": 0.20210886001586914,
+     "buzz": -0.31053686141967773,
+     "grunt": -0.1675705909729004,
+     "click": -1.169184684753418,
+     "sing": 0.558927059173584
+    },
+    "eval_cls": null,
+    "parent_ctrl_max": 0.0006189942359924316,
+    "parent_noise": 0.0006189942359924316,
+    "parent_confirmed": true,
+    "parent_confirmed_robust": true,
+    "parent_sign_agree": 0.625,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L55N10350",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L55N24174",
+      "slot": "twin",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "animal_sound",
+    "parent_neuron": "L41N1662",
+    "stratum": "A",
+    "rank_band": "A",
+    "eff": 0.0012724995613098145,
+    "eff_main": 0.0012724995613098145,
+    "by_class": {
+     "tweet": 0.007002115249633789,
+     "chatter": 0.002357959747314453,
+     "bark": 0.016932249069213867,
+     "moo": 0.00010323524475097656,
+     "roar": 0.0018033981323242188,
+     "neigh": 0.0012066364288330078,
+     "buzz": -0.0065277814865112305,
+     "grunt": 0.0002758502960205078,
+     "click": -0.00032639503479003906,
+     "sing": -0.0028328895568847656
+    },
+    "eval_cls": null,
+    "parent_ctrl_max": 0.0006189942359924316,
+    "parent_noise": 0.0006189942359924316,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.5208333333333334,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L57N1662",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L57N15486",
+      "slot": "twin",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "animal_sound",
+    "parent_neuron": "L9N4694",
+    "stratum": "S",
+    "rank_band": "R2",
+    "eff": 0.005022486050923665,
+    "eff_main": 0.005022486050923665,
+    "by_class": {
+     "tweet": -0.0022673606872558594,
+     "chatter": 0.003689289093017578,
+     "bark": 0.01743292808532715,
+     "moo": -0.029543399810791016,
+     "roar": -0.021323323249816895,
+     "neigh": 0.11195516586303711,
+     "buzz": -0.0004953145980834961,
+     "grunt": 0.0387120246887207,
+     "click": -0.03536844253540039,
+     "sing": -0.0007030963897705078
+    },
+    "eval_cls": null,
+    "parent_ctrl_max": 0.0008051196734110514,
+    "parent_noise": 0.0008051196734110514,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.4583333333333333,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L9N4694",
+      "slot": "old",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "animal_sound",
+    "parent_neuron": "L11N5858",
+    "stratum": "S",
+    "rank_band": "R2",
+    "eff": 0.04381154974301656,
+    "eff_main": 0.04381154974301656,
+    "by_class": {
+     "tweet": 0.04950213432312012,
+     "chatter": 0.06705880165100098,
+     "bark": 0.00904536247253418,
+     "moo": -0.09268486499786377,
+     "roar": 0.13356435298919678,
+     "neigh": 0.056001901626586914,
+     "buzz": 0.12810242176055908,
+     "grunt": -0.07201099395751953,
+     "click": -0.08754229545593262,
+     "sing": 0.07303500175476074
+    },
+    "eval_cls": null,
+    "parent_ctrl_max": 0.0008051196734110514,
+    "parent_noise": 0.0008051196734110514,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.625,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L11N5858",
+      "slot": "old",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "animal_sound",
+    "parent_neuron": "L15N10297",
+    "stratum": "S",
+    "rank_band": "R2",
+    "eff": -0.003845373789469401,
+    "eff_main": -0.003845373789469401,
+    "by_class": {
+     "tweet": -1.4781951904296875e-05,
+     "chatter": -0.0009963512420654297,
+     "bark": 0.0016314983367919922,
+     "moo": 0.0006031990051269531,
+     "roar": -0.00020623207092285156,
+     "neigh": 0.0017099380493164062,
+     "buzz": -0.025356292724609375,
+     "grunt": -0.0005340576171875,
+     "click": 0.002012491226196289,
+     "sing": 0.0005686283111572266
+    },
+    "eval_cls": null,
+    "parent_ctrl_max": 0.0009460647900899252,
+    "parent_noise": 0.0009460647900899252,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.5625,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L15N10297",
+      "slot": "old",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "animal_sound",
+    "parent_neuron": "L17N662",
+    "stratum": "S",
+    "rank_band": "R2",
+    "eff": -0.0002542932828267415,
+    "eff_main": -0.0002542932828267415,
+    "by_class": {
+     "tweet": 0.00474858283996582,
+     "chatter": 0.00031828880310058594,
+     "bark": -0.0006232261657714844,
+     "moo": 0.0012059211730957031,
+     "roar": -0.00016641616821289062,
+     "neigh": -0.0015001296997070312,
+     "buzz": -0.0008827447891235352,
+     "grunt": -0.0011277198791503906,
+     "click": -0.0063359737396240234,
+     "sing": 0.0023610591888427734
+    },
+    "eval_cls": null,
+    "parent_ctrl_max": 0.0009460647900899252,
+    "parent_noise": 0.0009460647900899252,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.5416666666666666,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L17N662",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L33N662",
+      "slot": "old",
+      "dup_index": 1
+     }
+    ]
+   },
+   {
+    "task": "animal_sound",
+    "parent_neuron": "L34N10587",
+    "stratum": "S",
+    "rank_band": "R1",
+    "eff": 0.0028888781865437827,
+    "eff_main": 0.0028888781865437827,
+    "by_class": {
+     "tweet": 0.04600119590759277,
+     "chatter": 0.0028145313262939453,
+     "bark": -0.0067174434661865234,
+     "moo": 0.0018062591552734375,
+     "roar": 0.0006896257400512695,
+     "neigh": -0.003712892532348633,
+     "buzz": -0.0004197359085083008,
+     "grunt": -0.008125782012939453,
+     "click": 0.002578258514404297,
+     "sing": -0.0005173683166503906
+    },
+    "eval_cls": null,
+    "parent_ctrl_max": 0.0020903448263804116,
+    "parent_noise": 0.0020903448263804116,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.5208333333333334,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L50N10587",
+      "slot": "old",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "animal_sound",
+    "parent_neuron": "L35N12618",
+    "stratum": "S",
+    "rank_band": "R1",
+    "eff": 0.02702830235163371,
+    "eff_main": 0.02702830235163371,
+    "by_class": {
+     "tweet": -0.0069310665130615234,
+     "chatter": 0.038306236267089844,
+     "bark": 0.0266268253326416,
+     "moo": 0.001415252685546875,
+     "roar": 0.1354924440383911,
+     "neigh": 0.0001285076141357422,
+     "buzz": 0.0024759769439697266,
+     "grunt": -0.01072549819946289,
+     "click": 5.0067901611328125e-06,
+     "sing": -0.00042247772216796875
+    },
+    "eval_cls": null,
+    "parent_ctrl_max": 0.0020903448263804116,
+    "parent_noise": 0.0020903448263804116,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.6666666666666666,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L51N12618",
+      "slot": "old",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "animal_sound",
+    "parent_neuron": "L32N3964",
+    "stratum": "S",
+    "rank_band": "R2",
+    "eff": 0.011758317550023397,
+    "eff_main": 0.011758317550023397,
+    "by_class": {
+     "tweet": 0.04291844367980957,
+     "chatter": 0.10805392265319824,
+     "bark": 0.005023002624511719,
+     "moo": 0.00762784481048584,
+     "roar": -0.030992746353149414,
+     "neigh": -0.0017390251159667969,
+     "buzz": -0.012730002403259277,
+     "grunt": 0.046282291412353516,
+     "click": 0.03982353210449219,
+     "sing": -0.019444704055786133
+    },
+    "eval_cls": null,
+    "parent_ctrl_max": 0.0020903448263804116,
+    "parent_noise": 0.0020903448263804116,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.5208333333333334,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L48N3964",
+      "slot": "old",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "animal_sound",
+    "parent_neuron": "L35N8022",
+    "stratum": "S",
+    "rank_band": "R2",
+    "eff": -0.0015816092491149902,
+    "eff_main": -0.0015816092491149902,
+    "by_class": {
+     "tweet": -0.005481719970703125,
+     "chatter": 0.0027277469635009766,
+     "bark": 0.05990123748779297,
+     "moo": -0.004520893096923828,
+     "roar": -0.02195870876312256,
+     "neigh": -0.01088094711303711,
+     "buzz": -0.013526320457458496,
+     "grunt": -0.011983871459960938,
+     "click": 0.02463221549987793,
+     "sing": -0.0024030208587646484
+    },
+    "eval_cls": null,
+    "parent_ctrl_max": 0.0020903448263804116,
+    "parent_noise": 0.0020903448263804116,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.6458333333333334,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L51N8022",
+      "slot": "old",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "animal_sound",
+    "parent_neuron": "L47N6696",
+    "stratum": "S",
+    "rank_band": "R1",
+    "eff": 0.025549391905466717,
+    "eff_main": 0.025549391905466717,
+    "by_class": {
+     "tweet": 0.05755138397216797,
+     "chatter": -0.05704092979431152,
+     "bark": 0.08675909042358398,
+     "moo": 0.07280111312866211,
+     "roar": 0.02731645107269287,
+     "neigh": 0.023743867874145508,
+     "buzz": 0.0066051483154296875,
+     "grunt": 0.011914491653442383,
+     "click": 0.03367447853088379,
+     "sing": 0.00934600830078125
+    },
+    "eval_cls": null,
+    "parent_ctrl_max": 0.0006189942359924316,
+    "parent_noise": 0.0006189942359924316,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.75,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L63N6696",
+      "slot": "old",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "animal_sound",
+    "parent_neuron": "L47N10775",
+    "stratum": "S",
+    "rank_band": "R1",
+    "eff": -0.0021825035413106284,
+    "eff_main": -0.0021825035413106284,
+    "by_class": {
+     "tweet": -0.006944179534912109,
+     "chatter": 0.05282759666442871,
+     "bark": -0.005285024642944336,
+     "moo": 0.08485198020935059,
+     "roar": -0.1056826114654541,
+     "neigh": 0.06011676788330078,
+     "buzz": -0.003684520721435547,
+     "grunt": 0.0032205581665039062,
+     "click": 0.010137319564819336,
+     "sing": -0.006380796432495117
+    },
+    "eval_cls": null,
+    "parent_ctrl_max": 0.0006189942359924316,
+    "parent_noise": 0.0006189942359924316,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.5833333333333334,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L63N10775",
+      "slot": "old",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "animal_sound",
+    "parent_neuron": "L41N11503",
+    "stratum": "S",
+    "rank_band": "R2",
+    "eff": -0.00026094913482666016,
+    "eff_main": -0.00026094913482666016,
+    "by_class": {
+     "tweet": 0.00018024444580078125,
+     "chatter": -0.0140533447265625,
+     "bark": -2.47955322265625e-05,
+     "moo": 0.0003039836883544922,
+     "roar": -0.0001474618911743164,
+     "neigh": -2.8848648071289062e-05,
+     "buzz": 0.001756906509399414,
+     "grunt": 0.007045269012451172,
+     "click": 0.0004487037658691406,
+     "sing": -0.00022149085998535156
+    },
+    "eval_cls": null,
+    "parent_ctrl_max": 0.0006189942359924316,
+    "parent_noise": 0.0006189942359924316,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.4791666666666667,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L57N11503",
+      "slot": "old",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "animal_sound",
+    "parent_neuron": "L47N13497",
+    "stratum": "S",
+    "rank_band": "R2",
+    "eff": -0.003849575916926066,
+    "eff_main": -0.003849575916926066,
+    "by_class": {
+     "tweet": 0.0027818679809570312,
+     "chatter": 0.0012555122375488281,
+     "bark": -0.000152587890625,
+     "moo": 0.017348170280456543,
+     "roar": -0.04420673847198486,
+     "neigh": 0.010370254516601562,
+     "buzz": 0.007404685020446777,
+     "grunt": -0.003231048583984375,
+     "click": 0.0016827583312988281,
+     "sing": -0.002645730972290039
+    },
+    "eval_cls": null,
+    "parent_ctrl_max": 0.0006189942359924316,
+    "parent_noise": 0.0006189942359924316,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.4583333333333333,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L63N13497",
+      "slot": "old",
+      "dup_index": 0
+     }
+    ]
+   }
+  ],
+  "baseline": {
+   "mean_margin": 4.251450935999553,
+   "acc": 0.9375
+  },
+  "controls": {
+   "0": [
+    {
+     "name": "ctrl|q0|L9N12730",
+     "effect": -0.00043324629465738934,
+     "by_class": {
+      "tweet": 0.00038242340087890625,
+      "chatter": -0.00024390220642089844,
+      "bark": 0.0015170574188232422,
+      "moo": -0.003777742385864258,
+      "roar": -0.000377655029296875,
+      "neigh": -8.058547973632812e-05,
+      "buzz": -0.0009965896606445312,
+      "grunt": -0.0002224445343017578,
+      "click": 0.0002751350402832031,
+      "sing": -0.00030040740966796875
+     },
+     "sign_agree": 0.7291666666666666,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q0|L5N3450",
+     "effect": -0.0004621148109436035,
+     "by_class": {
+      "tweet": 0.0004963874816894531,
+      "chatter": -0.0016717910766601562,
+      "bark": -0.0016224384307861328,
+      "moo": -0.0003604888916015625,
+      "roar": -0.0007905960083007812,
+      "neigh": 0.00023746490478515625,
+      "buzz": -0.0007108449935913086,
+      "grunt": 0.0010704994201660156,
+      "click": -0.0006530284881591797,
+      "sing": -3.910064697265625e-05
+     },
+     "sign_agree": 0.5833333333333334,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q0|L4N1444",
+     "effect": 1.8755594889322918e-05,
+     "by_class": {
+      "tweet": -1.6450881958007812e-05,
+      "chatter": 1.5497207641601562e-05,
+      "bark": 6.532669067382812e-05,
+      "moo": -1.9311904907226562e-05,
+      "roar": 4.589557647705078e-05,
+      "neigh": 3.0040740966796875e-05,
+      "buzz": 1.52587890625e-05,
+      "grunt": 1.621246337890625e-05,
+      "click": 1.1444091796875e-05,
+      "sing": 0.0
+     },
+     "sign_agree": 0.7083333333333334,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q0|L8N2348",
+     "effect": 0.00030410289764404297,
+     "by_class": {
+      "tweet": 4.00543212890625e-05,
+      "chatter": 0.0002772808074951172,
+      "bark": -0.0004401206970214844,
+      "moo": -7.152557373046875e-07,
+      "roar": 3.5762786865234375e-07,
+      "neigh": -4.363059997558594e-05,
+      "buzz": 2.4080276489257812e-05,
+      "grunt": 0.003215312957763672,
+      "click": -5.3882598876953125e-05,
+      "sing": 0.0006060600280761719
+     },
+     "sign_agree": 0.5625,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q0|L10N12010",
+     "effect": 0.0008051196734110514,
+     "by_class": {
+      "tweet": 0.000118255615234375,
+      "chatter": 0.0012047290802001953,
+      "bark": -0.00013136863708496094,
+      "moo": 7.677078247070312e-05,
+      "roar": 0.0002377033233642578,
+      "neigh": -0.00058746337890625,
+      "buzz": -0.0004767179489135742,
+      "grunt": -0.00021028518676757812,
+      "click": 0.00910186767578125,
+      "sing": 0.0005669593811035156
+     },
+     "sign_agree": 0.5833333333333334,
+     "ctrl_max": 0.0
+    }
+   ],
+   "1": [
+    {
+     "name": "ctrl|q1|L20N310",
+     "effect": 0.00022617975870768228,
+     "by_class": {
+      "tweet": -0.0009431838989257812,
+      "chatter": -0.0004284381866455078,
+      "bark": 0.00035881996154785156,
+      "moo": 0.004087686538696289,
+      "roar": 8.487701416015625e-05,
+      "neigh": 2.86102294921875e-06,
+      "buzz": -0.00012421607971191406,
+      "grunt": -2.3603439331054688e-05,
+      "click": 1.3828277587890625e-05,
+      "sing": -0.0002751350402832031
+     },
+     "sign_agree": 0.4791666666666667,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q1|L15N10584",
+     "effect": -0.0005641082922617594,
+     "by_class": {
+      "tweet": 0.0015015602111816406,
+      "chatter": -0.001344442367553711,
+      "bark": 4.935264587402344e-05,
+      "moo": 0.0006281137466430664,
+      "roar": -0.00013566017150878906,
+      "neigh": 0.00016736984252929688,
+      "buzz": -0.0035592317581176758,
+      "grunt": -0.0004115104675292969,
+      "click": 0.00048089027404785156,
+      "sing": -0.0004508495330810547
+     },
+     "sign_agree": 0.5416666666666666,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q1|L21N13034",
+     "effect": -0.00019371509552001953,
+     "by_class": {
+      "tweet": 0.0002238750457763672,
+      "chatter": -9.894371032714844e-05,
+      "bark": -0.0020117759704589844,
+      "moo": -0.00034928321838378906,
+      "roar": -0.00025177001953125,
+      "neigh": 0.0013909339904785156,
+      "buzz": -0.0008183717727661133,
+      "grunt": 0.00012254714965820312,
+      "click": 0.0007517337799072266,
+      "sing": -0.00021338462829589844
+     },
+     "sign_agree": 0.625,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q1|L12N6671",
+     "effect": -8.257230122884114e-05,
+     "by_class": {
+      "tweet": -0.0028350353240966797,
+      "chatter": -0.0002033710479736328,
+      "bark": 0.001241445541381836,
+      "moo": 0.003109455108642578,
+      "roar": 0.0001646280288696289,
+      "neigh": 0.0044515132904052734,
+      "buzz": -0.0022007226943969727,
+      "grunt": 5.221366882324219e-05,
+      "click": -0.0001430511474609375,
+      "sing": -0.002591848373413086
+     },
+     "sign_agree": 0.5625,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q1|L19N4507",
+     "effect": 0.0009460647900899252,
+     "by_class": {
+      "tweet": 0.0014796257019042969,
+      "chatter": 0.0007719993591308594,
+      "bark": -0.0014216899871826172,
+      "moo": -0.002700328826904297,
+      "roar": 0.0017008781433105469,
+      "neigh": 0.0009984970092773438,
+      "buzz": 0.003531932830810547,
+      "grunt": -0.0003795623779296875,
+      "click": 0.0025801658630371094,
+      "sing": -0.00044155120849609375
+     },
+     "sign_agree": 0.6875,
+     "ctrl_max": 0.0
+    }
+   ],
+   "2": [
+    {
+     "name": "ctrl|q2|L34N9151",
+     "effect": 0.0015580058097839355,
+     "by_class": {
+      "tweet": 0.005654811859130859,
+      "chatter": 0.00011706352233886719,
+      "bark": 0.00021076202392578125,
+      "moo": -0.00014281272888183594,
+      "roar": 0.0019197463989257812,
+      "neigh": 0.002032041549682617,
+      "buzz": 0.002830028533935547,
+      "grunt": 0.000133514404296875,
+      "click": 0.007435321807861328,
+      "sing": -0.006244182586669922
+     },
+     "sign_agree": 0.7291666666666666,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q2|L31N10630",
+     "effect": -0.0020903448263804116,
+     "by_class": {
+      "tweet": -0.0039865970611572266,
+      "chatter": 0.0028629302978515625,
+      "bark": -0.0013165473937988281,
+      "moo": -0.00363314151763916,
+      "roar": -0.0025905370712280273,
+      "neigh": -0.0017218589782714844,
+      "buzz": -0.0015190839767456055,
+      "grunt": -0.0007174015045166016,
+      "click": -0.003766775131225586,
+      "sing": -0.0045855045318603516
+     },
+     "sign_agree": 0.7916666666666666,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q2|L26N995",
+     "effect": -0.00015854835510253906,
+     "by_class": {
+      "tweet": -0.001325368881225586,
+      "chatter": 6.914138793945312e-05,
+      "bark": 1.0728836059570312e-05,
+      "moo": 0.0032231807708740234,
+      "roar": 0.0003693103790283203,
+      "neigh": -0.0025844573974609375,
+      "buzz": 0.00024962425231933594,
+      "grunt": 0.00019812583923339844,
+      "click": -0.0025975704193115234,
+      "sing": -0.0001342296600341797
+     },
+     "sign_agree": 0.4583333333333333,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q2|L31N10316",
+     "effect": 0.00027565161387125653,
+     "by_class": {
+      "tweet": 0.000232696533203125,
+      "chatter": 0.0004172325134277344,
+      "bark": 0.0016295909881591797,
+      "moo": 0.0009341239929199219,
+      "roar": 0.00016677379608154297,
+      "neigh": -0.0004076957702636719,
+      "buzz": 0.00016605854034423828,
+      "grunt": -0.00014019012451171875,
+      "click": -5.269050598144531e-05,
+      "sing": 2.9087066650390625e-05
+     },
+     "sign_agree": 0.7083333333333334,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q2|L24N8799",
+     "effect": 2.836187680562337e-05,
+     "by_class": {
+      "tweet": -0.0005605220794677734,
+      "chatter": -0.00019216537475585938,
+      "bark": -7.152557373046875e-05,
+      "moo": -0.0001455545425415039,
+      "roar": -0.0003870725631713867,
+      "neigh": -0.0004374980926513672,
+      "buzz": 0.0011769533157348633,
+      "grunt": -7.653236389160156e-05,
+      "click": 0.00016450881958007812,
+      "sing": 7.987022399902344e-05
+     },
+     "sign_agree": 0.4166666666666667,
+     "ctrl_max": 0.0
+    }
+   ],
+   "3": [
+    {
+     "name": "ctrl|q3|L38N10322",
+     "effect": 4.801154136657715e-05,
+     "by_class": {
+      "tweet": -0.0002601146697998047,
+      "chatter": 0.003385305404663086,
+      "bark": -0.0006201267242431641,
+      "moo": 0.0017944574356079102,
+      "roar": -0.002699732780456543,
+      "neigh": 0.00040459632873535156,
+      "buzz": -0.0027298927307128906,
+      "grunt": 0.0017845630645751953,
+      "click": 0.007604837417602539,
+      "sing": -0.0026581287384033203
+     },
+     "sign_agree": 0.5416666666666666,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q3|L36N2232",
+     "effect": 0.0006189942359924316,
+     "by_class": {
+      "tweet": -0.0007672309875488281,
+      "chatter": -0.0003235340118408203,
+      "bark": -0.003947257995605469,
+      "moo": 0.0027582645416259766,
+      "roar": 3.6716461181640625e-05,
+      "neigh": -0.0008525848388671875,
+      "buzz": -0.0005449056625366211,
+      "grunt": -0.0002598762512207031,
+      "click": 0.012305736541748047,
+      "sing": -0.000469207763671875
+     },
+     "sign_agree": 0.4583333333333333,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q3|L45N4656",
+     "effect": 0.00020768245061238608,
+     "by_class": {
+      "tweet": -0.000896453857421875,
+      "chatter": -0.002225637435913086,
+      "bark": -0.002998828887939453,
+      "moo": 0.0038335323333740234,
+      "roar": -0.00013017654418945312,
+      "neigh": 0.0029001235961914062,
+      "buzz": 0.004307389259338379,
+      "grunt": -0.002317667007446289,
+      "click": -0.002383708953857422,
+      "sing": -0.0017735958099365234
+     },
+     "sign_agree": 0.5,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q3|L40N472",
+     "effect": 0.0005146662394205729,
+     "by_class": {
+      "tweet": -4.744529724121094e-05,
+      "chatter": 0.0018115043640136719,
+      "bark": -0.0002760887145996094,
+      "moo": 0.0005404949188232422,
+      "roar": 0.00010645389556884766,
+      "neigh": -5.221366882324219e-05,
+      "buzz": 0.0006297826766967773,
+      "grunt": 0.0017991065979003906,
+      "click": -0.00019788742065429688,
+      "sing": 0.0011260509490966797
+     },
+     "sign_agree": 0.6875,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q3|L42N7652",
+     "effect": 0.00017811854680379233,
+     "by_class": {
+      "tweet": 0.00018215179443359375,
+      "chatter": -5.841255187988281e-05,
+      "bark": -0.0002357959747314453,
+      "moo": 2.8848648071289062e-05,
+      "roar": 0.0004038810729980469,
+      "neigh": 0.00026988983154296875,
+      "buzz": -4.8995018005371094e-05,
+      "grunt": 0.00015211105346679688,
+      "click": 0.0001266002655029297,
+      "sing": 0.0009622573852539062
+     },
+     "sign_agree": 0.6458333333333334,
+     "ctrl_max": 0.0
+    }
+   ]
+  }
+ },
+ "add1": {
+  "units": [
+   {
+    "task": "add1",
+    "parent_neuron": "L44N9099",
+    "stratum": "A",
+    "rank_band": "A",
+    "eff": -0.0017945443590482075,
+    "eff_main": -0.0024640628269740512,
+    "by_class": {
+     "hi": -0.0024640628269740512,
+     "lo": 8.005362290602465e-06
+    },
+    "eval_cls": "hi",
+    "parent_ctrl_max": 0.0003381185233592987,
+    "parent_noise": 0.0005134848447946402,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.6875,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L60N9099",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L60N22923",
+      "slot": "twin",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "add1",
+    "parent_neuron": "L44N3703",
+    "stratum": "A",
+    "rank_band": "A",
+    "eff": -0.08804624776045482,
+    "eff_main": -0.12048508099147252,
+    "by_class": {
+     "hi": -0.12048508099147252,
+     "lo": -0.0007109275230994591
+    },
+    "eval_cls": "hi",
+    "parent_ctrl_max": 0.0003381185233592987,
+    "parent_noise": 0.0005134848447946402,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.6875,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L60N3703",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L60N17527",
+      "slot": "twin",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "add1",
+    "parent_neuron": "L47N11033",
+    "stratum": "A",
+    "rank_band": "A",
+    "eff": -0.00010917708277702332,
+    "eff_main": 0.000852057567009559,
+    "by_class": {
+     "hi": -0.0004662070955548968,
+     "lo": 0.000852057567009559
+    },
+    "eval_cls": "lo",
+    "parent_ctrl_max": 0.0003381185233592987,
+    "parent_noise": 0.0005134848447946402,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.5416666666666666,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L63N11033",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L63N24857",
+      "slot": "twin",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "add1",
+    "parent_neuron": "L47N9945",
+    "stratum": "A",
+    "rank_band": "A",
+    "eff": 0.002676907926797867,
+    "eff_main": 0.010611401154444767,
+    "by_class": {
+     "hi": -0.0002701895577566964,
+     "lo": 0.010611401154444767
+    },
+    "eval_cls": "lo",
+    "parent_ctrl_max": 0.0003381185233592987,
+    "parent_noise": 0.0005134848447946402,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.4375,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L63N9945",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L63N23769",
+      "slot": "twin",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "add1",
+    "parent_neuron": "L47N13019",
+    "stratum": "A",
+    "rank_band": "A",
+    "eff": 0.0004230874280134837,
+    "eff_main": 0.0004916878846975473,
+    "by_class": {
+     "hi": 0.00039760725838797434,
+     "lo": 0.0004916878846975473
+    },
+    "eval_cls": "lo",
+    "parent_ctrl_max": 0.0003381185233592987,
+    "parent_noise": 0.0005134848447946402,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.5208333333333334,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L63N13019",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L63N26843",
+      "slot": "twin",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "add1",
+    "parent_neuron": "L45N546",
+    "stratum": "A",
+    "rank_band": "A",
+    "eff": -0.00048774977525075275,
+    "eff_main": -0.000750875473022461,
+    "by_class": {
+     "hi": -0.000750875473022461,
+     "lo": 0.00022066556490384616
+    },
+    "eval_cls": "hi",
+    "parent_ctrl_max": 0.0003381185233592987,
+    "parent_noise": 0.0005134848447946402,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.8125,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L61N546",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L61N14370",
+      "slot": "twin",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "add1",
+    "parent_neuron": "L44N10422",
+    "stratum": "A",
+    "rank_band": "A",
+    "eff": -0.0006571225821971893,
+    "eff_main": -0.0008648293358939034,
+    "by_class": {
+     "hi": -0.0008648293358939034,
+     "lo": -9.791209147526667e-05
+    },
+    "eval_cls": "hi",
+    "parent_ctrl_max": 0.0003381185233592987,
+    "parent_noise": 0.0005134848447946402,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.6458333333333334,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L60N10422",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L60N24246",
+      "slot": "twin",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "add1",
+    "parent_neuron": "L43N6935",
+    "stratum": "A",
+    "rank_band": "A",
+    "eff": -4.832694927851359e-05,
+    "eff_main": 0.00022045465616079478,
+    "by_class": {
+     "hi": -0.00014816011701311384,
+     "lo": 0.00022045465616079478
+    },
+    "eval_cls": "lo",
+    "parent_ctrl_max": 0.0003381185233592987,
+    "parent_noise": 0.0005134848447946402,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.375,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L59N6935",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L59N20759",
+      "slot": "twin",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "add1",
+    "parent_neuron": "L5N9779",
+    "stratum": "S",
+    "rank_band": "R1",
+    "eff": -0.0029614468415578208,
+    "eff_main": -0.0035454988479614257,
+    "by_class": {
+     "hi": -0.0035454988479614257,
+     "lo": -0.001388999132009653
+    },
+    "eval_cls": "hi",
+    "parent_ctrl_max": 0.0006149771312872568,
+    "parent_noise": 0.0007076706205095564,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.7083333333333334,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L5N9779",
+      "slot": "old",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "add1",
+    "parent_neuron": "L11N11136",
+    "stratum": "S",
+    "rank_band": "R1",
+    "eff": 0.000560857355594635,
+    "eff_main": 0.0010236226595365084,
+    "by_class": {
+     "hi": 0.0003889730998447963,
+     "lo": 0.0010236226595365084
+    },
+    "eval_cls": "lo",
+    "parent_ctrl_max": 0.0006149771312872568,
+    "parent_noise": 0.0007076706205095564,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.5833333333333334,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L11N11136",
+      "slot": "old",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "add1",
+    "parent_neuron": "L9N755",
+    "stratum": "S",
+    "rank_band": "R2",
+    "eff": -0.00018069768945376077,
+    "eff_main": -0.00023734910147530692,
+    "by_class": {
+     "hi": -0.00023734910147530692,
+     "lo": -2.8174657088059645e-05
+    },
+    "eval_cls": "hi",
+    "parent_ctrl_max": 0.0006149771312872568,
+    "parent_noise": 0.0007076706205095564,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.5625,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L9N755",
+      "slot": "old",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "add1",
+    "parent_neuron": "L10N13182",
+    "stratum": "S",
+    "rank_band": "R2",
+    "eff": -0.0005506078402201334,
+    "eff_main": -0.0006656272070748465,
+    "by_class": {
+     "hi": -0.0006656272070748465,
+     "lo": -0.00024094031407282903
+    },
+    "eval_cls": "hi",
+    "parent_ctrl_max": 0.0006149771312872568,
+    "parent_noise": 0.0007076706205095564,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.7708333333333334,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L10N13182",
+      "slot": "old",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "add1",
+    "parent_neuron": "L16N7399",
+    "stratum": "S",
+    "rank_band": "R1",
+    "eff": -0.0002159153421719869,
+    "eff_main": -0.0002857140132359096,
+    "by_class": {
+     "hi": -0.0002857140132359096,
+     "lo": -2.7995843153733473e-05
+    },
+    "eval_cls": "hi",
+    "parent_ctrl_max": 0.0010788639386494954,
+    "parent_noise": 0.001427751321059007,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.6458333333333334,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L16N7399",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L32N7399",
+      "slot": "old",
+      "dup_index": 1
+     }
+    ]
+   },
+   {
+    "task": "add1",
+    "parent_neuron": "L17N6769",
+    "stratum": "S",
+    "rank_band": "R1",
+    "eff": 0.004102155566215515,
+    "eff_main": 0.004683962235083947,
+    "by_class": {
+     "hi": 0.0038860559463500975,
+     "lo": 0.004683962235083947
+    },
+    "eval_cls": "lo",
+    "parent_ctrl_max": 0.0010788639386494954,
+    "parent_noise": 0.001427751321059007,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.6875,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L17N6769",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L33N6769",
+      "slot": "old",
+      "dup_index": 1
+     }
+    ]
+   },
+   {
+    "task": "add1",
+    "parent_neuron": "L20N10459",
+    "stratum": "S",
+    "rank_band": "R2",
+    "eff": -0.0002056447168191274,
+    "eff_main": -0.0003878899982997349,
+    "by_class": {
+     "hi": -0.0003878899982997349,
+     "lo": 0.00028501565639789286
+    },
+    "eval_cls": "hi",
+    "parent_ctrl_max": 0.0010788639386494954,
+    "parent_noise": 0.001427751321059007,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.5625,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L20N10459",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L36N10459",
+      "slot": "old",
+      "dup_index": 1
+     }
+    ]
+   },
+   {
+    "task": "add1",
+    "parent_neuron": "L22N2837",
+    "stratum": "S",
+    "rank_band": "R2",
+    "eff": 0.0002850952247778575,
+    "eff_main": 0.000924674364236685,
+    "by_class": {
+     "hi": 4.753725869315011e-05,
+     "lo": 0.000924674364236685
+    },
+    "eval_cls": "lo",
+    "parent_ctrl_max": 0.0010788639386494954,
+    "parent_noise": 0.001427751321059007,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.4791666666666667,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L22N2837",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L38N2837",
+      "slot": "old",
+      "dup_index": 1
+     }
+    ]
+   },
+   {
+    "task": "add1",
+    "parent_neuron": "L29N8061",
+    "stratum": "S",
+    "rank_band": "R1",
+    "eff": 5.3629279136657715e-05,
+    "eff_main": 0.0010903156720674955,
+    "by_class": {
+     "hi": -0.000331425666809082,
+     "lo": 0.0010903156720674955
+    },
+    "eval_cls": "lo",
+    "parent_ctrl_max": 0.00299873078862826,
+    "parent_noise": 0.003470846584865025,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.4791666666666667,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L29N8061",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L45N8061",
+      "slot": "old",
+      "dup_index": 1
+     }
+    ]
+   },
+   {
+    "task": "add1",
+    "parent_neuron": "L30N6490",
+    "stratum": "S",
+    "rank_band": "R1",
+    "eff": 0.0007712257405122122,
+    "eff_main": 0.0021838729198162374,
+    "by_class": {
+     "hi": 0.0002465282167707171,
+     "lo": 0.0021838729198162374
+    },
+    "eval_cls": "lo",
+    "parent_ctrl_max": 0.00299873078862826,
+    "parent_noise": 0.003470846584865025,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.6666666666666666,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L30N6490",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L46N6490",
+      "slot": "old",
+      "dup_index": 1
+     }
+    ]
+   },
+   {
+    "task": "add1",
+    "parent_neuron": "L32N905",
+    "stratum": "S",
+    "rank_band": "R2",
+    "eff": 0.0023203790187835693,
+    "eff_main": 0.006012467237619253,
+    "by_class": {
+     "hi": 0.0009490319660731724,
+     "lo": 0.006012467237619253
+    },
+    "eval_cls": "lo",
+    "parent_ctrl_max": 0.00299873078862826,
+    "parent_noise": 0.003470846584865025,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.6458333333333334,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L48N905",
+      "slot": "old",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "add1",
+    "parent_neuron": "L34N13557",
+    "stratum": "S",
+    "rank_band": "R2",
+    "eff": 0.016423732042312622,
+    "eff_main": 0.02206132071358817,
+    "by_class": {
+     "hi": 0.02206132071358817,
+     "lo": 0.0012456086965707631
+    },
+    "eval_cls": "hi",
+    "parent_ctrl_max": 0.00299873078862826,
+    "parent_noise": 0.003470846584865025,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.6875,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L50N13557",
+      "slot": "old",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "add1",
+    "parent_neuron": "L39N1920",
+    "stratum": "S",
+    "rank_band": "R1",
+    "eff": -0.03514546280105909,
+    "eff_main": -0.04822488512311663,
+    "by_class": {
+     "hi": -0.04822488512311663,
+     "lo": 6.836652755737305e-05
+    },
+    "eval_cls": "hi",
+    "parent_ctrl_max": 0.0003381185233592987,
+    "parent_noise": 0.0005134848447946402,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.7708333333333334,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L55N1920",
+      "slot": "old",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "add1",
+    "parent_neuron": "L43N4566",
+    "stratum": "S",
+    "rank_band": "R1",
+    "eff": 0.00033512338995933533,
+    "eff_main": 0.002640389479123629,
+    "by_class": {
+     "hi": -0.000521118300301688,
+     "lo": 0.002640389479123629
+    },
+    "eval_cls": "lo",
+    "parent_ctrl_max": 0.0003381185233592987,
+    "parent_noise": 0.0005134848447946402,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.3541666666666667,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L59N4566",
+      "slot": "old",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "add1",
+    "parent_neuron": "L41N3071",
+    "stratum": "S",
+    "rank_band": "R2",
+    "eff": 0.0025667051474253335,
+    "eff_main": 0.0032745122909545897,
+    "by_class": {
+     "hi": 0.0032745122909545897,
+     "lo": 0.0006610705302311824
+    },
+    "eval_cls": "hi",
+    "parent_ctrl_max": 0.0003381185233592987,
+    "parent_noise": 0.0005134848447946402,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.5625,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L57N3071",
+      "slot": "old",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "add1",
+    "parent_neuron": "L41N4143",
+    "stratum": "S",
+    "rank_band": "R2",
+    "eff": -0.0006911220649878184,
+    "eff_main": -0.0008075509752546038,
+    "by_class": {
+     "hi": -0.0008075509752546038,
+     "lo": -0.00037765961426955
+    },
+    "eval_cls": "hi",
+    "parent_ctrl_max": 0.0003381185233592987,
+    "parent_noise": 0.0005134848447946402,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.4583333333333333,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L57N4143",
+      "slot": "old",
+      "dup_index": 0
+     }
+    ]
+   }
+  ],
+  "baseline": {
+   "mean_margin": 2.4283045219878354,
+   "acc": 0.9583333333333334
+  },
+  "controls": {
+   "0": [
+    {
+     "name": "ctrl|q0|L8N10846",
+     "effect": 2.380336324373881e-05,
+     "by_class": {
+      "hi": 5.7516779218401225e-05,
+      "lo": -6.696352591881386e-05
+     },
+     "sign_agree": 0.4166666666666667,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q0|L3N8724",
+     "effect": 2.3593505223592123e-07,
+     "by_class": {
+      "hi": 5.143029349190848e-07,
+      "lo": -5.135169396033654e-07
+     },
+     "sign_agree": 0.5,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q0|L8N2540",
+     "effect": -0.0002237608035405477,
+     "by_class": {
+      "hi": -0.00021436214447021485,
+      "lo": -0.0002490648856529823
+     },
+     "sign_agree": 0.6041666666666666,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q0|L7N11232",
+     "effect": 0.0002462752163410187,
+     "by_class": {
+      "hi": 0.00035447052546909875,
+      "lo": -4.501984669612004e-05
+     },
+     "sign_agree": 0.5625,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q0|L8N6813",
+     "effect": 0.0006149771312872568,
+     "by_class": {
+      "hi": 0.0007076706205095564,
+      "lo": 0.0003654177372272198
+     },
+     "sign_agree": 0.7916666666666666,
+     "ctrl_max": 0.0
+    }
+   ],
+   "1": [
+    {
+     "name": "ctrl|q1|L22N1521",
+     "effect": 0.0008577418824036916,
+     "by_class": {
+      "hi": 0.001249408721923828,
+      "lo": -0.0001967457624582144
+     },
+     "sign_agree": 0.5833333333333334,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q1|L22N280",
+     "effect": -0.0009137739737828573,
+     "by_class": {
+      "hi": -0.0007228681019374303,
+      "lo": -0.001427751321059007
+     },
+     "sign_agree": 0.6666666666666666,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q1|L18N8399",
+     "effect": -0.0010788639386494954,
+     "by_class": {
+      "hi": -0.0012977327619280133,
+      "lo": -0.0004896017221304086
+     },
+     "sign_agree": 0.7291666666666666,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q1|L12N2213",
+     "effect": 0.0008022648592789968,
+     "by_class": {
+      "hi": 0.0010117360523768833,
+      "lo": 0.00023830395478468674
+     },
+     "sign_agree": 0.6458333333333334,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q1|L14N12942",
+     "effect": 3.502642114957174e-05,
+     "by_class": {
+      "hi": -5.7516779218401225e-05,
+      "lo": 0.0002841811913710374
+     },
+     "sign_agree": 0.4583333333333333,
+     "ctrl_max": 0.0
+    }
+   ],
+   "2": [
+    {
+     "name": "ctrl|q2|L30N4928",
+     "effect": 0.0008978645006815592,
+     "by_class": {
+      "hi": 0.0011070081165858677,
+      "lo": 0.00033478553478534403
+     },
+     "sign_agree": 0.6875,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q2|L28N6482",
+     "effect": 0.0002955012023448944,
+     "by_class": {
+      "hi": 0.0003056117466517857,
+      "lo": 0.0002682805061340332
+     },
+     "sign_agree": 0.5625,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q2|L26N7860",
+     "effect": 0.00023622686664263406,
+     "by_class": {
+      "hi": 4.961831229073661e-05,
+      "lo": 0.0007386345129746657
+     },
+     "sign_agree": 0.5833333333333334,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q2|L35N6427",
+     "effect": 7.571404178937276e-05,
+     "by_class": {
+      "hi": 9.003026144845145e-05,
+      "lo": 3.71703734764686e-05
+     },
+     "sign_agree": 0.5208333333333334,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q2|L28N10380",
+     "effect": -0.00299873078862826,
+     "by_class": {
+      "hi": -0.003470846584865025,
+      "lo": -0.0017276497987600474
+     },
+     "sign_agree": 0.5625,
+     "ctrl_max": 0.0
+    }
+   ],
+   "3": [
+    {
+     "name": "ctrl|q3|L45N1548",
+     "effect": 5.291526516278585e-05,
+     "by_class": {
+      "hi": 4.836831774030413e-05,
+      "lo": 6.515704668485202e-05
+     },
+     "sign_agree": 0.6875,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q3|L43N7816",
+     "effect": 0.0003381185233592987,
+     "by_class": {
+      "hi": 0.0004429851259504046,
+      "lo": 5.5785362537090594e-05
+     },
+     "sign_agree": 0.5416666666666666,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q3|L36N12382",
+     "effect": 0.0001561082899570465,
+     "by_class": {
+      "hi": 2.3368426731654577e-05,
+      "lo": 0.0005134848447946402
+     },
+     "sign_agree": 0.5625,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q3|L45N6638",
+     "effect": -0.00010823582609494527,
+     "by_class": {
+      "hi": 2.0163399832589285e-05,
+      "lo": -0.00045392604974599986
+     },
+     "sign_agree": 0.5833333333333334,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q3|L37N4024",
+     "effect": 7.216011484464009e-05,
+     "by_class": {
+      "hi": 1.5044212341308594e-05,
+      "lo": 0.00022593369850745567
+     },
+     "sign_agree": 0.4583333333333333,
+     "ctrl_max": 0.0
+    }
+   ]
+  }
+ },
+ "ioi": {
+  "units": [
+   {
+    "task": "ioi",
+    "parent_neuron": "L44N5516",
+    "stratum": "A",
+    "rank_band": "A",
+    "eff": 0.0024776061375935874,
+    "eff_main": 0.0024776061375935874,
+    "by_class": {
+     "Emma": 0.0005580902099609375,
+     "James": -0.0044993400573730465,
+     "Anna": 0.0010207176208496093,
+     "John": 0.015205287933349609,
+     "David": 0.00092620849609375,
+     "Emily": 0.0042743682861328125,
+     "Jessica": 0.0039732933044433595,
+     "Daniel": -0.002162456512451172,
+     "Laura": 0.0007661581039428711,
+     "Julia": 0.0048449039459228516
+    },
+    "eval_cls": null,
+    "parent_ctrl_max": 0.00110320250193278,
+    "parent_noise": 0.00110320250193278,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.6666666666666666,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L60N5516",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L60N19340",
+      "slot": "twin",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "ioi",
+    "parent_neuron": "L45N1765",
+    "stratum": "A",
+    "rank_band": "A",
+    "eff": 0.0028060774008433023,
+    "eff_main": 0.0028060774008433023,
+    "by_class": {
+     "Emma": 0.005930614471435547,
+     "James": -0.0004459381103515625,
+     "Anna": 0.001638507843017578,
+     "John": 4.1484832763671875e-05,
+     "David": 0.0026597023010253907,
+     "Emily": 0.009241485595703125,
+     "Jessica": 0.011093711853027344,
+     "Daniel": -0.001036357879638672,
+     "Laura": -0.0008232593536376953,
+     "Julia": -0.0019078254699707031
+    },
+    "eval_cls": null,
+    "parent_ctrl_max": 0.00110320250193278,
+    "parent_noise": 0.00110320250193278,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.4583333333333333,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L61N1765",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L61N15589",
+      "slot": "twin",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "ioi",
+    "parent_neuron": "L46N8758",
+    "stratum": "A",
+    "rank_band": "A",
+    "eff": 0.14523358146349588,
+    "eff_main": 0.14523358146349588,
+    "by_class": {
+     "Emma": 0.17321405410766602,
+     "James": 0.2534952163696289,
+     "Anna": 0.16432609558105468,
+     "John": -0.5966242790222168,
+     "David": 0.11617498397827149,
+     "Emily": 0.429034423828125,
+     "Jessica": 0.11948118209838868,
+     "Daniel": 0.2161992073059082,
+     "Laura": 0.4910494089126587,
+     "Julia": 0.15762746334075928
+    },
+    "eval_cls": null,
+    "parent_ctrl_max": 0.00110320250193278,
+    "parent_noise": 0.00110320250193278,
+    "parent_confirmed": true,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.6666666666666666,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L62N8758",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L62N22582",
+      "slot": "twin",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "ioi",
+    "parent_neuron": "L45N4",
+    "stratum": "A",
+    "rank_band": "A",
+    "eff": 0.01008001963297526,
+    "eff_main": 0.01008001963297526,
+    "by_class": {
+     "Emma": -0.16384849548339844,
+     "James": 0.28049659729003906,
+     "Anna": -0.049191761016845706,
+     "John": -0.24417972564697266,
+     "David": 0.14395875930786134,
+     "Emily": 0.24579076766967772,
+     "Jessica": -0.2809455871582031,
+     "Daniel": 0.3302454948425293,
+     "Laura": 0.10728943347930908,
+     "Julia": -0.31423676013946533
+    },
+    "eval_cls": null,
+    "parent_ctrl_max": 0.00110320250193278,
+    "parent_noise": 0.00110320250193278,
+    "parent_confirmed": true,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.4791666666666667,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": true,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L61N4",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L61N13828",
+      "slot": "twin",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "ioi",
+    "parent_neuron": "L8N2189",
+    "stratum": "S",
+    "rank_band": "R2",
+    "eff": 0.17635955413182577,
+    "eff_main": 0.17635955413182577,
+    "by_class": {
+     "Emma": 0.13798103332519532,
+     "James": 0.31693153381347655,
+     "Anna": -0.11849145889282227,
+     "John": 0.08439998626708985,
+     "David": 0.19752540588378906,
+     "Emily": 0.17844076156616212,
+     "Jessica": -0.00024585723876953126,
+     "Daniel": 0.24970340728759766,
+     "Laura": 0.35816705226898193,
+     "Julia": 0.4503415822982788
+    },
+    "eval_cls": null,
+    "parent_ctrl_max": 8.982419967651367e-05,
+    "parent_noise": 8.982419967651367e-05,
+    "parent_confirmed": true,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.8333333333333334,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L8N2189",
+      "slot": "old",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "ioi",
+    "parent_neuron": "L11N6996",
+    "stratum": "S",
+    "rank_band": "R2",
+    "eff": 0.023069947957992554,
+    "eff_main": 0.023069947957992554,
+    "by_class": {
+     "Emma": -0.16092386245727539,
+     "James": -0.10381183624267579,
+     "Anna": 0.09848079681396485,
+     "John": -0.031029796600341795,
+     "David": 0.12558889389038086,
+     "Emily": -0.06754236221313477,
+     "Jessica": 0.02299213409423828,
+     "Daniel": 0.16378870010375976,
+     "Laura": 0.18007004261016846,
+     "Julia": 0.03734099864959717
+    },
+    "eval_cls": null,
+    "parent_ctrl_max": 8.982419967651367e-05,
+    "parent_noise": 8.982419967651367e-05,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.5625,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L11N6996",
+      "slot": "old",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "ioi",
+    "parent_neuron": "L23N1492",
+    "stratum": "S",
+    "rank_band": "R2",
+    "eff": -0.03339425722757975,
+    "eff_main": -0.03339425722757975,
+    "by_class": {
+     "Emma": 0.026021194458007813,
+     "James": 0.04406814575195313,
+     "Anna": -0.055945205688476565,
+     "John": -0.07846851348876953,
+     "David": -0.03720226287841797,
+     "Emily": -0.11004886627197266,
+     "Jessica": 0.06198825836181641,
+     "Daniel": -0.07416086196899414,
+     "Laura": -0.06740391254425049,
+     "Julia": -0.05364203453063965
+    },
+    "eval_cls": null,
+    "parent_ctrl_max": 0.005918949842453003,
+    "parent_noise": 0.005918949842453003,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.625,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L23N1492",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L39N1492",
+      "slot": "old",
+      "dup_index": 1
+     }
+    ]
+   },
+   {
+    "task": "ioi",
+    "parent_neuron": "L23N2968",
+    "stratum": "S",
+    "rank_band": "R2",
+    "eff": 0.01952722668647766,
+    "eff_main": 0.01952722668647766,
+    "by_class": {
+     "Emma": 0.04682912826538086,
+     "James": -0.07273664474487304,
+     "Anna": 0.07501010894775391,
+     "John": -0.1337893486022949,
+     "David": 0.03274202346801758,
+     "Emily": -0.03593435287475586,
+     "Jessica": 0.11233091354370117,
+     "Daniel": 0.03146858215332031,
+     "Laura": 0.07057952880859375,
+     "Julia": 0.09384667873382568
+    },
+    "eval_cls": null,
+    "parent_ctrl_max": 0.005918949842453003,
+    "parent_noise": 0.005918949842453003,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.6041666666666666,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L23N2968",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L39N2968",
+      "slot": "old",
+      "dup_index": 1
+     }
+    ]
+   },
+   {
+    "task": "ioi",
+    "parent_neuron": "L31N9414",
+    "stratum": "S",
+    "rank_band": "R1",
+    "eff": -0.30407577753067017,
+    "eff_main": -0.30407577753067017,
+    "by_class": {
+     "Emma": -0.26896228790283205,
+     "James": -0.7396759033203125,
+     "Anna": -0.0727884292602539,
+     "John": -0.4907706260681152,
+     "David": -0.3113297462463379,
+     "Emily": -0.19702816009521484,
+     "Jessica": -0.35716896057128905,
+     "Daniel": -0.2272552490234375,
+     "Laura": -0.4590705633163452,
+     "Julia": 0.14138543605804443
+    },
+    "eval_cls": null,
+    "parent_ctrl_max": 0.01760752002398173,
+    "parent_noise": 0.01760752002398173,
+    "parent_confirmed": true,
+    "parent_confirmed_robust": true,
+    "parent_sign_agree": 0.8333333333333334,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L31N9414",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L47N9414",
+      "slot": "old",
+      "dup_index": 1
+     }
+    ]
+   },
+   {
+    "task": "ioi",
+    "parent_neuron": "L30N1369",
+    "stratum": "S",
+    "rank_band": "R2",
+    "eff": -0.0045706530412038164,
+    "eff_main": -0.0045706530412038164,
+    "by_class": {
+     "Emma": 0.03430471420288086,
+     "James": -0.04661436080932617,
+     "Anna": 0.03949432373046875,
+     "John": -0.14674663543701172,
+     "David": 0.01186065673828125,
+     "Emily": 0.0136993408203125,
+     "Jessica": -0.019406223297119142,
+     "Daniel": -0.06715450286865235,
+     "Laura": 0.0633929967880249,
+     "Julia": 0.10746252536773682
+    },
+    "eval_cls": null,
+    "parent_ctrl_max": 0.01760752002398173,
+    "parent_noise": 0.01760752002398173,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.5,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L30N1369",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L46N1369",
+      "slot": "old",
+      "dup_index": 1
+     }
+    ]
+   },
+   {
+    "task": "ioi",
+    "parent_neuron": "L35N291",
+    "stratum": "S",
+    "rank_band": "R2",
+    "eff": 0.026122917731602985,
+    "eff_main": 0.026122917731602985,
+    "by_class": {
+     "Emma": 0.038165855407714847,
+     "James": 0.046855926513671875,
+     "Anna": 0.003857707977294922,
+     "John": 0.016486549377441408,
+     "David": -0.0028237342834472657,
+     "Emily": 0.015448760986328126,
+     "Jessica": 0.02918071746826172,
+     "Daniel": 0.049823760986328125,
+     "Laura": 0.001420140266418457,
+     "Julia": 0.0658104419708252
+    },
+    "eval_cls": null,
+    "parent_ctrl_max": 0.01760752002398173,
+    "parent_noise": 0.01760752002398173,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.75,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L51N291",
+      "slot": "old",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "ioi",
+    "parent_neuron": "L47N2300",
+    "stratum": "S",
+    "rank_band": "R1",
+    "eff": -0.005333771308263143,
+    "eff_main": -0.005333771308263143,
+    "by_class": {
+     "Emma": 0.05181102752685547,
+     "James": -0.09540119171142578,
+     "Anna": -0.05134248733520508,
+     "John": -0.08730297088623047,
+     "David": -0.05181341171264649,
+     "Emily": 0.08757858276367188,
+     "Jessica": 0.1138005256652832,
+     "Daniel": -0.06979007720947265,
+     "Laura": 0.04274404048919678,
+     "Julia": 0.02132570743560791
+    },
+    "eval_cls": null,
+    "parent_ctrl_max": 0.00110320250193278,
+    "parent_noise": 0.00110320250193278,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.5416666666666666,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L63N2300",
+      "slot": "old",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "ioi",
+    "parent_neuron": "L47N7555",
+    "stratum": "S",
+    "rank_band": "R1",
+    "eff": 0.03871367375055949,
+    "eff_main": 0.03871367375055949,
+    "by_class": {
+     "Emma": 0.01615877151489258,
+     "James": 0.004303455352783203,
+     "Anna": 0.011102104187011718,
+     "John": -0.005381202697753907,
+     "David": 0.0072804450988769535,
+     "Emily": 0.0807877540588379,
+     "Jessica": 0.05314140319824219,
+     "Daniel": 0.12763051986694335,
+     "Laura": 0.0172879695892334,
+     "Julia": 0.07849705219268799
+    },
+    "eval_cls": null,
+    "parent_ctrl_max": 0.00110320250193278,
+    "parent_noise": 0.00110320250193278,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.7291666666666666,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L63N7555",
+      "slot": "old",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "ioi",
+    "parent_neuron": "L38N12375",
+    "stratum": "S",
+    "rank_band": "R2",
+    "eff": -0.002425849437713623,
+    "eff_main": -0.002425849437713623,
+    "by_class": {
+     "Emma": -0.012875747680664063,
+     "James": 0.0004096031188964844,
+     "Anna": 0.0022837638854980467,
+     "John": 0.007715702056884766,
+     "David": -0.0002620697021484375,
+     "Emily": -0.007359600067138672,
+     "Jessica": -0.0017918586730957032,
+     "Daniel": 0.006092262268066406,
+     "Laura": -0.010729312896728516,
+     "Julia": -0.011145949363708496
+    },
+    "eval_cls": null,
+    "parent_ctrl_max": 0.00110320250193278,
+    "parent_noise": 0.00110320250193278,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.7083333333333334,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L54N12375",
+      "slot": "old",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "ioi",
+    "parent_neuron": "L45N4068",
+    "stratum": "S",
+    "rank_band": "R2",
+    "eff": -0.0021433730920155845,
+    "eff_main": -0.0021433730920155845,
+    "by_class": {
+     "Emma": -0.005647182464599609,
+     "James": -0.005595588684082031,
+     "Anna": 0.002207660675048828,
+     "John": 0.002195930480957031,
+     "David": -0.015952682495117186,
+     "Emily": -0.001546955108642578,
+     "Jessica": -0.0064070701599121095,
+     "Daniel": 0.006855106353759766,
+     "Laura": -0.0053691864013671875,
+     "Julia": 0.009512186050415039
+    },
+    "eval_cls": null,
+    "parent_ctrl_max": 0.00110320250193278,
+    "parent_noise": 0.00110320250193278,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.5416666666666666,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L61N4068",
+      "slot": "old",
+      "dup_index": 0
+     }
+    ]
+   }
+  ],
+  "baseline": {
+   "mean_margin": 8.121847917636236,
+   "acc": 1.0
+  },
+  "controls": {
+   "0": [
+    {
+     "name": "ctrl|q0|L6N2930",
+     "effect": -1.3848145802815756e-05,
+     "by_class": {
+      "Emma": -0.00018854141235351561,
+      "James": -6.67572021484375e-07,
+      "Anna": 4.0531158447265625e-05,
+      "John": 0.00012683868408203125,
+      "David": 8.802413940429687e-05,
+      "Emily": -7.905960083007813e-05,
+      "Jessica": -0.0003779411315917969,
+      "Daniel": 2.9754638671875e-05,
+      "Laura": 0.00015866756439208984,
+      "Julia": 0.0001264810562133789
+     },
+     "sign_agree": 0.5416666666666666,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q0|L2N10268",
+     "effect": -1.5298525492350261e-06,
+     "by_class": {
+      "Emma": -4.1961669921875e-06,
+      "James": -2.09808349609375e-06,
+      "Anna": -3.814697265625e-07,
+      "John": 2.09808349609375e-06,
+      "David": -2.86102294921875e-07,
+      "Emily": 3.62396240234375e-06,
+      "Jessica": 2.86102294921875e-06,
+      "Daniel": -8.0108642578125e-06,
+      "Laura": -4.76837158203125e-06,
+      "Julia": -5.602836608886719e-06
+     },
+     "sign_agree": 0.5833333333333334,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q0|L11N11989",
+     "effect": 8.982419967651367e-05,
+     "by_class": {
+      "Emma": 0.00016460418701171874,
+      "James": 2.956390380859375e-05,
+      "Anna": 4.835128784179688e-05,
+      "John": -0.0002048492431640625,
+      "David": -0.00034923553466796874,
+      "Emily": 0.0003081321716308594,
+      "Jessica": 0.0001712799072265625,
+      "Daniel": 0.0003894805908203125,
+      "Laura": 0.00011563301086425781,
+      "Julia": 0.0002655982971191406
+     },
+     "sign_agree": 0.5833333333333334,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q0|L7N12692",
+     "effect": -1.562635103861491e-05,
+     "by_class": {
+      "Emma": -0.00020685195922851563,
+      "James": -9.8419189453125e-05,
+      "Anna": 2.0503997802734375e-05,
+      "John": -0.0007703781127929687,
+      "David": -0.00010738372802734374,
+      "Emily": 5.817413330078125e-05,
+      "Jessica": -0.00010700225830078125,
+      "Daniel": 0.00045757293701171876,
+      "Laura": 0.0009380578994750977,
+      "Julia": -0.00018334388732910156
+     },
+     "sign_agree": 0.5833333333333334,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q0|L7N10828",
+     "effect": 8.168816566467285e-05,
+     "by_class": {
+      "Emma": 0.00029764175415039065,
+      "James": 0.002235698699951172,
+      "Anna": 6.113052368164062e-05,
+      "John": 0.0031705856323242187,
+      "David": -0.0005786895751953125,
+      "Emily": -0.0011396408081054688,
+      "Jessica": -0.0001819610595703125,
+      "Daniel": -0.00038213729858398436,
+      "Laura": -0.002562284469604492,
+      "Julia": -0.0008107423782348633
+     },
+     "sign_agree": 0.5208333333333334,
+     "ctrl_max": 0.0
+    }
+   ],
+   "1": [
+    {
+     "name": "ctrl|q1|L13N10009",
+     "effect": -0.00036588311195373535,
+     "by_class": {
+      "Emma": 0.003582286834716797,
+      "James": -0.001178741455078125,
+      "Anna": -0.003435039520263672,
+      "John": -0.0025202751159667967,
+      "David": 0.0022002220153808593,
+      "Emily": -0.00031538009643554686,
+      "Jessica": 0.000473785400390625,
+      "Daniel": -0.00021848678588867187,
+      "Laura": -0.0007392168045043945,
+      "Julia": -0.0018868446350097656
+     },
+     "sign_agree": 0.4375,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q1|L19N3556",
+     "effect": 0.00044030944506327313,
+     "by_class": {
+      "Emma": 0.0014227867126464845,
+      "James": -0.00011539459228515625,
+      "Anna": -0.0010700225830078125,
+      "John": -0.0007230758666992188,
+      "David": 0.0005937576293945313,
+      "Emily": 0.0006166458129882813,
+      "Jessica": 0.0015707015991210938,
+      "Daniel": 0.0010041236877441407,
+      "Laura": 0.0010457038879394531,
+      "Julia": 0.00011360645294189453
+     },
+     "sign_agree": 0.6041666666666666,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q1|L18N7023",
+     "effect": 0.005918949842453003,
+     "by_class": {
+      "Emma": 0.005294895172119141,
+      "James": -0.0014433860778808594,
+      "Anna": 0.004863071441650391,
+      "John": 0.00600728988647461,
+      "David": 0.00601959228515625,
+      "Emily": 0.00011510848999023438,
+      "Jessica": 0.012144374847412109,
+      "Daniel": 0.005627632141113281,
+      "Laura": 0.01262664794921875,
+      "Julia": 0.01011502742767334
+     },
+     "sign_agree": 0.7708333333333334,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q1|L18N8305",
+     "effect": 0.0006815691788991293,
+     "by_class": {
+      "Emma": -4.100799560546875e-06,
+      "James": 0.0009115219116210937,
+      "Anna": -0.0002934455871582031,
+      "John": 0.000164031982421875,
+      "David": -3.299713134765625e-05,
+      "Emily": 0.0017778396606445313,
+      "Jessica": 0.0012656211853027343,
+      "Daniel": 0.0006424903869628907,
+      "Laura": 0.0006129741668701172,
+      "Julia": 0.002027153968811035
+     },
+     "sign_agree": 0.6875,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q1|L22N6435",
+     "effect": 0.0005999704202016195,
+     "by_class": {
+      "Emma": 0.004746055603027344,
+      "James": 0.0007470130920410156,
+      "Anna": -0.00045986175537109374,
+      "John": -0.0022518157958984373,
+      "David": 7.8582763671875e-05,
+      "Emily": 0.00014314651489257812,
+      "Jessica": -0.001264190673828125,
+      "Daniel": -0.000342559814453125,
+      "Laura": 0.006442070007324219,
+      "Julia": -0.0009878873825073242
+     },
+     "sign_agree": 0.5208333333333334,
+     "ctrl_max": 0.0
+    }
+   ],
+   "2": [
+    {
+     "name": "ctrl|q2|L27N11630",
+     "effect": -0.0016041994094848633,
+     "by_class": {
+      "Emma": -0.005141448974609375,
+      "James": 0.0027324676513671873,
+      "Anna": 0.0013380050659179688,
+      "John": 0.0009838104248046874,
+      "David": 0.0009912490844726563,
+      "Emily": -0.003445148468017578,
+      "Jessica": -0.004862785339355469,
+      "Daniel": 0.0018231391906738282,
+      "Laura": -0.0038797855377197266,
+      "Julia": -0.008394718170166016
+     },
+     "sign_agree": 0.5208333333333334,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q2|L26N1083",
+     "effect": -0.002132346232732137,
+     "by_class": {
+      "Emma": -0.0024949073791503905,
+      "James": 0.0005774497985839844,
+      "Anna": -0.00019102096557617189,
+      "John": -0.004580020904541016,
+      "David": -0.004009151458740234,
+      "Emily": 0.0001132965087890625,
+      "Jessica": -0.0010484695434570313,
+      "Daniel": -0.0026073455810546875,
+      "Laura": -0.005704522132873535,
+      "Julia": -0.002083420753479004
+     },
+     "sign_agree": 0.7916666666666666,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q2|L27N2944",
+     "effect": -0.01760752002398173,
+     "by_class": {
+      "Emma": -0.018861770629882812,
+      "James": -0.026429080963134767,
+      "Anna": -0.01812572479248047,
+      "John": -0.0030200958251953127,
+      "David": -0.004836368560791016,
+      "Emily": -0.028865623474121093,
+      "Jessica": -0.00996694564819336,
+      "Daniel": 0.0036136627197265623,
+      "Laura": -0.05180025100708008,
+      "Julia": -0.02637505531311035
+     },
+     "sign_agree": 0.6875,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q2|L24N4249",
+     "effect": 0.0002731184164683024,
+     "by_class": {
+      "Emma": -0.0001434326171875,
+      "James": 0.0018125534057617187,
+      "Anna": -0.0006013870239257813,
+      "John": 0.0016702651977539063,
+      "David": 0.00049896240234375,
+      "Emily": -0.00012340545654296876,
+      "Jessica": -0.0012618064880371093,
+      "Daniel": 0.00018863677978515626,
+      "Laura": 0.0016329288482666016,
+      "Julia": -0.0009059906005859375
+     },
+     "sign_agree": 0.6041666666666666,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q2|L25N5238",
+     "effect": 0.0004182855288187663,
+     "by_class": {
+      "Emma": 0.002969646453857422,
+      "James": 0.005217552185058594,
+      "Anna": 0.0005805015563964844,
+      "John": 0.004646778106689453,
+      "David": -0.006099987030029297,
+      "Emily": -0.0005192756652832031,
+      "Jessica": -0.0008478164672851562,
+      "Daniel": 0.002933788299560547,
+      "Laura": 0.0017091035842895508,
+      "Julia": -0.00779116153717041
+     },
+     "sign_agree": 0.5833333333333334,
+     "ctrl_max": 0.0
+    }
+   ],
+   "3": [
+    {
+     "name": "ctrl|q3|L46N3832",
+     "effect": -0.00110320250193278,
+     "by_class": {
+      "Emma": -0.003503894805908203,
+      "James": -0.0010651588439941407,
+      "Anna": -2.9659271240234376e-05,
+      "John": 0.000388336181640625,
+      "David": -0.0003365516662597656,
+      "Emily": -4.99725341796875e-05,
+      "Jessica": -0.0004215240478515625,
+      "Daniel": -0.00016336441040039064,
+      "Laura": 4.0650367736816406e-05,
+      "Julia": -0.0068018436431884766
+     },
+     "sign_agree": 0.6666666666666666,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q3|L41N3080",
+     "effect": 9.02414321899414e-05,
+     "by_class": {
+      "Emma": 0.00026569366455078127,
+      "James": 0.0010476112365722656,
+      "Anna": 0.00016412734985351562,
+      "John": -0.000341796875,
+      "David": 0.00014247894287109376,
+      "Emily": 0.00012197494506835938,
+      "Jessica": -0.0010750770568847656,
+      "Daniel": 0.0005666732788085938,
+      "Laura": 0.00045037269592285156,
+      "Julia": -0.0004820823669433594
+     },
+     "sign_agree": 0.5625,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q3|L37N3166",
+     "effect": 0.00013654430707295737,
+     "by_class": {
+      "Emma": 0.0003233909606933594,
+      "James": -9.8419189453125e-05,
+      "Anna": 0.0009394645690917969,
+      "John": 9.260177612304687e-05,
+      "David": -1.25885009765625e-05,
+      "Emily": 0.00024776458740234376,
+      "Jessica": 0.000327301025390625,
+      "Daniel": 4.262924194335938e-05,
+      "Laura": -0.0002751350402832031,
+      "Julia": -0.0004140138626098633
+     },
+     "sign_agree": 0.5416666666666666,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q3|L38N13224",
+     "effect": 1.5497207641601562e-05,
+     "by_class": {
+      "Emma": 0.0002985954284667969,
+      "James": 0.0005239486694335937,
+      "Anna": 0.00042982101440429686,
+      "John": 0.0016695022583007812,
+      "David": -0.00022172927856445312,
+      "Emily": -0.0003688812255859375,
+      "Jessica": -0.002189826965332031,
+      "Daniel": 0.0008450508117675781,
+      "Laura": -0.000946044921875,
+      "Julia": -0.0001010894775390625
+     },
+     "sign_agree": 0.4375,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q3|L47N2975",
+     "effect": -0.0006884733835856119,
+     "by_class": {
+      "Emma": -0.0006596565246582032,
+      "James": 0.00031719207763671877,
+      "Anna": -0.002441596984863281,
+      "John": 0.0003563880920410156,
+      "David": -0.0005891799926757812,
+      "Emily": 8.726119995117188e-05,
+      "Jessica": 0.0004817008972167969,
+      "Daniel": -0.002828025817871094,
+      "Laura": -0.001502394676208496,
+      "Julia": -0.00016438961029052734
+     },
+     "sign_agree": 0.6458333333333334,
+     "ctrl_max": 0.0
+    }
+   ]
+  }
+ },
+ "copy_seq": {
+  "units": [
+   {
+    "task": "copy_seq",
+    "parent_neuron": "L46N8512",
+    "stratum": "A",
+    "rank_band": "A",
+    "eff": 0.11388878151774406,
+    "eff_main": 0.3788698817554273,
+    "by_class": {
+     "p2": 0.3788698817554273,
+     "p3": -0.059719525534531165
+    },
+    "eval_cls": "p2",
+    "parent_ctrl_max": 0.0001549993952115377,
+    "parent_noise": 0.00026656841409617457,
+    "parent_confirmed": true,
+    "parent_confirmed_robust": true,
+    "parent_sign_agree": 0.5833333333333334,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L62N8512",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L62N22336",
+      "slot": "twin",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "copy_seq",
+    "parent_neuron": "L47N9243",
+    "stratum": "A",
+    "rank_band": "A",
+    "eff": 0.0307473490635554,
+    "eff_main": 0.07633800255624872,
+    "by_class": {
+     "p2": 0.07633800255624872,
+     "p3": 0.0008776105683425378
+    },
+    "eval_cls": "p2",
+    "parent_ctrl_max": 0.0001549993952115377,
+    "parent_noise": 0.00026656841409617457,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.5625,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L63N9243",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L63N23067",
+      "slot": "twin",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "copy_seq",
+    "parent_neuron": "L46N11228",
+    "stratum": "A",
+    "rank_band": "A",
+    "eff": 0.17260274042685828,
+    "eff_main": 0.37163630436206685,
+    "by_class": {
+     "p2": -0.13118533084267064,
+     "p3": 0.37163630436206685
+    },
+    "eval_cls": "p3",
+    "parent_ctrl_max": 0.0001549993952115377,
+    "parent_noise": 0.00026656841409617457,
+    "parent_confirmed": true,
+    "parent_confirmed_robust": true,
+    "parent_sign_agree": 0.5208333333333334,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L62N11228",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L62N25052",
+      "slot": "twin",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "copy_seq",
+    "parent_neuron": "L47N594",
+    "stratum": "A",
+    "rank_band": "A",
+    "eff": 0.027394750465949375,
+    "eff_main": 0.06183789905748869,
+    "by_class": {
+     "p2": 0.06183789905748869,
+     "p3": 0.0048285496645960315
+    },
+    "eval_cls": "p2",
+    "parent_ctrl_max": 0.0001549993952115377,
+    "parent_noise": 0.00026656841409617457,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.5416666666666666,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L63N594",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L63N14418",
+      "slot": "twin",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "copy_seq",
+    "parent_neuron": "L25N2389",
+    "stratum": "A",
+    "rank_band": "A",
+    "eff": -0.002821899950504303,
+    "eff_main": -0.004693734018426193,
+    "by_class": {
+     "p2": -0.004693734018426193,
+     "p3": -0.0015955259060037546
+    },
+    "eval_cls": "p2",
+    "parent_ctrl_max": 0.000600859522819519,
+    "parent_noise": 0.0006388343613723229,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.8541666666666666,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L25N2389",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L41N2389",
+      "slot": "old",
+      "dup_index": 1
+     },
+     {
+      "neuron": "L25N16213",
+      "slot": "twin",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "copy_seq",
+    "parent_neuron": "L6N6350",
+    "stratum": "A",
+    "rank_band": "A",
+    "eff": 0.0007662400603294373,
+    "eff_main": 0.0012788114876582705,
+    "by_class": {
+     "p2": -1.6105802435623972e-05,
+     "p3": 0.0012788114876582705
+    },
+    "eval_cls": "p3",
+    "parent_ctrl_max": 0.0006476218501726786,
+    "parent_noise": 0.0008089605130647358,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.5833333333333334,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L6N6350",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L6N20174",
+      "slot": "twin",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "copy_seq",
+    "parent_neuron": "L29N6849",
+    "stratum": "A",
+    "rank_band": "A",
+    "eff": -0.0007871041695276896,
+    "eff_main": -0.000932397513554014,
+    "by_class": {
+     "p2": -0.0005653406444348787,
+     "p3": -0.000932397513554014
+    },
+    "eval_cls": "p3",
+    "parent_ctrl_max": 0.000600859522819519,
+    "parent_noise": 0.0006388343613723229,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.6875,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L29N6849",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L45N6849",
+      "slot": "old",
+      "dup_index": 1
+     },
+     {
+      "neuron": "L29N20673",
+      "slot": "twin",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "copy_seq",
+    "parent_neuron": "L28N8612",
+    "stratum": "A",
+    "rank_band": "A",
+    "eff": 0.0005554358164469401,
+    "eff_main": 0.0008783587094010977,
+    "by_class": {
+     "p2": 6.25535061484889e-05,
+     "p3": 0.0008783587094010977
+    },
+    "eval_cls": "p3",
+    "parent_ctrl_max": 0.000600859522819519,
+    "parent_noise": 0.0006388343613723229,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.6666666666666666,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L28N8612",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L44N8612",
+      "slot": "old",
+      "dup_index": 1
+     },
+     {
+      "neuron": "L28N22436",
+      "slot": "twin",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "copy_seq",
+    "parent_neuron": "L0N9517",
+    "stratum": "S",
+    "rank_band": "R2",
+    "eff": 0.002097363273302714,
+    "eff_main": 0.004840468105516936,
+    "by_class": {
+     "p2": 0.004840468105516936,
+     "p3": 0.00030015665909339644
+    },
+    "eval_cls": "p2",
+    "parent_ctrl_max": 0.0006476218501726786,
+    "parent_noise": 0.0008089605130647358,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.7708333333333334,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L0N9517",
+      "slot": "old",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "copy_seq",
+    "parent_neuron": "L7N7560",
+    "stratum": "S",
+    "rank_band": "R2",
+    "eff": -3.968924283981323e-05,
+    "eff_main": -0.00016510486602783203,
+    "by_class": {
+     "p2": 0.00015173460307874178,
+     "p3": -0.00016510486602783203
+    },
+    "eval_cls": "p3",
+    "parent_ctrl_max": 0.0006476218501726786,
+    "parent_noise": 0.0008089605130647358,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.4791666666666667,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L7N7560",
+      "slot": "old",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "copy_seq",
+    "parent_neuron": "L16N5638",
+    "stratum": "S",
+    "rank_band": "R1",
+    "eff": 0.00010860711336135864,
+    "eff_main": 0.0002942524458232679,
+    "by_class": {
+     "p2": 0.0002942524458232679,
+     "p3": -1.302258721713362e-05
+    },
+    "eval_cls": "p2",
+    "parent_ctrl_max": 0.0006935397783915201,
+    "parent_noise": 0.0009191447290880926,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.5208333333333334,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L16N5638",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L32N5638",
+      "slot": "old",
+      "dup_index": 1
+     }
+    ]
+   },
+   {
+    "task": "copy_seq",
+    "parent_neuron": "L22N8513",
+    "stratum": "S",
+    "rank_band": "R1",
+    "eff": -0.0008650893966356913,
+    "eff_main": -0.001005304270777209,
+    "by_class": {
+     "p2": -0.0006510772203144274,
+     "p3": -0.001005304270777209
+    },
+    "eval_cls": "p3",
+    "parent_ctrl_max": 0.0006935397783915201,
+    "parent_noise": 0.0009191447290880926,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.6666666666666666,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L22N8513",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L38N8513",
+      "slot": "old",
+      "dup_index": 1
+     }
+    ]
+   },
+   {
+    "task": "copy_seq",
+    "parent_neuron": "L22N4995",
+    "stratum": "S",
+    "rank_band": "R2",
+    "eff": -0.0032380173603693643,
+    "eff_main": -0.005878510146305479,
+    "by_class": {
+     "p2": 0.0007922084707962839,
+     "p3": -0.005878510146305479
+    },
+    "eval_cls": "p3",
+    "parent_ctrl_max": 0.0006935397783915201,
+    "parent_noise": 0.0009191447290880926,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.7083333333333334,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L22N4995",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L38N4995",
+      "slot": "old",
+      "dup_index": 1
+     }
+    ]
+   },
+   {
+    "task": "copy_seq",
+    "parent_neuron": "L23N5351",
+    "stratum": "S",
+    "rank_band": "R2",
+    "eff": 8.211781581242879e-05,
+    "eff_main": 0.0001333581990209119,
+    "by_class": {
+     "p2": 3.908809862638775e-06,
+     "p3": 0.0001333581990209119
+    },
+    "eval_cls": "p3",
+    "parent_ctrl_max": 0.0006935397783915201,
+    "parent_noise": 0.0009191447290880926,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.4583333333333333,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L23N5351",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L39N5351",
+      "slot": "old",
+      "dup_index": 1
+     }
+    ]
+   },
+   {
+    "task": "copy_seq",
+    "parent_neuron": "L27N1508",
+    "stratum": "S",
+    "rank_band": "R1",
+    "eff": -0.0017984757820765178,
+    "eff_main": -0.003628053163227282,
+    "by_class": {
+     "p2": -0.003628053163227282,
+     "p3": -0.0005997871530467067
+    },
+    "eval_cls": "p2",
+    "parent_ctrl_max": 0.000600859522819519,
+    "parent_noise": 0.0006388343613723229,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.7083333333333334,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L27N1508",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L43N1508",
+      "slot": "old",
+      "dup_index": 1
+     }
+    ]
+   },
+   {
+    "task": "copy_seq",
+    "parent_neuron": "L28N4938",
+    "stratum": "S",
+    "rank_band": "R1",
+    "eff": 0.004729114472866058,
+    "eff_main": 0.007446293173165157,
+    "by_class": {
+     "p2": 0.0005818417197779605,
+     "p3": 0.007446293173165157
+    },
+    "eval_cls": "p3",
+    "parent_ctrl_max": 0.000600859522819519,
+    "parent_noise": 0.0006388343613723229,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.6875,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L28N4938",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L44N4938",
+      "slot": "old",
+      "dup_index": 1
+     }
+    ]
+   },
+   {
+    "task": "copy_seq",
+    "parent_neuron": "L31N3227",
+    "stratum": "S",
+    "rank_band": "R2",
+    "eff": 7.947285970052083e-08,
+    "eff_main": -0.00010058754368832237,
+    "by_class": {
+     "p2": -0.00010058754368832237,
+     "p3": 6.603372508081896e-05
+    },
+    "eval_cls": "p2",
+    "parent_ctrl_max": 0.000600859522819519,
+    "parent_noise": 0.0006388343613723229,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.4583333333333333,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L31N3227",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L47N3227",
+      "slot": "old",
+      "dup_index": 1
+     }
+    ]
+   },
+   {
+    "task": "copy_seq",
+    "parent_neuron": "L32N6833",
+    "stratum": "S",
+    "rank_band": "R2",
+    "eff": 0.02246813227732976,
+    "eff_main": 0.026121296380695543,
+    "by_class": {
+     "p2": 0.026121296380695543,
+     "p3": 0.020074679933745284
+    },
+    "eval_cls": "p2",
+    "parent_ctrl_max": 0.000600859522819519,
+    "parent_noise": 0.0006388343613723229,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.7916666666666666,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L48N6833",
+      "slot": "old",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "copy_seq",
+    "parent_neuron": "L43N1441",
+    "stratum": "S",
+    "rank_band": "R1",
+    "eff": 0.0014836763342221577,
+    "eff_main": 0.0017736985765654466,
+    "by_class": {
+     "p2": 0.0010410108064350329,
+     "p3": 0.0017736985765654466
+    },
+    "eval_cls": "p3",
+    "parent_ctrl_max": 0.0001549993952115377,
+    "parent_noise": 0.00026656841409617457,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.5208333333333334,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L59N1441",
+      "slot": "old",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "copy_seq",
+    "parent_neuron": "L46N8468",
+    "stratum": "S",
+    "rank_band": "R1",
+    "eff": 0.0024980083107948303,
+    "eff_main": 0.00683497755151046,
+    "by_class": {
+     "p2": 0.00683497755151046,
+     "p3": -0.00034345429519127153
+    },
+    "eval_cls": "p2",
+    "parent_ctrl_max": 0.0001549993952115377,
+    "parent_noise": 0.00026656841409617457,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.5,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L62N8468",
+      "slot": "old",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "copy_seq",
+    "parent_neuron": "L44N9218",
+    "stratum": "S",
+    "rank_band": "R2",
+    "eff": 5.1779051621754966e-05,
+    "eff_main": 0.00083843657844945,
+    "by_class": {
+     "p2": 0.00083843657844945,
+     "p3": -0.00046361725905845903
+    },
+    "eval_cls": "p2",
+    "parent_ctrl_max": 0.0001549993952115377,
+    "parent_noise": 0.00026656841409617457,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.4375,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L60N9218",
+      "slot": "old",
+      "dup_index": 0
+     }
+    ]
+   },
+   {
+    "task": "copy_seq",
+    "parent_neuron": "L47N10775",
+    "stratum": "S",
+    "rank_band": "R2",
+    "eff": 0.002698200444380442,
+    "eff_main": 0.008515960291812294,
+    "by_class": {
+     "p2": 0.008515960291812294,
+     "p3": -0.0011134353177300815
+    },
+    "eval_cls": "p2",
+    "parent_ctrl_max": 0.0001549993952115377,
+    "parent_noise": 0.00026656841409617457,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.5625,
+    "has_twin": true,
+    "dup_layer": false,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L63N10775",
+      "slot": "old",
+      "dup_index": 0
+     }
+    ]
+   }
+  ],
+  "baseline": {
+   "mean_margin": 3.1980983217557273,
+   "acc": 1.0
+  },
+  "controls": {
+   "0": [
+    {
+     "name": "ctrl|q0|L1N171",
+     "effect": 5.786617596944174e-07,
+     "by_class": {
+      "p2": 6.085947940224096e-07,
+      "p3": 5.590504613415948e-07
+     },
+     "sign_agree": 0.5416666666666666,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q0|L8N1485",
+     "effect": -0.00021625558535257974,
+     "by_class": {
+      "p2": -0.0002714144556145919,
+      "p3": -0.00018011701518091662
+     },
+     "sign_agree": 0.5416666666666666,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q0|L11N2826",
+     "effect": 0.0006476218501726786,
+     "by_class": {
+      "p2": 0.0008089605130647358,
+      "p3": 0.0005419172089675378
+     },
+     "sign_agree": 0.625,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q0|L0N12554",
+     "effect": -7.053961356480916e-05,
+     "by_class": {
+      "p2": -3.314018249511719e-05,
+      "p3": -9.504268909322804e-05
+     },
+     "sign_agree": 0.6458333333333334,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q0|L0N2334",
+     "effect": -2.4375816186269123e-05,
+     "by_class": {
+      "p2": -3.690468637566817e-05,
+      "p3": -1.616724606218009e-05
+     },
+     "sign_agree": 0.5208333333333334,
+     "ctrl_max": 0.0
+    }
+   ],
+   "1": [
+    {
+     "name": "ctrl|q1|L20N9574",
+     "effect": -1.1558334032694498e-05,
+     "by_class": {
+      "p2": -0.00013266111675061678,
+      "p3": 6.778486843766838e-05
+     },
+     "sign_agree": 0.5625,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q1|L19N13792",
+     "effect": -9.46273406346639e-05,
+     "by_class": {
+      "p2": -4.358668076364618e-05,
+      "p3": -0.00012806777296395138
+     },
+     "sign_agree": 0.4791666666666667,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q1|L14N13075",
+     "effect": -0.00019359340270360312,
+     "by_class": {
+      "p2": -0.0003211372777035362,
+      "p3": -0.0001100301742553711
+     },
+     "sign_agree": 0.5416666666666666,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q1|L20N650",
+     "effect": -9.512901306152344e-05,
+     "by_class": {
+      "p2": -4.1867557324861226e-05,
+      "p3": -0.00013002444957864695
+     },
+     "sign_agree": 0.5625,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q1|L23N7470",
+     "effect": -0.0006935397783915201,
+     "by_class": {
+      "p2": -0.0003491953799599095,
+      "p3": -0.0009191447290880926
+     },
+     "sign_agree": 0.7291666666666666,
+     "ctrl_max": 0.0
+    }
+   ],
+   "2": [
+    {
+     "name": "ctrl|q2|L28N6218",
+     "effect": 0.00011784334977467854,
+     "by_class": {
+      "p2": 7.814482638710423e-05,
+      "p3": 0.00014385272716653757
+     },
+     "sign_agree": 0.5,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q2|L35N1061",
+     "effect": -0.0002732003728548686,
+     "by_class": {
+      "p2": -0.0002694694619429739,
+      "p3": -0.00027564476276266165
+     },
+     "sign_agree": 0.75,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q2|L27N6336",
+     "effect": -7.846703131993611e-05,
+     "by_class": {
+      "p2": -4.8913453754625823e-05,
+      "p3": -9.782972006962218e-05
+     },
+     "sign_agree": 0.6458333333333334,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q2|L29N12539",
+     "effect": 2.2709369659423828e-05,
+     "by_class": {
+      "p2": -3.925750130101254e-05,
+      "p3": 6.330835408177869e-05
+     },
+     "sign_agree": 0.4375,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q2|L30N12053",
+     "effect": -0.000600859522819519,
+     "by_class": {
+      "p2": -0.0005428979271336606,
+      "p3": -0.0006388343613723229
+     },
+     "sign_agree": 0.8541666666666666,
+     "ctrl_max": 0.0
+    }
+   ],
+   "3": [
+    {
+     "name": "ctrl|q3|L44N6414",
+     "effect": 3.162523110707601e-05,
+     "by_class": {
+      "p2": -2.9865064119037827e-05,
+      "p3": 7.191197625521956e-05
+     },
+     "sign_agree": 0.3958333333333333,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q3|L42N8023",
+     "effect": -5.5452187856038414e-05,
+     "by_class": {
+      "p2": -0.00012276674571790194,
+      "p3": -1.134954649826576e-05
+     },
+     "sign_agree": 0.5208333333333334,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q3|L38N5429",
+     "effect": 0.0001549993952115377,
+     "by_class": {
+      "p2": -1.529015992817126e-05,
+      "p3": 0.00026656841409617457
+     },
+     "sign_agree": 0.3541666666666667,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q3|L38N10116",
+     "effect": 2.449999252955119e-05,
+     "by_class": {
+      "p2": -7.070993122301603e-05,
+      "p3": 8.687890809157798e-05
+     },
+     "sign_agree": 0.5208333333333334,
+     "ctrl_max": 0.0
+    },
+    {
+     "name": "ctrl|q3|L46N2526",
+     "effect": 7.62939453125e-06,
+     "by_class": {
+      "p2": 9.991620716295744e-05,
+      "p3": -5.2834379261937634e-05
+     },
+     "sign_agree": 0.5208333333333334,
+     "ctrl_max": 0.0
+    }
+   ]
+  }
+ }
+}

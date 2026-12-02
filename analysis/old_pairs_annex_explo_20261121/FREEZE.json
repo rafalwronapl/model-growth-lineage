@@ -1,0 +1,20 @@
+{
+ "name": "old_pairs_annex_explo",
+ "label": "EKSPLORACYJNE",
+ "frozen_at": "2026-11-21T09:08:07",
+ "child_result_exists": false,
+ "files": {
+  "ANEKS.md": "1c621096764d1eee285d2081fb2b1e39a77b5b61bdc8e0b073ceca61759e7697",
+  "annex_explo.py": "ace00ba59a9cb21e71f659d16104a3e9a3c9afdef0771e912be2dafa188541e8",
+  "A3_feasibility_Qwen2.5.json": "9248100e7ed9a0a66c7f9b107dbe24798c163c6028964e0433b7f2e848b827b2"
+ },
+ "frozen_predictions": {
+  "pred_Qwen2.5_N.json": "6ed477f7b3057de5705dbc99c61e3b6620c5d22ce87bbe53b3ec68fc6d222e1f",
+  "pred_Qwen2.5_Ndup.json": "2f5d24666228adb139a4b2cb0a12a20bdc0532ee14a224d585bda78ad36e8f17",
+  "FROZEN_pred_Qwen2.5_N.json": "217d6485797273ca5e6d2f1c86e9087dcee83858a895136bb60c1dda4e9b31c2",
+  "FROZEN_pred_Qwen2.5_Ndup.json": "c48f172ceac23f4ba219fd8dc05f7579100cbd9a6ae045322b996abfd6940ba2"
+ },
+ "note": "pred_* i FROZEN_pred_* nie byly w git przy zamrozeniu aneksu; sha zapisane tutaj",
+ "commit": "1aea2a6ebf363570a2fe019a818bd4177adfb5a1",
+ "tag": "freeze/old_pairs_annex_explo/20261121"
+}

@@ -1,0 +1,138 @@
+{
+ "pair": "Qwen2.5",
+ "task_set": "FULL",
+ "n_units": {
+  "dup": 82,
+  "shifted": 96,
+  "unchanged": 27
+ },
+ "n_D": 40,
+ "groups": {
+  "dup": {
+   "L1": {
+    "n": 1,
+    "agree": 0,
+    "rate": 0.0,
+    "ci": [
+     0.0,
+     0.9750000000000001
+    ],
+    "verdict": "UNDETERMINED"
+   },
+   "L2": {
+    "n_parent_pos": 1,
+    "ppv": 0.0,
+    "ppv_ci": [
+     0.0,
+     0.9750000000000001
+    ],
+    "ppv_copy0": 0.0,
+    "n_R1_neg": 18,
+    "new_in_child_R1": 0.0,
+    "new_ci": [
+     0.0,
+     0.1853019681378522
+    ],
+    "verdict": "UNDETERMINED"
+   },
+   "L5": {
+    "exploratory": true,
+    "n": 1,
+    "n_joint_gt_single": 1,
+    "p_sign": 0.5,
+    "median_diff": 0.06472580631573994,
+    "between_groups_descr": {
+     "median_single": null,
+     "median_dup_mean_copy": -0.2763423139460693
+    },
+    "verdict": "UNDETERMINED"
+   }
+  },
+  "shifted": {
+   "L1": {
+    "n": 22,
+    "agree": 22,
+    "rate": 1.0,
+    "ci": [
+     0.8456274871844254,
+     1.0
+    ],
+    "verdict": "SUPPORTED"
+   },
+   "L2": {
+    "n_parent_pos": 22,
+    "ppv": 0.5454545454545454,
+    "ppv_ci": [
+     0.3221047545531718,
+     0.7561381340769835
+    ],
+    "ppv_copy0": 0.5454545454545454,
+    "n_R1_neg": 21,
+    "new_in_child_R1": 0.0,
+    "new_ci": [
+     0.0,
+     0.16109761521907956
+    ],
+    "verdict": "NOT_SUPPORTED"
+   },
+   "L5": null
+  },
+  "unchanged": {
+   "L1": {
+    "n": 1,
+    "agree": 1,
+    "rate": 1.0,
+    "ci": [
+     0.024999999999999967,
+     1.0
+    ],
+    "verdict": "UNDETERMINED"
+   },
+   "L2": {
+    "n_parent_pos": 1,
+    "ppv": 0.0,
+    "ppv_ci": [
+     0.0,
+     0.9750000000000001
+    ],
+    "ppv_copy0": 0.0,
+    "n_R1_neg": 6,
+    "new_in_child_R1": 0.0,
+    "new_ci": [
+     0.0,
+     0.4592581264399006
+    ],
+    "verdict": "UNDETERMINED"
+   },
+   "L5": null
+  }
+ },
+ "dup_vs_shifted_descr": {
+  "ppv_dup": 0.0,
+  "ppv_shifted": 0.5454545454545454,
+  "fisher2_p": 0.4782608695652174
+ },
+ "D_only_ppv_descr": {
+  "n": 0,
+  "ppv": null
+ },
+ "dup_copy_ppv_descr": {
+  "n": 1,
+  "copy0": 0.0,
+  "copy1": 0.0
+ },
+ "D_L2": {
+  "verdict": "UNDETERMINED",
+  "ppv": 0.0,
+  "ci": [
+   0.0,
+   0.9750000000000001
+  ],
+  "n": 1
+ },
+ "D_L1": {
+  "verdict": "UNDETERMINED",
+  "rate": 0.0,
+  "n": 1
+ }
+}

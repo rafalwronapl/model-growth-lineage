@@ -1,0 +1,652 @@
+{
+ "Qwen2.5-14B": {
+  "sva_that": {
+   "n_fit": 96,
+   "n_test": 96,
+   "fit_blocks": 41,
+   "test_blocks": 18,
+   "classes": [
+    "pl",
+    "sg"
+   ],
+   "n_classes": 2,
+   "test_class_counts": {
+    "pl": 47,
+    "sg": 49
+   }
+  },
+  "sva_probably": {
+   "n_fit": 96,
+   "n_test": 96,
+   "fit_blocks": 41,
+   "test_blocks": 18,
+   "classes": [
+    "pl",
+    "sg"
+   ],
+   "n_classes": 2,
+   "test_class_counts": {
+    "pl": 50,
+    "sg": 46
+   }
+  },
+  "sva_simple": {
+   "n_fit": 82,
+   "n_test": 36,
+   "fit_blocks": 41,
+   "test_blocks": 18,
+   "classes": [
+    "pl",
+    "sg"
+   ],
+   "n_classes": 2,
+   "test_class_counts": {
+    "pl": 18,
+    "sg": 18
+   }
+  },
+  "pronoun_his": {
+   "n_fit": 78,
+   "n_test": 34,
+   "fit_blocks": 78,
+   "test_blocks": 34,
+   "classes": [
+    "female",
+    "male"
+   ],
+   "n_classes": 2,
+   "test_class_counts": {
+    "female": 17,
+    "male": 17
+   }
+  },
+  "pronoun_said": {
+   "n_fit": 78,
+   "n_test": 34,
+   "fit_blocks": 78,
+   "test_blocks": 34,
+   "classes": [
+    "female",
+    "male"
+   ],
+   "n_classes": 2,
+   "test_class_counts": {
+    "female": 17,
+    "male": 17
+   }
+  },
+  "truefalse": {
+   "n_fit": 96,
+   "n_test": 96,
+   "fit_blocks": 35,
+   "test_blocks": 15,
+   "classes": [
+    "false",
+    "true"
+   ],
+   "n_classes": 2,
+   "test_class_counts": {
+    "false": 52,
+    "true": 44
+   }
+  },
+  "animal_sound": {
+   "n_fit": 96,
+   "n_test": 96,
+   "fit_blocks": 24,
+   "test_blocks": 12,
+   "classes": [
+    "bark",
+    "buzz",
+    "chatter",
+    "click",
+    "crow",
+    "cry",
+    "grunt",
+    "hum",
+    "low",
+    "moo",
+    "neigh",
+    "roar"
+   ],
+   "n_classes": 15,
+   "test_class_counts": {
+    "bark": 8,
+    "buzz": 16,
+    "chatter": 8,
+    "click": 8,
+    "crow": 0,
+    "cry": 0,
+    "grunt": 8,
+    "hum": 0,
+    "low": 0,
+    "moo": 8,
+    "neigh": 8,
+    "roar": 16
+   }
+  },
+  "addition": {
+   "n_fit": 0,
+   "n_test": 0,
+   "fit_blocks": 0,
+   "test_blocks": 0,
+   "classes": [],
+   "n_classes": 0,
+   "test_class_counts": {}
+  },
+  "greater_than": {
+   "n_fit": 0,
+   "n_test": 0,
+   "fit_blocks": 0,
+   "test_blocks": 0,
+   "classes": [],
+   "n_classes": 0,
+   "test_class_counts": {}
+  },
+  "days": {
+   "n_fit": 24,
+   "n_test": 18,
+   "fit_blocks": 4,
+   "test_blocks": 3,
+   "classes": [
+    "Friday",
+    "Monday",
+    "Saturday",
+    "Sunday",
+    "Thursday",
+    "Tuesday",
+    "Wednesday"
+   ],
+   "n_classes": 7,
+   "test_class_counts": {
+    "Friday": 6,
+    "Monday": 6,
+    "Saturday": 6,
+    "Sunday": 0,
+    "Thursday": 0,
+    "Tuesday": 0,
+    "Wednesday": 0
+   }
+  },
+  "months": {
+   "n_fit": 24,
+   "n_test": 48,
+   "fit_blocks": 4,
+   "test_blocks": 8,
+   "classes": [
+    "April",
+    "August",
+    "December",
+    "February",
+    "January",
+    "July",
+    "June",
+    "March",
+    "May",
+    "November",
+    "October",
+    "September"
+   ],
+   "n_classes": 12,
+   "test_class_counts": {
+    "April": 6,
+    "August": 6,
+    "December": 6,
+    "February": 6,
+    "January": 6,
+    "July": 6,
+    "June": 6,
+    "March": 6,
+    "May": 0,
+    "November": 0,
+    "October": 0,
+    "September": 0
+   }
+  },
+  "numbers": {
+   "n_fit": 35,
+   "n_test": 50,
+   "fit_blocks": 7,
+   "test_blocks": 10,
+   "classes": [
+    "eight",
+    "eighteen",
+    "eleven",
+    "fifteen",
+    "five",
+    "four",
+    "fourteen",
+    "nine",
+    "nineteen",
+    "seven",
+    "seventeen",
+    "six"
+   ],
+   "n_classes": 17,
+   "test_class_counts": {
+    "eight": 5,
+    "eighteen": 5,
+    "eleven": 5,
+    "fifteen": 5,
+    "five": 5,
+    "four": 5,
+    "fourteen": 5,
+    "nine": 5,
+    "nineteen": 5,
+    "seven": 5,
+    "seventeen": 0,
+    "six": 0
+   }
+  },
+  "letters": {
+   "n_fit": 48,
+   "n_test": 40,
+   "fit_blocks": 12,
+   "test_blocks": 10,
+   "classes": [
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "J",
+    "K",
+    "L",
+    "M",
+    "N"
+   ],
+   "n_classes": 22,
+   "test_class_counts": {
+    "C": 4,
+    "D": 4,
+    "E": 4,
+    "F": 4,
+    "G": 4,
+    "H": 4,
+    "I": 4,
+    "J": 4,
+    "K": 4,
+    "L": 4,
+    "M": 0,
+    "N": 0
+   }
+  },
+  "ioi": {
+   "n_fit": 96,
+   "n_test": 96,
+   "fit_blocks": 10,
+   "test_blocks": 10,
+   "classes": [
+    "Anna",
+    "Daniel",
+    "David",
+    "Emily",
+    "Emma",
+    "James",
+    "Jessica",
+    "John",
+    "Julia",
+    "Laura",
+    "Lisa",
+    "Mark"
+   ],
+   "n_classes": 20,
+   "test_class_counts": {
+    "Anna": 10,
+    "Daniel": 9,
+    "David": 10,
+    "Emily": 10,
+    "Emma": 10,
+    "James": 10,
+    "Jessica": 9,
+    "John": 10,
+    "Julia": 9,
+    "Laura": 9,
+    "Lisa": 0,
+    "Mark": 0
+   }
+  },
+  "copy_seq": {
+   "n_fit": 90,
+   "n_test": 96,
+   "fit_blocks": 6,
+   "test_blocks": 10,
+   "classes": [
+    "p2",
+    "p3"
+   ],
+   "n_classes": 2,
+   "test_class_counts": {
+    "p2": 49,
+    "p3": 47
+   }
+  }
+ },
+ "Qwen3-14B": {
+  "sva_that": {
+   "n_fit": 96,
+   "n_test": 96,
+   "fit_blocks": 41,
+   "test_blocks": 18,
+   "classes": [
+    "pl",
+    "sg"
+   ],
+   "n_classes": 2,
+   "test_class_counts": {
+    "pl": 47,
+    "sg": 49
+   }
+  },
+  "sva_probably": {
+   "n_fit": 96,
+   "n_test": 96,
+   "fit_blocks": 41,
+   "test_blocks": 18,
+   "classes": [
+    "pl",
+    "sg"
+   ],
+   "n_classes": 2,
+   "test_class_counts": {
+    "pl": 50,
+    "sg": 46
+   }
+  },
+  "sva_simple": {
+   "n_fit": 82,
+   "n_test": 36,
+   "fit_blocks": 41,
+   "test_blocks": 18,
+   "classes": [
+    "pl",
+    "sg"
+   ],
+   "n_classes": 2,
+   "test_class_counts": {
+    "pl": 18,
+    "sg": 18
+   }
+  },
+  "pronoun_his": {
+   "n_fit": 78,
+   "n_test": 34,
+   "fit_blocks": 78,
+   "test_blocks": 34,
+   "classes": [
+    "female",
+    "male"
+   ],
+   "n_classes": 2,
+   "test_class_counts": {
+    "female": 17,
+    "male": 17
+   }
+  },
+  "pronoun_said": {
+   "n_fit": 78,
+   "n_test": 34,
+   "fit_blocks": 78,
+   "test_blocks": 34,
+   "classes": [
+    "female",
+    "male"
+   ],
+   "n_classes": 2,
+   "test_class_counts": {
+    "female": 17,
+    "male": 17
+   }
+  },
+  "truefalse": {
+   "n_fit": 96,
+   "n_test": 96,
+   "fit_blocks": 35,
+   "test_blocks": 15,
+   "classes": [
+    "false",
+    "true"
+   ],
+   "n_classes": 2,
+   "test_class_counts": {
+    "false": 52,
+    "true": 44
+   }
+  },
+  "animal_sound": {
+   "n_fit": 96,
+   "n_test": 96,
+   "fit_blocks": 24,
+   "test_blocks": 12,
+   "classes": [
+    "bark",
+    "buzz",
+    "chatter",
+    "click",
+    "crow",
+    "cry",
+    "grunt",
+    "hum",
+    "low",
+    "moo",
+    "neigh",
+    "roar"
+   ],
+   "n_classes": 15,
+   "test_class_counts": {
+    "bark": 8,
+    "buzz": 16,
+    "chatter": 8,
+    "click": 8,
+    "crow": 0,
+    "cry": 0,
+    "grunt": 8,
+    "hum": 0,
+    "low": 0,
+    "moo": 8,
+    "neigh": 8,
+    "roar": 16
+   }
+  },
+  "addition": {
+   "n_fit": 0,
+   "n_test": 0,
+   "fit_blocks": 0,
+   "test_blocks": 0,
+   "classes": [],
+   "n_classes": 0,
+   "test_class_counts": {}
+  },
+  "greater_than": {
+   "n_fit": 0,
+   "n_test": 0,
+   "fit_blocks": 0,
+   "test_blocks": 0,
+   "classes": [],
+   "n_classes": 0,
+   "test_class_counts": {}
+  },
+  "days": {
+   "n_fit": 24,
+   "n_test": 18,
+   "fit_blocks": 4,
+   "test_blocks": 3,
+   "classes": [
+    "Friday",
+    "Monday",
+    "Saturday",
+    "Sunday",
+    "Thursday",
+    "Tuesday",
+    "Wednesday"
+   ],
+   "n_classes": 7,
+   "test_class_counts": {
+    "Friday": 6,
+    "Monday": 6,
+    "Saturday": 6,
+    "Sunday": 0,
+    "Thursday": 0,
+    "Tuesday": 0,
+    "Wednesday": 0
+   }
+  },
+  "months": {
+   "n_fit": 24,
+   "n_test": 48,
+   "fit_blocks": 4,
+   "test_blocks": 8,
+   "classes": [
+    "April",
+    "August",
+    "December",
+    "February",
+    "January",
+    "July",
+    "June",
+    "March",
+    "May",
+    "November",
+    "October",
+    "September"
+   ],
+   "n_classes": 12,
+   "test_class_counts": {
+    "April": 6,
+    "August": 6,
+    "December": 6,
+    "February": 6,
+    "January": 6,
+    "July": 6,
+    "June": 6,
+    "March": 6,
+    "May": 0,
+    "November": 0,
+    "October": 0,
+    "September": 0
+   }
+  },
+  "numbers": {
+   "n_fit": 35,
+   "n_test": 50,
+   "fit_blocks": 7,
+   "test_blocks": 10,
+   "classes": [
+    "eight",
+    "eighteen",
+    "eleven",
+    "fifteen",
+    "five",
+    "four",
+    "fourteen",
+    "nine",
+    "nineteen",
+    "seven",
+    "seventeen",
+    "six"
+   ],
+   "n_classes": 17,
+   "test_class_counts": {
+    "eight": 5,
+    "eighteen": 5,
+    "eleven": 5,
+    "fifteen": 5,
+    "five": 5,
+    "four": 5,
+    "fourteen": 5,
+    "nine": 5,
+    "nineteen": 5,
+    "seven": 5,
+    "seventeen": 0,
+    "six": 0
+   }
+  },
+  "letters": {
+   "n_fit": 48,
+   "n_test": 40,
+   "fit_blocks": 12,
+   "test_blocks": 10,
+   "classes": [
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "J",
+    "K",
+    "L",
+    "M",
+    "N"
+   ],
+   "n_classes": 22,
+   "test_class_counts": {
+    "C": 4,
+    "D": 4,
+    "E": 4,
+    "F": 4,
+    "G": 4,
+    "H": 4,
+    "I": 4,
+    "J": 4,
+    "K": 4,
+    "L": 4,
+    "M": 0,
+    "N": 0
+   }
+  },
+  "ioi": {
+   "n_fit": 96,
+   "n_test": 96,
+   "fit_blocks": 10,
+   "test_blocks": 10,
+   "classes": [
+    "Anna",
+    "Daniel",
+    "David",
+    "Emily",
+    "Emma",
+    "James",
+    "Jessica",
+    "John",
+    "Julia",
+    "Laura",
+    "Lisa",
+    "Mark"
+   ],
+   "n_classes": 20,
+   "test_class_counts": {
+    "Anna": 10,
+    "Daniel": 9,
+    "David": 10,
+    "Emily": 10,
+    "Emma": 10,
+    "James": 10,
+    "Jessica": 9,
+    "John": 10,
+    "Julia": 9,
+    "Laura": 9,
+    "Lisa": 0,
+    "Mark": 0
+   }
+  },
+  "copy_seq": {
+   "n_fit": 90,
+   "n_test": 96,
+   "fit_blocks": 6,
+   "test_blocks": 10,
+   "classes": [
+    "p2",
+    "p3"
+   ],
+   "n_classes": 2,
+   "test_class_counts": {
+    "p2": 49,
+    "p3": 47
+   }
+  }
+ }
+}

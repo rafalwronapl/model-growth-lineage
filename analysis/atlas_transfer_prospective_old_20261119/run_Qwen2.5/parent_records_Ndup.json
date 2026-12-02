@@ -1,0 +1,1425 @@
+{
+ "sva_that": {
+  "units": [
+   {
+    "task": "sva_that",
+    "parent_neuron": "L18N7953",
+    "stratum": "D",
+    "rank_band": "D",
+    "eff": 0.0016962538162867229,
+    "eff_main": 0.0024651544434683664,
+    "by_class": {
+     "sg": 0.0024651544434683664,
+     "pl": 0.0006197929382324219
+    },
+    "eval_cls": "sg",
+    "parent_ctrl_max": 0.0010458379983901978,
+    "parent_noise": 0.0030602983066013883,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.6458333333333334,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L18N7953",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L34N7953",
+      "slot": "old",
+      "dup_index": 1
+     }
+    ]
+   },
+   {
+    "task": "sva_that",
+    "parent_neuron": "L20N6379",
+    "stratum": "D",
+    "rank_band": "D",
+    "eff": -0.011157070597012838,
+    "eff_main": -0.015955167157309397,
+    "by_class": {
+     "sg": -0.015955167157309397,
+     "pl": -0.004439735412597656
+    },
+    "eval_cls": "sg",
+    "parent_ctrl_max": 0.0010458379983901978,
+    "parent_noise": 0.0030602983066013883,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.9166666666666666,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L20N6379",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L36N6379",
+      "slot": "old",
+      "dup_index": 1
+     }
+    ]
+   },
+   {
+    "task": "sva_that",
+    "parent_neuron": "L25N4201",
+    "stratum": "D",
+    "rank_band": "D",
+    "eff": -0.0005552073319753011,
+    "eff_main": -0.0009903567177908762,
+    "by_class": {
+     "sg": -0.0009903567177908762,
+     "pl": 5.4001808166503906e-05
+    },
+    "eval_cls": "sg",
+    "parent_ctrl_max": 0.0009315113226572672,
+    "parent_noise": 0.001667754990713937,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.625,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L25N4201",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L41N4201",
+      "slot": "old",
+      "dup_index": 1
+     }
+    ]
+   },
+   {
+    "task": "sva_that",
+    "parent_neuron": "L27N5452",
+    "stratum": "D",
+    "rank_band": "D",
+    "eff": -0.0007298539082209269,
+    "eff_main": -0.0027319959231785367,
+    "by_class": {
+     "sg": -0.0027319959231785367,
+     "pl": 0.0020731449127197265
+    },
+    "eval_cls": "sg",
+    "parent_ctrl_max": 0.0009315113226572672,
+    "parent_noise": 0.001667754990713937,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.5625,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": true,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L27N5452",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L43N5452",
+      "slot": "old",
+      "dup_index": 1
+     }
+    ]
+   },
+   {
+    "task": "sva_that",
+    "parent_neuron": "L31N1329",
+    "stratum": "D",
+    "rank_band": "D",
+    "eff": 0.019074549277623493,
+    "eff_main": 0.04019019603729248,
+    "by_class": {
+     "sg": 0.003991944449288505,
+     "pl": 0.04019019603729248
+    },
+    "eval_cls": "pl",
+    "parent_ctrl_max": 0.0009315113226572672,
+    "parent_noise": 0.001667754990713937,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.8125,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": true,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L31N1329",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L47N1329",
+      "slot": "old",
+      "dup_index": 1
+     }
+    ]
+   },
+   {
+    "task": "sva_that",
+    "parent_neuron": "L31N2888",
+    "stratum": "D",
+    "rank_band": "D",
+    "eff": 7.759531339009602e-05,
+    "eff_main": 0.00022321087973458425,
+    "by_class": {
+     "sg": 0.00022321087973458425,
+     "pl": -0.0001262664794921875
+    },
+    "eval_cls": "sg",
+    "parent_ctrl_max": 0.0009315113226572672,
+    "parent_noise": 0.001667754990713937,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.5208333333333334,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L31N2888",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L47N2888",
+      "slot": "old",
+      "dup_index": 1
+     }
+    ]
+   }
+  ]
+ },
+ "pronoun_his": {
+  "units": [
+   {
+    "task": "pronoun_his",
+    "parent_neuron": "L16N407",
+    "stratum": "D",
+    "rank_band": "D",
+    "eff": 0.010969835169175091,
+    "eff_main": 0.016956609838149127,
+    "by_class": {
+     "female": 0.016956609838149127,
+     "male": 0.004983060500201057
+    },
+    "eval_cls": "female",
+    "parent_ctrl_max": 0.005673113991232479,
+    "parent_noise": 0.007041538462919348,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.7647058823529411,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L16N407",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L32N407",
+      "slot": "old",
+      "dup_index": 1
+     }
+    ]
+   },
+   {
+    "task": "pronoun_his",
+    "parent_neuron": "L16N2194",
+    "stratum": "D",
+    "rank_band": "D",
+    "eff": -0.003357214086196002,
+    "eff_main": -0.006626241347369026,
+    "by_class": {
+     "female": -0.006626241347369026,
+     "male": -8.818682502297794e-05
+    },
+    "eval_cls": "female",
+    "parent_ctrl_max": 0.005673113991232479,
+    "parent_noise": 0.007041538462919348,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.7058823529411765,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L16N2194",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L32N2194",
+      "slot": "old",
+      "dup_index": 1
+     }
+    ]
+   },
+   {
+    "task": "pronoun_his",
+    "parent_neuron": "L19N10227",
+    "stratum": "D",
+    "rank_band": "D",
+    "eff": -0.0013695744907154756,
+    "eff_main": -0.003415556514964384,
+    "by_class": {
+     "female": -0.003415556514964384,
+     "male": 0.0006764075335334329
+    },
+    "eval_cls": "female",
+    "parent_ctrl_max": 0.005673113991232479,
+    "parent_noise": 0.007041538462919348,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.7058823529411765,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L19N10227",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L35N10227",
+      "slot": "old",
+      "dup_index": 1
+     }
+    ]
+   },
+   {
+    "task": "pronoun_his",
+    "parent_neuron": "L21N6434",
+    "stratum": "D",
+    "rank_band": "D",
+    "eff": 0.0028496980667114258,
+    "eff_main": 0.005341347526101505,
+    "by_class": {
+     "female": 0.0003580486073213465,
+     "male": 0.005341347526101505
+    },
+    "eval_cls": "male",
+    "parent_ctrl_max": 0.005673113991232479,
+    "parent_noise": 0.007041538462919348,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.6176470588235294,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L21N6434",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L37N6434",
+      "slot": "old",
+      "dup_index": 1
+     }
+    ]
+   },
+   {
+    "task": "pronoun_his",
+    "parent_neuron": "L23N6848",
+    "stratum": "D",
+    "rank_band": "D",
+    "eff": -0.0028534286162432503,
+    "eff_main": -0.006831645965576172,
+    "by_class": {
+     "female": -0.006831645965576172,
+     "male": 0.0011247887330896715
+    },
+    "eval_cls": "female",
+    "parent_ctrl_max": 0.005673113991232479,
+    "parent_noise": 0.007041538462919348,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.5588235294117647,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L23N6848",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L39N6848",
+      "slot": "old",
+      "dup_index": 1
+     }
+    ]
+   },
+   {
+    "task": "pronoun_his",
+    "parent_neuron": "L28N11493",
+    "stratum": "D",
+    "rank_band": "D",
+    "eff": -0.0015610596712897805,
+    "eff_main": -0.0022790852714987364,
+    "by_class": {
+     "female": -0.0022790852714987364,
+     "male": -0.0008430340710808249
+    },
+    "eval_cls": "female",
+    "parent_ctrl_max": 0.001087658545550178,
+    "parent_noise": 0.001900168026194853,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.6470588235294118,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L28N11493",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L44N11493",
+      "slot": "old",
+      "dup_index": 1
+     }
+    ]
+   }
+  ]
+ },
+ "truefalse": {
+  "units": [
+   {
+    "task": "truefalse",
+    "parent_neuron": "L23N1599",
+    "stratum": "D",
+    "rank_band": "D",
+    "eff": -0.0016440426309903462,
+    "eff_main": -0.0024974449821140456,
+    "by_class": {
+     "false": -0.0024974449821140456,
+     "true": -0.000858912467956543
+    },
+    "eval_cls": "false",
+    "parent_ctrl_max": 0.0006189694007237753,
+    "parent_noise": 0.001124739646911621,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.8333333333333334,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L23N1599",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L39N1599",
+      "slot": "old",
+      "dup_index": 1
+     }
+    ]
+   },
+   {
+    "task": "truefalse",
+    "parent_neuron": "L29N6635",
+    "stratum": "D",
+    "rank_band": "D",
+    "eff": 0.000334682563940684,
+    "eff_main": 0.0005121904870738153,
+    "by_class": {
+     "false": 0.0005121904870738153,
+     "true": 0.00017137527465820311
+    },
+    "eval_cls": "false",
+    "parent_ctrl_max": 0.0009088913599650065,
+    "parent_noise": 0.002473292350769043,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.8125,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L29N6635",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L45N6635",
+      "slot": "old",
+      "dup_index": 1
+     }
+    ]
+   },
+   {
+    "task": "truefalse",
+    "parent_neuron": "L30N6744",
+    "stratum": "D",
+    "rank_band": "D",
+    "eff": -0.007953561842441559,
+    "eff_main": -0.011449155600174614,
+    "by_class": {
+     "false": -0.011449155600174614,
+     "true": -0.0047376155853271484
+    },
+    "eval_cls": "false",
+    "parent_ctrl_max": 0.0009088913599650065,
+    "parent_noise": 0.002473292350769043,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.7916666666666666,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L30N6744",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L46N6744",
+      "slot": "old",
+      "dup_index": 1
+     }
+    ]
+   },
+   {
+    "task": "truefalse",
+    "parent_neuron": "L31N9717",
+    "stratum": "D",
+    "rank_band": "D",
+    "eff": 0.0008264854550361633,
+    "eff_main": 0.002574345339899478,
+    "by_class": {
+     "false": 0.002574345339899478,
+     "true": -0.0007815456390380859
+    },
+    "eval_cls": "false",
+    "parent_ctrl_max": 0.0009088913599650065,
+    "parent_noise": 0.002473292350769043,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.5,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L31N9717",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L47N9717",
+      "slot": "old",
+      "dup_index": 1
+     }
+    ]
+   },
+   {
+    "task": "truefalse",
+    "parent_neuron": "L31N10164",
+    "stratum": "D",
+    "rank_band": "D",
+    "eff": 0.009578334788481394,
+    "eff_main": 0.028206970380700153,
+    "by_class": {
+     "false": 0.028206970380700153,
+     "true": -0.007560009956359863
+    },
+    "eval_cls": "false",
+    "parent_ctrl_max": 0.0009088913599650065,
+    "parent_noise": 0.002473292350769043,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.6041666666666666,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L31N10164",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L47N10164",
+      "slot": "old",
+      "dup_index": 1
+     }
+    ]
+   },
+   {
+    "task": "truefalse",
+    "parent_neuron": "L31N11854",
+    "stratum": "D",
+    "rank_band": "D",
+    "eff": -0.0004762783646583557,
+    "eff_main": -0.000949702262878418,
+    "by_class": {
+     "false": 3.831282905910326e-05,
+     "true": -0.000949702262878418
+    },
+    "eval_cls": "true",
+    "parent_ctrl_max": 0.0009088913599650065,
+    "parent_noise": 0.002473292350769043,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.6666666666666666,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L31N11854",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L47N11854",
+      "slot": "old",
+      "dup_index": 1
+     }
+    ]
+   }
+  ]
+ },
+ "cmp_num": {
+  "units": [
+   {
+    "task": "cmp_num",
+    "parent_neuron": "L28N993",
+    "stratum": "D",
+    "rank_band": "D",
+    "eff": -0.0350470095872879,
+    "eff_main": -0.04550410200048376,
+    "by_class": {
+     "yes": -0.04550410200048376,
+     "no": -0.021602176484607515
+    },
+    "eval_cls": "yes",
+    "parent_ctrl_max": 0.004913255572319031,
+    "parent_noise": 0.00699429158811216,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 1.0,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L28N993",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L44N993",
+      "slot": "old",
+      "dup_index": 1
+     }
+    ]
+   },
+   {
+    "task": "cmp_num",
+    "parent_neuron": "L29N8636",
+    "stratum": "D",
+    "rank_band": "D",
+    "eff": 0.0007976541916529337,
+    "eff_main": 0.0020860477730079933,
+    "by_class": {
+     "yes": 0.0020860477730079933,
+     "no": -0.0008588518415178571
+    },
+    "eval_cls": "yes",
+    "parent_ctrl_max": 0.004913255572319031,
+    "parent_noise": 0.00699429158811216,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.5625,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L29N8636",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L45N8636",
+      "slot": "old",
+      "dup_index": 1
+     }
+    ]
+   },
+   {
+    "task": "cmp_num",
+    "parent_neuron": "L29N12801",
+    "stratum": "D",
+    "rank_band": "D",
+    "eff": 0.005609030524889628,
+    "eff_main": 0.010115720607616284,
+    "by_class": {
+     "yes": 0.010115720607616284,
+     "no": -0.00018528529575892856
+    },
+    "eval_cls": "yes",
+    "parent_ctrl_max": 0.004913255572319031,
+    "parent_noise": 0.00699429158811216,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.7916666666666666,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L29N12801",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L45N12801",
+      "slot": "old",
+      "dup_index": 1
+     }
+    ]
+   },
+   {
+    "task": "cmp_num",
+    "parent_neuron": "L30N2706",
+    "stratum": "D",
+    "rank_band": "D",
+    "eff": -0.0003493030865987142,
+    "eff_main": -0.0006130713003653067,
+    "by_class": {
+     "yes": -0.0006130713003653067,
+     "no": -1.0172526041666666e-05
+    },
+    "eval_cls": "yes",
+    "parent_ctrl_max": 0.004913255572319031,
+    "parent_noise": 0.00699429158811216,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.8125,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L30N2706",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L46N2706",
+      "slot": "old",
+      "dup_index": 1
+     }
+    ]
+   },
+   {
+    "task": "cmp_num",
+    "parent_neuron": "L31N4951",
+    "stratum": "D",
+    "rank_band": "D",
+    "eff": -0.0319833109776179,
+    "eff_main": -0.09025128682454427,
+    "by_class": {
+     "yes": 0.013336225792213722,
+     "no": -0.09025128682454427
+    },
+    "eval_cls": "no",
+    "parent_ctrl_max": 0.004913255572319031,
+    "parent_noise": 0.00699429158811216,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.4791666666666667,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": false,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L31N4951",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L47N4951",
+      "slot": "old",
+      "dup_index": 1
+     }
+    ]
+   },
+   {
+    "task": "cmp_num",
+    "parent_neuron": "L31N6145",
+    "stratum": "D",
+    "rank_band": "D",
+    "eff": -0.04549322028954824,
+    "eff_main": -0.05821548567877875,
+    "by_class": {
+     "yes": -0.05821548567877875,
+     "no": -0.029136021931966145
+    },
+    "eval_cls": "yes",
+    "parent_ctrl_max": 0.004913255572319031,
+    "parent_noise": 0.00699429158811216,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 1.0,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": true,
+    "near_far": "NEAR",
+    "child_slots": [
+     {
+      "neuron": "L31N6145",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L47N6145",
+      "slot": "old",
+      "dup_index": 1
+     }
+    ]
+   }
+  ]
+ },
+ "animal_sound": {
+  "units": [
+   {
+    "task": "animal_sound",
+    "parent_neuron": "L28N3724",
+    "stratum": "D",
+    "rank_band": "D",
+    "eff": -0.01828804612159729,
+    "eff_main": -0.01828804612159729,
+    "by_class": {
+     "tweet": -0.0657498836517334,
+     "chatter": -0.10204625129699707,
+     "bark": -0.06904315948486328,
+     "moo": -0.105354905128479,
+     "roar": 0.047060608863830566,
+     "neigh": -0.006774425506591797,
+     "buzz": -0.08308625221252441,
+     "grunt": 0.036219120025634766,
+     "click": 0.07157206535339355,
+     "sing": 0.09377217292785645
+    },
+    "eval_cls": null,
+    "parent_ctrl_max": 0.0020903448263804116,
+    "parent_noise": 0.0020903448263804116,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.6041666666666666,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L28N3724",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L44N3724",
+      "slot": "old",
+      "dup_index": 1
+     }
+    ]
+   },
+   {
+    "task": "animal_sound",
+    "parent_neuron": "L30N8946",
+    "stratum": "D",
+    "rank_band": "D",
+    "eff": -0.018745005130767822,
+    "eff_main": -0.018745005130767822,
+    "by_class": {
+     "tweet": 0.019940614700317383,
+     "chatter": -0.001232147216796875,
+     "bark": -0.016140460968017578,
+     "moo": 0.008094072341918945,
+     "roar": -0.0016428232192993164,
+     "neigh": -0.005886077880859375,
+     "buzz": -0.10514771938323975,
+     "grunt": 0.0055408477783203125,
+     "click": -0.0021805763244628906,
+     "sing": -0.019495248794555664
+    },
+    "eval_cls": null,
+    "parent_ctrl_max": 0.0020903448263804116,
+    "parent_noise": 0.0020903448263804116,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.625,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L30N8946",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L46N8946",
+      "slot": "old",
+      "dup_index": 1
+     }
+    ]
+   },
+   {
+    "task": "animal_sound",
+    "parent_neuron": "L30N13708",
+    "stratum": "D",
+    "rank_band": "D",
+    "eff": -0.025273382663726807,
+    "eff_main": -0.025273382663726807,
+    "by_class": {
+     "tweet": -0.0517430305480957,
+     "chatter": 0.036065101623535156,
+     "bark": 0.07425236701965332,
+     "moo": 0.036299943923950195,
+     "roar": -0.04559504985809326,
+     "neigh": -0.022326946258544922,
+     "buzz": -0.18546795845031738,
+     "grunt": 0.016439437866210938,
+     "click": 0.021021366119384766,
+     "sing": 0.04883718490600586
+    },
+    "eval_cls": null,
+    "parent_ctrl_max": 0.0020903448263804116,
+    "parent_noise": 0.0020903448263804116,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.5833333333333334,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L30N13708",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L46N13708",
+      "slot": "old",
+      "dup_index": 1
+     }
+    ]
+   },
+   {
+    "task": "animal_sound",
+    "parent_neuron": "L31N11560",
+    "stratum": "D",
+    "rank_band": "D",
+    "eff": -0.004224081834157308,
+    "eff_main": -0.004224081834157308,
+    "by_class": {
+     "tweet": 0.017788171768188477,
+     "chatter": -0.014625787734985352,
+     "bark": -0.005482912063598633,
+     "moo": -0.056941986083984375,
+     "roar": 0.001344919204711914,
+     "neigh": 0.0014793872833251953,
+     "buzz": 0.004698038101196289,
+     "grunt": -0.001226186752319336,
+     "click": -0.0008907318115234375,
+     "sing": -0.0028748512268066406
+    },
+    "eval_cls": null,
+    "parent_ctrl_max": 0.0020903448263804116,
+    "parent_noise": 0.0020903448263804116,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.4791666666666667,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L31N11560",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L47N11560",
+      "slot": "old",
+      "dup_index": 1
+     }
+    ]
+   }
+  ]
+ },
+ "add1": {
+  "units": [
+   {
+    "task": "add1",
+    "parent_neuron": "L16N1683",
+    "stratum": "D",
+    "rank_band": "D",
+    "eff": 0.0016088634729385376,
+    "eff_main": 0.002255964279174805,
+    "by_class": {
+     "hi": 0.002255964279174805,
+     "lo": -0.0001333310053898738
+    },
+    "eval_cls": "hi",
+    "parent_ctrl_max": 0.0010788639386494954,
+    "parent_noise": 0.001427751321059007,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.6041666666666666,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L16N1683",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L32N1683",
+      "slot": "old",
+      "dup_index": 1
+     }
+    ]
+   },
+   {
+    "task": "add1",
+    "parent_neuron": "L17N1031",
+    "stratum": "D",
+    "rank_band": "D",
+    "eff": 0.00030396754542986554,
+    "eff_main": 0.0003822445869445801,
+    "by_class": {
+     "hi": 0.0002748932157244001,
+     "lo": 0.0003822445869445801
+    },
+    "eval_cls": "lo",
+    "parent_ctrl_max": 0.0010788639386494954,
+    "parent_noise": 0.001427751321059007,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.5625,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L17N1031",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L33N1031",
+      "slot": "old",
+      "dup_index": 1
+     }
+    ]
+   },
+   {
+    "task": "add1",
+    "parent_neuron": "L19N8621",
+    "stratum": "D",
+    "rank_band": "D",
+    "eff": -0.0006388326485951742,
+    "eff_main": -0.001957123096172626,
+    "by_class": {
+     "hi": -0.0001491819109235491,
+     "lo": -0.001957123096172626
+    },
+    "eval_cls": "lo",
+    "parent_ctrl_max": 0.0010788639386494954,
+    "parent_noise": 0.001427751321059007,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.5,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L19N8621",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L35N8621",
+      "slot": "old",
+      "dup_index": 1
+     }
+    ]
+   },
+   {
+    "task": "add1",
+    "parent_neuron": "L24N4425",
+    "stratum": "D",
+    "rank_band": "D",
+    "eff": -0.0005651004612445831,
+    "eff_main": -0.0009743349892752511,
+    "by_class": {
+     "hi": -0.0009743349892752511,
+     "lo": 0.0005366848065302923
+    },
+    "eval_cls": "hi",
+    "parent_ctrl_max": 0.00299873078862826,
+    "parent_noise": 0.003470846584865025,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.625,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L24N4425",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L40N4425",
+      "slot": "old",
+      "dup_index": 1
+     }
+    ]
+   },
+   {
+    "task": "add1",
+    "parent_neuron": "L27N2430",
+    "stratum": "D",
+    "rank_band": "D",
+    "eff": -0.00013587127129236856,
+    "eff_main": -0.0007641132061298077,
+    "by_class": {
+     "hi": 9.74757330758231e-05,
+     "lo": -0.0007641132061298077
+    },
+    "eval_cls": "lo",
+    "parent_ctrl_max": 0.00299873078862826,
+    "parent_noise": 0.003470846584865025,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.5625,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L27N2430",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L43N2430",
+      "slot": "old",
+      "dup_index": 1
+     }
+    ]
+   },
+   {
+    "task": "add1",
+    "parent_neuron": "L31N2123",
+    "stratum": "D",
+    "rank_band": "D",
+    "eff": -0.00019654879967371622,
+    "eff_main": -0.0005892606881948618,
+    "by_class": {
+     "hi": -5.068438393729074e-05,
+     "lo": -0.0005892606881948618
+    },
+    "eval_cls": "lo",
+    "parent_ctrl_max": 0.00299873078862826,
+    "parent_noise": 0.003470846584865025,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.6041666666666666,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L31N2123",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L47N2123",
+      "slot": "old",
+      "dup_index": 1
+     }
+    ]
+   }
+  ]
+ },
+ "ioi": {
+  "units": []
+ },
+ "copy_seq": {
+  "units": [
+   {
+    "task": "copy_seq",
+    "parent_neuron": "L18N5717",
+    "stratum": "D",
+    "rank_band": "D",
+    "eff": -0.0005919809142748514,
+    "eff_main": -0.0009868333214207699,
+    "by_class": {
+     "p2": -0.0009868333214207699,
+     "p3": -0.00033328450959304283
+    },
+    "eval_cls": "p2",
+    "parent_ctrl_max": 0.0006935397783915201,
+    "parent_noise": 0.0009191447290880926,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.5416666666666666,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L18N5717",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L34N5717",
+      "slot": "old",
+      "dup_index": 1
+     }
+    ]
+   },
+   {
+    "task": "copy_seq",
+    "parent_neuron": "L20N8375",
+    "stratum": "D",
+    "rank_band": "D",
+    "eff": -0.0004100874066352844,
+    "eff_main": -0.001519472975479929,
+    "by_class": {
+     "p2": -0.001519472975479929,
+     "p3": 0.00031675141433189653
+    },
+    "eval_cls": "p2",
+    "parent_ctrl_max": 0.0006935397783915201,
+    "parent_noise": 0.0009191447290880926,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.5625,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L20N8375",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L36N8375",
+      "slot": "old",
+      "dup_index": 1
+     }
+    ]
+   },
+   {
+    "task": "copy_seq",
+    "parent_neuron": "L21N13394",
+    "stratum": "D",
+    "rank_band": "D",
+    "eff": 0.00020437935988108316,
+    "eff_main": 0.0004407418401617753,
+    "by_class": {
+     "p2": 0.0004407418401617753,
+     "p3": 4.95211831454573e-05
+    },
+    "eval_cls": "p2",
+    "parent_ctrl_max": 0.0006935397783915201,
+    "parent_noise": 0.0009191447290880926,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.5,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L21N13394",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L37N13394",
+      "slot": "old",
+      "dup_index": 1
+     }
+    ]
+   },
+   {
+    "task": "copy_seq",
+    "parent_neuron": "L28N7838",
+    "stratum": "D",
+    "rank_band": "D",
+    "eff": -0.0005708287159601847,
+    "eff_main": -0.0014600189108597604,
+    "by_class": {
+     "p2": -0.0014600189108597604,
+     "p3": 1.1744170353330415e-05
+    },
+    "eval_cls": "p2",
+    "parent_ctrl_max": 0.000600859522819519,
+    "parent_noise": 0.0006388343613723229,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.6666666666666666,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L28N7838",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L44N7838",
+      "slot": "old",
+      "dup_index": 1
+     }
+    ]
+   },
+   {
+    "task": "copy_seq",
+    "parent_neuron": "L28N8137",
+    "stratum": "D",
+    "rank_band": "D",
+    "eff": -8.09629758199056e-05,
+    "eff_main": -0.00015859357241926523,
+    "by_class": {
+     "p2": 3.7525829515959086e-05,
+     "p3": -0.00015859357241926523
+    },
+    "eval_cls": "p3",
+    "parent_ctrl_max": 0.000600859522819519,
+    "parent_noise": 0.0006388343613723229,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.5416666666666666,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L28N8137",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L44N8137",
+      "slot": "old",
+      "dup_index": 1
+     }
+    ]
+   },
+   {
+    "task": "copy_seq",
+    "parent_neuron": "L28N8782",
+    "stratum": "D",
+    "rank_band": "D",
+    "eff": -0.00011051446199417114,
+    "eff_main": -0.0002486705780029297,
+    "by_class": {
+     "p2": -0.0002486705780029297,
+     "p3": -1.9998385988432786e-05
+    },
+    "eval_cls": "p2",
+    "parent_ctrl_max": 0.000600859522819519,
+    "parent_noise": 0.0006388343613723229,
+    "parent_confirmed": false,
+    "parent_confirmed_robust": false,
+    "parent_sign_agree": 0.5208333333333334,
+    "has_twin": true,
+    "dup_layer": true,
+    "previously_measured": false,
+    "near_far": "FAR",
+    "child_slots": [
+     {
+      "neuron": "L28N8782",
+      "slot": "old",
+      "dup_index": 0
+     },
+     {
+      "neuron": "L44N8782",
+      "slot": "old",
+      "dup_index": 1
+     }
+    ]
+   }
+  ]
+ }
+}
