@@ -1,0 +1,16 @@
+{
+ "commit": "c3bf10e582047c0ab5a95d14e5dd4fb82f7b05e3",
+ "counts": {
+  "cells": 31,
+  "copies": 35,
+  "copies_qualify": 30,
+  "neurons_CD": 0,
+  "neurons_triples": 6,
+  "sign_change": 0,
+  "tasks_triples": 3,
+  "triples": 8,
+  "unique_child_partners": 6
+ },
+ "sha256": "d36ea2732c64a70a8388e44e05c9e2136ce367e809685364e31275f633193cfa",
+ "time": "2026-11-29 14:01:16"
+}

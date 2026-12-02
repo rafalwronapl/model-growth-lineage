@@ -1,0 +1,24 @@
+{
+ "a_exact": 1.6024190187454224,
+ "a_ratio_mean": 0.9999999628033341,
+ "cell_id": "C19_L63N8413_pronoun_so_female",
+ "cls": "female",
+ "d_exact": 1.5987038612365723,
+ "draw_gammas": [
+  0.0014747734072109164,
+  0.003171462122821156,
+  0.00028284344704476716,
+  0.0008721131570355034
+ ],
+ "gamma_ctrl_mean": 0.0014502980335280857,
+ "gamma_ctrl_median": 0.00117344328212321,
+ "gamma_exact": 0.0023184681817860486,
+ "kv_chk": [],
+ "layer": 47,
+ "model": "Qwen2.5-14B",
+ "neuron": 8413,
+ "norm_ratio_mean": 1.0000000298023224,
+ "sec": 0.0,
+ "side": "parent",
+ "task": "pronoun_so"
+}

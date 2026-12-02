@@ -1,0 +1,49 @@
+{
+ "a_exact": 1.037935495376587,
+ "a_ratio_mean": 1.0,
+ "cell_id": "C18_L62N7698_pronoun_so_female",
+ "cls": "female",
+ "d_exact": -0.02608891762793064,
+ "draw_gammas": [
+  0.45873517285387544,
+  0.44239174652922064,
+  0.4229737812849079,
+  0.4197691721238742
+ ],
+ "gamma_ctrl_mean": 0.4359674681979696,
+ "gamma_ctrl_median": 0.4326827639070643,
+ "gamma_exact": 1.0251353940048702,
+ "kv_chk": [
+  {
+   "T": 8,
+   "layer": 47,
+   "max_abs_diff": 0.0001220703125,
+   "ref_max": 366.5660400390625
+  },
+  {
+   "T": 11,
+   "layer": 47,
+   "max_abs_diff": 0.000244140625,
+   "ref_max": 428.74945068359375
+  },
+  {
+   "T": 9,
+   "layer": 47,
+   "max_abs_diff": 0.00030517578125,
+   "ref_max": 396.43804931640625
+  },
+  {
+   "T": 10,
+   "layer": 47,
+   "max_abs_diff": 0.000152587890625,
+   "ref_max": 461.02581787109375
+  }
+ ],
+ "layer": 46,
+ "model": "Qwen2.5-14B",
+ "neuron": 7698,
+ "norm_ratio_mean": 1.0,
+ "sec": 3.8,
+ "side": "parent",
+ "task": "pronoun_so"
+}

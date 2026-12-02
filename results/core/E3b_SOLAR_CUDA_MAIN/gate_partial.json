@@ -1,0 +1,98 @@
+{
+ "Mistral-7B-v0.1|gender_noun_pronoun": {
+  "acc": 0.9,
+  "n": 90
+ },
+ "Mistral-7B-v0.1|num_close": {
+  "acc": 1.0,
+  "n": 96
+ },
+ "Mistral-7B-v0.1|pronoun_distract": {
+  "acc": 1.0,
+  "n": 96
+ },
+ "Mistral-7B-v0.1|sentiment": {
+  "acc": 0.71875,
+  "n": 96
+ },
+ "Mistral-7B-v0.1|sva_has": {
+  "acc": 1.0,
+  "n": 96
+ },
+ "Mistral-7B-v0.1|sva_long": {
+  "acc": 1.0,
+  "n": 96
+ },
+ "Mistral-7B-v0.1|sva_probably": {
+  "acc": 1.0,
+  "n": 96
+ },
+ "Mistral-7B-v0.1|sva_that": {
+  "acc": 1.0,
+  "n": 96
+ },
+ "Mistral-7B-v0.1|sva_was": {
+  "acc": 1.0,
+  "n": 96
+ },
+ "Mistral-7B-v0.1|truefalse": {
+  "acc": 0.5208333333333334,
+  "n": 96
+ },
+ "Mistral-7B-v0.1|truefalse_neg": {
+  "acc": 0.6354166666666666,
+  "n": 96
+ },
+ "Mistral-7B-v0.1|yesno": {
+  "acc": 1.0,
+  "n": 96
+ },
+ "SOLAR-10.7B-v1.0|gender_noun_pronoun": {
+  "acc": 0.8888888888888888,
+  "n": 90
+ },
+ "SOLAR-10.7B-v1.0|num_close": {
+  "acc": 0.90625,
+  "n": 96
+ },
+ "SOLAR-10.7B-v1.0|pronoun_distract": {
+  "acc": 0.9479166666666666,
+  "n": 96
+ },
+ "SOLAR-10.7B-v1.0|sentiment": {
+  "acc": 0.5416666666666666,
+  "n": 96
+ },
+ "SOLAR-10.7B-v1.0|sva_has": {
+  "acc": 1.0,
+  "n": 96
+ },
+ "SOLAR-10.7B-v1.0|sva_long": {
+  "acc": 1.0,
+  "n": 96
+ },
+ "SOLAR-10.7B-v1.0|sva_probably": {
+  "acc": 1.0,
+  "n": 96
+ },
+ "SOLAR-10.7B-v1.0|sva_that": {
+  "acc": 1.0,
+  "n": 96
+ },
+ "SOLAR-10.7B-v1.0|sva_was": {
+  "acc": 1.0,
+  "n": 96
+ },
+ "SOLAR-10.7B-v1.0|truefalse": {
+  "acc": 0.5104166666666666,
+  "n": 96
+ },
+ "SOLAR-10.7B-v1.0|truefalse_neg": {
+  "acc": 0.7604166666666666,
+  "n": 96
+ },
+ "SOLAR-10.7B-v1.0|yesno": {
+  "acc": 1.0,
+  "n": 96
+ }
+}

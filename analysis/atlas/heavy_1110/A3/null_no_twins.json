@@ -1,0 +1,81 @@
+{
+ "created": "2026-11-18 17:47:00",
+ "purpose": "Ramię losowych kontroli A3/A3Q3 bez bliźniaków rodzica (j % OLD == n % OLD); 0 forwardów, tylko pliki.",
+ "families": {
+  "A3": {
+   "OLD": 13824,
+   "twins_found": [
+    {
+     "file": "analysis/atlas/heavy_1110/A3/decomp_copy_reflexive.json",
+     "neuron": "L57N3998",
+     "control": "L57N17822"
+    },
+    {
+     "file": "analysis/atlas/heavy_1110/A3/decomp_copy_yesno.json",
+     "neuron": "L59N10074",
+     "control": "L59N23898"
+    },
+    {
+     "file": "analysis/atlas/heavy_1110/A3/decomp_copy_yesno.json",
+     "neuron": "L61N2127",
+     "control": "L61N15951"
+    }
+   ],
+   "with_twins": {
+    "slots": 162,
+    "included": 9,
+    "pairs": 5,
+    "corr": 0.5396408891029775,
+    "median_absdiff_ctrl": 0.23014059044223145,
+    "median_absdiff_copy": 0.08734912810089857,
+    "twins_included": [
+     "L59N23898",
+     "L61N15951",
+     "L57N17822"
+    ]
+   },
+   "without_twins": {
+    "slots": 158,
+    "included": 6,
+    "pairs": 3,
+    "corr": -0.8194099260010191,
+    "median_absdiff_ctrl": 0.24452540772191866,
+    "median_absdiff_copy": 0.040759175372464096,
+    "twins_included": []
+   },
+   "without_twins_no_L63": {
+    "slots": 140,
+    "included": 6,
+    "pairs": 3,
+    "corr": -0.8194099260010191,
+    "median_absdiff_ctrl": 0.24452540772191866,
+    "median_absdiff_copy": 0.040759175372464096,
+    "twins_included": []
+   },
+   "a3_tests_unchanged": {
+    "note": "T-corr/T-layer/T-equiv A3 nie używają kontroli (null = permutacje par); liczby bez zmian",
+    "text": "[both |a|>=0.3 (primary)] corr(r_parent,r_copy)=0.96 (SE 0.02) vs null p95 0.60, p=0.0001 (within-task null pass=True); layer-demeaned corr 0.97 vs layer+-1 null p95 0.21, p=0.0001 (pass=True) -> inherited ratio SUPPORTED (needs both); equivalence +-10pp YES (median |diff| 0.024 CI 0.018-0.072, median SE r 0.012); cells 27/90, pairs 21"
+   }
+  },
+  "A3_qwen3": {
+   "OLD": 17408,
+   "twins_found": [],
+   "with_twins": {
+    "slots": 66,
+    "included": 0
+   },
+   "without_twins": {
+    "slots": 66,
+    "included": 0
+   },
+   "without_twins_no_L63": {
+    "slots": 48,
+    "included": 0
+   },
+   "a3_tests_unchanged": {
+    "note": "T-corr/T-layer/T-equiv A3 nie używają kontroli (null = permutacje par); liczby bez zmian",
+    "text": "[both |a|>=0.3 (primary)] corr(r_parent,r_copy)=0.97 (SE 0.01) vs null p95 0.73, p=0.0001 (within-task null pass=True); layer-demeaned corr 0.98 vs layer+-1 null p95 0.60, p=0.0001 (pass=True) -> inherited ratio SUPPORTED (needs both); equivalence +-10pp YES (median |diff| 0.076 CI 0.001-0.096, median SE r 0.012); cells 11/30, pairs 10"
+   }
+  }
+ }
+}

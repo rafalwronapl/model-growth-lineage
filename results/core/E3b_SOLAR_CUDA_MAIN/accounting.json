@@ -1,0 +1,8 @@
+{
+ "batches": 13170,
+ "cap": 20000000,
+ "peak_reserved_vram_bytes": 5702156288,
+ "row_layers": 1354362,
+ "stage": "done",
+ "token": "solar_main_runpod_20261129"
+}

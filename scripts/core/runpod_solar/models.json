@@ -1,0 +1,35 @@
+{
+  "Mistral-7B-v0.1": {
+    "repo": "mistralai/Mistral-7B-v0.1",
+    "revision": "27d67f1b5f57dc0953326b2601d68371d40ea8da",
+    "sha256": {
+      "config.json": "cf25cdf4719f181d1d1d371973285d9afe9afde0d0c6a6fd48de857555ce1e0d",
+      "model.safetensors.index.json": "c94ab46aaf5fcca44720c10bcc498c1b0d9759d47534a396e3512edc451ebd06",
+      "tokenizer.json": "11c08db21487c885d8c792180f0be237f6a261b89a46f128a6a80a3aa4bd1720",
+      "tokenizer.model": "dadfd56d766715c61d2ef780a525ab43b8e6da4de6865bda3d95fdef5e134055",
+      "tokenizer_config.json": "ddb008229511e51607002ffe28925001c4a9ca4177dc4de3a655d085cc610b99",
+      "model-00001-of-00002.safetensors": "9742cb4764964155b7a5f35eefad651f590006091ddeb536863d6c5865cca1b9",
+      "model-00002-of-00002.safetensors": "9bcf56354ec0c68b5f8e97b4f3b02d16af899a65b0868d6dba5a51c1b30f01cb",
+      "special_tokens_map.json": "6fa06efa2785e450051989a6f8fb4416b10149ded485ddd3f127a40734f5cfd0",
+      "generation_config.json": "afcf2a1da583dbeb66bb367a759713901e23ce19ed83ed8f5a21b0e877addd5b"
+    }
+  },
+  "SOLAR-10.7B-v1.0": {
+    "repo": "upstage/SOLAR-10.7B-v1.0",
+    "revision": "5a06298f374dae1fb918d73fba72c7722ce71d36",
+    "sha256": {
+      "config.json": "23e8200df67a48ebb6cdef348d7d8103b59733e2061c29a55e189278a8e84d0f",
+      "model.safetensors.index.json": "bf5eb0b288bc70f9d6257e89b905a65329d35b47805e56e4c9d9e96f6c653758",
+      "tokenizer.json": "fc4f0bd70b3709312d9d1d9e5ba674794b6bc5abc17429897a540f93882f25fc",
+      "tokenizer.model": "dadfd56d766715c61d2ef780a525ab43b8e6da4de6865bda3d95fdef5e134055",
+      "tokenizer_config.json": "1eb08ee1890af18ddbc89717907e8e942e0af812dbebfc762e813478863f73a1",
+      "model-00001-of-00005.safetensors": "65340271224cbc1329c432b4ea8a2103cf1b31a329ba0a7ee91d47bfe5ab605d",
+      "model-00002-of-00005.safetensors": "b9e50d1c06fa5bda313bf0b8729e0ab431f8e6e3cbe9e0a82c4df48539a92bc7",
+      "model-00003-of-00005.safetensors": "2e7f35be9cbf616f7fe9848d0622a6280b3d0589b2e1eade9d37e916dc43a8df",
+      "model-00004-of-00005.safetensors": "a7ef59f1f5029fc3e3fefabbf8cdf72bd3ef97f5f7fe2ca9b52d5a9a94682c05",
+      "model-00005-of-00005.safetensors": "6c70200d2bc7e658ce80f08f2de54e33961dba817e164c64f90dd14a25ab3d38",
+      "special_tokens_map.json": "96bdbb8504d9967606e5f661ccc7cbbac44a3661af863a7a58614670a0ccab33",
+      "generation_config.json": "c191ac30bf136ba4289e51c0791c9116b8533cd10f17abf78a079b7911177b39"
+    }
+  }
+}

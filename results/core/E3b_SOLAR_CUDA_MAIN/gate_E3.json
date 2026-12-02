@@ -1,0 +1,148 @@
+{
+ "accuracy_SEL": {
+  "gender_noun_pronoun": [
+   0.9,
+   0.8888888888888888
+  ],
+  "num_close": [
+   1.0,
+   0.90625
+  ],
+  "pronoun_distract": [
+   1.0,
+   0.9479166666666666
+  ],
+  "sentiment": [
+   0.71875,
+   0.5416666666666666
+  ],
+  "sva_has": [
+   1.0,
+   1.0
+  ],
+  "sva_long": [
+   1.0,
+   1.0
+  ],
+  "sva_probably": [
+   1.0,
+   1.0
+  ],
+  "sva_that": [
+   1.0,
+   1.0
+  ],
+  "sva_was": [
+   1.0,
+   1.0
+  ],
+  "truefalse": [
+   0.5208333333333334,
+   0.5104166666666666
+  ],
+  "truefalse_neg": [
+   0.6354166666666666,
+   0.7604166666666666
+  ],
+  "yesno": [
+   1.0,
+   1.0
+  ]
+ },
+ "cat": {
+  "gender_noun_pronoun": "gender",
+  "num_close": "sequence",
+  "pronoun_distract": "gender",
+  "sentiment": "lexical",
+  "sva_has": "syntax",
+  "sva_long": "syntax",
+  "sva_probably": "syntax",
+  "sva_that": "syntax",
+  "sva_was": "syntax",
+  "truefalse": "logic",
+  "truefalse_neg": "logic",
+  "yesno": "logic"
+ },
+ "n_selected": 3,
+ "rule": "okno rozszerzone 0,50-0,95",
+ "saturated": [],
+ "selected": [
+  "truefalse_neg",
+  "gender_noun_pronoun",
+  "sentiment"
+ ],
+ "table": [
+  {
+   "acc_child": 1.0,
+   "acc_parent": 1.0,
+   "cat": "syntax",
+   "task": "sva_long"
+  },
+  {
+   "acc_child": 0.9479166666666666,
+   "acc_parent": 1.0,
+   "cat": "gender",
+   "task": "pronoun_distract"
+  },
+  {
+   "acc_child": 0.7604166666666666,
+   "acc_parent": 0.6354166666666666,
+   "cat": "logic",
+   "task": "truefalse_neg"
+  },
+  {
+   "acc_child": 0.90625,
+   "acc_parent": 1.0,
+   "cat": "sequence",
+   "task": "num_close"
+  },
+  {
+   "acc_child": 0.8888888888888888,
+   "acc_parent": 0.9,
+   "cat": "gender",
+   "task": "gender_noun_pronoun"
+  },
+  {
+   "acc_child": 0.5416666666666666,
+   "acc_parent": 0.71875,
+   "cat": "lexical",
+   "task": "sentiment"
+  },
+  {
+   "acc_child": 1.0,
+   "acc_parent": 1.0,
+   "cat": "syntax",
+   "task": "sva_has"
+  },
+  {
+   "acc_child": 1.0,
+   "acc_parent": 1.0,
+   "cat": "syntax",
+   "task": "sva_probably"
+  },
+  {
+   "acc_child": 1.0,
+   "acc_parent": 1.0,
+   "cat": "syntax",
+   "task": "sva_that"
+  },
+  {
+   "acc_child": 1.0,
+   "acc_parent": 1.0,
+   "cat": "syntax",
+   "task": "sva_was"
+  },
+  {
+   "acc_child": 0.5104166666666666,
+   "acc_parent": 0.5208333333333334,
+   "cat": "logic",
+   "task": "truefalse"
+  },
+  {
+   "acc_child": 1.0,
+   "acc_parent": 1.0,
+   "cat": "logic",
+   "task": "yesno"
+  }
+ ]
+}
