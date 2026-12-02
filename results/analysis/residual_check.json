@@ -1,0 +1,66 @@
+{
+ "source": "analysis/lineage_v5_20261121/synth_writedir_a3/normmatched_shared/WYNIK_NORMMATCHED_SHARED.json",
+ "label": "EKSPLORACYJNE",
+ "all": {
+  "n_cells": 27,
+  "n_neurons": 21,
+  "r_exact_copy": 0.9557518191295692,
+  "r_ctrl_ctrl": 0.9505935042508845,
+  "r_within_parent_exact_vs_ctrl": 0.6156015858033641,
+  "r_within_child_exact_vs_ctrl": 0.6244743876124327,
+  "r_residual_parent_vs_child": 0.9387711021180004,
+  "rho_residual_parent_vs_child": 0.9041514041514042,
+  "sd_residual_parent": 0.40452009493614544,
+  "sd_residual_child": 0.41908928856710903,
+  "sd_exact_parent": 0.5124713023617044,
+  "sd_ctrl_parent": 0.2923236149605236,
+  "median_abs_residual_parent": 0.20298589796312344,
+  "median_abs_residual_diff_parent_child": 0.06763715978250262,
+  "perm_p_one_sided": 4.999750012499375e-05,
+  "residual_r_ci95_cluster_bootstrap": [
+   0.8573226338270096,
+   0.98322233586817
+  ],
+  "r_residual_of_single_shared_random_draw_parent_vs_child": [
+   0.415976984306887,
+   0.2942484920250962,
+   0.8574728371682383,
+   0.2053020731695893
+  ],
+  "median_abs_single_draw_residual_parent": 0.008578062434854372,
+  "R2_child_exact_from_child_ctrl": 0.3899682607839228,
+  "R2_child_exact_from_parent_exact": 0.9134615397694807,
+  "R2_child_exact_from_parent_ctrl": 0.3520752877203313
+ },
+ "no_L63": {
+  "n_cells": 24,
+  "n_neurons": 18,
+  "r_exact_copy": 0.9487938616185325,
+  "r_ctrl_ctrl": 0.9354303216627267,
+  "r_within_parent_exact_vs_ctrl": 0.537113608707405,
+  "r_within_child_exact_vs_ctrl": 0.5308122738421842,
+  "r_residual_parent_vs_child": 0.9381005308016359,
+  "rho_residual_parent_vs_child": 0.9034782608695652,
+  "sd_residual_parent": 0.4277674175947171,
+  "sd_residual_child": 0.4425278775121494,
+  "sd_exact_parent": 0.5071173154403081,
+  "sd_ctrl_parent": 0.26961472312418605,
+  "median_abs_residual_parent": 0.2373136293347471,
+  "median_abs_residual_diff_parent_child": 0.0969262796832035,
+  "perm_p_one_sided": 4.999750012499375e-05,
+  "residual_r_ci95_cluster_bootstrap": [
+   0.8464957091124058,
+   0.9824186079747078
+  ],
+  "r_residual_of_single_shared_random_draw_parent_vs_child": [
+   0.4178339236082546,
+   0.293223715419802,
+   0.8574494497771946,
+   0.20049111810961098
+  ],
+  "median_abs_single_draw_residual_parent": 0.009182525568898536,
+  "R2_child_exact_from_child_ctrl": 0.28176167006151,
+  "R2_child_exact_from_parent_exact": 0.900209791845007,
+  "R2_child_exact_from_parent_ctrl": 0.2490851558842843
+ }
+}
