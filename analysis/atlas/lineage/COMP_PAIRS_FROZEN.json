@@ -1,0 +1,429 @@
+{
+ "rule": "FROZEN selection rule (written 2026-11-09 before any r measurement on these pairs; 0 forwards used for selection).\nPurpose: DROGI A3/5 -> input for A3/6 (r_parent vs r_copy for >=30 pairs + matched unrelated pairs).\nMapping: Qwen2.5-32B = DUS of Qwen2.5-14B; 14B layer l in 16..47 has a depth copy at 32B layer l+16 with the SAME neuron index ('old' block);\nthe widened twin ('new' block, index >= 13824) is recorded when copy_fate gives it (best down_cos), else n+13824 as nominal twin.\nPairs = parent 14B L{l}N{n} -> copy 32B L{l+16}N{n}. Inclusion, in this priority order, deduplicated by parent:\n (A) every parent in lineage/copy_fate_Qwen_Qwen2.5-14B__Qwen_Qwen2.5-32B.json (weight-z concept writers, 28 parents, layers 38-47);\n (B) every 'dla'-type candidate (top-|direct logit attribution| per task, i.e. large direct term a) in stream_atlas/Qwen2.5-14B.json and Qwen2.5-14B_v3.json with layer >= 16;\n (C) if fewer than 50, fill up to 50 with parents from copy_fate_..._mid.json (layers 16-31) ranked by max |parent_z| over concepts, ties by (layer, neuron).\nThe class/task in which r is measured: the concept/task that selected the pair (A,C: copy_fate concept; B: stream_atlas task). No pair may be dropped after measurement;\nexclusions only for technical failure, reported. Unrelated controls for A3/6: for each pair, 3 neurons drawn with numpy default_rng(20261109) from the same 32B layer l+16,\nexcluding n, n+13824 and all selected indices, matched later on |a| (direct term) within factor 2; layer-shift control: copy at l+15 and l+17 same index.\nKill criterion (from DROGI A3/6): corr(r_parent, r_copy) not higher than for unrelated matched pairs -> 'inherited compensation' = layer dependence only.",
+ "created": "2026-11-09",
+ "parent_model": "Qwen/Qwen2.5-14B",
+ "child_model": "Qwen/Qwen2.5-32B",
+ "n_pairs": 51,
+ "by_source": {
+  "A_copy_fate": 28,
+  "B_stream_dla": 23,
+  "C_copy_fate_mid": 0
+ },
+ "source_sha256": {
+  "analysis/atlas/lineage/copy_fate_Qwen_Qwen2.5-14B__Qwen_Qwen2.5-32B.json": "111f258a0f0edecfad438e9e700a544b8efb47f07a9a52494a8fe5e121c8183c",
+  "analysis/atlas/stream_atlas/Qwen2.5-14B.json": "92797fe6ecd577c9a466d0e86e6bb34fa71ee2a1d52781a85b837b2d3b19fca5",
+  "analysis/atlas/stream_atlas/Qwen2.5-14B_v3.json": "e08b91f4c56f4ad10b187c1066755e032f04ddebf15fbd23aa19c503b0b89080",
+  "analysis/atlas/lineage/copy_fate_Qwen_Qwen2.5-14B__Qwen_Qwen2.5-32B_mid.json": "1d122f50389940c66547c9f9dafdf60d96adc8265f22c858c5d32092d21be2ef"
+ },
+ "pairs": [
+  {
+   "parent": "L38N427",
+   "copy": "L54N427",
+   "twin": "L54N14251",
+   "source": "A_copy_fate",
+   "concept": "plural_verb",
+   "parent_z": 11.5
+  },
+  {
+   "parent": "L39N4757",
+   "copy": "L55N4757",
+   "twin": "L55N18581",
+   "source": "A_copy_fate",
+   "concept": "plural_verb",
+   "parent_z": 11.9
+  },
+  {
+   "parent": "L39N7446",
+   "copy": "L55N7446",
+   "twin": "L55N21270",
+   "source": "A_copy_fate",
+   "concept": "yes",
+   "parent_z": 33.9
+  },
+  {
+   "parent": "L40N4937",
+   "copy": "L56N4937",
+   "twin": "L56N18761",
+   "source": "A_copy_fate",
+   "concept": "female",
+   "parent_z": 26.4
+  },
+  {
+   "parent": "L40N7990",
+   "copy": "L56N7990",
+   "twin": "L56N21814",
+   "source": "A_copy_fate",
+   "concept": "yes",
+   "parent_z": 10.2
+  },
+  {
+   "parent": "L41N5510",
+   "copy": "L57N5510",
+   "twin": "L57N19334",
+   "source": "A_copy_fate",
+   "concept": "male",
+   "parent_z": 19.8
+  },
+  {
+   "parent": "L41N12739",
+   "copy": "L57N12739",
+   "twin": "L57N26563",
+   "source": "A_copy_fate",
+   "concept": "female",
+   "parent_z": 22.7
+  },
+  {
+   "parent": "L42N5164",
+   "copy": "L58N5164",
+   "twin": "L58N18988",
+   "source": "A_copy_fate",
+   "concept": "male",
+   "parent_z": 20.5
+  },
+  {
+   "parent": "L42N10517",
+   "copy": "L58N10517",
+   "twin": "L58N24341",
+   "source": "A_copy_fate",
+   "concept": "singular_verb",
+   "parent_z": 11.8
+  },
+  {
+   "parent": "L43N10074",
+   "copy": "L59N10074",
+   "twin": "L59N23898",
+   "source": "A_copy_fate",
+   "concept": "no",
+   "parent_z": 28.9
+  },
+  {
+   "parent": "L44N3247",
+   "copy": "L60N3247",
+   "twin": "L60N17071",
+   "source": "A_copy_fate",
+   "concept": "blank",
+   "parent_z": 9.2
+  },
+  {
+   "parent": "L44N4272",
+   "copy": "L60N4272",
+   "twin": "L60N18096",
+   "source": "A_copy_fate",
+   "concept": "female",
+   "parent_z": 23.1
+  },
+  {
+   "parent": "L44N5553",
+   "copy": "L60N5553",
+   "twin": "L60N19377",
+   "source": "A_copy_fate",
+   "concept": "no",
+   "parent_z": 38.0
+  },
+  {
+   "parent": "L44N13721",
+   "copy": "L60N13721",
+   "twin": "L60N27545",
+   "source": "A_copy_fate",
+   "concept": "female",
+   "parent_z": 26.0
+  },
+  {
+   "parent": "L45N2127",
+   "copy": "L61N2127",
+   "twin": "L61N15951",
+   "source": "A_copy_fate",
+   "concept": "yes",
+   "parent_z": 15.9
+  },
+  {
+   "parent": "L45N2383",
+   "copy": "L61N2383",
+   "twin": "L61N16207",
+   "source": "A_copy_fate",
+   "concept": "singular_verb",
+   "parent_z": 13.2
+  },
+  {
+   "parent": "L46N3194",
+   "copy": "L62N3194",
+   "twin": "L62N17018",
+   "source": "A_copy_fate",
+   "concept": "male",
+   "parent_z": 23.5
+  },
+  {
+   "parent": "L46N3233",
+   "copy": "L62N3233",
+   "twin": "L62N17057",
+   "source": "A_copy_fate",
+   "concept": "yes",
+   "parent_z": 42.7
+  },
+  {
+   "parent": "L46N4920",
+   "copy": "L62N4920",
+   "twin": "L62N18744",
+   "source": "A_copy_fate",
+   "concept": "no",
+   "parent_z": 34.9
+  },
+  {
+   "parent": "L46N4982",
+   "copy": "L62N4982",
+   "twin": "L62N18806",
+   "source": "A_copy_fate",
+   "concept": "blank",
+   "parent_z": 32.9
+  },
+  {
+   "parent": "L46N9375",
+   "copy": "L62N9375",
+   "twin": "L62N23199",
+   "source": "A_copy_fate",
+   "concept": "plural_verb",
+   "parent_z": 16.6
+  },
+  {
+   "parent": "L46N11084",
+   "copy": "L62N11084",
+   "twin": "L62N24908",
+   "source": "A_copy_fate",
+   "concept": "male",
+   "parent_z": 23.0
+  },
+  {
+   "parent": "L46N12109",
+   "copy": "L62N12109",
+   "twin": "L62N25933",
+   "source": "A_copy_fate",
+   "concept": "no",
+   "parent_z": 30.2
+  },
+  {
+   "parent": "L46N12261",
+   "copy": "L62N12261",
+   "twin": "L62N26085",
+   "source": "A_copy_fate",
+   "concept": "singular_verb",
+   "parent_z": 12.8
+  },
+  {
+   "parent": "L47N1134",
+   "copy": "L63N1134",
+   "twin": "L63N14958",
+   "source": "A_copy_fate",
+   "concept": "singular_verb",
+   "parent_z": 16.8
+  },
+  {
+   "parent": "L47N6806",
+   "copy": "L63N6806",
+   "twin": "L63N20630",
+   "source": "A_copy_fate",
+   "concept": "plural_verb",
+   "parent_z": 12.2
+  },
+  {
+   "parent": "L47N8016",
+   "copy": "L63N8016",
+   "twin": "L63N21840",
+   "source": "A_copy_fate",
+   "concept": "blank",
+   "parent_z": 12.3
+  },
+  {
+   "parent": "L47N11402",
+   "copy": "L63N11402",
+   "twin": "L63N25226",
+   "source": "A_copy_fate",
+   "concept": "blank",
+   "parent_z": 10.7
+  },
+  {
+   "parent": "L44N4140",
+   "copy": "L60N4140",
+   "twin": "L60N17964",
+   "source": "B_stream_dla",
+   "concept": "attractor",
+   "dla": 4.15218456586202
+  },
+  {
+   "parent": "L44N12747",
+   "copy": "L60N12747",
+   "twin": "L60N26571",
+   "source": "B_stream_dla",
+   "concept": "attractor",
+   "dla": 4.283308704694112
+  },
+  {
+   "parent": "L47N6875",
+   "copy": "L63N6875",
+   "twin": "L63N20699",
+   "source": "B_stream_dla",
+   "concept": "attractor",
+   "dla": -9.224937915802002
+  },
+  {
+   "parent": "L40N1814",
+   "copy": "L56N1814",
+   "twin": "L56N15638",
+   "source": "B_stream_dla",
+   "concept": "pronoun_so",
+   "dla": 21.09142239888509
+  },
+  {
+   "parent": "L43N4300",
+   "copy": "L59N4300",
+   "twin": "L59N18124",
+   "source": "B_stream_dla",
+   "concept": "pronoun_so",
+   "dla": -15.51187260945638
+  },
+  {
+   "parent": "L46N7698",
+   "copy": "L62N7698",
+   "twin": "L62N21522",
+   "source": "B_stream_dla",
+   "concept": "pronoun_so",
+   "dla": -14.123546918233236
+  },
+  {
+   "parent": "L47N8413",
+   "copy": "L63N8413",
+   "twin": "L63N22237",
+   "source": "B_stream_dla",
+   "concept": "pronoun_so",
+   "dla": -15.676726659138998
+  },
+  {
+   "parent": "L43N7386",
+   "copy": "L59N7386",
+   "twin": "L59N21210",
+   "source": "B_stream_dla",
+   "concept": "yesno",
+   "dla": -7.984137058258057
+  },
+  {
+   "parent": "L44N6202",
+   "copy": "L60N6202",
+   "twin": "L60N20026",
+   "source": "B_stream_dla",
+   "concept": "yesno",
+   "dla": -9.942311922709147
+  },
+  {
+   "parent": "L46N8225",
+   "copy": "L62N8225",
+   "twin": "L62N22049",
+   "source": "B_stream_dla",
+   "concept": "yesno",
+   "dla": -34.411752700805664
+  },
+  {
+   "parent": "L41N3998",
+   "copy": "L57N3998",
+   "twin": "L57N17822",
+   "source": "B_stream_dla",
+   "concept": "reflexive",
+   "dla": 8.892412622769674
+  },
+  {
+   "parent": "L44N11620",
+   "copy": "L60N11620",
+   "twin": "L60N25444",
+   "source": "B_stream_dla",
+   "concept": "sva_was",
+   "dla": 2.8187249501546225
+  },
+  {
+   "parent": "L45N2115",
+   "copy": "L61N2115",
+   "twin": "L61N15939",
+   "source": "B_stream_dla",
+   "concept": "sva_was",
+   "dla": 12.05790901184082
+  },
+  {
+   "parent": "L47N2456",
+   "copy": "L63N2456",
+   "twin": "L63N16280",
+   "source": "B_stream_dla",
+   "concept": "sva_was",
+   "dla": -6.627923647562663
+  },
+  {
+   "parent": "L39N13702",
+   "copy": "L55N13702",
+   "twin": "L55N27526",
+   "source": "B_stream_dla",
+   "concept": "capital",
+   "dla": 3.135739326477051
+  },
+  {
+   "parent": "L44N9284",
+   "copy": "L60N9284",
+   "twin": "L60N23108",
+   "source": "B_stream_dla",
+   "concept": "capital",
+   "dla": 3.6070855458577475
+  },
+  {
+   "parent": "L46N157",
+   "copy": "L62N157",
+   "twin": "L62N13981",
+   "source": "B_stream_dla",
+   "concept": "capital",
+   "dla": -3.1787052154541016
+  },
+  {
+   "parent": "L47N4429",
+   "copy": "L63N4429",
+   "twin": "L63N18253",
+   "source": "B_stream_dla",
+   "concept": "capital",
+   "dla": -3.806691805521647
+  },
+  {
+   "parent": "L39N6425",
+   "copy": "L55N6425",
+   "twin": "L55N20249",
+   "source": "B_stream_dla",
+   "concept": "attractor",
+   "dla": 3.4557099044322968
+  },
+  {
+   "parent": "L38N13625",
+   "copy": "L54N13625",
+   "twin": "L54N27449",
+   "source": "B_stream_dla",
+   "concept": "capital",
+   "dla": 1.751217004270681
+  },
+  {
+   "parent": "L40N444",
+   "copy": "L56N444",
+   "twin": "L56N14268",
+   "source": "B_stream_dla",
+   "concept": "capital",
+   "dla": 2.2510254569351673
+  },
+  {
+   "parent": "L42N2834",
+   "copy": "L58N2834",
+   "twin": "L58N16658",
+   "source": "B_stream_dla",
+   "concept": "capital",
+   "dla": 1.7716881564507883
+  },
+  {
+   "parent": "L46N11677",
+   "copy": "L62N11677",
+   "twin": "L62N25501",
+   "source": "B_stream_dla",
+   "concept": "capital",
+   "dla": -1.9253206700086594
+  }
+ ],
+ "pairs_sha256": "b4c41cf4db302f67dd69a0d1039d3471c861b6ad72cb87703b82414976c50744"
+}

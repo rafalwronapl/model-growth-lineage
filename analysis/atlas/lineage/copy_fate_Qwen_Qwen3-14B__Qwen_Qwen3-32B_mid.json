@@ -1,0 +1,6242 @@
+[
+ {
+  "concept": "yes",
+  "parent": "L13N15261",
+  "parent_z": {
+   "female": 1.0,
+   "male": 0.5,
+   "singular_verb": 0.8,
+   "plural_verb": 1.0,
+   "yes": 9.1,
+   "no": 1.4,
+   "blank": 0.7
+  },
+  "copies": [
+   {
+    "neuron": "L13N15261",
+    "block": "old",
+    "gate_cos": 0.424,
+    "down_cos": 0.472,
+    "z": {
+     "female": 1.0,
+     "male": 0.1,
+     "singular_verb": 0.6,
+     "plural_verb": 1.0,
+     "yes": 6.8,
+     "no": 1.1,
+     "blank": -0.4
+    }
+   }
+  ]
+ },
+ {
+  "concept": "yes",
+  "parent": "L13N15261",
+  "parent_z": {
+   "female": 1.0,
+   "male": 0.5,
+   "singular_verb": 0.8,
+   "plural_verb": 1.0,
+   "yes": 9.1,
+   "no": 1.4,
+   "blank": 0.7
+  },
+  "copies": [
+   {
+    "neuron": "L37N15261",
+    "block": "old",
+    "gate_cos": 0.551,
+    "down_cos": 0.607,
+    "z": {
+     "female": -0.1,
+     "male": 0.1,
+     "singular_verb": 0.2,
+     "plural_verb": 0.7,
+     "yes": 8.6,
+     "no": 0.2,
+     "blank": -0.7
+    }
+   }
+  ]
+ },
+ {
+  "concept": "yes",
+  "parent": "L22N15197",
+  "parent_z": {
+   "female": 0.3,
+   "male": 0.2,
+   "singular_verb": 0.0,
+   "plural_verb": 0.7,
+   "yes": 11.3,
+   "no": 2.0,
+   "blank": -0.6
+  },
+  "copies": [
+   {
+    "neuron": "L22N15197",
+    "block": "old",
+    "gate_cos": 0.359,
+    "down_cos": 0.366,
+    "z": {
+     "female": 0.0,
+     "male": -0.2,
+     "singular_verb": 0.1,
+     "plural_verb": 0.1,
+     "yes": 5.3,
+     "no": 0.3,
+     "blank": 0.2
+    }
+   }
+  ]
+ },
+ {
+  "concept": "yes",
+  "parent": "L22N15197",
+  "parent_z": {
+   "female": 0.3,
+   "male": 0.2,
+   "singular_verb": 0.0,
+   "plural_verb": 0.7,
+   "yes": 11.3,
+   "no": 2.0,
+   "blank": -0.6
+  },
+  "copies": [
+   {
+    "neuron": "L46N15197",
+    "block": "old",
+    "gate_cos": 0.703,
+    "down_cos": 0.724,
+    "z": {
+     "female": 0.3,
+     "male": 0.6,
+     "singular_verb": -0.1,
+     "plural_verb": 0.2,
+     "yes": 12.9,
+     "no": 2.2,
+     "blank": -0.8
+    }
+   }
+  ]
+ },
+ {
+  "concept": "yes",
+  "parent": "L23N16828",
+  "parent_z": {
+   "female": -0.1,
+   "male": -0.2,
+   "singular_verb": 0.2,
+   "plural_verb": 0.2,
+   "yes": 9.3,
+   "no": 0.8,
+   "blank": 0.1
+  },
+  "copies": [
+   {
+    "neuron": "L23N16828",
+    "block": "old",
+    "gate_cos": 0.303,
+    "down_cos": 0.333,
+    "z": {
+     "female": 1.6,
+     "male": 0.9,
+     "singular_verb": 1.0,
+     "plural_verb": 0.0,
+     "yes": 5.8,
+     "no": 0.7,
+     "blank": 0.8
+    }
+   }
+  ]
+ },
+ {
+  "concept": "yes",
+  "parent": "L23N16828",
+  "parent_z": {
+   "female": -0.1,
+   "male": -0.2,
+   "singular_verb": 0.2,
+   "plural_verb": 0.2,
+   "yes": 9.3,
+   "no": 0.8,
+   "blank": 0.1
+  },
+  "copies": [
+   {
+    "neuron": "L47N16828",
+    "block": "old",
+    "gate_cos": 0.686,
+    "down_cos": 0.748,
+    "z": {
+     "female": -0.5,
+     "male": -0.5,
+     "singular_verb": -1.1,
+     "plural_verb": -0.9,
+     "yes": 7.6,
+     "no": -0.7,
+     "blank": -0.0
+    }
+   }
+  ]
+ },
+ {
+  "concept": "blank",
+  "parent": "L24N11752",
+  "parent_z": {
+   "female": 0.5,
+   "male": 0.6,
+   "singular_verb": 0.3,
+   "plural_verb": 0.3,
+   "yes": 1.1,
+   "no": -0.4,
+   "blank": 6.6
+  },
+  "copies": [
+   {
+    "neuron": "L24N11752",
+    "block": "old",
+    "gate_cos": 0.357,
+    "down_cos": 0.348,
+    "z": {
+     "female": 0.4,
+     "male": 0.0,
+     "singular_verb": 0.4,
+     "plural_verb": 0.1,
+     "yes": 1.5,
+     "no": 0.3,
+     "blank": 4.6
+    }
+   }
+  ]
+ },
+ {
+  "concept": "blank",
+  "parent": "L24N11752",
+  "parent_z": {
+   "female": 0.5,
+   "male": 0.6,
+   "singular_verb": 0.3,
+   "plural_verb": 0.3,
+   "yes": 1.1,
+   "no": -0.4,
+   "blank": 6.6
+  },
+  "copies": [
+   {
+    "neuron": "L48N11752",
+    "block": "old",
+    "gate_cos": 0.786,
+    "down_cos": 0.752,
+    "z": {
+     "female": 0.0,
+     "male": -0.1,
+     "singular_verb": -0.4,
+     "plural_verb": -0.5,
+     "yes": 1.1,
+     "no": -0.8,
+     "blank": 5.8
+    }
+   }
+  ]
+ },
+ {
+  "concept": "blank",
+  "parent": "L25N7904",
+  "parent_z": {
+   "female": 0.4,
+   "male": 0.2,
+   "singular_verb": -0.1,
+   "plural_verb": 0.4,
+   "yes": -0.9,
+   "no": -0.4,
+   "blank": 14.5
+  },
+  "copies": [
+   {
+    "neuron": "L25N7904",
+    "block": "old",
+    "gate_cos": 0.505,
+    "down_cos": 0.454,
+    "z": {
+     "female": 0.1,
+     "male": -0.5,
+     "singular_verb": -0.5,
+     "plural_verb": -0.3,
+     "yes": -0.2,
+     "no": -0.4,
+     "blank": 5.2
+    }
+   },
+   {
+    "neuron": "L25N25312",
+    "block": "new",
+    "gate_cos": 0.303,
+    "down_cos": 0.29,
+    "z": {
+     "female": 0.3,
+     "male": 0.3,
+     "singular_verb": -0.8,
+     "plural_verb": -0.4,
+     "yes": -1.5,
+     "no": 0.5,
+     "blank": 3.2
+    }
+   }
+  ]
+ },
+ {
+  "concept": "male",
+  "parent": "L25N14183",
+  "parent_z": {
+   "female": 3.9,
+   "male": 5.5,
+   "singular_verb": -0.2,
+   "plural_verb": 0.1,
+   "yes": -0.9,
+   "no": 0.3,
+   "blank": 0.4
+  },
+  "copies": [
+   {
+    "neuron": "L25N14183",
+    "block": "old",
+    "gate_cos": 0.359,
+    "down_cos": 0.378,
+    "z": {
+     "female": 1.9,
+     "male": 4.0,
+     "singular_verb": 1.2,
+     "plural_verb": 0.3,
+     "yes": 1.3,
+     "no": 1.0,
+     "blank": 0.7
+    }
+   }
+  ]
+ },
+ {
+  "concept": "blank",
+  "parent": "L25N7904",
+  "parent_z": {
+   "female": 0.4,
+   "male": 0.2,
+   "singular_verb": -0.1,
+   "plural_verb": 0.4,
+   "yes": -0.9,
+   "no": -0.4,
+   "blank": 14.5
+  },
+  "copies": [
+   {
+    "neuron": "L49N7904",
+    "block": "old",
+    "gate_cos": 0.828,
+    "down_cos": 0.8,
+    "z": {
+     "female": 0.0,
+     "male": 0.5,
+     "singular_verb": -0.1,
+     "plural_verb": 0.9,
+     "yes": -0.2,
+     "no": 0.2,
+     "blank": 10.1
+    }
+   },
+   {
+    "neuron": "L49N25312",
+    "block": "new",
+    "gate_cos": 0.788,
+    "down_cos": 0.733,
+    "z": {
+     "female": -0.3,
+     "male": -0.1,
+     "singular_verb": -0.3,
+     "plural_verb": 0.3,
+     "yes": 0.2,
+     "no": -0.4,
+     "blank": 8.6
+    }
+   }
+  ]
+ },
+ {
+  "concept": "male",
+  "parent": "L25N14183",
+  "parent_z": {
+   "female": 3.9,
+   "male": 5.5,
+   "singular_verb": -0.2,
+   "plural_verb": 0.1,
+   "yes": -0.9,
+   "no": 0.3,
+   "blank": 0.4
+  },
+  "copies": [
+   {
+    "neuron": "L49N14183",
+    "block": "old",
+    "gate_cos": 0.761,
+    "down_cos": 0.807,
+    "z": {
+     "female": 3.7,
+     "male": 5.5,
+     "singular_verb": -0.3,
+     "plural_verb": 0.1,
+     "yes": -0.3,
+     "no": 0.1,
+     "blank": -0.2
+    }
+   }
+  ]
+ },
+ {
+  "concept": "female",
+  "parent": "L26N2422",
+  "parent_z": {
+   "female": 7.7,
+   "male": -5.4,
+   "singular_verb": -0.2,
+   "plural_verb": 0.0,
+   "yes": 1.0,
+   "no": 0.2,
+   "blank": -0.7
+  },
+  "copies": [
+   {
+    "neuron": "L26N2422",
+    "block": "old",
+    "gate_cos": 0.418,
+    "down_cos": 0.513,
+    "z": {
+     "female": 5.6,
+     "male": -2.8,
+     "singular_verb": -0.3,
+     "plural_verb": -0.5,
+     "yes": -0.3,
+     "no": -0.7,
+     "blank": -0.3
+    }
+   },
+   {
+    "neuron": "L26N19830",
+    "block": "new",
+    "gate_cos": 0.507,
+    "down_cos": 0.421,
+    "z": {
+     "female": 0.4,
+     "male": -3.2,
+     "singular_verb": -1.2,
+     "plural_verb": -1.0,
+     "yes": -0.6,
+     "no": -1.4,
+     "blank": 0.2
+    }
+   }
+  ]
+ },
+ {
+  "concept": "plural_verb",
+  "parent": "L26N4193",
+  "parent_z": {
+   "female": 0.5,
+   "male": 0.6,
+   "singular_verb": -1.9,
+   "plural_verb": 7.2,
+   "yes": 0.1,
+   "no": 0.6,
+   "blank": 0.4
+  },
+  "copies": [
+   {
+    "neuron": "L26N4193",
+    "block": "old",
+    "gate_cos": 0.317,
+    "down_cos": 0.241,
+    "z": {
+     "female": 1.5,
+     "male": 0.3,
+     "singular_verb": -2.2,
+     "plural_verb": 1.8,
+     "yes": 1.1,
+     "no": -0.6,
+     "blank": -0.2
+    }
+   },
+   {
+    "neuron": "L26N21601",
+    "block": "new",
+    "gate_cos": 0.362,
+    "down_cos": 0.318,
+    "z": {
+     "female": -0.0,
+     "male": -0.4,
+     "singular_verb": -2.6,
+     "plural_verb": 3.3,
+     "yes": -0.1,
+     "no": 0.3,
+     "blank": -0.7
+    }
+   }
+  ]
+ },
+ {
+  "concept": "female",
+  "parent": "L26N2422",
+  "parent_z": {
+   "female": 7.7,
+   "male": -5.4,
+   "singular_verb": -0.2,
+   "plural_verb": 0.0,
+   "yes": 1.0,
+   "no": 0.2,
+   "blank": -0.7
+  },
+  "copies": [
+   {
+    "neuron": "L50N2422",
+    "block": "old",
+    "gate_cos": 0.685,
+    "down_cos": 0.667,
+    "z": {
+     "female": 9.5,
+     "male": -7.0,
+     "singular_verb": 0.2,
+     "plural_verb": -0.2,
+     "yes": 0.8,
+     "no": 0.7,
+     "blank": 0.0
+    }
+   },
+   {
+    "neuron": "L50N19830",
+    "block": "new",
+    "gate_cos": 0.779,
+    "down_cos": 0.794,
+    "z": {
+     "female": 5.4,
+     "male": -3.4,
+     "singular_verb": -0.8,
+     "plural_verb": 0.1,
+     "yes": -0.1,
+     "no": -0.7,
+     "blank": -0.4
+    }
+   }
+  ]
+ },
+ {
+  "concept": "plural_verb",
+  "parent": "L26N4193",
+  "parent_z": {
+   "female": 0.5,
+   "male": 0.6,
+   "singular_verb": -1.9,
+   "plural_verb": 7.2,
+   "yes": 0.1,
+   "no": 0.6,
+   "blank": 0.4
+  },
+  "copies": [
+   {
+    "neuron": "L50N4193",
+    "block": "old",
+    "gate_cos": 0.596,
+    "down_cos": 0.552,
+    "z": {
+     "female": 0.4,
+     "male": 0.8,
+     "singular_verb": -2.3,
+     "plural_verb": 3.8,
+     "yes": -0.0,
+     "no": -0.1,
+     "blank": 0.7
+    }
+   },
+   {
+    "neuron": "L50N21601",
+    "block": "new",
+    "gate_cos": 0.667,
+    "down_cos": 0.689,
+    "z": {
+     "female": -0.3,
+     "male": -0.1,
+     "singular_verb": -2.5,
+     "plural_verb": 7.4,
+     "yes": 0.3,
+     "no": 0.1,
+     "blank": 1.4
+    }
+   }
+  ]
+ },
+ {
+  "concept": "no",
+  "parent": "L27N827",
+  "parent_z": {
+   "female": 0.5,
+   "male": 0.1,
+   "singular_verb": 1.1,
+   "plural_verb": 1.0,
+   "yes": -0.1,
+   "no": 8.1,
+   "blank": -0.2
+  },
+  "copies": [
+   {
+    "neuron": "L27N827",
+    "block": "old",
+    "gate_cos": 0.311,
+    "down_cos": 0.278,
+    "z": {
+     "female": 1.2,
+     "male": 0.8,
+     "singular_verb": 1.1,
+     "plural_verb": 1.4,
+     "yes": 0.8,
+     "no": 3.4,
+     "blank": 0.5
+    }
+   },
+   {
+    "neuron": "L27N18235",
+    "block": "new",
+    "gate_cos": 0.253,
+    "down_cos": 0.189,
+    "z": {
+     "female": 0.0,
+     "male": -0.4,
+     "singular_verb": 0.4,
+     "plural_verb": 0.5,
+     "yes": -0.2,
+     "no": 1.6,
+     "blank": -0.3
+    }
+   }
+  ]
+ },
+ {
+  "concept": "plural_verb",
+  "parent": "L27N4156",
+  "parent_z": {
+   "female": 0.1,
+   "male": -0.5,
+   "singular_verb": -5.2,
+   "plural_verb": 9.0,
+   "yes": 0.8,
+   "no": 0.1,
+   "blank": 0.2
+  },
+  "copies": [
+   {
+    "neuron": "L27N4156",
+    "block": "old",
+    "gate_cos": 0.422,
+    "down_cos": 0.397,
+    "z": {
+     "female": -0.9,
+     "male": -0.8,
+     "singular_verb": -2.9,
+     "plural_verb": 3.7,
+     "yes": -0.3,
+     "no": 0.0,
+     "blank": -0.5
+    }
+   },
+   {
+    "neuron": "L27N21564",
+    "block": "new",
+    "gate_cos": 0.253,
+    "down_cos": 0.266,
+    "z": {
+     "female": -0.6,
+     "male": -0.7,
+     "singular_verb": -1.7,
+     "plural_verb": 2.5,
+     "yes": -0.5,
+     "no": 0.1,
+     "blank": 0.1
+    }
+   }
+  ]
+ },
+ {
+  "concept": "blank",
+  "parent": "L27N7386",
+  "parent_z": {
+   "female": 0.2,
+   "male": -0.4,
+   "singular_verb": -0.8,
+   "plural_verb": -0.2,
+   "yes": 0.6,
+   "no": -0.5,
+   "blank": 7.8
+  },
+  "copies": [
+   {
+    "neuron": "L27N7386",
+    "block": "old",
+    "gate_cos": 0.379,
+    "down_cos": 0.246,
+    "z": {
+     "female": -0.2,
+     "male": -1.1,
+     "singular_verb": -0.4,
+     "plural_verb": 0.0,
+     "yes": -0.8,
+     "no": -0.4,
+     "blank": 3.1
+    }
+   },
+   {
+    "neuron": "L27N24794",
+    "block": "new",
+    "gate_cos": 0.338,
+    "down_cos": 0.269,
+    "z": {
+     "female": -0.7,
+     "male": -1.0,
+     "singular_verb": -0.3,
+     "plural_verb": 0.7,
+     "yes": 0.4,
+     "no": -0.1,
+     "blank": 0.3
+    }
+   }
+  ]
+ },
+ {
+  "concept": "male",
+  "parent": "L27N9915",
+  "parent_z": {
+   "female": 5.3,
+   "male": 7.6,
+   "singular_verb": 0.6,
+   "plural_verb": -0.6,
+   "yes": -0.1,
+   "no": -0.1,
+   "blank": 1.3
+  },
+  "copies": [
+   {
+    "neuron": "L27N9915",
+    "block": "old",
+    "gate_cos": 0.27,
+    "down_cos": 0.28,
+    "z": {
+     "female": 2.2,
+     "male": 3.2,
+     "singular_verb": -0.0,
+     "plural_verb": -0.8,
+     "yes": 0.2,
+     "no": 0.0,
+     "blank": -1.0
+    }
+   }
+  ]
+ },
+ {
+  "concept": "yes",
+  "parent": "L27N12564",
+  "parent_z": {
+   "female": 0.2,
+   "male": 0.4,
+   "singular_verb": 1.2,
+   "plural_verb": 0.8,
+   "yes": 14.2,
+   "no": 1.1,
+   "blank": -0.6
+  },
+  "copies": [
+   {
+    "neuron": "L27N12564",
+    "block": "old",
+    "gate_cos": 0.329,
+    "down_cos": 0.264,
+    "z": {
+     "female": 1.0,
+     "male": -0.6,
+     "singular_verb": 0.3,
+     "plural_verb": -0.0,
+     "yes": 7.3,
+     "no": -1.1,
+     "blank": -0.1
+    }
+   }
+  ]
+ },
+ {
+  "concept": "singular_verb",
+  "parent": "L27N12823",
+  "parent_z": {
+   "female": 0.2,
+   "male": -0.4,
+   "singular_verb": 6.1,
+   "plural_verb": -9.1,
+   "yes": 0.4,
+   "no": 1.1,
+   "blank": 0.2
+  },
+  "copies": [
+   {
+    "neuron": "L27N12823",
+    "block": "old",
+    "gate_cos": 0.292,
+    "down_cos": 0.315,
+    "z": {
+     "female": 0.4,
+     "male": 0.2,
+     "singular_verb": 2.5,
+     "plural_verb": -4.1,
+     "yes": -0.7,
+     "no": 1.1,
+     "blank": 0.3
+    }
+   }
+  ]
+ },
+ {
+  "concept": "blank",
+  "parent": "L27N13785",
+  "parent_z": {
+   "female": -0.6,
+   "male": 0.4,
+   "singular_verb": 0.9,
+   "plural_verb": 0.5,
+   "yes": 0.2,
+   "no": 0.1,
+   "blank": 9.7
+  },
+  "copies": [
+   {
+    "neuron": "L27N13785",
+    "block": "old",
+    "gate_cos": 0.37,
+    "down_cos": 0.301,
+    "z": {
+     "female": -1.7,
+     "male": -1.4,
+     "singular_verb": -1.5,
+     "plural_verb": -0.4,
+     "yes": -0.9,
+     "no": -0.1,
+     "blank": 2.4
+    }
+   }
+  ]
+ },
+ {
+  "concept": "male",
+  "parent": "L27N14280",
+  "parent_z": {
+   "female": 3.2,
+   "male": 5.5,
+   "singular_verb": -0.2,
+   "plural_verb": 0.2,
+   "yes": -1.0,
+   "no": -0.7,
+   "blank": -0.7
+  },
+  "copies": [
+   {
+    "neuron": "L27N14280",
+    "block": "old",
+    "gate_cos": 0.28,
+    "down_cos": 0.292,
+    "z": {
+     "female": 0.6,
+     "male": 1.9,
+     "singular_verb": -1.4,
+     "plural_verb": -0.3,
+     "yes": -1.0,
+     "no": -1.0,
+     "blank": -0.6
+    }
+   }
+  ]
+ },
+ {
+  "concept": "no",
+  "parent": "L27N827",
+  "parent_z": {
+   "female": 0.5,
+   "male": 0.1,
+   "singular_verb": 1.1,
+   "plural_verb": 1.0,
+   "yes": -0.1,
+   "no": 8.1,
+   "blank": -0.2
+  },
+  "copies": [
+   {
+    "neuron": "L51N827",
+    "block": "old",
+    "gate_cos": 0.698,
+    "down_cos": 0.669,
+    "z": {
+     "female": 0.4,
+     "male": 0.5,
+     "singular_verb": 0.6,
+     "plural_verb": 0.6,
+     "yes": 0.2,
+     "no": 9.1,
+     "blank": -0.0
+    }
+   },
+   {
+    "neuron": "L51N18235",
+    "block": "new",
+    "gate_cos": 0.551,
+    "down_cos": 0.582,
+    "z": {
+     "female": 0.3,
+     "male": -0.5,
+     "singular_verb": -0.3,
+     "plural_verb": -0.1,
+     "yes": -0.6,
+     "no": 3.4,
+     "blank": -0.4
+    }
+   }
+  ]
+ },
+ {
+  "concept": "plural_verb",
+  "parent": "L27N4156",
+  "parent_z": {
+   "female": 0.1,
+   "male": -0.5,
+   "singular_verb": -5.2,
+   "plural_verb": 9.0,
+   "yes": 0.8,
+   "no": 0.1,
+   "blank": 0.2
+  },
+  "copies": [
+   {
+    "neuron": "L51N4156",
+    "block": "old",
+    "gate_cos": 0.741,
+    "down_cos": 0.79,
+    "z": {
+     "female": -0.8,
+     "male": -0.9,
+     "singular_verb": -5.7,
+     "plural_verb": 7.4,
+     "yes": -0.1,
+     "no": -0.8,
+     "blank": 0.1
+    }
+   },
+   {
+    "neuron": "L51N18653",
+    "block": "new",
+    "gate_cos": 0.248,
+    "down_cos": -0.254,
+    "z": {
+     "female": 1.0,
+     "male": 1.3,
+     "singular_verb": 1.0,
+     "plural_verb": -1.9,
+     "yes": 0.0,
+     "no": 0.9,
+     "blank": -0.3
+    }
+   },
+   {
+    "neuron": "L51N21564",
+    "block": "new",
+    "gate_cos": 0.559,
+    "down_cos": 0.623,
+    "z": {
+     "female": -0.2,
+     "male": -0.9,
+     "singular_verb": -4.4,
+     "plural_verb": 5.3,
+     "yes": 1.2,
+     "no": 0.1,
+     "blank": 0.2
+    }
+   }
+  ]
+ },
+ {
+  "concept": "blank",
+  "parent": "L27N7386",
+  "parent_z": {
+   "female": 0.2,
+   "male": -0.4,
+   "singular_verb": -0.8,
+   "plural_verb": -0.2,
+   "yes": 0.6,
+   "no": -0.5,
+   "blank": 7.8
+  },
+  "copies": [
+   {
+    "neuron": "L51N7386",
+    "block": "old",
+    "gate_cos": 0.768,
+    "down_cos": 0.711,
+    "z": {
+     "female": -0.5,
+     "male": -0.5,
+     "singular_verb": -0.6,
+     "plural_verb": 0.0,
+     "yes": 1.0,
+     "no": -0.4,
+     "blank": 6.2
+    }
+   },
+   {
+    "neuron": "L51N24794",
+    "block": "new",
+    "gate_cos": 0.723,
+    "down_cos": 0.645,
+    "z": {
+     "female": -1.1,
+     "male": -1.4,
+     "singular_verb": -1.2,
+     "plural_verb": -1.1,
+     "yes": -0.2,
+     "no": -0.5,
+     "blank": 2.1
+    }
+   }
+  ]
+ },
+ {
+  "concept": "male",
+  "parent": "L27N9915",
+  "parent_z": {
+   "female": 5.3,
+   "male": 7.6,
+   "singular_verb": 0.6,
+   "plural_verb": -0.6,
+   "yes": -0.1,
+   "no": -0.1,
+   "blank": 1.3
+  },
+  "copies": [
+   {
+    "neuron": "L51N9915",
+    "block": "old",
+    "gate_cos": 0.792,
+    "down_cos": 0.832,
+    "z": {
+     "female": 4.3,
+     "male": 6.3,
+     "singular_verb": -0.5,
+     "plural_verb": -1.4,
+     "yes": -0.1,
+     "no": -1.1,
+     "blank": -0.1
+    }
+   }
+  ]
+ },
+ {
+  "concept": "yes",
+  "parent": "L27N12564",
+  "parent_z": {
+   "female": 0.2,
+   "male": 0.4,
+   "singular_verb": 1.2,
+   "plural_verb": 0.8,
+   "yes": 14.2,
+   "no": 1.1,
+   "blank": -0.6
+  },
+  "copies": [
+   {
+    "neuron": "L51N12564",
+    "block": "old",
+    "gate_cos": 0.868,
+    "down_cos": 0.85,
+    "z": {
+     "female": 0.2,
+     "male": 0.3,
+     "singular_verb": 1.3,
+     "plural_verb": 0.8,
+     "yes": 13.4,
+     "no": 0.8,
+     "blank": -0.3
+    }
+   }
+  ]
+ },
+ {
+  "concept": "singular_verb",
+  "parent": "L27N12823",
+  "parent_z": {
+   "female": 0.2,
+   "male": -0.4,
+   "singular_verb": 6.1,
+   "plural_verb": -9.1,
+   "yes": 0.4,
+   "no": 1.1,
+   "blank": 0.2
+  },
+  "copies": [
+   {
+    "neuron": "L51N12823",
+    "block": "old",
+    "gate_cos": 0.779,
+    "down_cos": 0.84,
+    "z": {
+     "female": 0.6,
+     "male": -0.4,
+     "singular_verb": 6.4,
+     "plural_verb": -8.3,
+     "yes": 0.5,
+     "no": 1.3,
+     "blank": 0.1
+    }
+   }
+  ]
+ },
+ {
+  "concept": "blank",
+  "parent": "L27N13785",
+  "parent_z": {
+   "female": -0.6,
+   "male": 0.4,
+   "singular_verb": 0.9,
+   "plural_verb": 0.5,
+   "yes": 0.2,
+   "no": 0.1,
+   "blank": 9.7
+  },
+  "copies": [
+   {
+    "neuron": "L51N13785",
+    "block": "old",
+    "gate_cos": 0.831,
+    "down_cos": 0.823,
+    "z": {
+     "female": -0.3,
+     "male": -0.2,
+     "singular_verb": 0.8,
+     "plural_verb": 0.3,
+     "yes": 0.0,
+     "no": -0.0,
+     "blank": 6.9
+    }
+   }
+  ]
+ },
+ {
+  "concept": "male",
+  "parent": "L27N14280",
+  "parent_z": {
+   "female": 3.2,
+   "male": 5.5,
+   "singular_verb": -0.2,
+   "plural_verb": 0.2,
+   "yes": -1.0,
+   "no": -0.7,
+   "blank": -0.7
+  },
+  "copies": [
+   {
+    "neuron": "L51N14280",
+    "block": "old",
+    "gate_cos": 0.789,
+    "down_cos": 0.753,
+    "z": {
+     "female": 3.0,
+     "male": 4.5,
+     "singular_verb": -0.8,
+     "plural_verb": -0.3,
+     "yes": -0.5,
+     "no": -0.9,
+     "blank": -0.9
+    }
+   }
+  ]
+ },
+ {
+  "concept": "female",
+  "parent": "L28N1606",
+  "parent_z": {
+   "female": 7.4,
+   "male": 11.0,
+   "singular_verb": -0.1,
+   "plural_verb": 0.8,
+   "yes": -0.0,
+   "no": -0.4,
+   "blank": -0.1
+  },
+  "copies": [
+   {
+    "neuron": "L28N1606",
+    "block": "old",
+    "gate_cos": 0.295,
+    "down_cos": 0.191,
+    "z": {
+     "female": 0.7,
+     "male": 2.3,
+     "singular_verb": 0.6,
+     "plural_verb": 0.8,
+     "yes": -1.2,
+     "no": -0.5,
+     "blank": -0.1
+    }
+   }
+  ]
+ },
+ {
+  "concept": "male",
+  "parent": "L28N1606",
+  "parent_z": {
+   "female": 7.4,
+   "male": 11.0,
+   "singular_verb": -0.1,
+   "plural_verb": 0.8,
+   "yes": -0.0,
+   "no": -0.4,
+   "blank": -0.1
+  },
+  "copies": [
+   {
+    "neuron": "L28N1606",
+    "block": "old",
+    "gate_cos": 0.295,
+    "down_cos": 0.191,
+    "z": {
+     "female": 0.7,
+     "male": 2.3,
+     "singular_verb": 0.6,
+     "plural_verb": 0.8,
+     "yes": -1.2,
+     "no": -0.5,
+     "blank": -0.1
+    }
+   }
+  ]
+ },
+ {
+  "concept": "singular_verb",
+  "parent": "L28N1789",
+  "parent_z": {
+   "female": -0.2,
+   "male": -0.7,
+   "singular_verb": 6.8,
+   "plural_verb": -7.3,
+   "yes": -0.4,
+   "no": 0.3,
+   "blank": -0.5
+  },
+  "copies": [
+   {
+    "neuron": "L28N1789",
+    "block": "old",
+    "gate_cos": 0.352,
+    "down_cos": 0.244,
+    "z": {
+     "female": 0.3,
+     "male": 0.2,
+     "singular_verb": 1.6,
+     "plural_verb": -3.6,
+     "yes": -0.3,
+     "no": -0.5,
+     "blank": -0.6
+    }
+   },
+   {
+    "neuron": "L28N19197",
+    "block": "new",
+    "gate_cos": 0.272,
+    "down_cos": 0.211,
+    "z": {
+     "female": -1.9,
+     "male": -1.3,
+     "singular_verb": 0.5,
+     "plural_verb": -3.8,
+     "yes": -1.8,
+     "no": -0.6,
+     "blank": -1.0
+    }
+   }
+  ]
+ },
+ {
+  "concept": "no",
+  "parent": "L28N1981",
+  "parent_z": {
+   "female": 1.2,
+   "male": -0.1,
+   "singular_verb": 1.0,
+   "plural_verb": 1.1,
+   "yes": -0.7,
+   "no": 8.3,
+   "blank": 0.4
+  },
+  "copies": [
+   {
+    "neuron": "L28N1981",
+    "block": "old",
+    "gate_cos": 0.258,
+    "down_cos": 0.236,
+    "z": {
+     "female": -0.6,
+     "male": 0.6,
+     "singular_verb": 0.5,
+     "plural_verb": 0.3,
+     "yes": -0.6,
+     "no": 1.5,
+     "blank": -1.6
+    }
+   },
+   {
+    "neuron": "L28N19389",
+    "block": "new",
+    "gate_cos": 0.217,
+    "down_cos": 0.187,
+    "z": {
+     "female": 0.7,
+     "male": -0.3,
+     "singular_verb": 0.7,
+     "plural_verb": -0.2,
+     "yes": -0.6,
+     "no": 0.9,
+     "blank": -0.7
+    }
+   }
+  ]
+ },
+ {
+  "concept": "plural_verb",
+  "parent": "L28N2923",
+  "parent_z": {
+   "female": -0.4,
+   "male": -0.2,
+   "singular_verb": -5.8,
+   "plural_verb": 9.4,
+   "yes": -0.2,
+   "no": 0.8,
+   "blank": 0.3
+  },
+  "copies": [
+   {
+    "neuron": "L28N2923",
+    "block": "old",
+    "gate_cos": 0.418,
+    "down_cos": 0.349,
+    "z": {
+     "female": -0.8,
+     "male": 0.6,
+     "singular_verb": -3.1,
+     "plural_verb": 4.2,
+     "yes": 0.2,
+     "no": -0.1,
+     "blank": 0.6
+    }
+   },
+   {
+    "neuron": "L28N20331",
+    "block": "new",
+    "gate_cos": 0.259,
+    "down_cos": 0.217,
+    "z": {
+     "female": -1.2,
+     "male": 0.5,
+     "singular_verb": -0.9,
+     "plural_verb": 1.3,
+     "yes": -0.6,
+     "no": 0.2,
+     "blank": 1.2
+    }
+   }
+  ]
+ },
+ {
+  "concept": "female",
+  "parent": "L28N2941",
+  "parent_z": {
+   "female": 8.3,
+   "male": -6.3,
+   "singular_verb": -0.1,
+   "plural_verb": -0.5,
+   "yes": -0.8,
+   "no": -0.3,
+   "blank": -0.5
+  },
+  "copies": [
+   {
+    "neuron": "L28N2941",
+    "block": "old",
+    "gate_cos": 0.447,
+    "down_cos": 0.368,
+    "z": {
+     "female": 5.4,
+     "male": -2.2,
+     "singular_verb": 0.8,
+     "plural_verb": 0.9,
+     "yes": -0.4,
+     "no": -0.0,
+     "blank": 1.0
+    }
+   },
+   {
+    "neuron": "L28N20349",
+    "block": "new",
+    "gate_cos": 0.355,
+    "down_cos": 0.288,
+    "z": {
+     "female": 3.6,
+     "male": -3.6,
+     "singular_verb": -0.9,
+     "plural_verb": -0.7,
+     "yes": 0.8,
+     "no": -0.4,
+     "blank": -0.6
+    }
+   }
+  ]
+ },
+ {
+  "concept": "yes",
+  "parent": "L28N5407",
+  "parent_z": {
+   "female": -0.3,
+   "male": 0.2,
+   "singular_verb": 0.8,
+   "plural_verb": 0.8,
+   "yes": 13.5,
+   "no": 2.3,
+   "blank": 0.7
+  },
+  "copies": [
+   {
+    "neuron": "L28N5407",
+    "block": "old",
+    "gate_cos": 0.25,
+    "down_cos": 0.157,
+    "z": {
+     "female": 0.5,
+     "male": -0.0,
+     "singular_verb": 0.8,
+     "plural_verb": 1.1,
+     "yes": 5.0,
+     "no": 0.8,
+     "blank": 0.0
+    }
+   },
+   {
+    "neuron": "L28N22815",
+    "block": "new",
+    "gate_cos": 0.221,
+    "down_cos": 0.149,
+    "z": {
+     "female": 0.7,
+     "male": 0.1,
+     "singular_verb": -0.3,
+     "plural_verb": 0.1,
+     "yes": 3.8,
+     "no": -0.8,
+     "blank": 1.2
+    }
+   }
+  ]
+ },
+ {
+  "concept": "female",
+  "parent": "L28N5732",
+  "parent_z": {
+   "female": 18.8,
+   "male": -1.7,
+   "singular_verb": 0.1,
+   "plural_verb": -1.3,
+   "yes": 1.0,
+   "no": 0.7,
+   "blank": -0.2
+  },
+  "copies": [
+   {
+    "neuron": "L28N5732",
+    "block": "old",
+    "gate_cos": 0.253,
+    "down_cos": 0.169,
+    "z": {
+     "female": 3.9,
+     "male": -0.3,
+     "singular_verb": 0.4,
+     "plural_verb": 0.2,
+     "yes": -0.2,
+     "no": 0.4,
+     "blank": 0.4
+    }
+   }
+  ]
+ },
+ {
+  "concept": "male",
+  "parent": "L28N7423",
+  "parent_z": {
+   "female": 3.6,
+   "male": 5.7,
+   "singular_verb": -0.2,
+   "plural_verb": 0.7,
+   "yes": -0.8,
+   "no": 0.3,
+   "blank": 0.3
+  },
+  "copies": [
+   {
+    "neuron": "L28N7423",
+    "block": "old",
+    "gate_cos": 0.287,
+    "down_cos": 0.244,
+    "z": {
+     "female": 1.6,
+     "male": 2.1,
+     "singular_verb": 1.1,
+     "plural_verb": 1.1,
+     "yes": -0.8,
+     "no": 0.9,
+     "blank": 0.4
+    }
+   }
+  ]
+ },
+ {
+  "concept": "yes",
+  "parent": "L28N7430",
+  "parent_z": {
+   "female": 0.4,
+   "male": 0.4,
+   "singular_verb": 0.4,
+   "plural_verb": 0.2,
+   "yes": 15.4,
+   "no": 0.9,
+   "blank": -0.9
+  },
+  "copies": [
+   {
+    "neuron": "L28N7430",
+    "block": "old",
+    "gate_cos": 0.181,
+    "down_cos": 0.168,
+    "z": {
+     "female": 0.3,
+     "male": 0.1,
+     "singular_verb": 0.1,
+     "plural_verb": -0.4,
+     "yes": 3.5,
+     "no": 1.8,
+     "blank": 1.0
+    }
+   }
+  ]
+ },
+ {
+  "concept": "no",
+  "parent": "L28N7661",
+  "parent_z": {
+   "female": 0.4,
+   "male": 0.1,
+   "singular_verb": 0.4,
+   "plural_verb": 0.5,
+   "yes": 7.4,
+   "no": 9.5,
+   "blank": 0.9
+  },
+  "copies": [
+   {
+    "neuron": "L28N7661",
+    "block": "old",
+    "gate_cos": 0.16,
+    "down_cos": 0.17,
+    "z": {
+     "female": 0.6,
+     "male": 0.0,
+     "singular_verb": -0.1,
+     "plural_verb": 0.2,
+     "yes": 1.6,
+     "no": 1.5,
+     "blank": -0.8
+    }
+   }
+  ]
+ },
+ {
+  "concept": "female",
+  "parent": "L28N10938",
+  "parent_z": {
+   "female": 9.1,
+   "male": -4.0,
+   "singular_verb": 0.9,
+   "plural_verb": 0.3,
+   "yes": -0.0,
+   "no": 0.6,
+   "blank": 0.1
+  },
+  "copies": [
+   {
+    "neuron": "L28N10938",
+    "block": "old",
+    "gate_cos": 0.342,
+    "down_cos": 0.34,
+    "z": {
+     "female": 5.0,
+     "male": -3.2,
+     "singular_verb": 1.3,
+     "plural_verb": 0.0,
+     "yes": 0.4,
+     "no": 0.8,
+     "blank": 0.4
+    }
+   }
+  ]
+ },
+ {
+  "concept": "female",
+  "parent": "L28N11117",
+  "parent_z": {
+   "female": 8.7,
+   "male": -1.4,
+   "singular_verb": -0.0,
+   "plural_verb": -0.2,
+   "yes": 0.4,
+   "no": -0.1,
+   "blank": 0.2
+  },
+  "copies": [
+   {
+    "neuron": "L28N11117",
+    "block": "old",
+    "gate_cos": 0.244,
+    "down_cos": 0.245,
+    "z": {
+     "female": 5.8,
+     "male": -1.8,
+     "singular_verb": 0.1,
+     "plural_verb": 0.3,
+     "yes": -0.4,
+     "no": -0.9,
+     "blank": -0.3
+    }
+   }
+  ]
+ },
+ {
+  "concept": "male",
+  "parent": "L28N13374",
+  "parent_z": {
+   "female": 1.5,
+   "male": 10.4,
+   "singular_verb": 0.0,
+   "plural_verb": 0.1,
+   "yes": -0.7,
+   "no": -0.7,
+   "blank": -0.4
+  },
+  "copies": [
+   {
+    "neuron": "L28N13374",
+    "block": "old",
+    "gate_cos": 0.256,
+    "down_cos": 0.165,
+    "z": {
+     "female": 1.9,
+     "male": 0.0,
+     "singular_verb": -0.2,
+     "plural_verb": 0.4,
+     "yes": -1.3,
+     "no": 0.1,
+     "blank": -0.5
+    }
+   }
+  ]
+ },
+ {
+  "concept": "plural_verb",
+  "parent": "L28N14127",
+  "parent_z": {
+   "female": -0.4,
+   "male": 0.6,
+   "singular_verb": -6.0,
+   "plural_verb": 9.8,
+   "yes": -0.2,
+   "no": -0.8,
+   "blank": -0.0
+  },
+  "copies": [
+   {
+    "neuron": "L28N14127",
+    "block": "old",
+    "gate_cos": 0.525,
+    "down_cos": 0.419,
+    "z": {
+     "female": -0.4,
+     "male": 0.1,
+     "singular_verb": -3.2,
+     "plural_verb": 4.7,
+     "yes": -0.6,
+     "no": -0.9,
+     "blank": -0.7
+    }
+   }
+  ]
+ },
+ {
+  "concept": "singular_verb",
+  "parent": "L28N17252",
+  "parent_z": {
+   "female": -0.3,
+   "male": 0.4,
+   "singular_verb": 5.7,
+   "plural_verb": 2.2,
+   "yes": -0.6,
+   "no": 0.3,
+   "blank": 0.6
+  },
+  "copies": [
+   {
+    "neuron": "L28N17252",
+    "block": "old",
+    "gate_cos": 0.343,
+    "down_cos": 0.221,
+    "z": {
+     "female": 0.7,
+     "male": -0.1,
+     "singular_verb": 0.6,
+     "plural_verb": 0.0,
+     "yes": -0.1,
+     "no": -0.3,
+     "blank": 0.1
+    }
+   }
+  ]
+ },
+ {
+  "concept": "female",
+  "parent": "L28N1606",
+  "parent_z": {
+   "female": 7.4,
+   "male": 11.0,
+   "singular_verb": -0.1,
+   "plural_verb": 0.8,
+   "yes": -0.0,
+   "no": -0.4,
+   "blank": -0.1
+  },
+  "copies": [
+   {
+    "neuron": "L52N1606",
+    "block": "old",
+    "gate_cos": 0.784,
+    "down_cos": 0.736,
+    "z": {
+     "female": 7.8,
+     "male": 11.6,
+     "singular_verb": -0.1,
+     "plural_verb": 0.2,
+     "yes": 0.2,
+     "no": -0.6,
+     "blank": -0.0
+    }
+   },
+   {
+    "neuron": "L52N19014",
+    "block": "new",
+    "gate_cos": 0.616,
+    "down_cos": 0.432,
+    "z": {
+     "female": 2.6,
+     "male": 4.8,
+     "singular_verb": -0.8,
+     "plural_verb": -0.5,
+     "yes": -1.0,
+     "no": -1.2,
+     "blank": -1.3
+    }
+   }
+  ]
+ },
+ {
+  "concept": "male",
+  "parent": "L28N1606",
+  "parent_z": {
+   "female": 7.4,
+   "male": 11.0,
+   "singular_verb": -0.1,
+   "plural_verb": 0.8,
+   "yes": -0.0,
+   "no": -0.4,
+   "blank": -0.1
+  },
+  "copies": [
+   {
+    "neuron": "L52N1606",
+    "block": "old",
+    "gate_cos": 0.784,
+    "down_cos": 0.736,
+    "z": {
+     "female": 7.8,
+     "male": 11.6,
+     "singular_verb": -0.1,
+     "plural_verb": 0.2,
+     "yes": 0.2,
+     "no": -0.6,
+     "blank": -0.0
+    }
+   },
+   {
+    "neuron": "L52N19014",
+    "block": "new",
+    "gate_cos": 0.616,
+    "down_cos": 0.432,
+    "z": {
+     "female": 2.6,
+     "male": 4.8,
+     "singular_verb": -0.8,
+     "plural_verb": -0.5,
+     "yes": -1.0,
+     "no": -1.2,
+     "blank": -1.3
+    }
+   }
+  ]
+ },
+ {
+  "concept": "singular_verb",
+  "parent": "L28N1789",
+  "parent_z": {
+   "female": -0.2,
+   "male": -0.7,
+   "singular_verb": 6.8,
+   "plural_verb": -7.3,
+   "yes": -0.4,
+   "no": 0.3,
+   "blank": -0.5
+  },
+  "copies": [
+   {
+    "neuron": "L52N1789",
+    "block": "old",
+    "gate_cos": 0.731,
+    "down_cos": 0.745,
+    "z": {
+     "female": 1.2,
+     "male": -0.3,
+     "singular_verb": 6.2,
+     "plural_verb": -6.6,
+     "yes": 0.9,
+     "no": 0.8,
+     "blank": -0.6
+    }
+   },
+   {
+    "neuron": "L52N19197",
+    "block": "new",
+    "gate_cos": 0.61,
+    "down_cos": 0.592,
+    "z": {
+     "female": 0.5,
+     "male": 0.5,
+     "singular_verb": 4.8,
+     "plural_verb": -4.8,
+     "yes": -0.2,
+     "no": 1.0,
+     "blank": 0.0
+    }
+   }
+  ]
+ },
+ {
+  "concept": "no",
+  "parent": "L28N1981",
+  "parent_z": {
+   "female": 1.2,
+   "male": -0.1,
+   "singular_verb": 1.0,
+   "plural_verb": 1.1,
+   "yes": -0.7,
+   "no": 8.3,
+   "blank": 0.4
+  },
+  "copies": [
+   {
+    "neuron": "L52N1981",
+    "block": "old",
+    "gate_cos": 0.711,
+    "down_cos": 0.683,
+    "z": {
+     "female": 0.3,
+     "male": 0.2,
+     "singular_verb": 1.2,
+     "plural_verb": 1.0,
+     "yes": -0.9,
+     "no": 8.5,
+     "blank": 0.4
+    }
+   },
+   {
+    "neuron": "L52N19389",
+    "block": "new",
+    "gate_cos": 0.587,
+    "down_cos": 0.587,
+    "z": {
+     "female": 0.5,
+     "male": 0.1,
+     "singular_verb": 0.9,
+     "plural_verb": 0.6,
+     "yes": -0.4,
+     "no": 5.5,
+     "blank": 0.7
+    }
+   }
+  ]
+ },
+ {
+  "concept": "plural_verb",
+  "parent": "L28N2923",
+  "parent_z": {
+   "female": -0.4,
+   "male": -0.2,
+   "singular_verb": -5.8,
+   "plural_verb": 9.4,
+   "yes": -0.2,
+   "no": 0.8,
+   "blank": 0.3
+  },
+  "copies": [
+   {
+    "neuron": "L52N2923",
+    "block": "old",
+    "gate_cos": 0.749,
+    "down_cos": 0.77,
+    "z": {
+     "female": -0.5,
+     "male": -1.0,
+     "singular_verb": -6.1,
+     "plural_verb": 8.5,
+     "yes": 0.1,
+     "no": -0.4,
+     "blank": 0.5
+    }
+   },
+   {
+    "neuron": "L52N19197",
+    "block": "new",
+    "gate_cos": 0.202,
+    "down_cos": -0.336,
+    "z": {
+     "female": 0.5,
+     "male": 0.5,
+     "singular_verb": 4.8,
+     "plural_verb": -4.8,
+     "yes": -0.2,
+     "no": 1.0,
+     "blank": 0.0
+    }
+   },
+   {
+    "neuron": "L52N20331",
+    "block": "new",
+    "gate_cos": 0.711,
+    "down_cos": 0.711,
+    "z": {
+     "female": -0.7,
+     "male": 0.8,
+     "singular_verb": -4.3,
+     "plural_verb": 6.8,
+     "yes": 0.3,
+     "no": 0.7,
+     "blank": 0.8
+    }
+   }
+  ]
+ },
+ {
+  "concept": "female",
+  "parent": "L28N2941",
+  "parent_z": {
+   "female": 8.3,
+   "male": -6.3,
+   "singular_verb": -0.1,
+   "plural_verb": -0.5,
+   "yes": -0.8,
+   "no": -0.3,
+   "blank": -0.5
+  },
+  "copies": [
+   {
+    "neuron": "L52N2941",
+    "block": "old",
+    "gate_cos": 0.866,
+    "down_cos": 0.82,
+    "z": {
+     "female": 9.1,
+     "male": -6.7,
+     "singular_verb": -0.4,
+     "plural_verb": -0.6,
+     "yes": -0.5,
+     "no": -0.5,
+     "blank": -0.8
+    }
+   },
+   {
+    "neuron": "L52N20349",
+    "block": "new",
+    "gate_cos": 0.718,
+    "down_cos": 0.661,
+    "z": {
+     "female": 4.3,
+     "male": -2.3,
+     "singular_verb": -0.3,
+     "plural_verb": -0.2,
+     "yes": -0.4,
+     "no": -0.1,
+     "blank": -0.8
+    }
+   },
+   {
+    "neuron": "L52N24007",
+    "block": "new",
+    "gate_cos": 0.224,
+    "down_cos": -0.124,
+    "z": {
+     "female": -0.2,
+     "male": 1.3,
+     "singular_verb": 0.9,
+     "plural_verb": 0.5,
+     "yes": 0.3,
+     "no": -0.3,
+     "blank": 0.4
+    }
+   }
+  ]
+ },
+ {
+  "concept": "yes",
+  "parent": "L28N5407",
+  "parent_z": {
+   "female": -0.3,
+   "male": 0.2,
+   "singular_verb": 0.8,
+   "plural_verb": 0.8,
+   "yes": 13.5,
+   "no": 2.3,
+   "blank": 0.7
+  },
+  "copies": [
+   {
+    "neuron": "L52N5407",
+    "block": "old",
+    "gate_cos": 0.72,
+    "down_cos": 0.753,
+    "z": {
+     "female": 0.3,
+     "male": 0.6,
+     "singular_verb": 1.2,
+     "plural_verb": 1.5,
+     "yes": 11.8,
+     "no": 3.3,
+     "blank": 0.6
+    }
+   },
+   {
+    "neuron": "L52N22166",
+    "block": "new",
+    "gate_cos": 0.244,
+    "down_cos": 0.03,
+    "z": {
+     "female": 0.0,
+     "male": 0.1,
+     "singular_verb": 0.7,
+     "plural_verb": 1.2,
+     "yes": 0.2,
+     "no": 1.6,
+     "blank": 3.6
+    }
+   },
+   {
+    "neuron": "L52N22815",
+    "block": "new",
+    "gate_cos": 0.626,
+    "down_cos": 0.664,
+    "z": {
+     "female": -0.5,
+     "male": 0.7,
+     "singular_verb": 1.4,
+     "plural_verb": 1.1,
+     "yes": 13.0,
+     "no": 1.3,
+     "blank": -0.0
+    }
+   }
+  ]
+ },
+ {
+  "concept": "female",
+  "parent": "L28N5732",
+  "parent_z": {
+   "female": 18.8,
+   "male": -1.7,
+   "singular_verb": 0.1,
+   "plural_verb": -1.3,
+   "yes": 1.0,
+   "no": 0.7,
+   "blank": -0.2
+  },
+  "copies": [
+   {
+    "neuron": "L52N5732",
+    "block": "old",
+    "gate_cos": 0.547,
+    "down_cos": 0.628,
+    "z": {
+     "female": 10.6,
+     "male": -0.7,
+     "singular_verb": 0.2,
+     "plural_verb": -0.6,
+     "yes": 0.9,
+     "no": 0.1,
+     "blank": -0.2
+    }
+   },
+   {
+    "neuron": "L52N23140",
+    "block": "new",
+    "gate_cos": 0.66,
+    "down_cos": 0.673,
+    "z": {
+     "female": 19.0,
+     "male": -1.7,
+     "singular_verb": -1.0,
+     "plural_verb": -1.4,
+     "yes": -1.2,
+     "no": 0.1,
+     "blank": -0.5
+    }
+   }
+  ]
+ },
+ {
+  "concept": "male",
+  "parent": "L28N7423",
+  "parent_z": {
+   "female": 3.6,
+   "male": 5.7,
+   "singular_verb": -0.2,
+   "plural_verb": 0.7,
+   "yes": -0.8,
+   "no": 0.3,
+   "blank": 0.3
+  },
+  "copies": [
+   {
+    "neuron": "L52N7423",
+    "block": "old",
+    "gate_cos": 0.665,
+    "down_cos": 0.691,
+    "z": {
+     "female": 2.2,
+     "male": 4.6,
+     "singular_verb": 0.2,
+     "plural_verb": 0.3,
+     "yes": -1.1,
+     "no": 0.9,
+     "blank": 0.6
+    }
+   },
+   {
+    "neuron": "L52N24831",
+    "block": "new",
+    "gate_cos": 0.569,
+    "down_cos": 0.597,
+    "z": {
+     "female": 4.0,
+     "male": 5.8,
+     "singular_verb": -0.2,
+     "plural_verb": 0.8,
+     "yes": -1.2,
+     "no": -0.5,
+     "blank": -0.8
+    }
+   }
+  ]
+ },
+ {
+  "concept": "yes",
+  "parent": "L28N7430",
+  "parent_z": {
+   "female": 0.4,
+   "male": 0.4,
+   "singular_verb": 0.4,
+   "plural_verb": 0.2,
+   "yes": 15.4,
+   "no": 0.9,
+   "blank": -0.9
+  },
+  "copies": [
+   {
+    "neuron": "L52N7430",
+    "block": "old",
+    "gate_cos": 0.593,
+    "down_cos": 0.594,
+    "z": {
+     "female": -0.1,
+     "male": -0.3,
+     "singular_verb": -0.3,
+     "plural_verb": -0.9,
+     "yes": 14.7,
+     "no": 0.2,
+     "blank": -0.5
+    }
+   },
+   {
+    "neuron": "L52N24838",
+    "block": "new",
+    "gate_cos": 0.591,
+    "down_cos": 0.617,
+    "z": {
+     "female": -0.1,
+     "male": -0.0,
+     "singular_verb": -0.5,
+     "plural_verb": -0.1,
+     "yes": 13.3,
+     "no": -0.2,
+     "blank": -0.8
+    }
+   }
+  ]
+ },
+ {
+  "concept": "no",
+  "parent": "L28N7661",
+  "parent_z": {
+   "female": 0.4,
+   "male": 0.1,
+   "singular_verb": 0.4,
+   "plural_verb": 0.5,
+   "yes": 7.4,
+   "no": 9.5,
+   "blank": 0.9
+  },
+  "copies": [
+   {
+    "neuron": "L52N7661",
+    "block": "old",
+    "gate_cos": 0.631,
+    "down_cos": 0.68,
+    "z": {
+     "female": 0.1,
+     "male": 0.6,
+     "singular_verb": 0.1,
+     "plural_verb": 0.7,
+     "yes": 7.4,
+     "no": 8.8,
+     "blank": 0.4
+    }
+   },
+   {
+    "neuron": "L52N25069",
+    "block": "new",
+    "gate_cos": 0.568,
+    "down_cos": 0.568,
+    "z": {
+     "female": 0.7,
+     "male": 0.7,
+     "singular_verb": 0.8,
+     "plural_verb": 0.5,
+     "yes": 6.5,
+     "no": 8.1,
+     "blank": -0.1
+    }
+   }
+  ]
+ },
+ {
+  "concept": "female",
+  "parent": "L28N10938",
+  "parent_z": {
+   "female": 9.1,
+   "male": -4.0,
+   "singular_verb": 0.9,
+   "plural_verb": 0.3,
+   "yes": -0.0,
+   "no": 0.6,
+   "blank": 0.1
+  },
+  "copies": [
+   {
+    "neuron": "L52N10938",
+    "block": "old",
+    "gate_cos": 0.833,
+    "down_cos": 0.813,
+    "z": {
+     "female": 8.0,
+     "male": -4.6,
+     "singular_verb": 0.6,
+     "plural_verb": -0.0,
+     "yes": 0.5,
+     "no": 0.5,
+     "blank": -0.4
+    }
+   },
+   {
+    "neuron": "L52N21508",
+    "block": "new",
+    "gate_cos": 0.211,
+    "down_cos": -0.047,
+    "z": {
+     "female": 1.8,
+     "male": -0.6,
+     "singular_verb": -0.2,
+     "plural_verb": -0.2,
+     "yes": 0.6,
+     "no": 0.1,
+     "blank": 0.8
+    }
+   }
+  ]
+ },
+ {
+  "concept": "female",
+  "parent": "L28N11117",
+  "parent_z": {
+   "female": 8.7,
+   "male": -1.4,
+   "singular_verb": -0.0,
+   "plural_verb": -0.2,
+   "yes": 0.4,
+   "no": -0.1,
+   "blank": 0.2
+  },
+  "copies": [
+   {
+    "neuron": "L52N11117",
+    "block": "old",
+    "gate_cos": 0.821,
+    "down_cos": 0.831,
+    "z": {
+     "female": 8.2,
+     "male": -1.7,
+     "singular_verb": 0.1,
+     "plural_verb": 0.1,
+     "yes": 0.1,
+     "no": -0.2,
+     "blank": 0.1
+    }
+   }
+  ]
+ },
+ {
+  "concept": "male",
+  "parent": "L28N13374",
+  "parent_z": {
+   "female": 1.5,
+   "male": 10.4,
+   "singular_verb": 0.0,
+   "plural_verb": 0.1,
+   "yes": -0.7,
+   "no": -0.7,
+   "blank": -0.4
+  },
+  "copies": [
+   {
+    "neuron": "L52N13374",
+    "block": "old",
+    "gate_cos": 0.826,
+    "down_cos": 0.819,
+    "z": {
+     "female": 0.7,
+     "male": 10.9,
+     "singular_verb": 0.2,
+     "plural_verb": -0.1,
+     "yes": -1.0,
+     "no": -1.3,
+     "blank": -0.3
+    }
+   }
+  ]
+ },
+ {
+  "concept": "plural_verb",
+  "parent": "L28N14127",
+  "parent_z": {
+   "female": -0.4,
+   "male": 0.6,
+   "singular_verb": -6.0,
+   "plural_verb": 9.8,
+   "yes": -0.2,
+   "no": -0.8,
+   "blank": -0.0
+  },
+  "copies": [
+   {
+    "neuron": "L52N14127",
+    "block": "old",
+    "gate_cos": 0.882,
+    "down_cos": 0.871,
+    "z": {
+     "female": -0.7,
+     "male": -0.0,
+     "singular_verb": -6.3,
+     "plural_verb": 8.8,
+     "yes": 0.4,
+     "no": -0.9,
+     "blank": 0.0
+    }
+   }
+  ]
+ },
+ {
+  "concept": "singular_verb",
+  "parent": "L28N17252",
+  "parent_z": {
+   "female": -0.3,
+   "male": 0.4,
+   "singular_verb": 5.7,
+   "plural_verb": 2.2,
+   "yes": -0.6,
+   "no": 0.3,
+   "blank": 0.6
+  },
+  "copies": [
+   {
+    "neuron": "L52N17252",
+    "block": "old",
+    "gate_cos": 0.87,
+    "down_cos": 0.832,
+    "z": {
+     "female": 0.4,
+     "male": 0.5,
+     "singular_verb": 5.9,
+     "plural_verb": 2.2,
+     "yes": -0.9,
+     "no": 0.4,
+     "blank": 1.1
+    }
+   }
+  ]
+ },
+ {
+  "concept": "female",
+  "parent": "L29N3399",
+  "parent_z": {
+   "female": 7.2,
+   "male": -4.9,
+   "singular_verb": 0.1,
+   "plural_verb": 0.3,
+   "yes": 0.7,
+   "no": 0.4,
+   "blank": -0.3
+  },
+  "copies": [
+   {
+    "neuron": "L29N3399",
+    "block": "old",
+    "gate_cos": 0.226,
+    "down_cos": 0.109,
+    "z": {
+     "female": 0.5,
+     "male": -0.2,
+     "singular_verb": 0.8,
+     "plural_verb": 0.5,
+     "yes": 1.1,
+     "no": 0.9,
+     "blank": -0.1
+    }
+   }
+  ]
+ },
+ {
+  "concept": "yes",
+  "parent": "L29N5029",
+  "parent_z": {
+   "female": -0.3,
+   "male": 0.5,
+   "singular_verb": -0.1,
+   "plural_verb": -0.1,
+   "yes": 35.9,
+   "no": 5.5,
+   "blank": 0.3
+  },
+  "copies": [
+   {
+    "neuron": "L29N5029",
+    "block": "old",
+    "gate_cos": 0.316,
+    "down_cos": 0.201,
+    "z": {
+     "female": -0.0,
+     "male": -0.4,
+     "singular_verb": 0.6,
+     "plural_verb": -0.1,
+     "yes": 11.6,
+     "no": -0.0,
+     "blank": -1.0
+    }
+   }
+  ]
+ },
+ {
+  "concept": "yes",
+  "parent": "L29N5636",
+  "parent_z": {
+   "female": -0.0,
+   "male": 0.3,
+   "singular_verb": 1.0,
+   "plural_verb": 0.1,
+   "yes": 10.9,
+   "no": 1.6,
+   "blank": -0.1
+  },
+  "copies": [
+   {
+    "neuron": "L29N5636",
+    "block": "old",
+    "gate_cos": 0.214,
+    "down_cos": 0.201,
+    "z": {
+     "female": -0.9,
+     "male": -0.6,
+     "singular_verb": 0.2,
+     "plural_verb": 0.3,
+     "yes": 3.9,
+     "no": -0.8,
+     "blank": -0.3
+    }
+   },
+   {
+    "neuron": "L29N23044",
+    "block": "new",
+    "gate_cos": 0.204,
+    "down_cos": 0.197,
+    "z": {
+     "female": -0.8,
+     "male": -0.6,
+     "singular_verb": -0.7,
+     "plural_verb": -0.7,
+     "yes": 2.7,
+     "no": -1.1,
+     "blank": -1.2
+    }
+   }
+  ]
+ },
+ {
+  "concept": "plural_verb",
+  "parent": "L29N5800",
+  "parent_z": {
+   "female": 0.5,
+   "male": 0.2,
+   "singular_verb": -7.2,
+   "plural_verb": 6.9,
+   "yes": 0.1,
+   "no": 0.3,
+   "blank": 0.4
+  },
+  "copies": [
+   {
+    "neuron": "L29N5800",
+    "block": "old",
+    "gate_cos": 0.327,
+    "down_cos": 0.307,
+    "z": {
+     "female": -0.9,
+     "male": 0.1,
+     "singular_verb": -2.4,
+     "plural_verb": 4.2,
+     "yes": 0.5,
+     "no": -0.4,
+     "blank": 0.7
+    }
+   }
+  ]
+ },
+ {
+  "concept": "blank",
+  "parent": "L29N5810",
+  "parent_z": {
+   "female": 0.7,
+   "male": 0.3,
+   "singular_verb": 1.0,
+   "plural_verb": 0.8,
+   "yes": 0.4,
+   "no": 0.9,
+   "blank": 22.5
+  },
+  "copies": [
+   {
+    "neuron": "L29N5810",
+    "block": "old",
+    "gate_cos": 0.332,
+    "down_cos": 0.198,
+    "z": {
+     "female": -0.4,
+     "male": -0.0,
+     "singular_verb": 1.1,
+     "plural_verb": 0.8,
+     "yes": 1.0,
+     "no": -0.3,
+     "blank": 3.8
+    }
+   },
+   {
+    "neuron": "L29N23218",
+    "block": "new",
+    "gate_cos": 0.213,
+    "down_cos": 0.149,
+    "z": {
+     "female": 0.5,
+     "male": -0.5,
+     "singular_verb": 0.4,
+     "plural_verb": -0.1,
+     "yes": 1.3,
+     "no": 0.4,
+     "blank": 3.2
+    }
+   }
+  ]
+ },
+ {
+  "concept": "blank",
+  "parent": "L29N5867",
+  "parent_z": {
+   "female": 0.8,
+   "male": 0.7,
+   "singular_verb": 0.1,
+   "plural_verb": 0.6,
+   "yes": -0.1,
+   "no": -0.1,
+   "blank": 8.5
+  },
+  "copies": [
+   {
+    "neuron": "L29N5867",
+    "block": "old",
+    "gate_cos": 0.268,
+    "down_cos": 0.2,
+    "z": {
+     "female": -0.8,
+     "male": -1.4,
+     "singular_verb": -1.0,
+     "plural_verb": -0.8,
+     "yes": 0.0,
+     "no": 0.5,
+     "blank": 2.6
+    }
+   },
+   {
+    "neuron": "L29N23275",
+    "block": "new",
+    "gate_cos": 0.202,
+    "down_cos": 0.166,
+    "z": {
+     "female": -0.6,
+     "male": -1.3,
+     "singular_verb": 0.0,
+     "plural_verb": -0.5,
+     "yes": 0.1,
+     "no": 0.3,
+     "blank": 1.7
+    }
+   }
+  ]
+ },
+ {
+  "concept": "plural_verb",
+  "parent": "L29N10907",
+  "parent_z": {
+   "female": -0.3,
+   "male": 0.8,
+   "singular_verb": -3.3,
+   "plural_verb": 9.9,
+   "yes": -0.5,
+   "no": -0.5,
+   "blank": 0.0
+  },
+  "copies": [
+   {
+    "neuron": "L29N10907",
+    "block": "old",
+    "gate_cos": 0.27,
+    "down_cos": 0.215,
+    "z": {
+     "female": -0.4,
+     "male": -0.3,
+     "singular_verb": -1.6,
+     "plural_verb": 3.8,
+     "yes": 1.1,
+     "no": 0.4,
+     "blank": -0.4
+    }
+   }
+  ]
+ },
+ {
+  "concept": "female",
+  "parent": "L29N11426",
+  "parent_z": {
+   "female": 7.4,
+   "male": 10.5,
+   "singular_verb": -0.4,
+   "plural_verb": -0.4,
+   "yes": 0.4,
+   "no": 0.1,
+   "blank": -0.5
+  },
+  "copies": [
+   {
+    "neuron": "L29N11426",
+    "block": "old",
+    "gate_cos": 0.228,
+    "down_cos": 0.172,
+    "z": {
+     "female": 2.0,
+     "male": 1.1,
+     "singular_verb": -0.7,
+     "plural_verb": -0.4,
+     "yes": -0.8,
+     "no": -0.8,
+     "blank": -0.4
+    }
+   }
+  ]
+ },
+ {
+  "concept": "male",
+  "parent": "L29N11426",
+  "parent_z": {
+   "female": 7.4,
+   "male": 10.5,
+   "singular_verb": -0.4,
+   "plural_verb": -0.4,
+   "yes": 0.4,
+   "no": 0.1,
+   "blank": -0.5
+  },
+  "copies": [
+   {
+    "neuron": "L29N11426",
+    "block": "old",
+    "gate_cos": 0.228,
+    "down_cos": 0.172,
+    "z": {
+     "female": 2.0,
+     "male": 1.1,
+     "singular_verb": -0.7,
+     "plural_verb": -0.4,
+     "yes": -0.8,
+     "no": -0.8,
+     "blank": -0.4
+    }
+   }
+  ]
+ },
+ {
+  "concept": "male",
+  "parent": "L29N11636",
+  "parent_z": {
+   "female": 3.6,
+   "male": 6.1,
+   "singular_verb": -0.2,
+   "plural_verb": 0.5,
+   "yes": -0.4,
+   "no": -0.2,
+   "blank": -0.3
+  },
+  "copies": [
+   {
+    "neuron": "L29N11636",
+    "block": "old",
+    "gate_cos": 0.289,
+    "down_cos": 0.178,
+    "z": {
+     "female": -0.1,
+     "male": -0.4,
+     "singular_verb": 0.4,
+     "plural_verb": -0.4,
+     "yes": 0.9,
+     "no": -0.5,
+     "blank": 0.1
+    }
+   }
+  ]
+ },
+ {
+  "concept": "male",
+  "parent": "L29N14617",
+  "parent_z": {
+   "female": 3.6,
+   "male": 5.2,
+   "singular_verb": 1.3,
+   "plural_verb": -1.1,
+   "yes": 0.9,
+   "no": -0.3,
+   "blank": -0.1
+  },
+  "copies": [
+   {
+    "neuron": "L29N14617",
+    "block": "old",
+    "gate_cos": 0.37,
+    "down_cos": 0.247,
+    "z": {
+     "female": 0.9,
+     "male": 2.4,
+     "singular_verb": 2.4,
+     "plural_verb": -0.9,
+     "yes": 0.2,
+     "no": 0.1,
+     "blank": 0.8
+    }
+   }
+  ]
+ },
+ {
+  "concept": "male",
+  "parent": "L29N17217",
+  "parent_z": {
+   "female": 4.3,
+   "male": 5.4,
+   "singular_verb": -0.4,
+   "plural_verb": -0.2,
+   "yes": -1.0,
+   "no": -1.1,
+   "blank": -1.4
+  },
+  "copies": [
+   {
+    "neuron": "L29N17217",
+    "block": "old",
+    "gate_cos": 0.208,
+    "down_cos": 0.205,
+    "z": {
+     "female": 1.3,
+     "male": 1.2,
+     "singular_verb": -1.0,
+     "plural_verb": -1.0,
+     "yes": -1.2,
+     "no": -0.5,
+     "blank": -1.2
+    }
+   }
+  ]
+ },
+ {
+  "concept": "female",
+  "parent": "L29N3399",
+  "parent_z": {
+   "female": 7.2,
+   "male": -4.9,
+   "singular_verb": 0.1,
+   "plural_verb": 0.3,
+   "yes": 0.7,
+   "no": 0.4,
+   "blank": -0.3
+  },
+  "copies": [
+   {
+    "neuron": "L53N3399",
+    "block": "old",
+    "gate_cos": 0.713,
+    "down_cos": 0.708,
+    "z": {
+     "female": 7.9,
+     "male": -5.6,
+     "singular_verb": 0.3,
+     "plural_verb": 0.4,
+     "yes": 1.4,
+     "no": 1.0,
+     "blank": -0.1
+    }
+   },
+   {
+    "neuron": "L53N20807",
+    "block": "new",
+    "gate_cos": 0.441,
+    "down_cos": 0.455,
+    "z": {
+     "female": 1.1,
+     "male": -1.4,
+     "singular_verb": -0.5,
+     "plural_verb": -0.3,
+     "yes": 0.8,
+     "no": -2.0,
+     "blank": -1.1
+    }
+   }
+  ]
+ },
+ {
+  "concept": "yes",
+  "parent": "L29N5029",
+  "parent_z": {
+   "female": -0.3,
+   "male": 0.5,
+   "singular_verb": -0.1,
+   "plural_verb": -0.1,
+   "yes": 35.9,
+   "no": 5.5,
+   "blank": 0.3
+  },
+  "copies": [
+   {
+    "neuron": "L53N5029",
+    "block": "old",
+    "gate_cos": 0.766,
+    "down_cos": 0.739,
+    "z": {
+     "female": -0.6,
+     "male": 0.3,
+     "singular_verb": -0.4,
+     "plural_verb": -0.5,
+     "yes": 33.4,
+     "no": 4.6,
+     "blank": -0.1
+    }
+   },
+   {
+    "neuron": "L53N22437",
+    "block": "new",
+    "gate_cos": 0.674,
+    "down_cos": 0.647,
+    "z": {
+     "female": -1.1,
+     "male": -0.2,
+     "singular_verb": -0.3,
+     "plural_verb": -0.7,
+     "yes": 26.5,
+     "no": 4.1,
+     "blank": -0.4
+    }
+   }
+  ]
+ },
+ {
+  "concept": "yes",
+  "parent": "L29N5636",
+  "parent_z": {
+   "female": -0.0,
+   "male": 0.3,
+   "singular_verb": 1.0,
+   "plural_verb": 0.1,
+   "yes": 10.9,
+   "no": 1.6,
+   "blank": -0.1
+  },
+  "copies": [
+   {
+    "neuron": "L53N5636",
+    "block": "old",
+    "gate_cos": 0.72,
+    "down_cos": 0.723,
+    "z": {
+     "female": 0.1,
+     "male": 0.6,
+     "singular_verb": 2.8,
+     "plural_verb": 1.0,
+     "yes": 9.1,
+     "no": 1.7,
+     "blank": -0.1
+    }
+   },
+   {
+    "neuron": "L53N23044",
+    "block": "new",
+    "gate_cos": 0.558,
+    "down_cos": 0.636,
+    "z": {
+     "female": 0.1,
+     "male": -0.7,
+     "singular_verb": -0.8,
+     "plural_verb": -0.5,
+     "yes": 11.6,
+     "no": 1.0,
+     "blank": -0.6
+    }
+   }
+  ]
+ },
+ {
+  "concept": "plural_verb",
+  "parent": "L29N5800",
+  "parent_z": {
+   "female": 0.5,
+   "male": 0.2,
+   "singular_verb": -7.2,
+   "plural_verb": 6.9,
+   "yes": 0.1,
+   "no": 0.3,
+   "blank": 0.4
+  },
+  "copies": [
+   {
+    "neuron": "L53N5800",
+    "block": "old",
+    "gate_cos": 0.796,
+    "down_cos": 0.789,
+    "z": {
+     "female": -1.1,
+     "male": -0.9,
+     "singular_verb": -7.1,
+     "plural_verb": 5.8,
+     "yes": -0.5,
+     "no": -0.6,
+     "blank": 0.0
+    }
+   },
+   {
+    "neuron": "L53N23208",
+    "block": "new",
+    "gate_cos": 0.616,
+    "down_cos": 0.581,
+    "z": {
+     "female": 0.4,
+     "male": 0.3,
+     "singular_verb": -6.4,
+     "plural_verb": 3.6,
+     "yes": -0.4,
+     "no": -1.3,
+     "blank": -0.4
+    }
+   },
+   {
+    "neuron": "L53N23333",
+    "block": "new",
+    "gate_cos": 0.207,
+    "down_cos": 0.008,
+    "z": {
+     "female": -0.4,
+     "male": -0.2,
+     "singular_verb": -1.5,
+     "plural_verb": 1.4,
+     "yes": -0.0,
+     "no": 0.0,
+     "blank": -0.9
+    }
+   }
+  ]
+ },
+ {
+  "concept": "blank",
+  "parent": "L29N5810",
+  "parent_z": {
+   "female": 0.7,
+   "male": 0.3,
+   "singular_verb": 1.0,
+   "plural_verb": 0.8,
+   "yes": 0.4,
+   "no": 0.9,
+   "blank": 22.5
+  },
+  "copies": [
+   {
+    "neuron": "L53N5810",
+    "block": "old",
+    "gate_cos": 0.845,
+    "down_cos": 0.798,
+    "z": {
+     "female": 0.1,
+     "male": 0.6,
+     "singular_verb": 1.2,
+     "plural_verb": 0.8,
+     "yes": 1.0,
+     "no": 0.7,
+     "blank": 17.2
+    }
+   },
+   {
+    "neuron": "L53N23218",
+    "block": "new",
+    "gate_cos": 0.637,
+    "down_cos": 0.589,
+    "z": {
+     "female": 1.3,
+     "male": 1.0,
+     "singular_verb": 1.6,
+     "plural_verb": 1.1,
+     "yes": 1.7,
+     "no": 1.6,
+     "blank": 12.2
+    }
+   }
+  ]
+ },
+ {
+  "concept": "blank",
+  "parent": "L29N5867",
+  "parent_z": {
+   "female": 0.8,
+   "male": 0.7,
+   "singular_verb": 0.1,
+   "plural_verb": 0.6,
+   "yes": -0.1,
+   "no": -0.1,
+   "blank": 8.5
+  },
+  "copies": [
+   {
+    "neuron": "L53N5867",
+    "block": "old",
+    "gate_cos": 0.764,
+    "down_cos": 0.726,
+    "z": {
+     "female": 0.5,
+     "male": -0.0,
+     "singular_verb": 0.6,
+     "plural_verb": 0.3,
+     "yes": 0.9,
+     "no": 0.9,
+     "blank": 6.4
+    }
+   },
+   {
+    "neuron": "L53N23275",
+    "block": "new",
+    "gate_cos": 0.61,
+    "down_cos": 0.604,
+    "z": {
+     "female": 0.1,
+     "male": -0.4,
+     "singular_verb": -0.0,
+     "plural_verb": -0.2,
+     "yes": 0.3,
+     "no": -0.4,
+     "blank": 3.4
+    }
+   }
+  ]
+ },
+ {
+  "concept": "plural_verb",
+  "parent": "L29N10907",
+  "parent_z": {
+   "female": -0.3,
+   "male": 0.8,
+   "singular_verb": -3.3,
+   "plural_verb": 9.9,
+   "yes": -0.5,
+   "no": -0.5,
+   "blank": 0.0
+  },
+  "copies": [
+   {
+    "neuron": "L53N10907",
+    "block": "old",
+    "gate_cos": 0.837,
+    "down_cos": 0.743,
+    "z": {
+     "female": -0.7,
+     "male": -0.2,
+     "singular_verb": -2.8,
+     "plural_verb": 9.5,
+     "yes": 0.4,
+     "no": -0.4,
+     "blank": -0.2
+    }
+   }
+  ]
+ },
+ {
+  "concept": "female",
+  "parent": "L29N11426",
+  "parent_z": {
+   "female": 7.4,
+   "male": 10.5,
+   "singular_verb": -0.4,
+   "plural_verb": -0.4,
+   "yes": 0.4,
+   "no": 0.1,
+   "blank": -0.5
+  },
+  "copies": [
+   {
+    "neuron": "L53N11426",
+    "block": "old",
+    "gate_cos": 0.819,
+    "down_cos": 0.768,
+    "z": {
+     "female": 7.0,
+     "male": 10.8,
+     "singular_verb": -0.2,
+     "plural_verb": -0.4,
+     "yes": -1.4,
+     "no": -0.1,
+     "blank": -1.1
+    }
+   }
+  ]
+ },
+ {
+  "concept": "male",
+  "parent": "L29N11426",
+  "parent_z": {
+   "female": 7.4,
+   "male": 10.5,
+   "singular_verb": -0.4,
+   "plural_verb": -0.4,
+   "yes": 0.4,
+   "no": 0.1,
+   "blank": -0.5
+  },
+  "copies": [
+   {
+    "neuron": "L53N11426",
+    "block": "old",
+    "gate_cos": 0.819,
+    "down_cos": 0.768,
+    "z": {
+     "female": 7.0,
+     "male": 10.8,
+     "singular_verb": -0.2,
+     "plural_verb": -0.4,
+     "yes": -1.4,
+     "no": -0.1,
+     "blank": -1.1
+    }
+   }
+  ]
+ },
+ {
+  "concept": "male",
+  "parent": "L29N11636",
+  "parent_z": {
+   "female": 3.6,
+   "male": 6.1,
+   "singular_verb": -0.2,
+   "plural_verb": 0.5,
+   "yes": -0.4,
+   "no": -0.2,
+   "blank": -0.3
+  },
+  "copies": [
+   {
+    "neuron": "L53N11636",
+    "block": "old",
+    "gate_cos": 0.85,
+    "down_cos": 0.84,
+    "z": {
+     "female": 4.6,
+     "male": 6.5,
+     "singular_verb": 0.2,
+     "plural_verb": 0.3,
+     "yes": 0.1,
+     "no": -0.5,
+     "blank": 0.2
+    }
+   }
+  ]
+ },
+ {
+  "concept": "male",
+  "parent": "L29N14617",
+  "parent_z": {
+   "female": 3.6,
+   "male": 5.2,
+   "singular_verb": 1.3,
+   "plural_verb": -1.1,
+   "yes": 0.9,
+   "no": -0.3,
+   "blank": -0.1
+  },
+  "copies": [
+   {
+    "neuron": "L53N14617",
+    "block": "old",
+    "gate_cos": 0.907,
+    "down_cos": 0.895,
+    "z": {
+     "female": 3.5,
+     "male": 5.4,
+     "singular_verb": 1.0,
+     "plural_verb": -0.9,
+     "yes": 1.2,
+     "no": -0.9,
+     "blank": 0.2
+    }
+   },
+   {
+    "neuron": "L53N18056",
+    "block": "new",
+    "gate_cos": 0.201,
+    "down_cos": 0.015,
+    "z": {
+     "female": -0.3,
+     "male": 0.3,
+     "singular_verb": -0.6,
+     "plural_verb": 0.3,
+     "yes": 1.3,
+     "no": -0.7,
+     "blank": 0.8
+    }
+   },
+   {
+    "neuron": "L53N22490",
+    "block": "new",
+    "gate_cos": 0.214,
+    "down_cos": -0.133,
+    "z": {
+     "female": -2.2,
+     "male": -3.1,
+     "singular_verb": 0.6,
+     "plural_verb": 0.4,
+     "yes": -0.1,
+     "no": 1.6,
+     "blank": 0.1
+    }
+   }
+  ]
+ },
+ {
+  "concept": "male",
+  "parent": "L29N17217",
+  "parent_z": {
+   "female": 4.3,
+   "male": 5.4,
+   "singular_verb": -0.4,
+   "plural_verb": -0.2,
+   "yes": -1.0,
+   "no": -1.1,
+   "blank": -1.4
+  },
+  "copies": [
+   {
+    "neuron": "L53N17217",
+    "block": "old",
+    "gate_cos": 0.825,
+    "down_cos": 0.788,
+    "z": {
+     "female": 4.8,
+     "male": 5.8,
+     "singular_verb": -0.5,
+     "plural_verb": -0.6,
+     "yes": -1.9,
+     "no": -1.2,
+     "blank": -1.2
+    }
+   },
+   {
+    "neuron": "L53N17912",
+    "block": "new",
+    "gate_cos": 0.288,
+    "down_cos": 0.17,
+    "z": {
+     "female": -2.3,
+     "male": -2.9,
+     "singular_verb": 0.1,
+     "plural_verb": -0.4,
+     "yes": 1.0,
+     "no": 0.6,
+     "blank": 0.2
+    }
+   }
+  ]
+ },
+ {
+  "concept": "male",
+  "parent": "L30N1263",
+  "parent_z": {
+   "female": 1.4,
+   "male": 9.1,
+   "singular_verb": 0.5,
+   "plural_verb": -0.5,
+   "yes": 0.1,
+   "no": 0.7,
+   "blank": -0.1
+  },
+  "copies": [
+   {
+    "neuron": "L30N1263",
+    "block": "old",
+    "gate_cos": 0.384,
+    "down_cos": 0.223,
+    "z": {
+     "female": 0.4,
+     "male": 2.0,
+     "singular_verb": -0.1,
+     "plural_verb": -0.9,
+     "yes": -0.5,
+     "no": -0.0,
+     "blank": -0.7
+    }
+   }
+  ]
+ },
+ {
+  "concept": "female",
+  "parent": "L30N2421",
+  "parent_z": {
+   "female": 14.8,
+   "male": -13.1,
+   "singular_verb": -1.0,
+   "plural_verb": 0.1,
+   "yes": -0.2,
+   "no": 0.5,
+   "blank": -0.1
+  },
+  "copies": [
+   {
+    "neuron": "L30N2421",
+    "block": "old",
+    "gate_cos": 0.284,
+    "down_cos": 0.196,
+    "z": {
+     "female": 3.6,
+     "male": -4.3,
+     "singular_verb": -1.6,
+     "plural_verb": -0.7,
+     "yes": -0.0,
+     "no": -0.9,
+     "blank": -0.7
+    }
+   }
+  ]
+ },
+ {
+  "concept": "blank",
+  "parent": "L30N2528",
+  "parent_z": {
+   "female": 0.1,
+   "male": 0.2,
+   "singular_verb": -0.4,
+   "plural_verb": 0.5,
+   "yes": -0.2,
+   "no": -0.5,
+   "blank": 9.9
+  },
+  "copies": [
+   {
+    "neuron": "L30N2528",
+    "block": "old",
+    "gate_cos": 0.288,
+    "down_cos": 0.234,
+    "z": {
+     "female": -1.1,
+     "male": -1.0,
+     "singular_verb": -0.8,
+     "plural_verb": -0.9,
+     "yes": -1.7,
+     "no": -0.4,
+     "blank": 2.6
+    }
+   },
+   {
+    "neuron": "L30N19936",
+    "block": "new",
+    "gate_cos": 0.23,
+    "down_cos": 0.142,
+    "z": {
+     "female": -0.7,
+     "male": -0.1,
+     "singular_verb": 0.2,
+     "plural_verb": -0.7,
+     "yes": 1.1,
+     "no": 0.4,
+     "blank": 1.0
+    }
+   }
+  ]
+ },
+ {
+  "concept": "blank",
+  "parent": "L30N3018",
+  "parent_z": {
+   "female": 0.4,
+   "male": 1.5,
+   "singular_verb": 0.7,
+   "plural_verb": 1.3,
+   "yes": 0.9,
+   "no": -0.2,
+   "blank": 8.5
+  },
+  "copies": [
+   {
+    "neuron": "L30N3018",
+    "block": "old",
+    "gate_cos": 0.272,
+    "down_cos": 0.138,
+    "z": {
+     "female": 0.8,
+     "male": -0.0,
+     "singular_verb": 0.1,
+     "plural_verb": -0.2,
+     "yes": -1.0,
+     "no": -0.2,
+     "blank": 1.5
+    }
+   }
+  ]
+ },
+ {
+  "concept": "female",
+  "parent": "L30N6971",
+  "parent_z": {
+   "female": 12.2,
+   "male": -3.3,
+   "singular_verb": -1.1,
+   "plural_verb": -0.0,
+   "yes": 0.5,
+   "no": 0.9,
+   "blank": 0.4
+  },
+  "copies": [
+   {
+    "neuron": "L30N6971",
+    "block": "old",
+    "gate_cos": 0.288,
+    "down_cos": 0.166,
+    "z": {
+     "female": 3.8,
+     "male": -0.2,
+     "singular_verb": 0.9,
+     "plural_verb": 0.3,
+     "yes": 0.6,
+     "no": -0.2,
+     "blank": -0.6
+    }
+   }
+  ]
+ },
+ {
+  "concept": "singular_verb",
+  "parent": "L30N7023",
+  "parent_z": {
+   "female": -0.5,
+   "male": -0.2,
+   "singular_verb": 5.7,
+   "plural_verb": 3.9,
+   "yes": -1.4,
+   "no": -1.0,
+   "blank": -0.4
+  },
+  "copies": [
+   {
+    "neuron": "L30N7023",
+    "block": "old",
+    "gate_cos": 0.262,
+    "down_cos": 0.172,
+    "z": {
+     "female": -0.7,
+     "male": -1.3,
+     "singular_verb": 1.4,
+     "plural_verb": 1.6,
+     "yes": -1.6,
+     "no": -2.3,
+     "blank": -1.1
+    }
+   }
+  ]
+ },
+ {
+  "concept": "no",
+  "parent": "L30N7376",
+  "parent_z": {
+   "female": 0.7,
+   "male": -0.3,
+   "singular_verb": 0.0,
+   "plural_verb": -0.2,
+   "yes": 0.3,
+   "no": 9.4,
+   "blank": -0.3
+  },
+  "copies": [
+   {
+    "neuron": "L30N7376",
+    "block": "old",
+    "gate_cos": 0.195,
+    "down_cos": 0.129,
+    "z": {
+     "female": 0.2,
+     "male": 0.0,
+     "singular_verb": 0.8,
+     "plural_verb": 1.1,
+     "yes": -0.7,
+     "no": 2.4,
+     "blank": 0.3
+    }
+   }
+  ]
+ },
+ {
+  "concept": "singular_verb",
+  "parent": "L30N7606",
+  "parent_z": {
+   "female": 0.5,
+   "male": 0.3,
+   "singular_verb": 5.8,
+   "plural_verb": -11.6,
+   "yes": -0.1,
+   "no": -0.1,
+   "blank": 0.2
+  },
+  "copies": [
+   {
+    "neuron": "L30N7606",
+    "block": "old",
+    "gate_cos": 0.153,
+    "down_cos": 0.088,
+    "z": {
+     "female": -0.2,
+     "male": -0.7,
+     "singular_verb": 0.1,
+     "plural_verb": -1.0,
+     "yes": -1.1,
+     "no": 0.5,
+     "blank": -0.0
+    }
+   }
+  ]
+ },
+ {
+  "concept": "plural_verb",
+  "parent": "L30N7971",
+  "parent_z": {
+   "female": 0.2,
+   "male": -0.0,
+   "singular_verb": 6.6,
+   "plural_verb": 6.4,
+   "yes": -2.2,
+   "no": -0.1,
+   "blank": -0.1
+  },
+  "copies": [
+   {
+    "neuron": "L30N7971",
+    "block": "old",
+    "gate_cos": 0.26,
+    "down_cos": 0.155,
+    "z": {
+     "female": -1.5,
+     "male": -1.1,
+     "singular_verb": 1.0,
+     "plural_verb": 1.1,
+     "yes": -1.0,
+     "no": -0.4,
+     "blank": -0.7
+    }
+   },
+   {
+    "neuron": "L30N25379",
+    "block": "new",
+    "gate_cos": 0.206,
+    "down_cos": 0.14,
+    "z": {
+     "female": -1.1,
+     "male": -0.6,
+     "singular_verb": 1.2,
+     "plural_verb": 1.3,
+     "yes": -0.9,
+     "no": -1.7,
+     "blank": -1.2
+    }
+   }
+  ]
+ },
+ {
+  "concept": "singular_verb",
+  "parent": "L30N7971",
+  "parent_z": {
+   "female": 0.2,
+   "male": -0.0,
+   "singular_verb": 6.6,
+   "plural_verb": 6.4,
+   "yes": -2.2,
+   "no": -0.1,
+   "blank": -0.1
+  },
+  "copies": [
+   {
+    "neuron": "L30N7971",
+    "block": "old",
+    "gate_cos": 0.26,
+    "down_cos": 0.155,
+    "z": {
+     "female": -1.5,
+     "male": -1.1,
+     "singular_verb": 1.0,
+     "plural_verb": 1.1,
+     "yes": -1.0,
+     "no": -0.4,
+     "blank": -0.7
+    }
+   },
+   {
+    "neuron": "L30N25379",
+    "block": "new",
+    "gate_cos": 0.206,
+    "down_cos": 0.14,
+    "z": {
+     "female": -1.1,
+     "male": -0.6,
+     "singular_verb": 1.2,
+     "plural_verb": 1.3,
+     "yes": -0.9,
+     "no": -1.7,
+     "blank": -1.2
+    }
+   }
+  ]
+ },
+ {
+  "concept": "no",
+  "parent": "L30N10126",
+  "parent_z": {
+   "female": -0.6,
+   "male": -0.2,
+   "singular_verb": 0.0,
+   "plural_verb": 0.2,
+   "yes": -1.7,
+   "no": 16.4,
+   "blank": -0.7
+  },
+  "copies": [
+   {
+    "neuron": "L30N10126",
+    "block": "old",
+    "gate_cos": 0.141,
+    "down_cos": 0.137,
+    "z": {
+     "female": -0.4,
+     "male": -0.1,
+     "singular_verb": -0.2,
+     "plural_verb": 0.5,
+     "yes": -1.5,
+     "no": 4.0,
+     "blank": -0.9
+    }
+   }
+  ]
+ },
+ {
+  "concept": "yes",
+  "parent": "L30N10926",
+  "parent_z": {
+   "female": 0.4,
+   "male": 0.1,
+   "singular_verb": -0.1,
+   "plural_verb": -0.2,
+   "yes": 25.0,
+   "no": 5.9,
+   "blank": 0.1
+  },
+  "copies": [
+   {
+    "neuron": "L30N10926",
+    "block": "old",
+    "gate_cos": 0.484,
+    "down_cos": 0.289,
+    "z": {
+     "female": 0.3,
+     "male": 0.9,
+     "singular_verb": 1.3,
+     "plural_verb": 0.9,
+     "yes": 10.6,
+     "no": 2.3,
+     "blank": 0.8
+    }
+   }
+  ]
+ },
+ {
+  "concept": "yes",
+  "parent": "L30N11233",
+  "parent_z": {
+   "female": -0.4,
+   "male": 0.1,
+   "singular_verb": 0.7,
+   "plural_verb": 0.8,
+   "yes": 11.1,
+   "no": -0.9,
+   "blank": 0.3
+  },
+  "copies": [
+   {
+    "neuron": "L30N11233",
+    "block": "old",
+    "gate_cos": 0.359,
+    "down_cos": 0.211,
+    "z": {
+     "female": 0.2,
+     "male": -1.0,
+     "singular_verb": 0.0,
+     "plural_verb": 0.7,
+     "yes": 6.3,
+     "no": -0.1,
+     "blank": 0.5
+    }
+   }
+  ]
+ },
+ {
+  "concept": "yes",
+  "parent": "L30N12474",
+  "parent_z": {
+   "female": -0.2,
+   "male": -0.6,
+   "singular_verb": 0.4,
+   "plural_verb": 0.2,
+   "yes": 30.4,
+   "no": 0.8,
+   "blank": -0.6
+  },
+  "copies": [
+   {
+    "neuron": "L30N12474",
+    "block": "old",
+    "gate_cos": 0.121,
+    "down_cos": 0.102,
+    "z": {
+     "female": 0.7,
+     "male": -0.0,
+     "singular_verb": 0.2,
+     "plural_verb": -0.0,
+     "yes": 4.3,
+     "no": -0.0,
+     "blank": -0.7
+    }
+   }
+  ]
+ },
+ {
+  "concept": "singular_verb",
+  "parent": "L30N12726",
+  "parent_z": {
+   "female": -0.8,
+   "male": -0.9,
+   "singular_verb": 5.8,
+   "plural_verb": 4.5,
+   "yes": -1.7,
+   "no": -2.3,
+   "blank": -0.1
+  },
+  "copies": [
+   {
+    "neuron": "L30N12726",
+    "block": "old",
+    "gate_cos": 0.462,
+    "down_cos": 0.438,
+    "z": {
+     "female": -0.2,
+     "male": 0.2,
+     "singular_verb": 2.2,
+     "plural_verb": 2.7,
+     "yes": -1.3,
+     "no": -2.1,
+     "blank": 0.3
+    }
+   }
+  ]
+ },
+ {
+  "concept": "no",
+  "parent": "L30N13663",
+  "parent_z": {
+   "female": -0.1,
+   "male": 0.5,
+   "singular_verb": 0.2,
+   "plural_verb": 0.0,
+   "yes": 0.2,
+   "no": 11.4,
+   "blank": -0.7
+  },
+  "copies": [
+   {
+    "neuron": "L30N13663",
+    "block": "old",
+    "gate_cos": 0.23,
+    "down_cos": 0.132,
+    "z": {
+     "female": -0.5,
+     "male": 0.7,
+     "singular_verb": -0.0,
+     "plural_verb": -0.0,
+     "yes": -0.6,
+     "no": 2.5,
+     "blank": 0.8
+    }
+   }
+  ]
+ },
+ {
+  "concept": "blank",
+  "parent": "L30N13706",
+  "parent_z": {
+   "female": 0.2,
+   "male": -0.0,
+   "singular_verb": -0.3,
+   "plural_verb": 0.1,
+   "yes": 0.0,
+   "no": -0.7,
+   "blank": 6.4
+  },
+  "copies": [
+   {
+    "neuron": "L30N13706",
+    "block": "old",
+    "gate_cos": 0.206,
+    "down_cos": 0.118,
+    "z": {
+     "female": -0.1,
+     "male": 0.2,
+     "singular_verb": 1.1,
+     "plural_verb": 1.0,
+     "yes": 0.5,
+     "no": 1.3,
+     "blank": 0.8
+    }
+   }
+  ]
+ },
+ {
+  "concept": "no",
+  "parent": "L30N13958",
+  "parent_z": {
+   "female": 0.1,
+   "male": -0.1,
+   "singular_verb": 1.7,
+   "plural_verb": 0.6,
+   "yes": 0.5,
+   "no": 11.0,
+   "blank": 0.1
+  },
+  "copies": [
+   {
+    "neuron": "L30N13958",
+    "block": "old",
+    "gate_cos": 0.352,
+    "down_cos": 0.28,
+    "z": {
+     "female": 0.1,
+     "male": -0.3,
+     "singular_verb": -0.5,
+     "plural_verb": -0.4,
+     "yes": -1.9,
+     "no": 3.6,
+     "blank": -0.1
+    }
+   }
+  ]
+ },
+ {
+  "concept": "blank",
+  "parent": "L30N15380",
+  "parent_z": {
+   "female": -1.0,
+   "male": 0.3,
+   "singular_verb": -0.8,
+   "plural_verb": -0.1,
+   "yes": 0.4,
+   "no": 0.2,
+   "blank": 11.8
+  },
+  "copies": [
+   {
+    "neuron": "L30N15380",
+    "block": "old",
+    "gate_cos": 0.275,
+    "down_cos": 0.212,
+    "z": {
+     "female": -0.4,
+     "male": -0.4,
+     "singular_verb": -0.1,
+     "plural_verb": -0.5,
+     "yes": -0.8,
+     "no": -0.7,
+     "blank": 1.8
+    }
+   }
+  ]
+ },
+ {
+  "concept": "singular_verb",
+  "parent": "L30N16933",
+  "parent_z": {
+   "female": -1.0,
+   "male": -0.6,
+   "singular_verb": 6.4,
+   "plural_verb": 2.0,
+   "yes": -1.4,
+   "no": -0.7,
+   "blank": -0.7
+  },
+  "copies": [
+   {
+    "neuron": "L30N16933",
+    "block": "old",
+    "gate_cos": 0.253,
+    "down_cos": 0.177,
+    "z": {
+     "female": -0.2,
+     "male": 0.0,
+     "singular_verb": 0.9,
+     "plural_verb": -0.1,
+     "yes": -0.1,
+     "no": -0.2,
+     "blank": 0.2
+    }
+   }
+  ]
+ },
+ {
+  "concept": "male",
+  "parent": "L30N1263",
+  "parent_z": {
+   "female": 1.4,
+   "male": 9.1,
+   "singular_verb": 0.5,
+   "plural_verb": -0.5,
+   "yes": 0.1,
+   "no": 0.7,
+   "blank": -0.1
+  },
+  "copies": [
+   {
+    "neuron": "L54N1263",
+    "block": "old",
+    "gate_cos": 0.847,
+    "down_cos": 0.802,
+    "z": {
+     "female": 3.0,
+     "male": 11.2,
+     "singular_verb": -0.0,
+     "plural_verb": -0.2,
+     "yes": -0.3,
+     "no": -0.0,
+     "blank": -0.3
+    }
+   },
+   {
+    "neuron": "L54N18671",
+    "block": "new",
+    "gate_cos": 0.729,
+    "down_cos": 0.708,
+    "z": {
+     "female": 1.0,
+     "male": 5.7,
+     "singular_verb": 1.2,
+     "plural_verb": -1.8,
+     "yes": -0.7,
+     "no": -0.6,
+     "blank": -0.4
+    }
+   }
+  ]
+ },
+ {
+  "concept": "female",
+  "parent": "L30N2421",
+  "parent_z": {
+   "female": 14.8,
+   "male": -13.1,
+   "singular_verb": -1.0,
+   "plural_verb": 0.1,
+   "yes": -0.2,
+   "no": 0.5,
+   "blank": -0.1
+  },
+  "copies": [
+   {
+    "neuron": "L54N2421",
+    "block": "old",
+    "gate_cos": 0.75,
+    "down_cos": 0.769,
+    "z": {
+     "female": 12.4,
+     "male": -12.4,
+     "singular_verb": -1.0,
+     "plural_verb": 0.2,
+     "yes": 0.5,
+     "no": 0.6,
+     "blank": 0.1
+    }
+   },
+   {
+    "neuron": "L54N19829",
+    "block": "new",
+    "gate_cos": 0.659,
+    "down_cos": 0.696,
+    "z": {
+     "female": 14.7,
+     "male": -10.3,
+     "singular_verb": -0.6,
+     "plural_verb": -0.8,
+     "yes": -0.6,
+     "no": -0.3,
+     "blank": -1.1
+    }
+   }
+  ]
+ },
+ {
+  "concept": "blank",
+  "parent": "L30N2528",
+  "parent_z": {
+   "female": 0.1,
+   "male": 0.2,
+   "singular_verb": -0.4,
+   "plural_verb": 0.5,
+   "yes": -0.2,
+   "no": -0.5,
+   "blank": 9.9
+  },
+  "copies": [
+   {
+    "neuron": "L54N2528",
+    "block": "old",
+    "gate_cos": 0.833,
+    "down_cos": 0.82,
+    "z": {
+     "female": -0.2,
+     "male": -0.4,
+     "singular_verb": -0.7,
+     "plural_verb": 0.1,
+     "yes": -0.4,
+     "no": -1.1,
+     "blank": 7.5
+    }
+   },
+   {
+    "neuron": "L54N19936",
+    "block": "new",
+    "gate_cos": 0.678,
+    "down_cos": 0.665,
+    "z": {
+     "female": -0.8,
+     "male": -0.5,
+     "singular_verb": -1.3,
+     "plural_verb": -0.3,
+     "yes": -0.8,
+     "no": -1.9,
+     "blank": 3.2
+    }
+   }
+  ]
+ },
+ {
+  "concept": "blank",
+  "parent": "L30N3018",
+  "parent_z": {
+   "female": 0.4,
+   "male": 1.5,
+   "singular_verb": 0.7,
+   "plural_verb": 1.3,
+   "yes": 0.9,
+   "no": -0.2,
+   "blank": 8.5
+  },
+  "copies": [
+   {
+    "neuron": "L54N3018",
+    "block": "old",
+    "gate_cos": 0.72,
+    "down_cos": 0.694,
+    "z": {
+     "female": -0.3,
+     "male": 0.5,
+     "singular_verb": -0.0,
+     "plural_verb": 0.5,
+     "yes": 0.8,
+     "no": 0.2,
+     "blank": 3.3
+    }
+   },
+   {
+    "neuron": "L54N20426",
+    "block": "new",
+    "gate_cos": 0.686,
+    "down_cos": 0.673,
+    "z": {
+     "female": 0.2,
+     "male": 0.6,
+     "singular_verb": 0.4,
+     "plural_verb": 1.9,
+     "yes": 0.5,
+     "no": -0.1,
+     "blank": 7.2
+    }
+   }
+  ]
+ },
+ {
+  "concept": "female",
+  "parent": "L30N6971",
+  "parent_z": {
+   "female": 12.2,
+   "male": -3.3,
+   "singular_verb": -1.1,
+   "plural_verb": -0.0,
+   "yes": 0.5,
+   "no": 0.9,
+   "blank": 0.4
+  },
+  "copies": [
+   {
+    "neuron": "L54N6971",
+    "block": "old",
+    "gate_cos": 0.76,
+    "down_cos": 0.706,
+    "z": {
+     "female": 7.8,
+     "male": -3.5,
+     "singular_verb": -0.4,
+     "plural_verb": -0.2,
+     "yes": 0.9,
+     "no": 1.5,
+     "blank": -0.2
+    }
+   },
+   {
+    "neuron": "L54N24379",
+    "block": "new",
+    "gate_cos": 0.683,
+    "down_cos": 0.662,
+    "z": {
+     "female": 12.2,
+     "male": -1.0,
+     "singular_verb": -1.3,
+     "plural_verb": 0.5,
+     "yes": 0.4,
+     "no": -1.0,
+     "blank": 0.7
+    }
+   }
+  ]
+ },
+ {
+  "concept": "singular_verb",
+  "parent": "L30N7023",
+  "parent_z": {
+   "female": -0.5,
+   "male": -0.2,
+   "singular_verb": 5.7,
+   "plural_verb": 3.9,
+   "yes": -1.4,
+   "no": -1.0,
+   "blank": -0.4
+  },
+  "copies": [
+   {
+    "neuron": "L54N7023",
+    "block": "old",
+    "gate_cos": 0.725,
+    "down_cos": 0.651,
+    "z": {
+     "female": 0.5,
+     "male": 0.5,
+     "singular_verb": 5.5,
+     "plural_verb": 4.7,
+     "yes": -0.4,
+     "no": 0.3,
+     "blank": 0.2
+    }
+   },
+   {
+    "neuron": "L54N24431",
+    "block": "new",
+    "gate_cos": 0.567,
+    "down_cos": 0.522,
+    "z": {
+     "female": -0.7,
+     "male": -0.6,
+     "singular_verb": 2.9,
+     "plural_verb": 2.1,
+     "yes": -0.3,
+     "no": -1.0,
+     "blank": -1.1
+    }
+   }
+  ]
+ },
+ {
+  "concept": "no",
+  "parent": "L30N7376",
+  "parent_z": {
+   "female": 0.7,
+   "male": -0.3,
+   "singular_verb": 0.0,
+   "plural_verb": -0.2,
+   "yes": 0.3,
+   "no": 9.4,
+   "blank": -0.3
+  },
+  "copies": [
+   {
+    "neuron": "L54N7376",
+    "block": "old",
+    "gate_cos": 0.644,
+    "down_cos": 0.645,
+    "z": {
+     "female": 0.2,
+     "male": 0.4,
+     "singular_verb": 0.1,
+     "plural_verb": -0.1,
+     "yes": 1.8,
+     "no": 10.8,
+     "blank": -0.0
+    }
+   },
+   {
+    "neuron": "L54N24784",
+    "block": "new",
+    "gate_cos": 0.575,
+    "down_cos": 0.582,
+    "z": {
+     "female": 1.1,
+     "male": -0.0,
+     "singular_verb": 0.5,
+     "plural_verb": 0.5,
+     "yes": -1.0,
+     "no": 6.8,
+     "blank": 0.7
+    }
+   }
+  ]
+ },
+ {
+  "concept": "singular_verb",
+  "parent": "L30N7606",
+  "parent_z": {
+   "female": 0.5,
+   "male": 0.3,
+   "singular_verb": 5.8,
+   "plural_verb": -11.6,
+   "yes": -0.1,
+   "no": -0.1,
+   "blank": 0.2
+  },
+  "copies": [
+   {
+    "neuron": "L54N7606",
+    "block": "old",
+    "gate_cos": 0.768,
+    "down_cos": 0.762,
+    "z": {
+     "female": 0.6,
+     "male": -0.3,
+     "singular_verb": 4.4,
+     "plural_verb": -10.8,
+     "yes": -0.5,
+     "no": -0.2,
+     "blank": -0.7
+    }
+   },
+   {
+    "neuron": "L54N25014",
+    "block": "new",
+    "gate_cos": 0.54,
+    "down_cos": 0.517,
+    "z": {
+     "female": -0.1,
+     "male": 0.1,
+     "singular_verb": 2.5,
+     "plural_verb": -7.9,
+     "yes": -0.2,
+     "no": -0.4,
+     "blank": -0.2
+    }
+   }
+  ]
+ },
+ {
+  "concept": "plural_verb",
+  "parent": "L30N7971",
+  "parent_z": {
+   "female": 0.2,
+   "male": -0.0,
+   "singular_verb": 6.6,
+   "plural_verb": 6.4,
+   "yes": -2.2,
+   "no": -0.1,
+   "blank": -0.1
+  },
+  "copies": [
+   {
+    "neuron": "L54N7971",
+    "block": "old",
+    "gate_cos": 0.684,
+    "down_cos": 0.658,
+    "z": {
+     "female": 0.4,
+     "male": -0.3,
+     "singular_verb": 6.1,
+     "plural_verb": 5.6,
+     "yes": -0.1,
+     "no": 0.1,
+     "blank": -0.3
+    }
+   },
+   {
+    "neuron": "L54N25379",
+    "block": "new",
+    "gate_cos": 0.652,
+    "down_cos": 0.641,
+    "z": {
+     "female": 0.3,
+     "male": -0.6,
+     "singular_verb": 5.0,
+     "plural_verb": 4.2,
+     "yes": -2.6,
+     "no": -0.3,
+     "blank": 0.3
+    }
+   }
+  ]
+ },
+ {
+  "concept": "singular_verb",
+  "parent": "L30N7971",
+  "parent_z": {
+   "female": 0.2,
+   "male": -0.0,
+   "singular_verb": 6.6,
+   "plural_verb": 6.4,
+   "yes": -2.2,
+   "no": -0.1,
+   "blank": -0.1
+  },
+  "copies": [
+   {
+    "neuron": "L54N7971",
+    "block": "old",
+    "gate_cos": 0.684,
+    "down_cos": 0.658,
+    "z": {
+     "female": 0.4,
+     "male": -0.3,
+     "singular_verb": 6.1,
+     "plural_verb": 5.6,
+     "yes": -0.1,
+     "no": 0.1,
+     "blank": -0.3
+    }
+   },
+   {
+    "neuron": "L54N25379",
+    "block": "new",
+    "gate_cos": 0.652,
+    "down_cos": 0.641,
+    "z": {
+     "female": 0.3,
+     "male": -0.6,
+     "singular_verb": 5.0,
+     "plural_verb": 4.2,
+     "yes": -2.6,
+     "no": -0.3,
+     "blank": 0.3
+    }
+   }
+  ]
+ },
+ {
+  "concept": "no",
+  "parent": "L30N10126",
+  "parent_z": {
+   "female": -0.6,
+   "male": -0.2,
+   "singular_verb": 0.0,
+   "plural_verb": 0.2,
+   "yes": -1.7,
+   "no": 16.4,
+   "blank": -0.7
+  },
+  "copies": [
+   {
+    "neuron": "L54N10126",
+    "block": "old",
+    "gate_cos": 0.775,
+    "down_cos": 0.779,
+    "z": {
+     "female": -0.5,
+     "male": 0.1,
+     "singular_verb": -0.2,
+     "plural_verb": 0.2,
+     "yes": -0.6,
+     "no": 16.4,
+     "blank": -0.4
+    }
+   }
+  ]
+ },
+ {
+  "concept": "yes",
+  "parent": "L30N10926",
+  "parent_z": {
+   "female": 0.4,
+   "male": 0.1,
+   "singular_verb": -0.1,
+   "plural_verb": -0.2,
+   "yes": 25.0,
+   "no": 5.9,
+   "blank": 0.1
+  },
+  "copies": [
+   {
+    "neuron": "L54N10926",
+    "block": "old",
+    "gate_cos": 0.896,
+    "down_cos": 0.86,
+    "z": {
+     "female": 0.7,
+     "male": 0.7,
+     "singular_verb": 0.6,
+     "plural_verb": 0.2,
+     "yes": 24.5,
+     "no": 7.3,
+     "blank": 0.5
+    }
+   }
+  ]
+ },
+ {
+  "concept": "yes",
+  "parent": "L30N11233",
+  "parent_z": {
+   "female": -0.4,
+   "male": 0.1,
+   "singular_verb": 0.7,
+   "plural_verb": 0.8,
+   "yes": 11.1,
+   "no": -0.9,
+   "blank": 0.3
+  },
+  "copies": [
+   {
+    "neuron": "L54N11233",
+    "block": "old",
+    "gate_cos": 0.909,
+    "down_cos": 0.898,
+    "z": {
+     "female": -0.1,
+     "male": -0.1,
+     "singular_verb": 0.4,
+     "plural_verb": 0.8,
+     "yes": 9.9,
+     "no": -0.3,
+     "blank": 0.8
+    }
+   }
+  ]
+ },
+ {
+  "concept": "yes",
+  "parent": "L30N12474",
+  "parent_z": {
+   "female": -0.2,
+   "male": -0.6,
+   "singular_verb": 0.4,
+   "plural_verb": 0.2,
+   "yes": 30.4,
+   "no": 0.8,
+   "blank": -0.6
+  },
+  "copies": [
+   {
+    "neuron": "L54N12474",
+    "block": "old",
+    "gate_cos": 0.691,
+    "down_cos": 0.76,
+    "z": {
+     "female": 0.2,
+     "male": 0.2,
+     "singular_verb": 1.6,
+     "plural_verb": 1.0,
+     "yes": 30.8,
+     "no": 0.2,
+     "blank": -0.1
+    }
+   }
+  ]
+ },
+ {
+  "concept": "singular_verb",
+  "parent": "L30N12726",
+  "parent_z": {
+   "female": -0.8,
+   "male": -0.9,
+   "singular_verb": 5.8,
+   "plural_verb": 4.5,
+   "yes": -1.7,
+   "no": -2.3,
+   "blank": -0.1
+  },
+  "copies": [
+   {
+    "neuron": "L54N12726",
+    "block": "old",
+    "gate_cos": 0.912,
+    "down_cos": 0.89,
+    "z": {
+     "female": -0.2,
+     "male": -0.5,
+     "singular_verb": 5.8,
+     "plural_verb": 4.6,
+     "yes": 0.3,
+     "no": -1.7,
+     "blank": 0.1
+    }
+   }
+  ]
+ },
+ {
+  "concept": "no",
+  "parent": "L30N13663",
+  "parent_z": {
+   "female": -0.1,
+   "male": 0.5,
+   "singular_verb": 0.2,
+   "plural_verb": 0.0,
+   "yes": 0.2,
+   "no": 11.4,
+   "blank": -0.7
+  },
+  "copies": [
+   {
+    "neuron": "L54N13663",
+    "block": "old",
+    "gate_cos": 0.8,
+    "down_cos": 0.805,
+    "z": {
+     "female": 0.5,
+     "male": 0.2,
+     "singular_verb": 0.9,
+     "plural_verb": 0.5,
+     "yes": -0.2,
+     "no": 12.2,
+     "blank": -0.7
+    }
+   }
+  ]
+ },
+ {
+  "concept": "blank",
+  "parent": "L30N13706",
+  "parent_z": {
+   "female": 0.2,
+   "male": -0.0,
+   "singular_verb": -0.3,
+   "plural_verb": 0.1,
+   "yes": 0.0,
+   "no": -0.7,
+   "blank": 6.4
+  },
+  "copies": [
+   {
+    "neuron": "L54N13706",
+    "block": "old",
+    "gate_cos": 0.798,
+    "down_cos": 0.833,
+    "z": {
+     "female": 0.3,
+     "male": 0.0,
+     "singular_verb": 0.4,
+     "plural_verb": 0.5,
+     "yes": 0.6,
+     "no": -0.2,
+     "blank": 6.0
+    }
+   }
+  ]
+ },
+ {
+  "concept": "no",
+  "parent": "L30N13958",
+  "parent_z": {
+   "female": 0.1,
+   "male": -0.1,
+   "singular_verb": 1.7,
+   "plural_verb": 0.6,
+   "yes": 0.5,
+   "no": 11.0,
+   "blank": 0.1
+  },
+  "copies": [
+   {
+    "neuron": "L54N13958",
+    "block": "old",
+    "gate_cos": 0.889,
+    "down_cos": 0.887,
+    "z": {
+     "female": 0.2,
+     "male": -0.1,
+     "singular_verb": 2.1,
+     "plural_verb": 0.9,
+     "yes": -0.2,
+     "no": 10.2,
+     "blank": 0.5
+    }
+   }
+  ]
+ },
+ {
+  "concept": "blank",
+  "parent": "L30N15380",
+  "parent_z": {
+   "female": -1.0,
+   "male": 0.3,
+   "singular_verb": -0.8,
+   "plural_verb": -0.1,
+   "yes": 0.4,
+   "no": 0.2,
+   "blank": 11.8
+  },
+  "copies": [
+   {
+    "neuron": "L54N15380",
+    "block": "old",
+    "gate_cos": 0.808,
+    "down_cos": 0.839,
+    "z": {
+     "female": 0.1,
+     "male": 0.6,
+     "singular_verb": 0.5,
+     "plural_verb": 0.6,
+     "yes": 0.9,
+     "no": 0.0,
+     "blank": 9.5
+    }
+   },
+   {
+    "neuron": "L54N20426",
+    "block": "new",
+    "gate_cos": 0.236,
+    "down_cos": 0.252,
+    "z": {
+     "female": 0.2,
+     "male": 0.6,
+     "singular_verb": 0.4,
+     "plural_verb": 1.9,
+     "yes": 0.5,
+     "no": -0.1,
+     "blank": 7.2
+    }
+   }
+  ]
+ },
+ {
+  "concept": "singular_verb",
+  "parent": "L30N16933",
+  "parent_z": {
+   "female": -1.0,
+   "male": -0.6,
+   "singular_verb": 6.4,
+   "plural_verb": 2.0,
+   "yes": -1.4,
+   "no": -0.7,
+   "blank": -0.7
+  },
+  "copies": [
+   {
+    "neuron": "L54N16933",
+    "block": "old",
+    "gate_cos": 0.782,
+    "down_cos": 0.787,
+    "z": {
+     "female": -0.4,
+     "male": 0.2,
+     "singular_verb": 6.9,
+     "plural_verb": 3.0,
+     "yes": -0.4,
+     "no": -0.2,
+     "blank": -0.1
+    }
+   }
+  ]
+ },
+ {
+  "concept": "no",
+  "parent": "L31N1815",
+  "parent_z": {
+   "female": 1.0,
+   "male": -0.3,
+   "singular_verb": 0.5,
+   "plural_verb": 0.2,
+   "yes": -0.9,
+   "no": 14.4,
+   "blank": -0.1
+  },
+  "copies": [
+   {
+    "neuron": "L31N1815",
+    "block": "old",
+    "gate_cos": 0.16,
+    "down_cos": 0.107,
+    "z": {
+     "female": 0.7,
+     "male": 0.3,
+     "singular_verb": 0.4,
+     "plural_verb": 0.9,
+     "yes": 0.0,
+     "no": 2.3,
+     "blank": 0.2
+    }
+   }
+  ]
+ },
+ {
+  "concept": "no",
+  "parent": "L31N3175",
+  "parent_z": {
+   "female": 0.6,
+   "male": 0.1,
+   "singular_verb": -0.5,
+   "plural_verb": -0.2,
+   "yes": 2.0,
+   "no": 28.3,
+   "blank": -0.9
+  },
+  "copies": [
+   {
+    "neuron": "L31N3175",
+    "block": "old",
+    "gate_cos": 0.126,
+    "down_cos": 0.095,
+    "z": {
+     "female": 1.1,
+     "male": 0.4,
+     "singular_verb": 0.6,
+     "plural_verb": 0.7,
+     "yes": 0.7,
+     "no": 3.0,
+     "blank": 0.1
+    }
+   }
+  ]
+ },
+ {
+  "concept": "plural_verb",
+  "parent": "L31N7117",
+  "parent_z": {
+   "female": 0.5,
+   "male": -0.6,
+   "singular_verb": 0.1,
+   "plural_verb": 7.1,
+   "yes": -2.1,
+   "no": -1.3,
+   "blank": -0.5
+  },
+  "copies": [
+   {
+    "neuron": "L31N7117",
+    "block": "old",
+    "gate_cos": 0.225,
+    "down_cos": 0.127,
+    "z": {
+     "female": 0.8,
+     "male": 0.9,
+     "singular_verb": 1.4,
+     "plural_verb": 3.1,
+     "yes": 1.3,
+     "no": -0.1,
+     "blank": -0.5
+    }
+   }
+  ]
+ },
+ {
+  "concept": "plural_verb",
+  "parent": "L31N7214",
+  "parent_z": {
+   "female": -0.4,
+   "male": -0.0,
+   "singular_verb": -7.8,
+   "plural_verb": 11.1,
+   "yes": -0.7,
+   "no": -0.5,
+   "blank": -0.3
+  },
+  "copies": [
+   {
+    "neuron": "L31N7214",
+    "block": "old",
+    "gate_cos": 0.177,
+    "down_cos": 0.058,
+    "z": {
+     "female": 0.2,
+     "male": 0.2,
+     "singular_verb": 0.1,
+     "plural_verb": 1.4,
+     "yes": -0.1,
+     "no": -0.6,
+     "blank": -0.5
+    }
+   }
+  ]
+ },
+ {
+  "concept": "blank",
+  "parent": "L31N7752",
+  "parent_z": {
+   "female": 0.3,
+   "male": 1.3,
+   "singular_verb": -0.4,
+   "plural_verb": 0.0,
+   "yes": 0.1,
+   "no": -0.2,
+   "blank": 6.4
+  },
+  "copies": [
+   {
+    "neuron": "L31N7752",
+    "block": "old",
+    "gate_cos": 0.065,
+    "down_cos": 0.112,
+    "z": {
+     "female": -0.6,
+     "male": -0.7,
+     "singular_verb": -0.7,
+     "plural_verb": -0.8,
+     "yes": -0.6,
+     "no": 0.3,
+     "blank": -0.2
+    }
+   }
+  ]
+ },
+ {
+  "concept": "plural_verb",
+  "parent": "L31N7963",
+  "parent_z": {
+   "female": 0.4,
+   "male": 0.1,
+   "singular_verb": 8.5,
+   "plural_verb": 6.8,
+   "yes": 1.0,
+   "no": -0.1,
+   "blank": 0.9
+  },
+  "copies": [
+   {
+    "neuron": "L31N7963",
+    "block": "old",
+    "gate_cos": 0.123,
+    "down_cos": 0.197,
+    "z": {
+     "female": -0.1,
+     "male": -0.7,
+     "singular_verb": 0.7,
+     "plural_verb": 1.0,
+     "yes": 0.2,
+     "no": -1.6,
+     "blank": 0.4
+    }
+   },
+   {
+    "neuron": "L31N25371",
+    "block": "new",
+    "gate_cos": 0.258,
+    "down_cos": 0.093,
+    "z": {
+     "female": -0.2,
+     "male": 0.3,
+     "singular_verb": 1.1,
+     "plural_verb": 1.3,
+     "yes": 1.2,
+     "no": 1.0,
+     "blank": 0.4
+    }
+   }
+  ]
+ },
+ {
+  "concept": "singular_verb",
+  "parent": "L31N7963",
+  "parent_z": {
+   "female": 0.4,
+   "male": 0.1,
+   "singular_verb": 8.5,
+   "plural_verb": 6.8,
+   "yes": 1.0,
+   "no": -0.1,
+   "blank": 0.9
+  },
+  "copies": [
+   {
+    "neuron": "L31N7963",
+    "block": "old",
+    "gate_cos": 0.123,
+    "down_cos": 0.197,
+    "z": {
+     "female": -0.1,
+     "male": -0.7,
+     "singular_verb": 0.7,
+     "plural_verb": 1.0,
+     "yes": 0.2,
+     "no": -1.6,
+     "blank": 0.4
+    }
+   },
+   {
+    "neuron": "L31N25371",
+    "block": "new",
+    "gate_cos": 0.258,
+    "down_cos": 0.093,
+    "z": {
+     "female": -0.2,
+     "male": 0.3,
+     "singular_verb": 1.1,
+     "plural_verb": 1.3,
+     "yes": 1.2,
+     "no": 1.0,
+     "blank": 0.4
+    }
+   }
+  ]
+ },
+ {
+  "concept": "no",
+  "parent": "L31N8329",
+  "parent_z": {
+   "female": 0.3,
+   "male": -0.2,
+   "singular_verb": 1.4,
+   "plural_verb": 1.2,
+   "yes": -1.4,
+   "no": 8.4,
+   "blank": 0.2
+  },
+  "copies": [
+   {
+    "neuron": "L31N8329",
+    "block": "old",
+    "gate_cos": 0.169,
+    "down_cos": 0.096,
+    "z": {
+     "female": 0.7,
+     "male": 0.2,
+     "singular_verb": -0.1,
+     "plural_verb": -0.0,
+     "yes": -0.1,
+     "no": 0.4,
+     "blank": 0.3
+    }
+   }
+  ]
+ },
+ {
+  "concept": "female",
+  "parent": "L31N10892",
+  "parent_z": {
+   "female": 11.4,
+   "male": -5.6,
+   "singular_verb": -0.5,
+   "plural_verb": -0.4,
+   "yes": 0.1,
+   "no": -0.4,
+   "blank": -0.3
+  },
+  "copies": [
+   {
+    "neuron": "L31N10892",
+    "block": "old",
+    "gate_cos": 0.249,
+    "down_cos": 0.1,
+    "z": {
+     "female": 0.7,
+     "male": 0.3,
+     "singular_verb": 0.4,
+     "plural_verb": 0.4,
+     "yes": 1.0,
+     "no": -0.0,
+     "blank": -0.1
+    }
+   }
+  ]
+ },
+ {
+  "concept": "female",
+  "parent": "L31N11181",
+  "parent_z": {
+   "female": 17.0,
+   "male": -9.3,
+   "singular_verb": -0.2,
+   "plural_verb": -0.9,
+   "yes": 0.1,
+   "no": 0.3,
+   "blank": -0.8
+  },
+  "copies": [
+   {
+    "neuron": "L31N11181",
+    "block": "old",
+    "gate_cos": 0.273,
+    "down_cos": 0.113,
+    "z": {
+     "female": 1.4,
+     "male": -0.6,
+     "singular_verb": -1.1,
+     "plural_verb": -2.0,
+     "yes": 0.8,
+     "no": -0.5,
+     "blank": -0.0
+    }
+   }
+  ]
+ },
+ {
+  "concept": "male",
+  "parent": "L31N11650",
+  "parent_z": {
+   "female": -16.3,
+   "male": 14.1,
+   "singular_verb": 0.2,
+   "plural_verb": -0.2,
+   "yes": -0.7,
+   "no": -1.0,
+   "blank": -0.0
+  },
+  "copies": [
+   {
+    "neuron": "L31N11650",
+    "block": "old",
+    "gate_cos": 0.141,
+    "down_cos": 0.13,
+    "z": {
+     "female": -2.4,
+     "male": 2.2,
+     "singular_verb": -0.5,
+     "plural_verb": -0.2,
+     "yes": -1.6,
+     "no": -0.3,
+     "blank": 0.4
+    }
+   }
+  ]
+ },
+ {
+  "concept": "singular_verb",
+  "parent": "L31N11953",
+  "parent_z": {
+   "female": 0.4,
+   "male": 0.0,
+   "singular_verb": 6.7,
+   "plural_verb": 3.1,
+   "yes": 0.6,
+   "no": -0.1,
+   "blank": -0.0
+  },
+  "copies": [
+   {
+    "neuron": "L31N11953",
+    "block": "old",
+    "gate_cos": 0.211,
+    "down_cos": 0.098,
+    "z": {
+     "female": -0.3,
+     "male": -0.4,
+     "singular_verb": 1.6,
+     "plural_verb": 0.8,
+     "yes": -0.5,
+     "no": -0.6,
+     "blank": -0.5
+    }
+   }
+  ]
+ },
+ {
+  "concept": "yes",
+  "parent": "L31N13210",
+  "parent_z": {
+   "female": -0.6,
+   "male": 0.1,
+   "singular_verb": 0.7,
+   "plural_verb": 0.7,
+   "yes": 36.5,
+   "no": 5.0,
+   "blank": -0.1
+  },
+  "copies": [
+   {
+    "neuron": "L31N13210",
+    "block": "old",
+    "gate_cos": 0.17,
+    "down_cos": 0.054,
+    "z": {
+     "female": 0.4,
+     "male": -0.2,
+     "singular_verb": -0.2,
+     "plural_verb": 0.3,
+     "yes": 3.1,
+     "no": 1.2,
+     "blank": -0.6
+    }
+   }
+  ]
+ },
+ {
+  "concept": "no",
+  "parent": "L31N14712",
+  "parent_z": {
+   "female": 0.4,
+   "male": -0.2,
+   "singular_verb": -0.2,
+   "plural_verb": -0.0,
+   "yes": -0.1,
+   "no": 10.4,
+   "blank": -1.0
+  },
+  "copies": [
+   {
+    "neuron": "L31N14712",
+    "block": "old",
+    "gate_cos": 0.169,
+    "down_cos": 0.105,
+    "z": {
+     "female": -0.1,
+     "male": -1.1,
+     "singular_verb": -0.4,
+     "plural_verb": 0.3,
+     "yes": -0.7,
+     "no": 0.2,
+     "blank": 0.5
+    }
+   }
+  ]
+ },
+ {
+  "concept": "plural_verb",
+  "parent": "L31N14818",
+  "parent_z": {
+   "female": -0.8,
+   "male": -1.1,
+   "singular_verb": 8.9,
+   "plural_verb": 9.6,
+   "yes": -1.4,
+   "no": -0.3,
+   "blank": -0.2
+  },
+  "copies": [
+   {
+    "neuron": "L31N14818",
+    "block": "old",
+    "gate_cos": 0.184,
+    "down_cos": 0.087,
+    "z": {
+     "female": -0.5,
+     "male": -1.4,
+     "singular_verb": 0.1,
+     "plural_verb": 0.7,
+     "yes": -0.2,
+     "no": -0.6,
+     "blank": -0.7
+    }
+   }
+  ]
+ },
+ {
+  "concept": "singular_verb",
+  "parent": "L31N14818",
+  "parent_z": {
+   "female": -0.8,
+   "male": -1.1,
+   "singular_verb": 8.9,
+   "plural_verb": 9.6,
+   "yes": -1.4,
+   "no": -0.3,
+   "blank": -0.2
+  },
+  "copies": [
+   {
+    "neuron": "L31N14818",
+    "block": "old",
+    "gate_cos": 0.184,
+    "down_cos": 0.087,
+    "z": {
+     "female": -0.5,
+     "male": -1.4,
+     "singular_verb": 0.1,
+     "plural_verb": 0.7,
+     "yes": -0.2,
+     "no": -0.6,
+     "blank": -0.7
+    }
+   }
+  ]
+ },
+ {
+  "concept": "blank",
+  "parent": "L31N15024",
+  "parent_z": {
+   "female": 0.1,
+   "male": 0.6,
+   "singular_verb": 0.1,
+   "plural_verb": -0.0,
+   "yes": 0.9,
+   "no": 0.1,
+   "blank": 6.8
+  },
+  "copies": [
+   {
+    "neuron": "L31N15024",
+    "block": "old",
+    "gate_cos": 0.339,
+    "down_cos": 0.194,
+    "z": {
+     "female": -0.2,
+     "male": -0.6,
+     "singular_verb": -0.5,
+     "plural_verb": -0.5,
+     "yes": -0.4,
+     "no": -1.0,
+     "blank": 0.2
+    }
+   }
+  ]
+ },
+ {
+  "concept": "singular_verb",
+  "parent": "L31N15445",
+  "parent_z": {
+   "female": 0.9,
+   "male": 0.1,
+   "singular_verb": 5.4,
+   "plural_verb": -8.2,
+   "yes": 2.2,
+   "no": -0.2,
+   "blank": 0.8
+  },
+  "copies": [
+   {
+    "neuron": "L31N15445",
+    "block": "old",
+    "gate_cos": 0.204,
+    "down_cos": 0.047,
+    "z": {
+     "female": 2.5,
+     "male": -0.1,
+     "singular_verb": 0.3,
+     "plural_verb": 0.2,
+     "yes": 1.8,
+     "no": 1.1,
+     "blank": 0.1
+    }
+   }
+  ]
+ },
+ {
+  "concept": "plural_verb",
+  "parent": "L31N16013",
+  "parent_z": {
+   "female": 0.3,
+   "male": 0.5,
+   "singular_verb": -2.5,
+   "plural_verb": 8.6,
+   "yes": -0.2,
+   "no": 0.1,
+   "blank": 0.7
+  },
+  "copies": [
+   {
+    "neuron": "L31N16013",
+    "block": "old",
+    "gate_cos": 0.074,
+    "down_cos": 0.077,
+    "z": {
+     "female": 0.3,
+     "male": 0.4,
+     "singular_verb": -1.2,
+     "plural_verb": 1.3,
+     "yes": 0.6,
+     "no": 0.1,
+     "blank": 0.4
+    }
+   }
+  ]
+ },
+ {
+  "concept": "no",
+  "parent": "L31N17033",
+  "parent_z": {
+   "female": -0.1,
+   "male": -0.3,
+   "singular_verb": 0.1,
+   "plural_verb": -0.6,
+   "yes": -1.3,
+   "no": 15.0,
+   "blank": -1.1
+  },
+  "copies": [
+   {
+    "neuron": "L31N17033",
+    "block": "old",
+    "gate_cos": 0.267,
+    "down_cos": 0.142,
+    "z": {
+     "female": -0.5,
+     "male": -0.2,
+     "singular_verb": -0.7,
+     "plural_verb": -0.4,
+     "yes": -2.2,
+     "no": 2.6,
+     "blank": 0.8
+    }
+   }
+  ]
+ },
+ {
+  "concept": "no",
+  "parent": "L31N1815",
+  "parent_z": {
+   "female": 1.0,
+   "male": -0.3,
+   "singular_verb": 0.5,
+   "plural_verb": 0.2,
+   "yes": -0.9,
+   "no": 14.4,
+   "blank": -0.1
+  },
+  "copies": [
+   {
+    "neuron": "L55N1815",
+    "block": "old",
+    "gate_cos": 0.661,
+    "down_cos": 0.686,
+    "z": {
+     "female": -0.2,
+     "male": -0.4,
+     "singular_verb": -0.0,
+     "plural_verb": -0.4,
+     "yes": -1.2,
+     "no": 14.8,
+     "blank": -0.1
+    }
+   },
+   {
+    "neuron": "L55N19223",
+    "block": "new",
+    "gate_cos": 0.611,
+    "down_cos": 0.599,
+    "z": {
+     "female": 0.8,
+     "male": -0.0,
+     "singular_verb": 0.7,
+     "plural_verb": -0.1,
+     "yes": 0.0,
+     "no": 12.1,
+     "blank": 0.3
+    }
+   }
+  ]
+ },
+ {
+  "concept": "no",
+  "parent": "L31N3175",
+  "parent_z": {
+   "female": 0.6,
+   "male": 0.1,
+   "singular_verb": -0.5,
+   "plural_verb": -0.2,
+   "yes": 2.0,
+   "no": 28.3,
+   "blank": -0.9
+  },
+  "copies": [
+   {
+    "neuron": "L55N3175",
+    "block": "old",
+    "gate_cos": 0.743,
+    "down_cos": 0.761,
+    "z": {
+     "female": 0.2,
+     "male": -0.1,
+     "singular_verb": -0.7,
+     "plural_verb": -0.5,
+     "yes": 1.4,
+     "no": 24.2,
+     "blank": -0.1
+    }
+   },
+   {
+    "neuron": "L55N20583",
+    "block": "new",
+    "gate_cos": 0.62,
+    "down_cos": 0.634,
+    "z": {
+     "female": -0.2,
+     "male": 0.2,
+     "singular_verb": 0.5,
+     "plural_verb": 0.2,
+     "yes": 1.5,
+     "no": 24.1,
+     "blank": -0.2
+    }
+   }
+  ]
+ },
+ {
+  "concept": "plural_verb",
+  "parent": "L31N7117",
+  "parent_z": {
+   "female": 0.5,
+   "male": -0.6,
+   "singular_verb": 0.1,
+   "plural_verb": 7.1,
+   "yes": -2.1,
+   "no": -1.3,
+   "blank": -0.5
+  },
+  "copies": [
+   {
+    "neuron": "L55N7117",
+    "block": "old",
+    "gate_cos": 0.703,
+    "down_cos": 0.694,
+    "z": {
+     "female": -0.0,
+     "male": -1.0,
+     "singular_verb": -0.3,
+     "plural_verb": 6.6,
+     "yes": 0.2,
+     "no": -0.9,
+     "blank": -0.1
+    }
+   },
+   {
+    "neuron": "L55N24525",
+    "block": "new",
+    "gate_cos": 0.589,
+    "down_cos": 0.626,
+    "z": {
+     "female": 0.7,
+     "male": -0.5,
+     "singular_verb": 0.2,
+     "plural_verb": 5.7,
+     "yes": -1.9,
+     "no": 0.2,
+     "blank": 0.4
+    }
+   }
+  ]
+ },
+ {
+  "concept": "plural_verb",
+  "parent": "L31N7214",
+  "parent_z": {
+   "female": -0.4,
+   "male": -0.0,
+   "singular_verb": -7.8,
+   "plural_verb": 11.1,
+   "yes": -0.7,
+   "no": -0.5,
+   "blank": -0.3
+  },
+  "copies": [
+   {
+    "neuron": "L55N7214",
+    "block": "old",
+    "gate_cos": 0.815,
+    "down_cos": 0.807,
+    "z": {
+     "female": -0.4,
+     "male": 0.3,
+     "singular_verb": -6.4,
+     "plural_verb": 9.5,
+     "yes": -0.5,
+     "no": 0.0,
+     "blank": -0.3
+    }
+   },
+   {
+    "neuron": "L55N24622",
+    "block": "new",
+    "gate_cos": 0.698,
+    "down_cos": 0.662,
+    "z": {
+     "female": -1.0,
+     "male": -0.7,
+     "singular_verb": -5.5,
+     "plural_verb": 9.1,
+     "yes": -0.3,
+     "no": -1.5,
+     "blank": -0.7
+    }
+   }
+  ]
+ },
+ {
+  "concept": "blank",
+  "parent": "L31N7752",
+  "parent_z": {
+   "female": 0.3,
+   "male": 1.3,
+   "singular_verb": -0.4,
+   "plural_verb": 0.0,
+   "yes": 0.1,
+   "no": -0.2,
+   "blank": 6.4
+  },
+  "copies": [
+   {
+    "neuron": "L55N7752",
+    "block": "old",
+    "gate_cos": 0.627,
+    "down_cos": 0.664,
+    "z": {
+     "female": 0.6,
+     "male": 1.0,
+     "singular_verb": 0.7,
+     "plural_verb": 0.2,
+     "yes": -0.5,
+     "no": -0.1,
+     "blank": 3.3
+    }
+   },
+   {
+    "neuron": "L55N25160",
+    "block": "new",
+    "gate_cos": 0.538,
+    "down_cos": 0.662,
+    "z": {
+     "female": -0.1,
+     "male": 0.5,
+     "singular_verb": -0.7,
+     "plural_verb": 0.0,
+     "yes": -0.5,
+     "no": -0.5,
+     "blank": 4.9
+    }
+   }
+  ]
+ },
+ {
+  "concept": "plural_verb",
+  "parent": "L31N7963",
+  "parent_z": {
+   "female": 0.4,
+   "male": 0.1,
+   "singular_verb": 8.5,
+   "plural_verb": 6.8,
+   "yes": 1.0,
+   "no": -0.1,
+   "blank": 0.9
+  },
+  "copies": [
+   {
+    "neuron": "L55N7963",
+    "block": "old",
+    "gate_cos": 0.752,
+    "down_cos": 0.716,
+    "z": {
+     "female": 0.1,
+     "male": -0.1,
+     "singular_verb": 5.9,
+     "plural_verb": 5.0,
+     "yes": 1.0,
+     "no": -0.6,
+     "blank": 0.6
+    }
+   },
+   {
+    "neuron": "L55N17519",
+    "block": "new",
+    "gate_cos": 0.325,
+    "down_cos": -0.177,
+    "z": {
+     "female": 0.1,
+     "male": 0.4,
+     "singular_verb": -3.8,
+     "plural_verb": -3.4,
+     "yes": -0.0,
+     "no": 0.2,
+     "blank": -0.1
+    }
+   },
+   {
+    "neuron": "L55N23793",
+    "block": "new",
+    "gate_cos": 0.33,
+    "down_cos": -0.072,
+    "z": {
+     "female": 1.0,
+     "male": 1.2,
+     "singular_verb": 0.5,
+     "plural_verb": 0.9,
+     "yes": -1.2,
+     "no": 1.5,
+     "blank": -0.3
+    }
+   },
+   {
+    "neuron": "L55N25371",
+    "block": "new",
+    "gate_cos": 0.713,
+    "down_cos": 0.692,
+    "z": {
+     "female": -0.1,
+     "male": -0.5,
+     "singular_verb": 7.0,
+     "plural_verb": 5.9,
+     "yes": 0.7,
+     "no": -1.0,
+     "blank": 0.9
+    }
+   }
+  ]
+ },
+ {
+  "concept": "singular_verb",
+  "parent": "L31N7963",
+  "parent_z": {
+   "female": 0.4,
+   "male": 0.1,
+   "singular_verb": 8.5,
+   "plural_verb": 6.8,
+   "yes": 1.0,
+   "no": -0.1,
+   "blank": 0.9
+  },
+  "copies": [
+   {
+    "neuron": "L55N7963",
+    "block": "old",
+    "gate_cos": 0.752,
+    "down_cos": 0.716,
+    "z": {
+     "female": 0.1,
+     "male": -0.1,
+     "singular_verb": 5.9,
+     "plural_verb": 5.0,
+     "yes": 1.0,
+     "no": -0.6,
+     "blank": 0.6
+    }
+   },
+   {
+    "neuron": "L55N17519",
+    "block": "new",
+    "gate_cos": 0.325,
+    "down_cos": -0.177,
+    "z": {
+     "female": 0.1,
+     "male": 0.4,
+     "singular_verb": -3.8,
+     "plural_verb": -3.4,
+     "yes": -0.0,
+     "no": 0.2,
+     "blank": -0.1
+    }
+   },
+   {
+    "neuron": "L55N23793",
+    "block": "new",
+    "gate_cos": 0.33,
+    "down_cos": -0.072,
+    "z": {
+     "female": 1.0,
+     "male": 1.2,
+     "singular_verb": 0.5,
+     "plural_verb": 0.9,
+     "yes": -1.2,
+     "no": 1.5,
+     "blank": -0.3
+    }
+   },
+   {
+    "neuron": "L55N25371",
+    "block": "new",
+    "gate_cos": 0.713,
+    "down_cos": 0.692,
+    "z": {
+     "female": -0.1,
+     "male": -0.5,
+     "singular_verb": 7.0,
+     "plural_verb": 5.9,
+     "yes": 0.7,
+     "no": -1.0,
+     "blank": 0.9
+    }
+   }
+  ]
+ },
+ {
+  "concept": "no",
+  "parent": "L31N8329",
+  "parent_z": {
+   "female": 0.3,
+   "male": -0.2,
+   "singular_verb": 1.4,
+   "plural_verb": 1.2,
+   "yes": -1.4,
+   "no": 8.4,
+   "blank": 0.2
+  },
+  "copies": [
+   {
+    "neuron": "L55N8329",
+    "block": "old",
+    "gate_cos": 0.756,
+    "down_cos": 0.777,
+    "z": {
+     "female": 0.1,
+     "male": -0.5,
+     "singular_verb": 0.7,
+     "plural_verb": 0.6,
+     "yes": -1.7,
+     "no": 7.7,
+     "blank": -0.4
+    }
+   }
+  ]
+ },
+ {
+  "concept": "female",
+  "parent": "L31N10892",
+  "parent_z": {
+   "female": 11.4,
+   "male": -5.6,
+   "singular_verb": -0.5,
+   "plural_verb": -0.4,
+   "yes": 0.1,
+   "no": -0.4,
+   "blank": -0.3
+  },
+  "copies": [
+   {
+    "neuron": "L55N10892",
+    "block": "old",
+    "gate_cos": 0.828,
+    "down_cos": 0.87,
+    "z": {
+     "female": 10.5,
+     "male": -4.7,
+     "singular_verb": -0.9,
+     "plural_verb": -1.0,
+     "yes": 0.1,
+     "no": -0.6,
+     "blank": -0.0
+    }
+   },
+   {
+    "neuron": "L55N25593",
+    "block": "new",
+    "gate_cos": 0.334,
+    "down_cos": 0.06,
+    "z": {
+     "female": -1.3,
+     "male": 3.2,
+     "singular_verb": -0.1,
+     "plural_verb": 0.1,
+     "yes": -0.2,
+     "no": -1.0,
+     "blank": 0.3
+    }
+   }
+  ]
+ },
+ {
+  "concept": "female",
+  "parent": "L31N11181",
+  "parent_z": {
+   "female": 17.0,
+   "male": -9.3,
+   "singular_verb": -0.2,
+   "plural_verb": -0.9,
+   "yes": 0.1,
+   "no": 0.3,
+   "blank": -0.8
+  },
+  "copies": [
+   {
+    "neuron": "L55N11181",
+    "block": "old",
+    "gate_cos": 0.945,
+    "down_cos": 0.942,
+    "z": {
+     "female": 15.3,
+     "male": -9.7,
+     "singular_verb": -0.5,
+     "plural_verb": -0.8,
+     "yes": -0.4,
+     "no": -0.5,
+     "blank": -0.6
+    }
+   },
+   {
+    "neuron": "L55N25593",
+    "block": "new",
+    "gate_cos": 0.339,
+    "down_cos": 0.057,
+    "z": {
+     "female": -1.3,
+     "male": 3.2,
+     "singular_verb": -0.1,
+     "plural_verb": 0.1,
+     "yes": -0.2,
+     "no": -1.0,
+     "blank": 0.3
+    }
+   }
+  ]
+ },
+ {
+  "concept": "male",
+  "parent": "L31N11650",
+  "parent_z": {
+   "female": -16.3,
+   "male": 14.1,
+   "singular_verb": 0.2,
+   "plural_verb": -0.2,
+   "yes": -0.7,
+   "no": -1.0,
+   "blank": -0.0
+  },
+  "copies": [
+   {
+    "neuron": "L55N11650",
+    "block": "old",
+    "gate_cos": 0.845,
+    "down_cos": 0.855,
+    "z": {
+     "female": -14.3,
+     "male": 14.2,
+     "singular_verb": 0.9,
+     "plural_verb": 0.4,
+     "yes": 0.1,
+     "no": 0.2,
+     "blank": 0.8
+    }
+   },
+   {
+    "neuron": "L55N25593",
+    "block": "new",
+    "gate_cos": 0.215,
+    "down_cos": -0.018,
+    "z": {
+     "female": -1.3,
+     "male": 3.2,
+     "singular_verb": -0.1,
+     "plural_verb": 0.1,
+     "yes": -0.2,
+     "no": -1.0,
+     "blank": 0.3
+    }
+   }
+  ]
+ },
+ {
+  "concept": "singular_verb",
+  "parent": "L31N11953",
+  "parent_z": {
+   "female": 0.4,
+   "male": 0.0,
+   "singular_verb": 6.7,
+   "plural_verb": 3.1,
+   "yes": 0.6,
+   "no": -0.1,
+   "blank": -0.0
+  },
+  "copies": [
+   {
+    "neuron": "L55N11953",
+    "block": "old",
+    "gate_cos": 0.841,
+    "down_cos": 0.806,
+    "z": {
+     "female": 1.0,
+     "male": 0.2,
+     "singular_verb": 6.5,
+     "plural_verb": 2.4,
+     "yes": 0.7,
+     "no": 0.0,
+     "blank": -0.4
+    }
+   }
+  ]
+ },
+ {
+  "concept": "yes",
+  "parent": "L31N13210",
+  "parent_z": {
+   "female": -0.6,
+   "male": 0.1,
+   "singular_verb": 0.7,
+   "plural_verb": 0.7,
+   "yes": 36.5,
+   "no": 5.0,
+   "blank": -0.1
+  },
+  "copies": [
+   {
+    "neuron": "L55N13210",
+    "block": "old",
+    "gate_cos": 0.8,
+    "down_cos": 0.812,
+    "z": {
+     "female": -0.6,
+     "male": -0.2,
+     "singular_verb": -0.2,
+     "plural_verb": 0.3,
+     "yes": 35.4,
+     "no": 4.3,
+     "blank": -0.4
+    }
+   }
+  ]
+ },
+ {
+  "concept": "no",
+  "parent": "L31N14712",
+  "parent_z": {
+   "female": 0.4,
+   "male": -0.2,
+   "singular_verb": -0.2,
+   "plural_verb": -0.0,
+   "yes": -0.1,
+   "no": 10.4,
+   "blank": -1.0
+  },
+  "copies": [
+   {
+    "neuron": "L55N14712",
+    "block": "old",
+    "gate_cos": 0.799,
+    "down_cos": 0.793,
+    "z": {
+     "female": -0.2,
+     "male": -0.4,
+     "singular_verb": -0.7,
+     "plural_verb": -0.5,
+     "yes": -0.6,
+     "no": 10.5,
+     "blank": -0.7
+    }
+   }
+  ]
+ },
+ {
+  "concept": "plural_verb",
+  "parent": "L31N14818",
+  "parent_z": {
+   "female": -0.8,
+   "male": -1.1,
+   "singular_verb": 8.9,
+   "plural_verb": 9.6,
+   "yes": -1.4,
+   "no": -0.3,
+   "blank": -0.2
+  },
+  "copies": [
+   {
+    "neuron": "L55N14818",
+    "block": "old",
+    "gate_cos": 0.78,
+    "down_cos": 0.839,
+    "z": {
+     "female": -0.4,
+     "male": -0.7,
+     "singular_verb": 9.0,
+     "plural_verb": 9.3,
+     "yes": -0.0,
+     "no": -0.5,
+     "blank": -0.0
+    }
+   },
+   {
+    "neuron": "L55N17643",
+    "block": "new",
+    "gate_cos": 0.26,
+    "down_cos": -0.155,
+    "z": {
+     "female": -0.3,
+     "male": 0.3,
+     "singular_verb": -2.8,
+     "plural_verb": -3.0,
+     "yes": -0.2,
+     "no": -0.0,
+     "blank": -0.0
+    }
+   },
+   {
+    "neuron": "L55N17918",
+    "block": "new",
+    "gate_cos": 0.217,
+    "down_cos": 0.133,
+    "z": {
+     "female": 0.1,
+     "male": -0.2,
+     "singular_verb": 3.0,
+     "plural_verb": 2.4,
+     "yes": -1.4,
+     "no": -1.6,
+     "blank": 0.8
+    }
+   }
+  ]
+ },
+ {
+  "concept": "singular_verb",
+  "parent": "L31N14818",
+  "parent_z": {
+   "female": -0.8,
+   "male": -1.1,
+   "singular_verb": 8.9,
+   "plural_verb": 9.6,
+   "yes": -1.4,
+   "no": -0.3,
+   "blank": -0.2
+  },
+  "copies": [
+   {
+    "neuron": "L55N14818",
+    "block": "old",
+    "gate_cos": 0.78,
+    "down_cos": 0.839,
+    "z": {
+     "female": -0.4,
+     "male": -0.7,
+     "singular_verb": 9.0,
+     "plural_verb": 9.3,
+     "yes": -0.0,
+     "no": -0.5,
+     "blank": -0.0
+    }
+   },
+   {
+    "neuron": "L55N17643",
+    "block": "new",
+    "gate_cos": 0.26,
+    "down_cos": -0.155,
+    "z": {
+     "female": -0.3,
+     "male": 0.3,
+     "singular_verb": -2.8,
+     "plural_verb": -3.0,
+     "yes": -0.2,
+     "no": -0.0,
+     "blank": -0.0
+    }
+   },
+   {
+    "neuron": "L55N17918",
+    "block": "new",
+    "gate_cos": 0.217,
+    "down_cos": 0.133,
+    "z": {
+     "female": 0.1,
+     "male": -0.2,
+     "singular_verb": 3.0,
+     "plural_verb": 2.4,
+     "yes": -1.4,
+     "no": -1.6,
+     "blank": 0.8
+    }
+   }
+  ]
+ },
+ {
+  "concept": "blank",
+  "parent": "L31N15024",
+  "parent_z": {
+   "female": 0.1,
+   "male": 0.6,
+   "singular_verb": 0.1,
+   "plural_verb": -0.0,
+   "yes": 0.9,
+   "no": 0.1,
+   "blank": 6.8
+  },
+  "copies": [
+   {
+    "neuron": "L55N15024",
+    "block": "old",
+    "gate_cos": 0.865,
+    "down_cos": 0.86,
+    "z": {
+     "female": -0.3,
+     "male": -0.3,
+     "singular_verb": -0.8,
+     "plural_verb": -1.2,
+     "yes": 0.1,
+     "no": -0.7,
+     "blank": 4.8
+    }
+   }
+  ]
+ },
+ {
+  "concept": "singular_verb",
+  "parent": "L31N15445",
+  "parent_z": {
+   "female": 0.9,
+   "male": 0.1,
+   "singular_verb": 5.4,
+   "plural_verb": -8.2,
+   "yes": 2.2,
+   "no": -0.2,
+   "blank": 0.8
+  },
+  "copies": [
+   {
+    "neuron": "L55N15445",
+    "block": "old",
+    "gate_cos": 0.765,
+    "down_cos": 0.837,
+    "z": {
+     "female": 1.5,
+     "male": 0.8,
+     "singular_verb": 5.3,
+     "plural_verb": -7.8,
+     "yes": 2.3,
+     "no": -0.1,
+     "blank": 0.8
+    }
+   }
+  ]
+ },
+ {
+  "concept": "plural_verb",
+  "parent": "L31N16013",
+  "parent_z": {
+   "female": 0.3,
+   "male": 0.5,
+   "singular_verb": -2.5,
+   "plural_verb": 8.6,
+   "yes": -0.2,
+   "no": 0.1,
+   "blank": 0.7
+  },
+  "copies": [
+   {
+    "neuron": "L55N16013",
+    "block": "old",
+    "gate_cos": 0.819,
+    "down_cos": 0.772,
+    "z": {
+     "female": -0.4,
+     "male": 0.1,
+     "singular_verb": -2.4,
+     "plural_verb": 8.4,
+     "yes": -0.0,
+     "no": 0.5,
+     "blank": 0.3
+    }
+   }
+  ]
+ },
+ {
+  "concept": "no",
+  "parent": "L31N17033",
+  "parent_z": {
+   "female": -0.1,
+   "male": -0.3,
+   "singular_verb": 0.1,
+   "plural_verb": -0.6,
+   "yes": -1.3,
+   "no": 15.0,
+   "blank": -1.1
+  },
+  "copies": [
+   {
+    "neuron": "L55N17033",
+    "block": "old",
+    "gate_cos": 0.844,
+    "down_cos": 0.798,
+    "z": {
+     "female": 0.0,
+     "male": 0.2,
+     "singular_verb": 0.4,
+     "plural_verb": 0.3,
+     "yes": -0.7,
+     "no": 14.5,
+     "blank": 0.6
+    }
+   }
+  ]
+ }
+]

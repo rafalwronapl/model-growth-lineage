@@ -1,0 +1,82 @@
+{
+ "A": "allenai/OLMo-2-1124-7B",
+ "B": "allenai/OLMo-2-1124-13B",
+ "nA": 32,
+ "nB": 40,
+ "shapeA": [
+  11008,
+  4096
+ ],
+ "shapeB": [
+  13824,
+  5120
+ ],
+ "R": 256,
+ "d_used": 4096,
+ "layers": [
+  {
+   "la": 0,
+   "best_lb": 12,
+   "offset": 12,
+   "best_diag": 0.0020108544267714024,
+   "null_at_best": 0.01232745498418808,
+   "median_diag_other": 0.00011927435116376728
+  },
+  {
+   "la": 4,
+   "best_lb": 24,
+   "offset": 20,
+   "best_diag": 0.0036015824880450964,
+   "null_at_best": 0.01244396809488535,
+   "median_diag_other": 0.0004342669853940606
+  },
+  {
+   "la": 8,
+   "best_lb": 31,
+   "offset": 23,
+   "best_diag": 0.002285910304635763,
+   "null_at_best": 0.012180768884718418,
+   "median_diag_other": 8.50658179842867e-05
+  },
+  {
+   "la": 12,
+   "best_lb": 0,
+   "offset": -12,
+   "best_diag": 0.0027089614886790514,
+   "null_at_best": 0.013277255930006504,
+   "median_diag_other": 0.00025642718537710607
+  },
+  {
+   "la": 16,
+   "best_lb": 24,
+   "offset": 8,
+   "best_diag": 0.002260156674310565,
+   "null_at_best": 0.012924175709486008,
+   "median_diag_other": 5.2013041567988694e-05
+  },
+  {
+   "la": 20,
+   "best_lb": 22,
+   "offset": 2,
+   "best_diag": 0.002039162442088127,
+   "null_at_best": 0.013789570890367031,
+   "median_diag_other": 0.00013528359704650939
+  },
+  {
+   "la": 24,
+   "best_lb": 10,
+   "offset": -14,
+   "best_diag": 0.0018562932964414358,
+   "null_at_best": 0.012668309733271599,
+   "median_diag_other": 9.929393127094954e-05
+  },
+  {
+   "la": 28,
+   "best_lb": 10,
+   "offset": -18,
+   "best_diag": 0.0018550928216427565,
+   "null_at_best": 0.012890716083347797,
+   "median_diag_other": -0.00018589271348901093
+  }
+ ]
+}

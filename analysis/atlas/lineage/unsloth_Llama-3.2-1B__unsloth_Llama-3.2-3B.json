@@ -1,0 +1,82 @@
+{
+ "A": "unsloth/Llama-3.2-1B",
+ "B": "unsloth/Llama-3.2-3B",
+ "nA": 16,
+ "nB": 28,
+ "shapeA": [
+  8192,
+  2048
+ ],
+ "shapeB": [
+  8192,
+  3072
+ ],
+ "R": 256,
+ "d_used": 2048,
+ "layers": [
+  {
+   "la": 0,
+   "best_lb": 16,
+   "offset": 16,
+   "best_diag": 0.0031386003829538822,
+   "null_at_best": 0.017426444217562675,
+   "median_diag_other": 0.0003331327752675861
+  },
+  {
+   "la": 2,
+   "best_lb": 7,
+   "offset": 5,
+   "best_diag": 0.002460684161633253,
+   "null_at_best": 0.01777859404683113,
+   "median_diag_other": -0.0003840859862975776
+  },
+  {
+   "la": 4,
+   "best_lb": 22,
+   "offset": 18,
+   "best_diag": 0.002625364111736417,
+   "null_at_best": 0.01837918721139431,
+   "median_diag_other": -5.764691741205752e-05
+  },
+  {
+   "la": 6,
+   "best_lb": 7,
+   "offset": 1,
+   "best_diag": 0.0027301409281790257,
+   "null_at_best": 0.018020160496234894,
+   "median_diag_other": -0.0005480023683048785
+  },
+  {
+   "la": 8,
+   "best_lb": 27,
+   "offset": 19,
+   "best_diag": 0.002472536638379097,
+   "null_at_best": 0.015915893018245697,
+   "median_diag_other": 0.00042500157724134624
+  },
+  {
+   "la": 10,
+   "best_lb": 5,
+   "offset": -5,
+   "best_diag": 0.002336890436708927,
+   "null_at_best": 0.0167812742292881,
+   "median_diag_other": -7.949542487040162e-05
+  },
+  {
+   "la": 12,
+   "best_lb": 15,
+   "offset": 3,
+   "best_diag": 0.002604397712275386,
+   "null_at_best": 0.017179636284708977,
+   "median_diag_other": 0.0004399297758936882
+  },
+  {
+   "la": 14,
+   "best_lb": 14,
+   "offset": 0,
+   "best_diag": 0.00319539662450552,
+   "null_at_best": 0.017499640583992004,
+   "median_diag_other": 0.0004749769577756524
+  }
+ ]
+}

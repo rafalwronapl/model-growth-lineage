@@ -1,0 +1,11 @@
+{
+ "bos_ids": {
+  "Mistral-7B-v0.1": 1,
+  "SOLAR-10.7B-v1.0": 1
+ },
+ "ids_equal": true,
+ "split_info_equal": true,
+ "n_rows": 768,
+ "rows_sha_bos": "ff7518a1c0d14d1c503addf830ddd74e844a930a6ee93ccc342ac15bbef85c61",
+ "note": "rows_sha_bos = sha_obj listy ids z BOS (kolejno\u015b\u0107 fit+test); heavy_F_run musi liczy\u0107 ten sam sha"
+}

@@ -1,0 +1,7898 @@
+[
+ {
+  "parent": "L13N10504",
+  "concept": "blank",
+  "parent_lens": {
+   "up": [
+    "\u4e0b\u8ff0",
+    " _______,",
+    "\u4e0b\u5217\u8bf4\u6cd5",
+    "\u4e0b\u5217",
+    "____",
+    " ____",
+    " _____",
+    "\\\""
+   ],
+   "down": [
+    "rado",
+    "ace",
+    "onav",
+    "\u0639\u0627\u062a",
+    "ille",
+    " Milo",
+    "endor",
+    "\u30b5\u30fc"
+   ]
+  },
+  "copies": {
+   "L13N10504": {
+    "up": [
+     "\u5f80",
+     "\u5728\u5176",
+     "\u4e0b\u5217",
+     "\u4ee5\u4e0b",
+     "\u548c\u56fe\u7247",
+     "\u5728\u672a",
+     " st",
+     "\u6307"
+    ],
+    "down": [
+     "ju",
+     "etur",
+     "_dashboard",
+     "\u9ae6",
+     "olib",
+     " Dass",
+     "\u30c7\u30a3\u30b9",
+     "\u7aae"
+    ]
+   },
+   "L29N10504": {
+    "up": [
+     "\u7cb1",
+     "\ufffd",
+     "\u4e0b\u5217\u8bf4\u6cd5",
+     "\u67d0",
+     "\u4e0b\u5217",
+     "\u54ea\u9879",
+     "-bin",
+     "rung"
+    ],
+    "down": [
+     "\u58ef",
+     "Trap",
+     "\u767e\u5ea6\u767e\u79d1",
+     "\u7426",
+     "usc",
+     "escu",
+     " \u043d\u0430\u043f\u0440\u0430",
+     " ents"
+    ]
+   },
+   "L45N10504": {
+    "up": [
+     "\u5c5e\u4e8e",
+     "\u03cc\u03c4\u03b5",
+     "\u6574\u987f",
+     "ogue",
+     "['__",
+     "\u59d3",
+     "\u8fd9\u4e48\u5feb",
+     "\u5b8c\u6574\u7248"
+    ],
+    "down": [
+     "agate",
+     "\u043b\u0435\u0436\u0430",
+     "agher",
+     "menta",
+     "\u0e34\u0e14",
+     "agra",
+     "\u0561\u0581",
+     "itory"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L14N8804",
+  "concept": "female",
+  "parent_lens": {
+   "up": [
+    " her",
+    " she",
+    " njen",
+    "\u5979\u7684",
+    " herself",
+    "\u8ba9\u5979",
+    " marito",
+    " ch\u1ed3ng"
+   ],
+   "down": [
+    "\u4ece\u4ed6",
+    "\u5c06\u4ed6",
+    "\u628a\u4ed6",
+    "\u5bf9\u4ed6",
+    "\u5728\u4ed6",
+    "\u6bd4\u4ed6",
+    "\u5c0d\u4ed6",
+    "his"
+   ]
+  },
+  "copies": {
+   "L14N8804": {
+    "up": [
+     "\u5802\u5802",
+     "\u4e7e",
+     "\u5e72\u71e5",
+     "\u5317\u65b9",
+     "\u9e70",
+     "\u4e0d\u5012",
+     "\u4e7e\u71e5",
+     "\u6548\u80fd"
+    ],
+    "down": [
+     "\u5a18\u5a18",
+     "figur",
+     "\u624b\u4f5c",
+     "\u8003\u4e86",
+     "\u4eba\u4e4b",
+     "hips",
+     "_point",
+     "\u6ca1\u94b1"
+    ]
+   },
+   "L30N8804": {
+    "up": [
+     " she",
+     " her",
+     "\u5979\u624d",
+     "\u8ba9\u5979",
+     "\u5411\u5979",
+     "\u6240\u4ee5\u5979",
+     "\u63a7",
+     " sec"
+    ],
+    "down": [
+     " softer",
+     "soft",
+     "Soft",
+     "locker",
+     "\u4ee4\u4ed6",
+     "onge",
+     "onnen",
+     "\u8f6f\u7684"
+    ]
+   },
+   "L46N8804": {
+    "up": [
+     " her",
+     " she",
+     "\u7ed9\u5979",
+     " male",
+     "\u5411\u5979",
+     "\u8ba9\u5979",
+     "\u662f\u5979",
+     "\u5979\u4eec\u7684"
+    ],
+    "down": [
+     "\u4ee4\u4ed6",
+     "his",
+     "\u6bd4\u4ed6",
+     "\u4f7f\u4ed6",
+     " \u0435\u043c\u0443",
+     "\u5c0d\u4ed6",
+     "\u4e0e\u4ed6",
+     " his"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L16N7502",
+  "concept": "blank",
+  "parent_lens": {
+   "up": [
+    " _____",
+    " ____",
+    "_____",
+    " \\\"",
+    "________",
+    "____",
+    " ______",
+    " ________"
+   ],
+   "down": [
+    "\u6d01",
+    "roll",
+    "\u963f\u54e5",
+    "\u30ef\u30fc",
+    "\u8d77",
+    "\u7684\u7ecf\u9a8c",
+    "\u4e0d\u751a",
+    "\u5929\u8d4b"
+   ]
+  },
+  "copies": {
+   "L16N7502": {
+    "up": [
+     "cule",
+     " zel",
+     "\u5c11\u5e74",
+     "\u5fae\u4fe1\u670b\u53cb\u5708",
+     " Alm",
+     "\u5168\u9762\u63d0\u9ad8",
+     "\\\"",
+     "\u6c5f\u5357"
+    ],
+    "down": [
+     "ienst",
+     " Dav",
+     "\u5c1a\u53ef",
+     "roken",
+     ".ham",
+     "elos",
+     "\u5929\u4e4b",
+     "Break"
+    ]
+   },
+   "L32N7502": {
+    "up": [
+     " \\\"",
+     "\u538b\u4e0b",
+     "hov",
+     "\u3002\uff08",
+     "/U",
+     "\u7740\u4e00\u9897",
+     "asket",
+     "artner"
+    ],
+    "down": [
+     "\u5927\u529b",
+     "AINER",
+     "\u52a0\u5f3a\u5b66\u4e60",
+     "zul",
+     "\u5236\u7248",
+     "\u4e0d\u5916",
+     "\u89c1\u56fe",
+     "raj"
+    ]
+   },
+   "L48N7502": {
+    "up": [
+     "____",
+     "\u4e0b\u5217\u8bf4\u6cd5",
+     " ____",
+     "\u4e0b\u5217",
+     " \\\"",
+     "_____",
+     "()\\",
+     "\u9519\u8bef\u7684\u662f"
+    ],
+    "down": [
+     " Manit",
+     "rowave",
+     "\u5bb5",
+     "elen",
+     " Machinery",
+     "\u51a4\u6789",
+     "icole",
+     "\u044a\u0440"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L17N12131",
+  "concept": "blank",
+  "parent_lens": {
+   "up": [
+    " __",
+    " ______",
+    "________________________________________________________________",
+    " _____",
+    "________",
+    "____",
+    " ____",
+    "_____"
+   ],
+   "down": [
+    "\",-",
+    " '\".",
+    "inform",
+    "\u5e94\u8be5\u4f1a",
+    "\u98ce\u8f7b",
+    " x\u00edch",
+    "\u0161n",
+    "ikli"
+   ]
+  },
+  "copies": {
+   "L17N12131": {
+    "up": [
+     "\u5b8c",
+     "essin",
+     "iment",
+     "ernals",
+     "Oops",
+     "iments",
+     "\u586b\u5165",
+     " Premi"
+    ],
+    "down": [
+     "canf",
+     "\u00e4d",
+     "\u85ab",
+     " Reinh",
+     "d\u00e1",
+     "\ub9b0\uc774",
+     "\u9b41",
+     " Fle"
+    ]
+   },
+   "L33N12131": {
+    "up": [
+     "\u0e25\u0e30",
+     "athi",
+     "\u5be7",
+     "erra",
+     "ancen",
+     "Nos",
+     "hog",
+     "uzion"
+    ],
+    "down": [
+     " Flynn",
+     "odin",
+     "\u8bc9",
+     "\u90bb\u91cc",
+     "lob",
+     "\ufffd",
+     "/tiny",
+     "fg"
+    ]
+   },
+   "L49N12131": {
+    "up": [
+     "____",
+     "_____",
+     "________",
+     " __",
+     "________________",
+     "___",
+     "____________",
+     "_________"
+    ],
+    "down": [
+     "rol",
+     "_counters",
+     "\u8d61",
+     "reen",
+     "\u6b23",
+     "\u767e\u91cc",
+     "//@",
+     "@d"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L17N2965",
+  "concept": "blank",
+  "parent_lens": {
+   "up": [
+    "_____",
+    "____",
+    "\u67d0\u79cd",
+    " XXX",
+    "___",
+    " ______",
+    " __________________",
+    "________"
+   ],
+   "down": [
+    "(mut",
+    "indel",
+    "\ufb01",
+    "\u4e5f\u4e0d\u6562",
+    "ULATOR",
+    " berat",
+    "_routing",
+    "_maker"
+   ]
+  },
+  "copies": {
+   "L17N2965": {
+    "up": [
+     "\u67d0",
+     "\u79c0",
+     "\u5047\u65e5",
+     "\u5e4c",
+     "tua",
+     "xim",
+     "\u5047",
+     "alsa"
+    ],
+    "down": [
+     ".utf",
+     "\u62c9\u62c9",
+     "\u00e1nt",
+     "gun",
+     "\u4e88\u4ee5",
+     "/lg",
+     "\u7f38",
+     " \u0437\u0430\u043a\u0430"
+    ]
+   },
+   "L33N2965": {
+    "up": [
+     "YOUR",
+     "trum",
+     "[[",
+     "\u6c11",
+     "urna",
+     "imir",
+     " mach",
+     "\u8ba1\u5212\u548c"
+    ],
+    "down": [
+     "caller",
+     "\u9ccc",
+     "\u65c5\u5e97",
+     "\u7684\u597d\u574f",
+     "\u4e09\u4ee3",
+     "\u591a\u5f97",
+     "iver",
+     "ivery"
+    ]
+   },
+   "L49N2965": {
+    "up": [
+     "____",
+     "_____",
+     " __",
+     "____________",
+     "___",
+     "________",
+     " ______",
+     " ____"
+    ],
+    "down": [
+     "otron",
+     " (\u00ab",
+     "*\",",
+     ";*",
+     "]</",
+     " \u200b\u200b",
+     "!</",
+     "\ufffd"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L18N208",
+  "concept": "yes",
+  "parent_lens": {
+   "up": [
+    "\u786e\u5b9e",
+    " indeed",
+    "\u786e\u5b9e\u662f",
+    "\u786e\u6709",
+    "\u7684\u786e",
+    "\u78ba\u5be6",
+    "\u786e",
+    "\u4e5f\u786e\u5b9e"
+   ],
+   "down": [
+    "()},",
+    "owan",
+    "\u0922",
+    "istol",
+    " altrettanto",
+    "inten",
+    "_hooks",
+    "\u5403\u597d"
+   ]
+  },
+  "copies": {
+   "L18N208": {
+    "up": [
+     "\u786e\u5b9e",
+     " indeed",
+     "\u7684\u786e",
+     "\u786e",
+     "\u78ba\u5be6",
+     "\u786e\u6709",
+     "\u78ba",
+     "\u786e\u5b9e\u662f"
+    ],
+    "down": [
+     "nios",
+     "leigh",
+     "ery",
+     "\u0438\u0434\u0443",
+     "\u0e23\u0e38",
+     "pery",
+     " Bayer",
+     " Chinh"
+    ]
+   },
+   "L34N208": {
+    "up": [
+     "\u786e\u5b9e",
+     "\u7684\u786e",
+     " indeed",
+     "\u786e\u5b9e\u662f",
+     "\u78ba\u5be6",
+     "\u7684\u786e\u662f",
+     "\u786e",
+     "\u78ba\u304b\u306b"
+    ],
+    "down": [
+     "elman",
+     "obr",
+     "emis",
+     " Jug",
+     "\u0437\u043d\u043e",
+     ".demo",
+     " \u043c\u0438\u043b",
+     "\u0645\u0633"
+    ]
+   },
+   "L50N208": {
+    "up": [
+     "\u786e\u5b9e",
+     "\u7684\u786e",
+     " indeed",
+     "\u786e",
+     "\u786e\u5b9e\u662f",
+     "\u78ba\u5be6",
+     "\u786e\u6709",
+     "\u4e5f\u786e\u5b9e"
+    ],
+    "down": [
+     " eigentlich",
+     "_FINE",
+     "ffit",
+     "aro",
+     "nten",
+     "otis",
+     "//'",
+     ".sep"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L18N2148",
+  "concept": "blank",
+  "parent_lens": {
+   "up": [
+    " **",
+    "**",
+    "\u00a0",
+    "**,",
+    "<strong",
+    "-**",
+    " **-",
+    " **."
+   ],
+   "down": [
+    "\uff1a\u201c",
+    "\uff0c\u201c",
+    " (\u201c",
+    "\u3001\u201c",
+    "\uff1a\"",
+    "?\u201c",
+    ".\u201c",
+    " (\""
+   ]
+  },
+  "copies": {
+   "L18N2148": {
+    "up": [
+     " B\u00f6r",
+     "ate",
+     "\u6c5f\u8def",
+     "APS",
+     "ubin",
+     "\u752b",
+     "\u043a\u043e\u043b",
+     " Shore"
+    ],
+    "down": [
+     "\u043e\u044f",
+     "\u803d",
+     "\u00f3is",
+     "ynam",
+     "ICA",
+     "erness",
+     "\u00d7</",
+     "\u58a9"
+    ]
+   },
+   "L34N2148": {
+    "up": [
+     " **",
+     "**",
+     "<strong",
+     "\u65ed",
+     "endale",
+     "zan",
+     "**\u3002",
+     "**|"
+    ],
+    "down": [
+     "\u5404\u4e2a\u65b9\u9762",
+     "SEP",
+     "\u65e0\u8651",
+     "\u67d0\u4e00\u5929",
+     "\u6025",
+     "\u6c89\u9189",
+     "\u4ee5\u4e0b\u4e3a",
+     " *\u2013"
+    ]
+   },
+   "L50N2148": {
+    "up": [
+     " **",
+     "**",
+     "\u00a0",
+     " [",
+     " <",
+     "<u",
+     " [[",
+     " __"
+    ],
+    "down": [
+     ":...",
+     ".\u2026",
+     "\ufb01",
+     " (~(",
+     ")...",
+     "?...",
+     " (\u00ab",
+     " (\u201e"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L18N7854",
+  "concept": "yes",
+  "parent_lens": {
+   "up": [
+    " yes",
+    " Yes",
+    "Yes",
+    "yes",
+    "\u662f\u7684",
+    " YES",
+    "\u5426",
+    "YES"
+   ],
+   "down": [
+    "locker",
+    "ossa",
+    " shoulders",
+    ".zone",
+    "oland",
+    "\u043b\u0430\u043d",
+    " ALLA",
+    "\u57fa"
+   ]
+  },
+  "copies": {
+   "L18N7854": {
+    "up": [
+     "\u5426",
+     "\u4e0e\u5426",
+     "=False",
+     "\u5417",
+     "=True",
+     " Yes",
+     "Yes",
+     " yes"
+    ],
+    "down": [
+     "wich",
+     "ARTA",
+     "ella",
+     "\u6c81",
+     "\u10e9",
+     "_ordered",
+     "\u51cc\u7a7a",
+     "\u63d0\u9ad8\u81ea\u8eab"
+    ]
+   },
+   "L34N7854": {
+    "up": [
+     " yes",
+     "\u662f\u7684",
+     " YES",
+     " Yes",
+     "Yes",
+     "yes",
+     "=yes",
+     "YES"
+    ],
+    "down": [
+     "\u5bcc",
+     "\u96f6",
+     "\u9065\u9065",
+     " Float",
+     "\u767d\u5934",
+     "\u6a59",
+     "\u4e5f\u53ef\u80fd\u662f",
+     "\u7684\u9ad8\u6548"
+    ]
+   },
+   "L50N7854": {
+    "up": [
+     " yes",
+     "\u662f\u7684",
+     " Yes",
+     "Yes",
+     "yes",
+     " YES",
+     "YES",
+     "\u5426"
+    ],
+    "down": [
+     "precated",
+     " \u043f\u043e\u043a\u0440\u043e",
+     "\u500b",
+     "aires",
+     "ocular",
+     "idora",
+     "\ufffd",
+     "\u7b49\u5728"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L18N9141",
+  "concept": "female",
+  "parent_lens": {
+   "up": [
+    " herself",
+    "\u5979\u4eec",
+    "\u5979\u4eec\u7684",
+    "\u5979\u5011",
+    "\u5979\u81ea\u5df1",
+    "\u51fa\u5ac1",
+    "\u6bcd\u5973",
+    "\u5979\u5bf9"
+   ],
+   "down": [
+    " himself",
+    "\u7236\u5b50",
+    "\u82f1\u4fca",
+    "\u5a36",
+    "\u5cb3\u7236",
+    "\u5c0f\u5b50",
+    "\u5144\u5f1f",
+    "\u5e05\u6c14"
+   ]
+  },
+  "copies": {
+   "L18N9141": {
+    "up": [
+     " herself",
+     "\u5979\u4eec",
+     "\u5979\u4eec\u7684",
+     "\u5979\u5011",
+     "\u4e09\u516b",
+     "\u5dfe\u5e3c",
+     "\u51fa\u5ac1",
+     "\u59d0\u59b9"
+    ],
+    "down": [
+     "\u7236\u5b50",
+     "\u82f1\u4fca",
+     "\u5a36",
+     "\u7ec5\u58eb",
+     " himself",
+     "\u8fd9\u5c0f\u5b50",
+     "\u5c11\u5e74",
+     "\u5976\u7238"
+    ]
+   },
+   "L34N9141": {
+    "up": [
+     " herself",
+     "\u5979\u4eec",
+     "\u5979\u4eec\u7684",
+     "\u5dfe\u5e3c",
+     "\u5979\u5011",
+     "\u51fa\u5ac1",
+     "\u95fa\u871c",
+     "\u5a18\u5bb6"
+    ],
+    "down": [
+     "\u7236\u5b50",
+     "\u82f1\u4fca",
+     " himself",
+     "\u5f71\u5e1d",
+     "\u5c11\u5e74",
+     "assa",
+     "\u8fd9\u5c0f\u5b50",
+     "\u5144\u5f1f"
+    ]
+   },
+   "L50N9141": {
+    "up": [
+     " herself",
+     "\u5979\u4eec",
+     " her",
+     "\u5979\u81ea\u5df1",
+     "\u548c\u5979\u7684",
+     "\u5979\u4eec\u7684",
+     " she",
+     "\u5f7c\u5973\u306f"
+    ],
+    "down": [
+     " himself",
+     " Himself",
+     "\u5a36",
+     "\u4ed6\u81ea\u5df1",
+     "\u4ed6\u6709",
+     "\u4ed6\u5bf9",
+     "\u5f7c\u306f",
+     "\u7684\u4ed6"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L19N10807",
+  "concept": "female",
+  "parent_lens": {
+   "up": [
+    " his",
+    " \u0435\u0433\u043e",
+    " himself",
+    "\u5728\u4ed6\u4eec\u7684",
+    " their",
+    "his",
+    "\u4ed6\u4eec\u7684",
+    " \u0438\u0445"
+   ],
+   "down": [
+    "sworth",
+    "\u4eba\u58eb\u8868\u793a",
+    "\u6c11\u60c5",
+    "\u7acb\u3066",
+    ".GetChild",
+    "\u4e0d\u7b80\u5355",
+    "\u0445\u043b\u043e",
+    "\u548c\u7f8e"
+   ]
+  },
+  "copies": {
+   "L19N10807": {
+    "up": [
+     "inkin",
+     "onel",
+     "ioter",
+     "mans",
+     "\u8e0f\u9752",
+     " \u0627\u062e\u062a\u06cc\u0627\u0631",
+     "enstein",
+     "niec"
+    ],
+    "down": [
+     "\u0e15\u0e34",
+     " grabbed",
+     "pon",
+     " att",
+     " Zab",
+     "\u8fb0",
+     "ATIC",
+     "\u58eb\u6797"
+    ]
+   },
+   "L35N10807": {
+    "up": [
+     "\u628a\u81ea\u5df1",
+     "\u0432\u0443",
+     "\u00e4ngel",
+     " \u0623\u0646\u0641\u0633\u0647\u0645",
+     "\u5bf9\u81ea\u5df1",
+     "\u0e02\u0e2d\u0e07\u0e15\u0e19",
+     " themselves",
+     "\u001f"
+    ],
+    "down": [
+     "enom",
+     "\ufffd",
+     "\u6211\u7684\u670b\u53cb",
+     "\u91ce",
+     "\u4e0d\u53ca",
+     "\u015fik",
+     "eken",
+     "\u53ef\u5230"
+    ]
+   },
+   "L51N10807": {
+    "up": [
+     " his",
+     "his",
+     " \u0435\u0433\u043e",
+     " their",
+     " himself",
+     "\u548c\u4ed6\u7684",
+     "\u4ed6\u7684",
+     "\u4ed6\u4eec\u7684"
+    ],
+    "down": [
+     " oneself",
+     "rava",
+     " yourselves",
+     "avais",
+     "orary",
+     "\u0648\u0631\u0643",
+     "ykk",
+     "osten"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L19N10807",
+  "concept": "male",
+  "parent_lens": {
+   "up": [
+    " his",
+    " \u0435\u0433\u043e",
+    " himself",
+    "\u5728\u4ed6\u4eec\u7684",
+    " their",
+    "his",
+    "\u4ed6\u4eec\u7684",
+    " \u0438\u0445"
+   ],
+   "down": [
+    "sworth",
+    "\u4eba\u58eb\u8868\u793a",
+    "\u6c11\u60c5",
+    "\u7acb\u3066",
+    ".GetChild",
+    "\u4e0d\u7b80\u5355",
+    "\u0445\u043b\u043e",
+    "\u548c\u7f8e"
+   ]
+  },
+  "copies": {
+   "L19N10807": {
+    "up": [
+     "inkin",
+     "onel",
+     "ioter",
+     "mans",
+     "\u8e0f\u9752",
+     " \u0627\u062e\u062a\u06cc\u0627\u0631",
+     "enstein",
+     "niec"
+    ],
+    "down": [
+     "\u0e15\u0e34",
+     " grabbed",
+     "pon",
+     " att",
+     " Zab",
+     "\u8fb0",
+     "ATIC",
+     "\u58eb\u6797"
+    ]
+   },
+   "L35N10807": {
+    "up": [
+     "\u628a\u81ea\u5df1",
+     "\u0432\u0443",
+     "\u00e4ngel",
+     " \u0623\u0646\u0641\u0633\u0647\u0645",
+     "\u5bf9\u81ea\u5df1",
+     "\u0e02\u0e2d\u0e07\u0e15\u0e19",
+     " themselves",
+     "\u001f"
+    ],
+    "down": [
+     "enom",
+     "\ufffd",
+     "\u6211\u7684\u670b\u53cb",
+     "\u91ce",
+     "\u4e0d\u53ca",
+     "\u015fik",
+     "eken",
+     "\u53ef\u5230"
+    ]
+   },
+   "L51N10807": {
+    "up": [
+     " his",
+     "his",
+     " \u0435\u0433\u043e",
+     " their",
+     " himself",
+     "\u548c\u4ed6\u7684",
+     "\u4ed6\u7684",
+     "\u4ed6\u4eec\u7684"
+    ],
+    "down": [
+     " oneself",
+     "rava",
+     " yourselves",
+     "avais",
+     "orary",
+     "\u0648\u0631\u0643",
+     "ykk",
+     "osten"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L19N11492",
+  "concept": "blank",
+  "parent_lens": {
+   "up": [
+    " *",
+    " **",
+    " _",
+    " ***",
+    " *_",
+    "*",
+    "**",
+    "*M"
+   ],
+   "down": [
+    " (\u201c",
+    "\u3001\u201c",
+    " (\"",
+    " (\"%",
+    "\uff1a\u201c",
+    "!(\"",
+    "?(\"",
+    " ((\""
+   ]
+  },
+  "copies": {
+   "L19N11492": {
+    "up": [
+     " **",
+     "\u300c",
+     "\\_",
+     " `",
+     "\u5927\u597d",
+     "\u300e",
+     " _",
+     "itals"
+    ],
+    "down": [
+     "onel",
+     "illet",
+     "\u03bd\u03cc",
+     " Sorge",
+     " Cain",
+     "VERR",
+     "\u6536",
+     "\u6211\u4eec\u90fd\u662f"
+    ]
+   },
+   "L35N11492": {
+    "up": [
+     " **",
+     " **+",
+     " **\u300c",
+     " *",
+     " _",
+     "**",
+     " **\u00ab",
+     "\u300c"
+    ],
+    "down": [
+     "ByUsername",
+     "_managed",
+     "anteed",
+     " Ar",
+     "iglia",
+     "borg",
+     "-La",
+     " arama"
+    ]
+   },
+   "L51N11492": {
+    "up": [
+     " *",
+     " _",
+     " **",
+     "-*",
+     "*",
+     "*M",
+     " *\u00ab",
+     " *_"
+    ],
+    "down": [
+     " \u201c\u2026",
+     "?(\"",
+     " (\u201c",
+     " \u201c[",
+     "antan",
+     "TERS",
+     "?[",
+     " []."
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L19N394",
+  "concept": "plural_verb",
+  "parent_lens": {
+   "up": [
+    " themselves",
+    " are",
+    "_are",
+    " were",
+    "cape",
+    " aren",
+    " \u043a\u043e\u0442\u043e\u0440\u044b\u0435",
+    "Are"
+   ],
+   "down": [
+    "\u0627\u0646\u06cc",
+    "\ufffd",
+    " \u0436\u0438\u0442\u0435\u043b\u044c\u0441\u0442\u0432\u0430",
+    "overs",
+    "lere",
+    "yder",
+    "\u0447\u0438\u0442\u0435",
+    "ni\u00e8res"
+   ]
+  },
+  "copies": {
+   "L19N394": {
+    "up": [
+     " themselves",
+     "\u4eec\u5728",
+     "\u4eec",
+     "rv",
+     " are",
+     "ervices",
+     " \u043a\u043e\u0442\u043e\u0440\u044b\u0435",
+     "hots"
+    ],
+    "down": [
+     "arya",
+     "\u7acb\u3066",
+     "abaj",
+     "\u0647\u0628",
+     "ordinate",
+     "obic",
+     "gage",
+     "\u7b26\u5408\u8981\u6c42"
+    ]
+   },
+   "L35N394": {
+    "up": [
+     "mith",
+     "uite",
+     "paces",
+     "ystem",
+     "ymbols",
+     "keleton",
+     "cales",
+     "auce"
+    ],
+    "down": [
+     "stech",
+     "swith",
+     "\u6cf0\u5c71",
+     "ernal",
+     "enant",
+     "\u0627\u0646\u0634",
+     "\ufffd",
+     "sv"
+    ]
+   },
+   "L51N394": {
+    "up": [
+     " are",
+     "_are",
+     " were",
+     " themselves",
+     "Are",
+     " aren",
+     " Are",
+     " \u043a\u043e\u0442\u043e\u0440\u044b\u0435"
+    ],
+    "down": [
+     "\u05d9\u05d5\u05ea",
+     "\ufffd",
+     "u\u00ed",
+     "\u0bc1\u0b95",
+     "emers",
+     "en\u00e1",
+     "uteurs",
+     "ties"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L19N4986",
+  "concept": "singular_verb",
+  "parent_lens": {
+   "up": [
+    " was",
+    " isn",
+    " is",
+    "was",
+    " has",
+    "\u0bbf\u0bb1\u0ba4\u0bc1",
+    " wasn",
+    " \u03b2\u03c1\u03af\u03c3\u03ba\u03b5\u03c4\u03b1\u03b9"
+   ],
+   "down": [
+    " are",
+    " were",
+    "\u4eba\u90fd",
+    "\u90fd\u4e0d\u53ef\u80fd",
+    "\u90fd\u53ef\u80fd",
+    " \u0647\u0633\u062a\u0646\u062f",
+    "\u90fd\u4e0d\u80fd",
+    " weren"
+   ]
+  },
+  "copies": {
+   "L19N4986": {
+    "up": [
+     "\u0bbf\u0bb1\u0ba4\u0bc1",
+     "\u0bb3\u0bcd\u0bb3\u0ba4\u0bc1",
+     "dep",
+     "\u043a\u043b\u0430\u0434\u044b\u0432\u0430\u0435\u0442\u0441\u044f",
+     " itself",
+     " \u0645\u06cc\u062a\u0648\u0627\u0646\u062f",
+     " isn",
+     " \u062e\u0648\u0627\u0647\u062f"
+    ],
+    "down": [
+     " themselves",
+     " are",
+     " were",
+     " \u0647\u0633\u062a\u0646\u062f",
+     " thems",
+     " weren",
+     "\u03b8\u03bf\u03cd\u03bd",
+     " aren"
+    ]
+   },
+   "L35N4986": {
+    "up": [
+     "\ufffd",
+     "elman",
+     "rench",
+     "\u6869",
+     "\u6e56",
+     "ele",
+     "\u7ec3",
+     "oman"
+    ],
+    "down": [
+     "\u7248\u6743\u5747",
+     "\u5bc6\u4e0d\u53ef\u5206",
+     "\u6728\u74dc",
+     "aylor",
+     "\u7684\u4eba\u90fd",
+     " \u043f\u0440\u044f\u043c\u043e",
+     "\u90fd\u548c",
+     "\u535a\u6587"
+    ]
+   },
+   "L51N4986": {
+    "up": [
+     " was",
+     " \u03b2\u03c1\u03af\u03c3\u03ba\u03b5\u03c4\u03b1\u03b9",
+     " isn",
+     "was",
+     " is",
+     " hasn",
+     " does",
+     " wasn"
+    ],
+    "down": [
+     " are",
+     " were",
+     " \u0647\u0633\u062a\u0646\u062f",
+     "\u90fd\u4e0d\u53ef\u80fd",
+     "\u90fd\u4e0d\u80fd",
+     "\u90fd\u6709",
+     "\u90fd\u53ef\u80fd",
+     "\u4eba\u90fd"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L19N5041",
+  "concept": "plural_verb",
+  "parent_lens": {
+   "up": [
+    "\u90fd\u4e0d\u53ef\u80fd",
+    "\u90fd\u4e0d\u80fd",
+    "\u6211\u90fd",
+    "\u90fd\u4e0d\u662f",
+    "\u90fd\u662f\u4e00\u4e2a",
+    "\u90fd\u4e0d\u4f1a",
+    "\u90fd\u53ef\u80fd",
+    "\u90fd\u6ca1\u6709"
+   ],
+   "down": [
+    " \u03b2\u03c1\u03af\u03c3\u03ba\u03b5\u03c4\u03b1\u03b9",
+    " \u062e\u0648\u0627\u0647\u062f",
+    "-has",
+    " deserves",
+    " has",
+    " tudja",
+    " owes",
+    " \u0431\u0443\u0434\u0435\u0442"
+   ]
+  },
+  "copies": {
+   "L19N5041": {
+    "up": [
+     " \ubaa8\ub450",
+     "\u90fd\u4e0d",
+     " altogether",
+     "\u90fd\u4e0d\u80fd",
+     "angi",
+     "\u90fd\u4e0d\u4f1a",
+     "\u90fd",
+     " all"
+    ],
+    "down": [
+     " Stout",
+     "adet",
+     "\u6266",
+     "\u770b\u5230\u8fd9",
+     "qa",
+     " sanks",
+     "\u10e7\u10dd",
+     "alu"
+    ]
+   },
+   "L35N5041": {
+    "up": [
+     "\u90fd\u4e0d\u8981",
+     "\u90fd\u4f1a",
+     "\u90fd\u60f3",
+     "\u6211\u90fd",
+     "\u90fd\u53ef\u4ee5",
+     "\u4e0a\u90fd",
+     "\u90fd\u4e0d\u80fd",
+     "\u6211\u90fd\u4f1a"
+    ],
+    "down": [
+     "\u832c",
+     "\u8c41",
+     "\u8d2f",
+     "\u5173",
+     "__((",
+     "antina",
+     "sett",
+     ".bp"
+    ]
+   },
+   "L51N5041": {
+    "up": [
+     "\u90fd\u53ef\u80fd",
+     "\u90fd\u53ef\u4ee5",
+     "\u90fd\u4e0d",
+     "\u90fd\u53ef",
+     "\u90fd\u4e0d\u662f",
+     "\u90fd\u4e0d\u80fd",
+     "\u90fd\u80fd",
+     "\u90fd\u6709"
+    ],
+    "down": [
+     "\u6240\u6709\u4eba",
+     "\u6240\u6709\u4eba\u7684",
+     "\u3059\u3079\u3066\u306e",
+     "\u5168\u90e8\u5185\u5bb9",
+     " \u062e\u0648\u0627\u0647\u062f",
+     "\u5168\u3066\u306e",
+     "Has",
+     " \u0646\u062f\u0627\u0631\u062f"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L19N6063",
+  "concept": "blank",
+  "parent_lens": {
+   "up": [
+    "...",
+    " ...",
+    "...,",
+    " ...,",
+    "\u2026\u2026",
+    "....",
+    "\u2026",
+    " \u2026"
+   ],
+   "down": [
+    "?[",
+    "(([",
+    "CHANT",
+    " ([[",
+    "\"[",
+    "\"(",
+    ".\"[",
+    ".\"]"
+   ]
+  },
+  "copies": {
+   "L19N6063": {
+    "up": [
+     " YY",
+     "ossi",
+     "schen",
+     "transforms",
+     "kker",
+     "\ufffd",
+     " th\u00e1i",
+     "udio"
+    ],
+    "down": [
+     "\u304b\u308f",
+     "alow",
+     "\u6212",
+     "\u9002\u7528\u6cd5\u5f8b",
+     "\ufffd",
+     "\u677e\u4e86\u53e3\u6c14",
+     "\u96f7\u8bfa",
+     "_rep"
+    ]
+   },
+   "L35N6063": {
+    "up": [
+     "aday",
+     "\u70b9\u4ec0\u4e48",
+     " czego",
+     "\u5230\u6b64",
+     " Something",
+     "ething",
+     "\u4e86\u4ec0\u4e48",
+     "\u600e\u4e48\u505a"
+    ],
+    "down": [
+     "\u8fd9\u4f4d",
+     "\u777e",
+     "\u58f6",
+     "\u6240\u8c13",
+     "\u82b1\u843d",
+     ")\")",
+     ").\\",
+     "lee"
+    ]
+   },
+   "L51N6063": {
+    "up": [
+     " ...",
+     "(...",
+     "...",
+     "(...)",
+     " ...,",
+     "\u2026\u2026",
+     "...,",
+     " {..."
+    ],
+    "down": [
+     "\u201d(",
+     "@a",
+     "\"(",
+     ",'\"",
+     "{@",
+     " ,\"",
+     "\"'",
+     "\u7574"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L19N7896",
+  "concept": "yes",
+  "parent_lens": {
+   "up": [
+    " yes",
+    "\u662f\u7684",
+    "\u6ca1\u9519",
+    "yes",
+    "\u662f\u554a",
+    " Yes",
+    "Yes",
+    "\u6c92\u932f"
+   ],
+   "down": [
+    "kind",
+    " Kind",
+    "\u81f4",
+    "ECH",
+    " kind",
+    " desem",
+    "\u5174\u8da3",
+    "\u79cd"
+   ]
+  },
+  "copies": {
+   "L19N7896": {
+    "up": [
+     "\u662f\u7684",
+     "\u6ca1\u9519",
+     "guas",
+     "ouro",
+     "\u90a3\u5c31\u662f",
+     "ebi",
+     "_oauth",
+     "\u4e5f\u5c31\u662f"
+    ],
+    "down": [
+     " situation",
+     "\u628a\u4ed6\u7684",
+     "imits",
+     "\u5168\u6587\u9605\u8bfb",
+     "\u60c5\u6cc1",
+     "\u76f8\u5173\u60c5\u51b5",
+     "\u60c5\u51b5",
+     "\u60c5\u51b5\u8bf4\u660e"
+    ]
+   },
+   "L35N7896": {
+    "up": [
+     "\u6ca1\u9519",
+     "\u662f\u7684",
+     "\u6c92\u932f",
+     " yes",
+     "Yes",
+     "\u5373\u7528",
+     " prezi",
+     " Yup"
+    ],
+    "down": [
+     "elj",
+     "raj",
+     "arking",
+     "apid",
+     "arks",
+     "ray",
+     "\u53c8\u591a",
+     " \u0442\u0435\u043f"
+    ]
+   },
+   "L51N7896": {
+    "up": [
+     " yes",
+     "\u662f\u7684",
+     "\u6ca1\u9519",
+     "yes",
+     " Yes",
+     "\u6c92\u932f",
+     "Yes",
+     " yeah"
+    ],
+    "down": [
+     "\u5506",
+     "\u6167",
+     " Birch",
+     "\ufffd",
+     "\ufffd",
+     "BG",
+     " spur",
+     "-Origin"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L20N11404",
+  "concept": "plural_verb",
+  "parent_lens": {
+   "up": [
+    " are",
+    " were",
+    "\u4e2d\u90fd",
+    "\u90fd\u9700\u8981",
+    "\u90fd\u5f88",
+    " \u0647\u0633\u062a\u0646\u062f",
+    " \u0111\u1ec1u",
+    "\u4ed6\u90fd"
+   ],
+   "down": [
+    " was",
+    " wasn",
+    " isn",
+    " has",
+    " hasn",
+    "\u0448\u0438\u0432\u0430\u0435\u0442\u0441\u044f",
+    " \u03b2\u03c1\u03af\u03c3\u03ba\u03b5\u03c4\u03b1\u03b9",
+    " tudja"
+   ]
+  },
+  "copies": {
+   "L20N11404": {
+    "up": [
+     "\u90fd\u4e0d\u80fd",
+     "\u6414",
+     "\u0430\u0434\u044c",
+     " are",
+     "\u00e1ltak",
+     "\u0432\u0438\u043b\u0438\u0441\u044c",
+     "\u0432\u043b\u044f\u044e\u0442\u0441\u044f",
+     "\u90fd\u4e0d\u592a"
+    ],
+    "down": [
+     "\u03c3\u03c4\u03b7\u03ba\u03b5",
+     "ke",
+     "\u5929\u4e0b\u7684",
+     "\u0bbf\u0bb1\u0ba4\u0bc1",
+     "\u7518",
+     "\ufffd",
+     "\u0bb3\u0bcd\u0bb3\u0ba4\u0bc1",
+     "\u5524"
+    ]
+   },
+   "L36N11404": {
+    "up": [
+     "\u03af\u03bd\u03bf\u03c5\u03bd",
+     "\u90fd\u662f\u6211",
+     " are",
+     " Are",
+     " were",
+     "\u7684\u90fd",
+     "ares",
+     " \u0647\u0633\u062a\u0646\u062f"
+    ],
+    "down": [
+     "\u0bb3\u0bcd\u0bb3\u0ba4\u0bc1",
+     "\u043a\u043b\u0430\u0434\u044b\u0432\u0430\u0435\u0442\u0441\u044f",
+     " Eich",
+     "\u0434\u0430\u0435\u0442\u0441\u044f",
+     " wasn",
+     "\u548c\u4ed6\u4eec",
+     "\u043c\u0435\u0435\u0442\u0441\u044f",
+     " doesnt"
+    ]
+   },
+   "L52N11404": {
+    "up": [
+     " are",
+     " were",
+     " \u0647\u0633\u062a\u0646\u062f",
+     "\u4eba\u90fd",
+     "\u90fd\u4e0d\u80fd",
+     "\u90fd\u53ef\u4ee5",
+     "\u90fd\u53ef\u80fd",
+     " \u0111\u1ec1u"
+    ],
+    "down": [
+     " isn",
+     " wasn",
+     " was",
+     " is",
+     " hasn",
+     " \u03b2\u03c1\u03af\u03c3\u03ba\u03b5\u03c4\u03b1\u03b9",
+     " \u062f\u0627\u0631\u062f",
+     "\u03c1\u03af\u03b6\u03b5\u03b9"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L20N227",
+  "concept": "blank",
+  "parent_lens": {
+   "up": [
+    "\u9009\u9879",
+    " option",
+    " Option",
+    "\u9009\u9879\u4e2d",
+    " options",
+    "\u9078\u9805",
+    "option",
+    "Option"
+   ],
+   "down": [
+    "enda",
+    "olut",
+    "inois",
+    "\u4f5c\u7684",
+    "\u8d44\u683c\u5ba1\u67e5",
+    "\u714e\u71ac",
+    "\u4e4b\u5b9d",
+    "\u0e2d\u0e35\u0e01"
+   ]
+  },
+  "copies": {
+   "L20N227": {
+    "up": [
+     "\u9009\u62e9\u9898",
+     "\u5355\u9009\u9898",
+     "abora",
+     "ika",
+     "aled",
+     "\u5272",
+     "\u6700",
+     "\u6700\u6709"
+    ],
+    "down": [
+     "ayat",
+     "uerto",
+     "\u57e0",
+     " Furious",
+     "\u4e3a\u7231",
+     "\ufffd",
+     " Wheat",
+     "enhagen"
+    ]
+   },
+   "L36N227": {
+    "up": [
+     "\u6b63\u786e\u7684\u662f",
+     "\u9009\u9879",
+     "\u9009\u9879\u4e2d",
+     "\u5355\u9009\u9898",
+     "\u4e0b\u5217\u8bf4\u6cd5",
+     "_options",
+     "\u9078\u9805",
+     "\u9009\u62e9\u9898"
+    ],
+    "down": [
+     "qa",
+     "\u6094",
+     "ilst",
+     " cor",
+     "\u543e",
+     "\u7b54\u590d",
+     "_track",
+     "\u53ef\u5206\u4e3a"
+    ]
+   },
+   "L52N227": {
+    "up": [
+     "\u6b63\u786e\u7684\u662f",
+     "\u4e0b\u5217\u8bf4\u6cd5",
+     "\u4e0b\u5217",
+     "\u4e0b\u5217\u5173\u4e8e",
+     "\u6b63\u786e\u7b54\u6848",
+     "\u6545\u9009",
+     "\u9009\u51fa",
+     "\u591a\u9009\u9898"
+    ],
+    "down": [
+     "rama",
+     "\u5ff5",
+     "QualifiedName",
+     " fearing",
+     "Requested",
+     " l\u00e4",
+     "\u9910\u5385",
+     "\u87c6"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L20N3046",
+  "concept": "yes",
+  "parent_lens": {
+   "up": [
+    " yes",
+    "yes",
+    "\u662f\u7684",
+    " Yes",
+    "Yes",
+    " YES",
+    "_yes",
+    "YES"
+   ],
+   "down": [
+    "adb",
+    "\u535a",
+    "PER",
+    "\u5360",
+    "por",
+    "pir",
+    "fors",
+    "cif"
+   ]
+  },
+  "copies": {
+   "L20N3046": {
+    "up": [
+     " yes",
+     " YES",
+     "\u987a\u98ce",
+     "ulg",
+     "ulich",
+     "\u745c",
+     " Yes",
+     " Answer"
+    ],
+    "down": [
+     "\u00edsmo",
+     ".Verify",
+     "\u9054\u4eba",
+     "vine",
+     "_lite",
+     "\u6059",
+     " Teng",
+     "\u6614"
+    ]
+   },
+   "L36N3046": {
+    "up": [
+     " yes",
+     "yes",
+     "Yes",
+     "\u662f\u7684",
+     " Yes",
+     "\u786e\u5b9e",
+     "\u786e\u5b9e\u662f",
+     "\u7684\u786e"
+    ],
+    "down": [
+     "\u53ef\u80fd\u662f",
+     "\u7684\u624b\u6bb5",
+     "\u5fb7\u65af",
+     "\u0105",
+     "\u6216\u4ee5",
+     "\u7684\u5c0f\u4e8b",
+     " \u05d4\u05d6",
+     "iett"
+    ]
+   },
+   "L52N3046": {
+    "up": [
+     " yes",
+     "\u662f\u7684",
+     "yes",
+     "Yes",
+     " Yes",
+     " yeah",
+     " YES",
+     "YES"
+    ],
+    "down": [
+     " erh",
+     "iddel",
+     " truly",
+     " genuinely",
+     " Piero",
+     "'er",
+     " ado",
+     "ustin"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L20N3380",
+  "concept": "male",
+  "parent_lens": {
+   "up": [
+    "His",
+    " His",
+    " his",
+    " She",
+    "She",
+    "his",
+    "\u4ed6",
+    "\u4ed6\u7684"
+   ],
+   "down": [
+    "ioen",
+    "\u76db\u4e8b",
+    "\u6709\u7f51\u53cb",
+    "\u1ec0N",
+    "endt",
+    "\u81ea\u4e2a",
+    "\u73b0\u5982\u4eca",
+    " Ones"
+   ]
+  },
+  "copies": {
+   "L20N3380": {
+    "up": [
+     " sentences",
+     " sentence",
+     "\u4e39\u971e",
+     "ling",
+     "\u0627\u062c\u0631",
+     "ales",
+     "ouer",
+     "CHAT"
+    ],
+    "down": [
+     "yb",
+     "\u0e0a\u0e31\u0e19",
+     "(EC",
+     " Giant",
+     "ailles",
+     "contributors",
+     "\u0626",
+     "\ufffd"
+    ]
+   },
+   "L36N3380": {
+    "up": [
+     "\u4f8b\u53e5",
+     "sher",
+     "\u8fc7\u9a6c\u8def",
+     "\u73ed\u7259",
+     "atables",
+     "\u044c\u044e",
+     "\u544a",
+     " bif"
+    ],
+    "down": [
+     "\u7ade\u4e89",
+     "\u5927\u620f",
+     "_ONCE",
+     "\u51b2\u52a8",
+     "\u30d6\u30eb",
+     "\u4e00\u56de",
+     "\u7267",
+     "\u7684\u524d"
+    ]
+   },
+   "L52N3380": {
+    "up": [
+     " his",
+     " [=",
+     "\u529f",
+     "\u4ed6\u5bf9",
+     " (=",
+     "\u53d7",
+     "\u5bf9\u4ed6",
+     "\ufffd"
+    ],
+    "down": [
+     "badge",
+     "ubin",
+     "InBackground",
+     "adge",
+     "\u51fa\u6765\u540e",
+     "\u5e73\u5e73",
+     "abah",
+     "\u53b2"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L20N5785",
+  "concept": "male",
+  "parent_lens": {
+   "up": [
+    " himself",
+    " Himself",
+    " his",
+    " \u0418\u0432\u0430\u043d\u043e\u0432\u0438\u0447",
+    "\u7684\u59bb\u5b50",
+    "\u548c\u4ed6\u7684",
+    "\u5a36",
+    "\u8bf4\u4ed6"
+   ],
+   "down": [
+    " herself",
+    "\u5979\u81ea\u5df1",
+    " \u043a\u043e\u0458\u0430",
+    "\u548c\u5979\u7684",
+    " \u043a\u043e\u0442\u043e\u0440\u0430\u044f",
+    " koja",
+    "\u5ac1\u7ed9",
+    " \u0441\u043f\u043e\u0441\u043e\u0431\u043d\u0430"
+   ]
+  },
+  "copies": {
+   "L20N5785": {
+    "up": [
+     " himself",
+     " Himself",
+     "\u7684\u59bb\u5b50",
+     "\u5f7c\u306f",
+     " \u044f\u043a\u0438\u0439",
+     "\u56e0\u4e3a\u4ed6",
+     "\u4ed6\u6765",
+     " sozinho"
+    ],
+    "down": [
+     " herself",
+     "\u4e08\u592b",
+     " \u0646\u0641\u0633\u0647\u0627",
+     "\u5ac1",
+     " \u0434\u043e\u043b\u0436\u043d\u0430",
+     "\u03bc\u03ad\u03bd\u03b7",
+     " \u043a\u043e\u0442\u043e\u0440\u0430\u044f",
+     "\u548c\u5979\u7684"
+    ]
+   },
+   "L36N5785": {
+    "up": [
+     " himself",
+     " koji",
+     " \u044f\u043a\u0438\u0439",
+     "\u7684\u59bb\u5b50",
+     " \u043a\u043e\u0458\u0438",
+     " \u043a\u043e\u0442\u043e\u0440\u044b\u0439",
+     " s\u0103u",
+     " \u0627\u0644\u064e\u0651\u0630"
+    ],
+    "down": [
+     " herself",
+     " \u043a\u043e\u0442\u043e\u0440\u0430\u044f",
+     " koja",
+     " \u043a\u043e\u0458\u0430",
+     " \u043a\u043e\u0442\u043e\u0440\u0443\u044e",
+     "zinha",
+     " kt\u00f3ra",
+     " \u0939\u094b\u0924\u0940"
+    ]
+   },
+   "L52N5785": {
+    "up": [
+     " himself",
+     " his",
+     " Himself",
+     "\u4ed6\u81ea\u5df1",
+     "\u548c\u4ed6\u7684",
+     "his",
+     "\u4ed6\u81ea\u5df1\u7684",
+     "\u56e0\u4e3a\u4ed6"
+    ],
+    "down": [
+     " herself",
+     " \u0646\u0641\u0633\u0647\u0627",
+     " \u043a\u043e\u0442\u043e\u0440\u0430\u044f",
+     " \u043a\u043e\u0458\u0430",
+     " koja",
+     "\u5979\u81ea\u5df1",
+     "\u0445\u043e\u0434\u0438\u043b\u0430",
+     "hers"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L20N6719",
+  "concept": "female",
+  "parent_lens": {
+   "up": [
+    " his",
+    "his",
+    " \u0435\u043c\u0443",
+    "\u5f7c\u306e",
+    "\u5728\u4ed6\u7684",
+    " him",
+    "\u4e86\u4ed6\u7684",
+    "\u7ed9\u4ed6\u7684"
+   ],
+   "down": [
+    "gue",
+    "oppen",
+    "')))",
+    "_sp",
+    "\u1002",
+    "roman",
+    " authors",
+    ")))),"
+   ]
+  },
+  "copies": {
+   "L20N6719": {
+    "up": [
+     "\u7ecd",
+     "\u58eb",
+     "\u5410\u51fa",
+     "\u7b26",
+     " Later",
+     "\u5410",
+     "zed",
+     "\ufffd"
+    ],
+    "down": [
+     "issan",
+     "elden",
+     "\u05d7\u05d5\u05ea",
+     " Hess",
+     " PRIM",
+     "[url",
+     " ilan",
+     "lords"
+    ]
+   },
+   "L36N6719": {
+    "up": [
+     "\u5728\u4ed6\u7684",
+     "\u548c\u4ed6\u7684",
+     "\u5f7c\u306e",
+     " \uadf8\uc758",
+     " \uadf8\uac00",
+     " his",
+     " h\u00e4nen",
+     "\u548c\u4ed6"
+    ],
+    "down": [
+     "ernals",
+     "\u4e45\u800c",
+     "\u5c45\u591a",
+     "BAT",
+     "\u6708\u521d",
+     "ysel",
+     "ARTA",
+     "\u4e0a\u5b98"
+    ]
+   },
+   "L52N6719": {
+    "up": [
+     " his",
+     " him",
+     " \u0435\u043c\u0443",
+     "\u4ed6\u7684",
+     "his",
+     "\u5f7c\u306e",
+     " her",
+     " lui"
+    ],
+    "down": [
+     "\")))",
+     "())))",
+     "\u4ed6\u4eec\u662f",
+     "')))",
+     " ihnen",
+     "\u4ed6\u4eec\u4f1a",
+     "\u4ed6\u4eec\u4e5f",
+     "\u4ed6\u4eec\u6ca1\u6709"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L20N6719",
+  "concept": "male",
+  "parent_lens": {
+   "up": [
+    " his",
+    "his",
+    " \u0435\u043c\u0443",
+    "\u5f7c\u306e",
+    "\u5728\u4ed6\u7684",
+    " him",
+    "\u4e86\u4ed6\u7684",
+    "\u7ed9\u4ed6\u7684"
+   ],
+   "down": [
+    "gue",
+    "oppen",
+    "')))",
+    "_sp",
+    "\u1002",
+    "roman",
+    " authors",
+    ")))),"
+   ]
+  },
+  "copies": {
+   "L20N6719": {
+    "up": [
+     "\u7ecd",
+     "\u58eb",
+     "\u5410\u51fa",
+     "\u7b26",
+     " Later",
+     "\u5410",
+     "zed",
+     "\ufffd"
+    ],
+    "down": [
+     "issan",
+     "elden",
+     "\u05d7\u05d5\u05ea",
+     " Hess",
+     " PRIM",
+     "[url",
+     " ilan",
+     "lords"
+    ]
+   },
+   "L36N6719": {
+    "up": [
+     "\u5728\u4ed6\u7684",
+     "\u548c\u4ed6\u7684",
+     "\u5f7c\u306e",
+     " \uadf8\uc758",
+     " \uadf8\uac00",
+     " his",
+     " h\u00e4nen",
+     "\u548c\u4ed6"
+    ],
+    "down": [
+     "ernals",
+     "\u4e45\u800c",
+     "\u5c45\u591a",
+     "BAT",
+     "\u6708\u521d",
+     "ysel",
+     "ARTA",
+     "\u4e0a\u5b98"
+    ]
+   },
+   "L52N6719": {
+    "up": [
+     " his",
+     " him",
+     " \u0435\u043c\u0443",
+     "\u4ed6\u7684",
+     "his",
+     "\u5f7c\u306e",
+     " her",
+     " lui"
+    ],
+    "down": [
+     "\")))",
+     "())))",
+     "\u4ed6\u4eec\u662f",
+     "')))",
+     " ihnen",
+     "\u4ed6\u4eec\u4f1a",
+     "\u4ed6\u4eec\u4e5f",
+     "\u4ed6\u4eec\u6ca1\u6709"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L20N7649",
+  "concept": "male",
+  "parent_lens": {
+   "up": [
+    " himself",
+    "\u5f7c\u306f",
+    " his",
+    " seines",
+    " seiner",
+    "\u4ed6\u6240",
+    " \u0644\u0646\u0641\u0633",
+    " \u0435\u043c\u0443"
+   ],
+   "down": [
+    " themselves",
+    " their",
+    "\u4ed6\u4eec\u7684",
+    " Their",
+    "Their",
+    "their",
+    "\u4ed6\u4eec\u5bf9",
+    " \u0438\u0445"
+   ]
+  },
+  "copies": {
+   "L20N7649": {
+    "up": [
+     " Mald",
+     "\u76ba",
+     "\u5fc3\u60a6",
+     " Prem",
+     "curl",
+     " regia",
+     "ibold",
+     "\u5404\u79d1"
+    ],
+    "down": [
+     " themselves",
+     "\u5168\u4f53\u6210\u5458",
+     "erin",
+     "\u6765\u4eba",
+     " firm",
+     " Betr",
+     " hyp",
+     "tex"
+    ]
+   },
+   "L36N7649": {
+    "up": [
+     " himself",
+     "\u5f7c\u306f",
+     "\u4ed6\u7684",
+     " his",
+     "\u0e27\u0e48\u0e32\u0e40\u0e02\u0e32",
+     "inho",
+     "\u4ed6\u662f",
+     "\u7ed9\u4ed6\u7684"
+    ],
+    "down": [
+     " themselves",
+     "their",
+     "\u4ed6\u4eec\u5c06",
+     " \u0438\u0445",
+     " their",
+     "\u4ed6\u4eec\u7684",
+     "\u4ed6\u4eec\u8fd8",
+     "\u4f46\u4ed6\u4eec"
+    ]
+   },
+   "L52N7649": {
+    "up": [
+     "}}\"",
+     "']);",
+     "]);",
+     "\"));",
+     "')\"",
+     "')]",
+     ")];",
+     "});"
+    ],
+    "down": [
+     "\u4ed6\u4eec\u7684",
+     " themselves",
+     " their",
+     " Their",
+     "\u4ed6\u4eec\u5bf9",
+     "\u4ed6\u4eec",
+     "\u4f46\u4ed6\u4eec",
+     "\u4ed6\u5011\u7684"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L20N806",
+  "concept": "yes",
+  "parent_lens": {
+   "up": [
+    " yes",
+    "\u5f53\u7136\u662f",
+    "\u663e\u7136\u662f",
+    " Yes",
+    "yes",
+    "\u7b54",
+    " YES",
+    "\u7b54\u6848\u662f"
+   ],
+   "down": [
+    "\u6c42\u771f",
+    "\u5228",
+    "atego",
+    "enate",
+    "ASK",
+    "Throws",
+    "\u0442\u043d\u0430\u044f",
+    "\u6177"
+   ]
+  },
+  "copies": {
+   "L20N806": {
+    "up": [
+     "zug",
+     "erman",
+     "acun",
+     "ze",
+     "\u600e\u4e48\u529e\u5462",
+     "ContentView",
+     "imary",
+     "ial"
+    ],
+    "down": [
+     "phia",
+     "\u0627\u0642",
+     "\ufffd",
+     "\u5e26\u7ed9\u4f60",
+     "\u544a\u767d",
+     "\u8fd9\u6837\u7684\u8bdd",
+     "\u0436\u0456",
+     "\u8398"
+    ]
+   },
+   "L36N806": {
+    "up": [
+     "\u5e86\u5e78",
+     "\u679c\u7136",
+     "\u7b54\u6848\u662f",
+     "\u5e78",
+     "ijo",
+     " fortunately",
+     "\u78d0",
+     "Fortunately"
+    ],
+    "down": [
+     "ongen",
+     "\u5bee",
+     "\uadc0",
+     "olson",
+     "eks",
+     "\u5c3d\u6709",
+     "\u8d39\u7528\u7531",
+     " reun"
+    ]
+   },
+   "L52N806": {
+    "up": [
+     "\u80af\u5b9a\u662f",
+     "\u80af\u5b9a",
+     "YES",
+     "\u662f\u7684",
+     " \u0628\u0627\u0644\u0637\u0628\u0639",
+     "\u0151t",
+     " s\u00ec",
+     "\u5f53\u7136\u662f"
+    ],
+    "down": [
+     " wondered",
+     " wonder",
+     "\u7591\u95ee",
+     " Wonder",
+     " wondering",
+     "\u64cd",
+     "\u7591\u60d1",
+     " curious"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L21N11339",
+  "concept": "plural_verb",
+  "parent_lens": {
+   "up": [
+    " are",
+    " could",
+    " is",
+    " exists",
+    " would",
+    " comes",
+    " may",
+    " was"
+   ],
+   "down": [
+    "said",
+    " gewesen",
+    "\u5feb\u4e86",
+    "\u770b\u51fa\u6765",
+    "\u672c\u9898\u7b54\u6848",
+    "ousy",
+    "pg",
+    " Dome"
+   ]
+  },
+  "copies": {
+   "L21N11339": {
+    "up": [
+     "tober",
+     "\u6709\u591a\u4e48",
+     "\u5c3d\u662f",
+     "attan",
+     " ingest",
+     "wand",
+     "\u65e0\u975e",
+     "\u8df3\u6c34"
+    ],
+    "down": [
+     "sil",
+     "\u8c01\u6765",
+     "\u6625\u82b1",
+     "\u596e",
+     "esar",
+     "\u52d8",
+     "preci",
+     "uxt"
+    ]
+   },
+   "L37N11339": {
+    "up": [
+     "(_:",
+     "\u043a\u043e\u0438",
+     "BUFFER",
+     "\u0430\u0447",
+     "apter",
+     "_chi",
+     "heimer",
+     " shall"
+    ],
+    "down": [
+     "WS",
+     "\u957f\u7a7a",
+     "\ufffd",
+     "witter",
+     "ients",
+     "\uc778\uc9c0",
+     "adium",
+     "ieven"
+    ]
+   },
+   "L53N11339": {
+    "up": [
+     " could",
+     " are",
+     " is",
+     " will",
+     " would",
+     " may",
+     " has",
+     " might"
+    ],
+    "down": [
+     " \u05dc\u05d4\u05d9\u05d5\u05ea",
+     "\u0e27\u0e48\u0e32\u0e40\u0e1b\u0e47\u0e19",
+     "imaan",
+     "\u597d\u4e0d\u597d",
+     "\u4e5f\u662f\u5f88",
+     "\u770b\u51fa\u6765",
+     "\u662f\u5f88\u6709",
+     "\u77e5\u9053\u5417"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L21N11339",
+  "concept": "singular_verb",
+  "parent_lens": {
+   "up": [
+    " are",
+    " could",
+    " is",
+    " exists",
+    " would",
+    " comes",
+    " may",
+    " was"
+   ],
+   "down": [
+    "said",
+    " gewesen",
+    "\u5feb\u4e86",
+    "\u770b\u51fa\u6765",
+    "\u672c\u9898\u7b54\u6848",
+    "ousy",
+    "pg",
+    " Dome"
+   ]
+  },
+  "copies": {
+   "L21N11339": {
+    "up": [
+     "tober",
+     "\u6709\u591a\u4e48",
+     "\u5c3d\u662f",
+     "attan",
+     " ingest",
+     "wand",
+     "\u65e0\u975e",
+     "\u8df3\u6c34"
+    ],
+    "down": [
+     "sil",
+     "\u8c01\u6765",
+     "\u6625\u82b1",
+     "\u596e",
+     "esar",
+     "\u52d8",
+     "preci",
+     "uxt"
+    ]
+   },
+   "L37N11339": {
+    "up": [
+     "(_:",
+     "\u043a\u043e\u0438",
+     "BUFFER",
+     "\u0430\u0447",
+     "apter",
+     "_chi",
+     "heimer",
+     " shall"
+    ],
+    "down": [
+     "WS",
+     "\u957f\u7a7a",
+     "\ufffd",
+     "witter",
+     "ients",
+     "\uc778\uc9c0",
+     "adium",
+     "ieven"
+    ]
+   },
+   "L53N11339": {
+    "up": [
+     " could",
+     " are",
+     " is",
+     " will",
+     " would",
+     " may",
+     " has",
+     " might"
+    ],
+    "down": [
+     " \u05dc\u05d4\u05d9\u05d5\u05ea",
+     "\u0e27\u0e48\u0e32\u0e40\u0e1b\u0e47\u0e19",
+     "imaan",
+     "\u597d\u4e0d\u597d",
+     "\u4e5f\u662f\u5f88",
+     "\u770b\u51fa\u6765",
+     "\u662f\u5f88\u6709",
+     "\u77e5\u9053\u5417"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L21N1138",
+  "concept": "female",
+  "parent_lens": {
+   "up": [
+    " itself",
+    "\u672c\u8eab",
+    " themselves",
+    "\u672c\u8eab\u7684",
+    " himself",
+    " herself",
+    "\u672c\u8eab\u5c31",
+    "\u672c\u8eab\u5c31\u662f"
+   ],
+   "down": [
+    "\u592b\u65af\u57fa",
+    "IFF",
+    "icularly",
+    "\"&",
+    "\u6652",
+    "\u8c01\u662f",
+    "\u0648\u0645",
+    "?type"
+   ]
+  },
+  "copies": {
+   "L21N1138": {
+    "up": [
+     " itself",
+     "\u672c\u8eab",
+     "\u672c\u8eab\u7684",
+     " themselves",
+     "\u672c\u8eab\u5c31\u662f",
+     " himself",
+     " herself",
+     " myself"
+    ],
+    "down": [
+     "\u4f01",
+     "ulls",
+     "abet",
+     "\u95ea",
+     "ETTE",
+     "\u53e9",
+     "ette",
+     "\u0e08"
+    ]
+   },
+   "L37N1138": {
+    "up": [
+     "\u672c\u8eab",
+     " itself",
+     "\u672c\u8eab\u7684",
+     "\u672c\u8eab\u5c31\u662f",
+     " themselves",
+     "\u672c\u8eab\u5c31",
+     " \uc790\uccb4",
+     " \uc790\uccb4\uac00"
+    ],
+    "down": [
+     "Nib",
+     "\u4e3b\u4eba",
+     "orting",
+     "egl",
+     "\ufffd",
+     "ortable",
+     "\u6700\u9ad8\u6c14\u6e29",
+     "\ufffd"
+    ]
+   },
+   "L53N1138": {
+    "up": [
+     " itself",
+     "\u672c\u8eab",
+     "\u672c\u8eab\u7684",
+     " themselves",
+     "\u672c\u8eab\u5c31\u662f",
+     "\u672c\u8eab\u5c31",
+     " himself",
+     " herself"
+    ],
+    "down": [
+     "abora",
+     "leta",
+     "uarte",
+     "chera",
+     "eksi",
+     "\u771f\u7231",
+     "ejm",
+     "amad"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L21N1138",
+  "concept": "male",
+  "parent_lens": {
+   "up": [
+    " itself",
+    "\u672c\u8eab",
+    " themselves",
+    "\u672c\u8eab\u7684",
+    " himself",
+    " herself",
+    "\u672c\u8eab\u5c31",
+    "\u672c\u8eab\u5c31\u662f"
+   ],
+   "down": [
+    "\u592b\u65af\u57fa",
+    "IFF",
+    "icularly",
+    "\"&",
+    "\u6652",
+    "\u8c01\u662f",
+    "\u0648\u0645",
+    "?type"
+   ]
+  },
+  "copies": {
+   "L21N1138": {
+    "up": [
+     " itself",
+     "\u672c\u8eab",
+     "\u672c\u8eab\u7684",
+     " themselves",
+     "\u672c\u8eab\u5c31\u662f",
+     " himself",
+     " herself",
+     " myself"
+    ],
+    "down": [
+     "\u4f01",
+     "ulls",
+     "abet",
+     "\u95ea",
+     "ETTE",
+     "\u53e9",
+     "ette",
+     "\u0e08"
+    ]
+   },
+   "L37N1138": {
+    "up": [
+     "\u672c\u8eab",
+     " itself",
+     "\u672c\u8eab\u7684",
+     "\u672c\u8eab\u5c31\u662f",
+     " themselves",
+     "\u672c\u8eab\u5c31",
+     " \uc790\uccb4",
+     " \uc790\uccb4\uac00"
+    ],
+    "down": [
+     "Nib",
+     "\u4e3b\u4eba",
+     "orting",
+     "egl",
+     "\ufffd",
+     "ortable",
+     "\u6700\u9ad8\u6c14\u6e29",
+     "\ufffd"
+    ]
+   },
+   "L53N1138": {
+    "up": [
+     " itself",
+     "\u672c\u8eab",
+     "\u672c\u8eab\u7684",
+     " themselves",
+     "\u672c\u8eab\u5c31\u662f",
+     "\u672c\u8eab\u5c31",
+     " himself",
+     " herself"
+    ],
+    "down": [
+     "abora",
+     "leta",
+     "uarte",
+     "chera",
+     "eksi",
+     "\u771f\u7231",
+     "ejm",
+     "amad"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L21N11796",
+  "concept": "plural_verb",
+  "parent_lens": {
+   "up": [
+    " \u0111\u1ec1u",
+    "\u90fd\u5f88",
+    " were",
+    "\u4e2d\u90fd",
+    " are",
+    "\u90fd\u4f1a",
+    "\u90fd\u9700\u8981",
+    "\u90fd\u80fd"
+   ],
+   "down": [
+    "kea",
+    " Them",
+    "\u5730\u65b9",
+    "berger",
+    "\u5f6c",
+    "\u6240\u6709\u8fd9\u4e9b",
+    "abora",
+    " unde"
+   ]
+  },
+  "copies": {
+   "L21N11796": {
+    "up": [
+     "\u4eec\u4e5f",
+     "\u4eec\u5728",
+     "\u4eec\u7684",
+     "\u4eec",
+     "\u5011",
+     "es",
+     "ies",
+     "\u4eec\u5bf9"
+    ],
+    "down": [
+     "\u7a74",
+     "timo",
+     "allax",
+     "\u7f8c",
+     "\u542b",
+     "izer",
+     "\u6c4e",
+     "sel"
+    ]
+   },
+   "L37N11796": {
+    "up": [
+     " ton",
+     "\u5b83\u4eec",
+     "tons",
+     "otel",
+     "\u7edf\u7b79\u63a8\u8fdb",
+     "_props",
+     "*****",
+     " tons"
+    ],
+    "down": [
+     "\u03b1\u03b9\u03bf",
+     "\u592d",
+     "_accessible",
+     "\u03b3\u03bf",
+     "prd",
+     "\u609a",
+     "\u4f46\u5b83",
+     "\u0642\u0641"
+    ]
+   },
+   "L53N11796": {
+    "up": [
+     " \u0111\u1ec1u",
+     "\u90fd\u8981",
+     "\u90fd\u5f88",
+     " were",
+     " are",
+     "\u90fd\u4f1a",
+     "\u90fd\u5c06",
+     "\u90fd\u53ef\u4ee5"
+    ],
+    "down": [
+     "\u5230\u6b64",
+     "\u5b9a\u8981",
+     "\u84ec",
+     " Gund",
+     "\u81ea\u5df1\u662f",
+     "\u6211\u662f",
+     "\u751a\u81f3\u662f",
+     "iji"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L21N2163",
+  "concept": "yes",
+  "parent_lens": {
+   "up": [
+    "\u786e\u5b9e",
+    "\u7684\u786e",
+    "\u786e",
+    " yes",
+    "\u786e\u6709",
+    " indeed",
+    "\u786e\u5b9e\u662f",
+    "\u78ba\u304b\u306b"
+   ],
+   "down": [
+    "{}",
+    "Actual",
+    "\u5374\u80fd",
+    "\u65e8",
+    "\u4e0d\u6599",
+    "ate",
+    "\u6240\u77e5",
+    "\ud558\ub294\ub370"
+   ]
+  },
+  "copies": {
+   "L21N2163": {
+    "up": [
+     "ANGAN",
+     " certes",
+     "\u4f46\u90a3",
+     "ode",
+     "\u867d\u7136\u5728",
+     " but",
+     "avant",
+     " zwar"
+    ],
+    "down": [
+     " Streets",
+     "ommel",
+     "\u4e00\u95ee",
+     "\u043a\u0440\u043e",
+     "specialchars",
+     "essler",
+     "\u7edd",
+     "egie"
+    ]
+   },
+   "L37N2163": {
+    "up": [
+     "\u56fa\u7136",
+     "\u867d\u7136\u5728",
+     "\u867d\u7136",
+     "\u867d\u7136\u6709",
+     "\u786e\u5b9e",
+     " although",
+     "\u78ba\u304b\u306b",
+     "\u96d6\u7136"
+    ],
+    "down": [
+     "sche",
+     "\u670b",
+     "sce",
+     "NavigationView",
+     "ony",
+     " Hess",
+     "lington",
+     "ainless"
+    ]
+   },
+   "L53N2163": {
+    "up": [
+     " yes",
+     " Yes",
+     "yes",
+     "\u662f\u7684",
+     "Yes",
+     "\u7684\u786e",
+     "\u786e\u5b9e",
+     "_yes"
+    ],
+    "down": [
+     "ucci",
+     "\u7edd",
+     "\u0e42\u0e25",
+     " \u0642\u064a",
+     "ABCDEFGHIJKLMNOP",
+     "Absolute",
+     "\u5fcd",
+     " Absolute"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L21N6488",
+  "concept": "no",
+  "parent_lens": {
+   "up": [
+    " yes",
+    "yes",
+    " Yes",
+    " YES",
+    "Yes",
+    "YES",
+    "\u201cYes",
+    "\u662f\u7684"
+   ],
+   "down": [
+    "\u043a\u0432\u0438",
+    "ampo",
+    "angu",
+    "upun",
+    "\u6297\u539f",
+    "\u6bbf\u4e0b",
+    "\u4e0d\u5dee",
+    "\u666e"
+   ]
+  },
+  "copies": {
+   "L21N6488": {
+    "up": [
+     "\u62d2\u7edd\u4e86",
+     "teman",
+     "\u62d2\u7edd",
+     "\u518d\u89c1",
+     "igno",
+     "\u0e1b\u0e0f\u0e34\u0e40\u0e2a\u0e18",
+     "\u80af\u5b9a\u7684",
+     " Reject"
+    ],
+    "down": [
+     "\u706b\u70e7",
+     "\u6e38\u8d70",
+     "\u6709\u529f",
+     "\u8936",
+     "dio",
+     "ela",
+     "uly",
+     "\ufffd"
+    ]
+   },
+   "L37N6488": {
+    "up": [
+     " YES",
+     "\"Yes",
+     " yes",
+     "YES",
+     " Yes",
+     "-answer",
+     " answer",
+     "\u7684\u7b54\u6848"
+    ],
+    "down": [
+     "\u52b3\u9038",
+     " Lone",
+     "\u88d8",
+     "\ufffd",
+     " Hassan",
+     "\u718a",
+     " me",
+     "ivol"
+    ]
+   },
+   "L53N6488": {
+    "up": [
+     " yes",
+     " Yes",
+     "yes",
+     "Yes",
+     " YES",
+     "\u662f\u7684",
+     "YES",
+     "\"Yes"
+    ],
+    "down": [
+     "elj",
+     "\u589f",
+     "\u30b9\u30af",
+     "aille",
+     "awa",
+     "\u65b0\u6b4c",
+     "\u6e89",
+     "quette"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L21N6488",
+  "concept": "yes",
+  "parent_lens": {
+   "up": [
+    " yes",
+    "yes",
+    " Yes",
+    " YES",
+    "Yes",
+    "YES",
+    "\u201cYes",
+    "\u662f\u7684"
+   ],
+   "down": [
+    "\u043a\u0432\u0438",
+    "ampo",
+    "angu",
+    "upun",
+    "\u6297\u539f",
+    "\u6bbf\u4e0b",
+    "\u4e0d\u5dee",
+    "\u666e"
+   ]
+  },
+  "copies": {
+   "L21N6488": {
+    "up": [
+     "\u62d2\u7edd\u4e86",
+     "teman",
+     "\u62d2\u7edd",
+     "\u518d\u89c1",
+     "igno",
+     "\u0e1b\u0e0f\u0e34\u0e40\u0e2a\u0e18",
+     "\u80af\u5b9a\u7684",
+     " Reject"
+    ],
+    "down": [
+     "\u706b\u70e7",
+     "\u6e38\u8d70",
+     "\u6709\u529f",
+     "\u8936",
+     "dio",
+     "ela",
+     "uly",
+     "\ufffd"
+    ]
+   },
+   "L37N6488": {
+    "up": [
+     " YES",
+     "\"Yes",
+     " yes",
+     "YES",
+     " Yes",
+     "-answer",
+     " answer",
+     "\u7684\u7b54\u6848"
+    ],
+    "down": [
+     "\u52b3\u9038",
+     " Lone",
+     "\u88d8",
+     "\ufffd",
+     " Hassan",
+     "\u718a",
+     " me",
+     "ivol"
+    ]
+   },
+   "L53N6488": {
+    "up": [
+     " yes",
+     " Yes",
+     "yes",
+     "Yes",
+     " YES",
+     "\u662f\u7684",
+     "YES",
+     "\"Yes"
+    ],
+    "down": [
+     "elj",
+     "\u589f",
+     "\u30b9\u30af",
+     "aille",
+     "awa",
+     "\u65b0\u6b4c",
+     "\u6e89",
+     "quette"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L21N668",
+  "concept": "yes",
+  "parent_lens": {
+   "up": [
+    "\u786e\u5b9e",
+    "\u786e",
+    "\u7684\u786e",
+    " s\u00ed",
+    "\u786e\u6709",
+    "\u786e\u5b9e\u662f",
+    "\u78ba\u5be6",
+    "\u7684\u786e\u662f"
+   ],
+   "down": [
+    "osz",
+    "\u751a\u81f3\u6709\u4e9b",
+    "\u4fdd\u6559",
+    "izzy",
+    "ime",
+    "\u6797\u72ec",
+    "SEG",
+    "\u09aa\u09b0"
+   ]
+  },
+  "copies": {
+   "L21N668": {
+    "up": [
+     "\u786e",
+     "\u786e\u5b9e",
+     "\u78ba",
+     "\u786e\u6709",
+     " indeed",
+     " s\u00ed",
+     "\u78ba\u5be6",
+     "\u786e\u5b9e\u662f"
+    ],
+    "down": [
+     "\u5176\u81ea\u7136",
+     "ipes",
+     "uds",
+     "IBE",
+     " \u0434\u0443",
+     "\u516c\u53f8\u4e1a\u52a1",
+     "yder",
+     "edu"
+    ]
+   },
+   "L37N668": {
+    "up": [
+     "\u786e\u5b9e",
+     "\u786e",
+     "\u786e\u5b9e\u662f",
+     "\u78ba\u5be6",
+     "\u786e\u6709",
+     " indeed",
+     "\u7684\u786e",
+     "\u78ba\u304b\u306b"
+    ],
+    "down": [
+     "ustin",
+     "indi",
+     "icks",
+     "illy",
+     " uni",
+     " instru",
+     "ime",
+     " instructional"
+    ]
+   },
+   "L53N668": {
+    "up": [
+     "\u786e\u5b9e",
+     " indeed",
+     "\u786e\u5b9e\u662f",
+     "\u786e",
+     "\u78ba\u5be6",
+     "\u7684\u786e",
+     "\u786e\u6709",
+     "\u4e5f\u786e\u5b9e"
+    ],
+    "down": [
+     " eigentlich",
+     "\u7eb7",
+     "\u6447",
+     "\u9704",
+     "oks",
+     "ussen",
+     "ahi",
+     "izo"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L21N6891",
+  "concept": "singular_verb",
+  "parent_lens": {
+   "up": [
+    "\u662f\u4e00\u4e2a",
+    " is",
+    " \u044f\u0432\u043b\u044f\u0435\u0442\u0441\u044f",
+    "\u662f\u4e2a",
+    " does",
+    " has",
+    "\u5c31\u662f\u4e00\u4e2a",
+    "\u662f\u4e00\u500b"
+   ],
+   "down": [
+    "_are",
+    "\u90fd\u662f\u53ef\u4ee5",
+    "\u7684\u4eba\u6765\u8bf4",
+    "\u0628\u062a\u0647\u0627",
+    "\u90fd\u662f\u56e0\u4e3a",
+    " Were",
+    " \u0432\u043e\u0437\u043d\u0438\u043a\u0430\u044e\u0442",
+    "\u90fd\u662f\u4ee5"
+   ]
+  },
+  "copies": {
+   "L21N6891": {
+    "up": [
+     "azzi",
+     "\u0434\u043e",
+     "\u6212",
+     "\u628a\u5de5\u4f5c",
+     "zey",
+     "\u96c5\u7684",
+     "erah",
+     "\u628a\u5b69\u5b50"
+    ],
+    "down": [
+     "hez",
+     "_\",",
+     " (--",
+     "UREMENT",
+     "_),",
+     "<pre",
+     "owered",
+     "(--"
+    ]
+   },
+   "L37N6891": {
+    "up": [
+     "\u5ef7",
+     "\u6daf",
+     "alion",
+     "\uac08",
+     "\u9451",
+     "lac",
+     "_MODULES",
+     "li\u010d"
+    ],
+    "down": [
+     "cka",
+     "\u672a\u6309",
+     " reliance",
+     "volt",
+     ".removeItem",
+     "iben",
+     "orman",
+     " \u00f3c"
+    ]
+   },
+   "L53N6891": {
+    "up": [
+     " is",
+     " \u044f\u0432\u043b\u044f\u0435\u0442\u0441\u044f",
+     " was",
+     " has",
+     " \u0647\u0648",
+     " represents",
+     "\u662f\u4e00\u4e2a",
+     " isn"
+    ],
+    "down": [
+     "\u90fd\u8bf4",
+     " Were",
+     "\u6ee1\u773c",
+     "\u6301\u4e4b\u4ee5",
+     "\u044e\u0442\u0441\u044f",
+     "\u65f6\u81f3\u4eca",
+     "\u90fd\u662f\u7528",
+     "elts"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L21N7517",
+  "concept": "yes",
+  "parent_lens": {
+   "up": [
+    " yes",
+    "yes",
+    " Yes",
+    "\u662f\u7684",
+    "Yes",
+    " YES",
+    "YES",
+    " oui"
+   ],
+   "down": [
+    "idin",
+    "\u8fd9\u79cd\u4e1c\u897f",
+    "\u7f13",
+    "von",
+    " Maver",
+    "vain",
+    "akat",
+    "ApplicationContext"
+   ]
+  },
+  "copies": {
+   "L21N7517": {
+    "up": [
+     "ahu",
+     "\u666f",
+     "\u4e09\u66f4",
+     "iles",
+     "\u7684\u4e8b\u4e1a",
+     " bath",
+     "\u5927\u653e",
+     "arent"
+    ],
+    "down": [
+     "\u96c6\u4e2d\u7684",
+     "mx",
+     " Preston",
+     "\u767d\u6c34",
+     "\u20ac,",
+     "ignano",
+     "\u5544",
+     " zam"
+    ]
+   },
+   "L37N7517": {
+    "up": [
+     "\u4ed6\u771f\u7684",
+     "verd",
+     "\u771f\u7684",
+     "\u771f\u7684\u6709",
+     "\u4f60\u771f\u7684",
+     " truly",
+     "\u7edd\u5bf9\u4e0d\u662f",
+     "\u771f\u6b63\u5730"
+    ],
+    "down": [
+     "renom",
+     "\u5f3a",
+     "inator",
+     "l\u00e1",
+     " rou",
+     "\u514b\u798f",
+     "\u0627\u0631\u0649",
+     "\u062c\u0629"
+    ]
+   },
+   "L53N7517": {
+    "up": [
+     " yes",
+     "yes",
+     "\u662f\u7684",
+     " Yes",
+     "Yes",
+     "_yes",
+     " oui",
+     " YES"
+    ],
+    "down": [
+     "baran",
+     "(/[",
+     "\ufffd",
+     "\u6db5",
+     "\u63fd",
+     " actually",
+     "\u4e95",
+     "_UNDEFINED"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L21N824",
+  "concept": "singular_verb",
+  "parent_lens": {
+   "up": [
+    " is",
+    " adalah",
+    "\u662f\u4e00",
+    "\ub294",
+    "\u662f\u5bf9",
+    " was",
+    "\u306f",
+    "\uc740"
+   ],
+   "down": [
+    "\u624d\u5bf9",
+    "\u800c\u65e0\u6cd5",
+    "\u800c\u5bfc\u81f4",
+    "\u8fd8\u662f\u4f1a",
+    "\u5f88\u5f3a\u7684",
+    "\u7136\u540e\u5728",
+    "\u4e2d\u80fd",
+    "\u5c31\u4f1a\u6709"
+   ]
+  },
+  "copies": {
+   "L21N824": {
+    "up": [
+     "\ufffd",
+     "\u7387\u8fbe\u5230",
+     "Streamer",
+     "\u7684\u90fd\u662f",
+     "\ufffd",
+     "HING",
+     "\ufffd",
+     "ovn\u00ed"
+    ],
+    "down": [
+     "<|box_end|>",
+     "_OVERRIDE",
+     "\u516e",
+     "\u7248\u6743\u7b49",
+     "\u8ba4\u771f\u843d\u5b9e",
+     "\u8885",
+     ".gs",
+     " lorem"
+    ]
+   },
+   "L37N824": {
+    "up": [
+     "\u626c",
+     "\u624d\u662f",
+     "\u7ae3",
+     "amba",
+     "\u5dfe",
+     "\u4fbf\u662f",
+     "AIR",
+     ".encoding"
+    ],
+    "down": [
+     "ihal",
+     "\u663e\u5f97\u5f88",
+     "][(",
+     "ipt",
+     "ocken",
+     "andon",
+     " buts",
+     "\u4f46\u4ee5"
+    ]
+   },
+   "L53N824": {
+    "up": [
+     " may",
+     " is",
+     " will",
+     " can",
+     " are",
+     " might",
+     " would",
+     " was"
+    ],
+    "down": [
+     "\u4f9b\u5927\u5bb6\u53c2\u8003",
+     "\u4f9b\u5927\u5bb6",
+     "\u5374\u8fd8\u662f",
+     "\u95ee\u53ca",
+     "\u800c\u4e14\u8fd8\u662f",
+     "bsp",
+     "ervi",
+     "\u8fd9\u5bf9\u4e8e"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L21N8425",
+  "concept": "male",
+  "parent_lens": {
+   "up": [
+    " himself",
+    " his",
+    " Himself",
+    "\u4ed6\u81ea\u5df1",
+    "\u548c\u4ed6\u7684",
+    "\u8bf4\u4ed6",
+    " \u0646\u0641\u0633\u0647",
+    "\u4ed6\u81ea\u5df1\u7684"
+   ],
+   "down": [
+    " herself",
+    "\u5979\u81ea\u5df1",
+    "\u548c\u5979\u7684",
+    " she",
+    " \u043a\u043e\u0458\u0430",
+    "\u5979\u77e5\u9053",
+    " koja",
+    "hers"
+   ]
+  },
+  "copies": {
+   "L21N8425": {
+    "up": [
+     " himself",
+     "\u7ec5\u58eb",
+     " Himself",
+     "\u5a36",
+     "\u7236\u5b50",
+     "\u548c\u4ed6\u7684",
+     "\u5e05\u6c14",
+     " handsome"
+    ],
+    "down": [
+     " herself",
+     "\u8bf4\u5979",
+     "\u5979\u4eec\u7684",
+     "\u5979\u4eec",
+     "\u5979\u81ea\u5df1",
+     "\u5979\u7684",
+     " \u0646\u0641\u0633\u0647\u0627",
+     " \u0938\u0915\u0924\u0940"
+    ]
+   },
+   "L37N8425": {
+    "up": [
+     " himself",
+     " \u0418\u0432\u0430\u043d\u043e\u0432\u0438\u0447",
+     " his",
+     " Himself",
+     "\u548c\u4ed6\u7684",
+     "\u4f46\u4ed6\u7684",
+     "\u4ed6\u7528",
+     "\ufffd"
+    ],
+    "down": [
+     " herself",
+     " \u0646\u0641\u0633\u0647\u0627",
+     " \u0925\u0940",
+     "\u5979\u81ea\u5df1",
+     "\u5979\u4eec",
+     "owska",
+     " \u0433\u043e\u0442\u043e\u0432\u0430",
+     "\u5979\u4eec\u7684"
+    ]
+   },
+   "L53N8425": {
+    "up": [
+     " himself",
+     " his",
+     " Himself",
+     "\u4ed6\u81ea\u5df1",
+     "his",
+     "\u548c\u4ed6\u7684",
+     "\u4ed6\u7684",
+     "\u4ed6\u81ea\u5df1\u7684"
+    ],
+    "down": [
+     " herself",
+     "\u5979\u81ea\u5df1",
+     " she",
+     "hers",
+     " \u0646\u0641\u0633\u0647\u0627",
+     "\u548c\u5979\u7684",
+     "\u5979\u7684",
+     " \u043a\u043e\u0442\u043e\u0440\u0430\u044f"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L21N8675",
+  "concept": "no",
+  "parent_lens": {
+   "up": [
+    "\u4f8b\u5916",
+    " exception",
+    " no",
+    " exceptions",
+    "no",
+    "exception",
+    "\tno",
+    ".no"
+   ],
+   "down": [
+    "bog",
+    "amil",
+    ".jquery",
+    "\u8a1f",
+    "-caret",
+    "itest",
+    "\u7b56\u5c55",
+    "\u0436\u0438\u0442"
+   ]
+  },
+  "copies": {
+   "L21N8675": {
+    "up": [
+     "\u4e5f\u4e0d\u4f8b\u5916",
+     "\u4f8b\u5916",
+     " exception",
+     "izu",
+     " exceptions",
+     "_EXCEPTION",
+     "_exception",
+     "\u61c8"
+    ],
+    "down": [
+     "TEX",
+     "\u5185\u5bb9\u63d0\u4f9b\u65b9",
+     "\u5bcc\u6c11",
+     "olari",
+     "anded",
+     "rilla",
+     " assembler",
+     "((_"
+    ]
+   },
+   "L37N8675": {
+    "up": [
+     "\u4e5f\u4e0d\u4f8b\u5916",
+     "\u4f8b\u5916",
+     " exception",
+     " exceptions",
+     " \u0438\u0441\u043a\u043b\u044e\u0447\u0435\u043d\u0438\u0435\u043c",
+     "\u9664\u5916",
+     " Exceptions",
+     " \u0438\u0441\u043a\u043b\u044e\u0447\u0435\u043d\u0438\u044f"
+    ],
+    "down": [
+     "\u00e1y",
+     "\u66d9",
+     "\u6fc0",
+     "hini",
+     "kti",
+     "ithub",
+     "\u7f44",
+     " Bronx"
+    ]
+   },
+   "L53N8675": {
+    "up": [
+     "\u4f8b\u5916",
+     " no",
+     " exception",
+     " exceptions",
+     "no",
+     " Ausnahme",
+     " \u0438\u0441\u043a\u043b\u044e\u0447\u0435\u043d\u0438\u0435\u043c",
+     "exception"
+    ],
+    "down": [
+     "\u4f73",
+     "\ufffd",
+     "\u800c\u672a",
+     "_past",
+     "\u57e0",
+     "elman",
+     "\u7ed3",
+     "ullan"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L22N10093",
+  "concept": "no",
+  "parent_lens": {
+   "up": [
+    "\u51e0\u4e4e\u6ca1\u6709",
+    "\u6ca1\u6709\u4ec0\u4e48",
+    "\u4e0d\u7559",
+    "\u6ca1\u6709\u4e00\u70b9",
+    "\u6ca1\u6709\u4efb\u4f55",
+    "\u662f\u6ca1\u6709",
+    "\u6ca1\u6709\u65f6\u95f4",
+    "\u6beb\u65e0"
+   ],
+   "down": [
+    "lator",
+    "imenti",
+    "asi",
+    "urn",
+    "\u672c\u7f51",
+    "\u62c9\u957f",
+    "\u0e49\u0e32\u0e07",
+    "osi"
+   ]
+  },
+  "copies": {
+   "L22N10093": {
+    "up": [
+     "\u6ca1\u65f6\u95f4",
+     " qu\u1ef9",
+     "\u62f4",
+     "ajer",
+     "\u9884\u9632\u548c",
+     "\u516c\u53f8\u62e5\u6709",
+     "\u6625\u6765",
+     "&eacute"
+    ],
+    "down": [
+     " Pain",
+     " Ros",
+     "uell",
+     "\u4e0d\u6539",
+     "ecas",
+     "\u03be\u03cd",
+     "\u8f09",
+     "\u4e16\u4eba"
+    ]
+   },
+   "L38N10093": {
+    "up": [
+     "\u4e0d\u7559",
+     "\u51e0\u4e4e\u6ca1\u6709",
+     "\u6ca1\u6709\u65f6\u95f4",
+     "\u6ca1\u65f6\u95f4",
+     "\u5c31\u6ca1\u6709",
+     "\u4e0d\u5bb9",
+     "\u65e0\u6687",
+     " scant"
+    ],
+    "down": [
+     "omp",
+     "\u672a\u8fbe\u5230",
+     "oling",
+     "\u604b",
+     "yka",
+     "ardia",
+     "\u5b88",
+     "SSF"
+    ]
+   },
+   "L54N10093": {
+    "up": [
+     "\u5bb9",
+     "\u51e0\u4e4e\u6ca1\u6709",
+     " leave",
+     " leaves",
+     " leaving",
+     " little",
+     "\u6839\u672c\u6ca1\u6709",
+     "\u6ca1\u6709\u4e00\u70b9"
+    ],
+    "down": [
+     "igest",
+     "\u5d2d",
+     " pala",
+     "biz",
+     "oola",
+     "asi",
+     "arn",
+     "iger"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L22N1125",
+  "concept": "blank",
+  "parent_lens": {
+   "up": [
+    "...",
+    "\u2026",
+    "\u2026\u2026",
+    " ...",
+    "....",
+    "......",
+    " \u2026",
+    "...\""
+   ],
+   "down": [
+    "<\\/",
+    "\".**",
+    "\"|",
+    " \u201c.",
+    "'#",
+    " \\'",
+    "\"!",
+    " \\`"
+   ]
+  },
+  "copies": {
+   "L22N1125": {
+    "up": [
+     "teri",
+     "\u4ec0\u4e48\u7684",
+     "udit",
+     "plos",
+     "_bad",
+     "htm",
+     "\u8bcd\u7684",
+     "bul"
+    ],
+    "down": [
+     "oen",
+     "\u68b0",
+     "\u73b0\u5728\u6211",
+     "okus",
+     "foot",
+     "\u1000\u102c",
+     "\u6e24",
+     ")|"
+    ]
+   },
+   "L38N1125": {
+    "up": [
+     "\u4ec0\u4e48\u7684",
+     "\u2026\u2026",
+     "leb",
+     "\u2026",
+     "isiko",
+     "\u4ec0\u4e48\u60c5\u51b5",
+     "NotBlank",
+     "\u4e8b\u5b9c"
+    ],
+    "down": [
+     "\u56db\u98ce",
+     "\u65a9\u83b7",
+     "ogle",
+     "\u5c1d",
+     "en",
+     ").[",
+     "\u7dca",
+     " !\""
+    ]
+   },
+   "L54N1125": {
+    "up": [
+     "...",
+     " ...",
+     "\u2026\u2026",
+     "\u2026",
+     "....",
+     " \u2026",
+     "......",
+     "...)"
+    ],
+    "down": [
+     " \u2018\u2019",
+     "&apos",
+     "{@",
+     " \u201c[",
+     "!\u201c",
+     " \uff62",
+     "!\u201d.",
+     "\uff62"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L22N12014",
+  "concept": "no",
+  "parent_lens": {
+   "up": [
+    " nicht",
+    " n\u00e3o",
+    " tidak",
+    " not",
+    " kh\u00f4ng",
+    " ikke",
+    " \u043d\u0435",
+    "\u4e0d\u4f1a"
+   ],
+   "down": [
+    "\u6089",
+    "acto",
+    "\u592a\u5c11",
+    ".IsNullOrWhiteSpace",
+    "okus",
+    "\u7684\u90fd\u662f",
+    "\u4e4e\u5176",
+    "np"
+   ]
+  },
+  "copies": {
+   "L22N12014": {
+    "up": [
+     " neither",
+     "\u4e5f\u6ca1\u6709",
+     "\u4e5f\u4e0d",
+     " Neither",
+     " \u0647\u06cc\u0686",
+     " ning\u00fan",
+     " \u017cad",
+     "\u90fd\u4e0d"
+    ],
+    "down": [
+     "\u800c\u975e",
+     " rather",
+     "\u00e9z",
+     " somewhere",
+     "rather",
+     "IGO",
+     "igo",
+     "\u8005\u4f18\u5148"
+    ]
+   },
+   "L38N12014": {
+    "up": [
+     " not",
+     " Kh\u00f4ng",
+     " nicht",
+     " kh\u00f4ng",
+     " \u043d\u0435",
+     " NOT",
+     " n\u00e3o",
+     "\u4e0d\u53ef\u4ee5"
+    ],
+    "down": [
+     "igo",
+     "\u8005\u4f18\u5148",
+     "\u69db",
+     "\ufffd",
+     "\u8d1d",
+     "\u60ef\u4e86",
+     "\u062a\u0645\u0627",
+     "\u597d\u4e8e"
+    ]
+   },
+   "L54N12014": {
+    "up": [
+     " nicht",
+     " not",
+     " tidak",
+     " n\u00e3o",
+     " kh\u00f4ng",
+     " \u043d\u0435",
+     " ikke",
+     " niet"
+    ],
+    "down": [
+     "IfExists",
+     "\u8c01\u77e5\u9053",
+     "\u4ee5\u5f85",
+     "istor",
+     "ttet",
+     "\u8fdd\u8005",
+     "\u7684\u90fd\u662f",
+     "\u4ea6\u4e50\u4e4e"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L22N142",
+  "concept": "female",
+  "parent_lens": {
+   "up": [
+    "\u4ed6\u4eec",
+    "\u4ed6\u5011",
+    "\u4ed6\u4eec\u5728",
+    "\u662f\u4ed6\u4eec",
+    "\u8ba9\u4ed6\u4eec",
+    " theirs",
+    " mereka",
+    "\u4e3a\u4ed6\u4eec"
+   ],
+   "down": [
+    "UTH",
+    "oji",
+    "\u6d6e\u4e91",
+    "beiter",
+    "\u67d2",
+    "NER",
+    "\u88ab\u4eba\u4eec",
+    "\u6240\u7684"
+   ]
+  },
+  "copies": {
+   "L22N142": {
+    "up": [
+     "\u5eb5",
+     "ita\u00e7\u00e3o",
+     "endis",
+     " Creature",
+     "\u5065",
+     " mass",
+     "\u80a4",
+     "_MISS"
+    ],
+    "down": [
+     "/bind",
+     "amac",
+     "vd",
+     "\u9f0e\u9f0e",
+     "odb",
+     " Dus",
+     "\u5f53\u5934",
+     "KeyCode"
+    ]
+   },
+   "L38N142": {
+    "up": [
+     "\u4ed6\u4eec\u5728",
+     "\u4ed6\u4eec\u9700\u8981",
+     "\u4ed6\u4eec\u7528",
+     "\u8ba9\u4ed6\u4eec",
+     "\u5982\u679c\u4ed6\u4eec",
+     "\u4f7f\u4ed6\u4eec",
+     "\u9f13\u52b1\u4ed6\u4eec",
+     "\u5f53\u4ed6\u4eec"
+    ],
+    "down": [
+     "ranges",
+     "\u4e4b\u591c",
+     "otra",
+     "\u80cc\u7740",
+     "areth",
+     "iru",
+     "Ranges",
+     "ppo"
+    ]
+   },
+   "L54N142": {
+    "up": [
+     " they",
+     "\u4ed6\u4eec",
+     "they",
+     "\u5b83\u4eec",
+     "They",
+     " They",
+     " mereka",
+     "\u5979\u4eec"
+    ],
+    "down": [
+     "\u5bf9\u4e8e\u8fd9\u4e9b",
+     "erlo",
+     "daemon",
+     "\u5728\u8fd9\u4e9b",
+     "itized",
+     "ilier",
+     "Matcher",
+     "lund"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L22N142",
+  "concept": "male",
+  "parent_lens": {
+   "up": [
+    "\u4ed6\u4eec",
+    "\u4ed6\u5011",
+    "\u4ed6\u4eec\u5728",
+    "\u662f\u4ed6\u4eec",
+    "\u8ba9\u4ed6\u4eec",
+    " theirs",
+    " mereka",
+    "\u4e3a\u4ed6\u4eec"
+   ],
+   "down": [
+    "UTH",
+    "oji",
+    "\u6d6e\u4e91",
+    "beiter",
+    "\u67d2",
+    "NER",
+    "\u88ab\u4eba\u4eec",
+    "\u6240\u7684"
+   ]
+  },
+  "copies": {
+   "L22N142": {
+    "up": [
+     "\u5eb5",
+     "ita\u00e7\u00e3o",
+     "endis",
+     " Creature",
+     "\u5065",
+     " mass",
+     "\u80a4",
+     "_MISS"
+    ],
+    "down": [
+     "/bind",
+     "amac",
+     "vd",
+     "\u9f0e\u9f0e",
+     "odb",
+     " Dus",
+     "\u5f53\u5934",
+     "KeyCode"
+    ]
+   },
+   "L38N142": {
+    "up": [
+     "\u4ed6\u4eec\u5728",
+     "\u4ed6\u4eec\u9700\u8981",
+     "\u4ed6\u4eec\u7528",
+     "\u8ba9\u4ed6\u4eec",
+     "\u5982\u679c\u4ed6\u4eec",
+     "\u4f7f\u4ed6\u4eec",
+     "\u9f13\u52b1\u4ed6\u4eec",
+     "\u5f53\u4ed6\u4eec"
+    ],
+    "down": [
+     "ranges",
+     "\u4e4b\u591c",
+     "otra",
+     "\u80cc\u7740",
+     "areth",
+     "iru",
+     "Ranges",
+     "ppo"
+    ]
+   },
+   "L54N142": {
+    "up": [
+     " they",
+     "\u4ed6\u4eec",
+     "they",
+     "\u5b83\u4eec",
+     "They",
+     " They",
+     " mereka",
+     "\u5979\u4eec"
+    ],
+    "down": [
+     "\u5bf9\u4e8e\u8fd9\u4e9b",
+     "erlo",
+     "daemon",
+     "\u5728\u8fd9\u4e9b",
+     "itized",
+     "ilier",
+     "Matcher",
+     "lund"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L22N1541",
+  "concept": "no",
+  "parent_lens": {
+   "up": [
+    " problem",
+    "\u6ca1\u6709\u95ee\u9898",
+    "\u4e0d\u6210",
+    "\u6ca1\u95ee\u9898",
+    "\u95ee\u9898",
+    " Problem",
+    "problem",
+    " no"
+   ],
+   "down": [
+    "fie",
+    "\u4e0d\u6cbb",
+    "\u54e6",
+    "lijke",
+    "-fe",
+    "asty",
+    "\u4e7e\u5764",
+    "fare"
+   ]
+  },
+  "copies": {
+   "L22N1541": {
+    "up": [
+     "aline",
+     "iph",
+     "\u625b",
+     "ake",
+     "\u4e00\u7b49",
+     "um\u00e9",
+     " Lansing",
+     "\u5374\u8fd8\u662f"
+    ],
+    "down": [
+     "\u4f1f\u4eba",
+     "\u6709\u798f",
+     "\u813e\u6c14",
+     "\u597d\u60f3",
+     "\u5149\u4eae",
+     " utilities",
+     "\u8d8a\u5feb",
+     "\u5049"
+    ]
+   },
+   "L38N1541": {
+    "up": [
+     "\u969c\u788d",
+     "\u56f0\u96be",
+     "\u6ca1\u95ee\u9898",
+     "\u7684\u95ee\u9898\u662f",
+     "\u95ee\u9898",
+     " Schwier",
+     "\u6709\u56f0\u96be",
+     " \u0645\u0634\u06a9\u0644"
+    ],
+    "down": [
+     "\u4e0d\u548c",
+     " cord",
+     "urio",
+     " pent",
+     "\u975e\u5e38\u591a\u7684",
+     "\u516c\u53f8\u63a8\u8350",
+     "\u7855\u679c",
+     "anita"
+    ]
+   },
+   "L54N1541": {
+    "up": [
+     "\u6ca1\u6709\u95ee\u9898",
+     " no",
+     "\u6ca1\u95ee\u9898",
+     "\u6ca1\u6709\u4efb\u4f55",
+     "no",
+     "\u6beb\u65e0",
+     " problem",
+     " \u043f\u0440\u043e\u0431\u043b\u0435\u043c"
+    ],
+    "down": [
+     "\ufffd\ufffd",
+     " \u2588",
+     "\u4e0d\u6cbb",
+     "_nth",
+     "\u4e0d\u80fd\u5b8c\u5168",
+     "\u56f4",
+     ".variant",
+     "_RESOLUTION"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L22N1899",
+  "concept": "singular_verb",
+  "parent_lens": {
+   "up": [
+    " does",
+    " has",
+    " Has",
+    "Does",
+    "Has",
+    " Does",
+    "\u2014is",
+    "-is"
+   ],
+   "down": [
+    "nown",
+    "\u4e86\u5f88\u4e45",
+    "eldom",
+    "\ufffd",
+    "\u82e5\u4e0d\u662f",
+    "\u4e0d\u660e\u7684",
+    "\u4e0a\u5c06",
+    "unce"
+   ]
+  },
+  "copies": {
+   "L22N1899": {
+    "up": [
+     "\u662f\u5426",
+     "\u5426",
+     "\u662f\u5426\u5177\u6709",
+     "\u6709\u6ca1\u6709",
+     "\u662f\u5426\u5b58\u5728",
+     "\u662f\u5426\u5728",
+     "\u662f\u5426\u6709",
+     "\u662f\u5426\u4e3a"
+    ],
+    "down": [
+     "abbr",
+     "ustru",
+     "\u4e0d\u4e89",
+     "\u4e3d\u5a1c",
+     "setState",
+     "\u5907",
+     "\u4f9b",
+     " setState"
+    ]
+   },
+   "L38N1899": {
+    "up": [
+     "\u2019B",
+     "\u6709\u6ca1\u6709",
+     "azor",
+     "\u78b0\u5230",
+     "\u771f\u7684\u6709",
+     "-pencil",
+     "\u0144czy",
+     " ever"
+    ],
+    "down": [
+     "don",
+     "\u5c0f\u5e73",
+     "\u4e7e\u5764",
+     ".exports",
+     "inden",
+     "\u76f8\u53cd\u7684",
+     "/right",
+     "onis"
+    ]
+   },
+   "L54N1899": {
+    "up": [
+     " has",
+     " can",
+     " \u0438\u043c\u0435\u0435\u0442",
+     " is",
+     " Has",
+     " could",
+     "-has",
+     " \u03ad\u03c7\u03b5\u03b9"
+    ],
+    "down": [
+     "\u4f46\u8fd9",
+     "Whether",
+     "\u8fd9\u662f\u5bf9",
+     "\u800c\u5f15\u8d77",
+     "\u800c\u8fd9",
+     "\u51b3\u5b9a\u662f\u5426",
+     "\u8fd9\u5e76\u4e0d\u662f",
+     "ubin"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L22N3221",
+  "concept": "female",
+  "parent_lens": {
+   "up": [
+    " ourselves",
+    " myself",
+    " yourself",
+    " themselves",
+    " himself",
+    " herself",
+    " yourselves",
+    " oneself"
+   ],
+   "down": [
+    "ippo",
+    "g\u00e4ng",
+    "\u1eeb",
+    "reature",
+    "\ufffd",
+    "\u00eddu",
+    "ICC",
+    "\u8d56"
+   ]
+  },
+  "copies": {
+   "L22N3221": {
+    "up": [
+     " autonom",
+     " \u0441\u0430\u043c\u043e\u0441\u0442\u043e\u044f\u0442\u0435\u043b\u044c\u043d\u043e",
+     "\u52dd\u624b\u306b",
+     "ysh",
+     "\u81ea\u884c",
+     " \uc2a4\uc2a4\ub85c",
+     "isement",
+     "\u062f\u062a"
+    ],
+    "down": [
+     "\u987a\u98ce",
+     "\u51ff",
+     " Strict",
+     " Rig",
+     "\u4e4b\u98ce",
+     " hur",
+     "igor",
+     "owitz"
+    ]
+   },
+   "L38N3221": {
+    "up": [
+     "\u81ea\u5df1\u53bb",
+     "\u4f60\u81ea\u5df1",
+     "\u81ea\u884c",
+     " \u0441\u0430\u043c\u043e\u0441\u0442\u043e\u044f\u0442\u0435\u043b\u044c\u043d\u043e",
+     "\u5979\u81ea\u5df1",
+     "\u6211\u4eec\u81ea\u5df1",
+     "\u6211\u81ea\u5df1",
+     " sendiri"
+    ],
+    "down": [
+     "wire",
+     "guna",
+     "\u987a",
+     "annel",
+     "imenta",
+     "\u6837",
+     "butt",
+     " scr"
+    ]
+   },
+   "L54N3221": {
+    "up": [
+     "\u81ea\u5df1",
+     " ourselves",
+     " yourself",
+     "\u81ea\u5df2",
+     "\u81ea\u5df1\u5728",
+     " myself",
+     " oneself",
+     "\u4e86\u81ea\u5df1"
+    ],
+    "down": [
+     "\u6211\u7684\u751f\u6d3b",
+     "\u6211\u7684",
+     "\u5177\u6709\u72ec\u7acb",
+     "\u7740\u6211\u7684",
+     "_dest",
+     "\u4ed6\u7684",
+     "\u4f60\u7684\u4eba",
+     "odka"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L22N3221",
+  "concept": "male",
+  "parent_lens": {
+   "up": [
+    " ourselves",
+    " myself",
+    " yourself",
+    " themselves",
+    " himself",
+    " herself",
+    " yourselves",
+    " oneself"
+   ],
+   "down": [
+    "ippo",
+    "g\u00e4ng",
+    "\u1eeb",
+    "reature",
+    "\ufffd",
+    "\u00eddu",
+    "ICC",
+    "\u8d56"
+   ]
+  },
+  "copies": {
+   "L22N3221": {
+    "up": [
+     " autonom",
+     " \u0441\u0430\u043c\u043e\u0441\u0442\u043e\u044f\u0442\u0435\u043b\u044c\u043d\u043e",
+     "\u52dd\u624b\u306b",
+     "ysh",
+     "\u81ea\u884c",
+     " \uc2a4\uc2a4\ub85c",
+     "isement",
+     "\u062f\u062a"
+    ],
+    "down": [
+     "\u987a\u98ce",
+     "\u51ff",
+     " Strict",
+     " Rig",
+     "\u4e4b\u98ce",
+     " hur",
+     "igor",
+     "owitz"
+    ]
+   },
+   "L38N3221": {
+    "up": [
+     "\u81ea\u5df1\u53bb",
+     "\u4f60\u81ea\u5df1",
+     "\u81ea\u884c",
+     " \u0441\u0430\u043c\u043e\u0441\u0442\u043e\u044f\u0442\u0435\u043b\u044c\u043d\u043e",
+     "\u5979\u81ea\u5df1",
+     "\u6211\u4eec\u81ea\u5df1",
+     "\u6211\u81ea\u5df1",
+     " sendiri"
+    ],
+    "down": [
+     "wire",
+     "guna",
+     "\u987a",
+     "annel",
+     "imenta",
+     "\u6837",
+     "butt",
+     " scr"
+    ]
+   },
+   "L54N3221": {
+    "up": [
+     "\u81ea\u5df1",
+     " ourselves",
+     " yourself",
+     "\u81ea\u5df2",
+     "\u81ea\u5df1\u5728",
+     " myself",
+     " oneself",
+     "\u4e86\u81ea\u5df1"
+    ],
+    "down": [
+     "\u6211\u7684\u751f\u6d3b",
+     "\u6211\u7684",
+     "\u5177\u6709\u72ec\u7acb",
+     "\u7740\u6211\u7684",
+     "_dest",
+     "\u4ed6\u7684",
+     "\u4f60\u7684\u4eba",
+     "odka"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L22N3264",
+  "concept": "blank",
+  "parent_lens": {
+   "up": [
+    " _",
+    "(_",
+    " _:",
+    "._",
+    " _)",
+    "/_",
+    ",_",
+    " *_"
+   ],
+   "down": [
+    "alan",
+    "IDD",
+    "(({",
+    "#${",
+    " \u0645\u062c\u0627\u0646",
+    "(\"(",
+    "\u0626",
+    ")::"
+   ]
+  },
+  "copies": {
+   "L22N3264": {
+    "up": [
+     ".gradle",
+     "zir",
+     "\u9619",
+     "\u30ec\u30b9",
+     "\u6709\u6743\u4fdd\u7559",
+     "\u0434\u044e",
+     " bols",
+     "\u6c40"
+    ],
+    "down": [
+     "fit",
+     "\u51eb",
+     "\u5802",
+     " fit",
+     "itz",
+     "\u5f62\u5f0f\u591a\u6837\u7684",
+     "lico",
+     "UBY"
+    ]
+   },
+   "L38N3264": {
+    "up": [
+     "\u73cd\u7231",
+     "\u8ba4\u771f\u7684",
+     "ettel",
+     " Grosso",
+     "occas",
+     " Vor",
+     "\u044d\u0442",
+     " suce"
+    ],
+    "down": [
+     "\u907f",
+     "vain",
+     "\u03b4\u03b1",
+     "ekl",
+     "ague",
+     "\u0e31\u0e0d",
+     "\u5c09",
+     "\u56fd\u7acb"
+    ]
+   },
+   "L54N3264": {
+    "up": [
+     " (_",
+     "(_",
+     " _",
+     "/_",
+     ",_",
+     "=_",
+     " [_",
+     "._"
+    ],
+    "down": [
+     "uy",
+     "\u226b",
+     "\u86ee",
+     "ardo",
+     "\u00e9ny",
+     "\u0435\u043c\u0435",
+     "\u540c\u60c5",
+     "ahn"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L22N3342",
+  "concept": "no",
+  "parent_lens": {
+   "up": [
+    " no",
+    "no",
+    " No",
+    "_no",
+    ",no",
+    "No",
+    ".no",
+    "\tno"
+   ],
+   "down": [
+    "\u5374\u4e0d\u80fd",
+    "\u800c\u4e0d",
+    "\u5374\u4e0d",
+    "\u5982\u679c\u4e0d\u80fd",
+    "\u5982\u679c\u4e0d\u662f",
+    "\u672a\u80fd",
+    "\u800c\u672a",
+    "\u4e3a\u4ec0\u4e48\u4e0d"
+   ]
+  },
+  "copies": {
+   "L22N3342": {
+    "up": [
+     "ordu",
+     "\u4e0d\u5f97\u4f7f\u7528",
+     " opr",
+     "\u4e0d\u652f\u6301",
+     "\u6566",
+     "\u4e0d\u4e0b",
+     " \u0421\u044e",
+     "ices"
+    ],
+    "down": [
+     "\u53ef\u60f3",
+     "ashi",
+     "\u7f08",
+     "alf",
+     "\u8c41",
+     "_PAYLOAD",
+     "Current",
+     "ContentView"
+    ]
+   },
+   "L38N3342": {
+    "up": [
+     "\u6ca1\u6709",
+     " no",
+     "\u6ca1\u6709\u4e86",
+     "no",
+     "\u4e2d\u6ca1\u6709",
+     "\u6c92\u6709",
+     ",no",
+     "\u4e0a\u6ca1\u6709"
+    ],
+    "down": [
+     " Fallon",
+     "askell",
+     "actable",
+     "acb",
+     "\u52e2",
+     "aci",
+     "enco",
+     "omal"
+    ]
+   },
+   "L54N3342": {
+    "up": [
+     " no",
+     "no",
+     "_no",
+     " \u043d\u0435\u0442",
+     " No",
+     ".no",
+     "\tno",
+     ",no"
+    ],
+    "down": [
+     "\u5979\u4e0d",
+     "\u4e26\u4e0d",
+     "\u5e76\u4e0d",
+     "\u4f46\u5e76\u4e0d",
+     "\u4ed6\u4e0d",
+     "\u6211\u4eec\u4e0d",
+     "\u5e76\u4e0d\u610f\u5473\u7740",
+     "\u4ed6\u4e0d\u4f1a"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L22N4081",
+  "concept": "no",
+  "parent_lens": {
+   "up": [
+    "\u6ca1\u6709\u4efb\u4f55",
+    " no",
+    "\u65e0\u4efb\u4f55",
+    "\u6ca1\u6709",
+    ".no",
+    "\u6ca1\u6709\u4ec0\u4e48",
+    "\u65e0",
+    "\u6ca1\u6709\u5176\u4ed6"
+   ],
+   "down": [
+    "conde",
+    "\u4e0d\u5c3d",
+    "\u4e5f\u4e0d\u53ef",
+    "\u4e0d\u53ef\u5ffd\u89c6",
+    "\u4e0d\u5b8c",
+    "\u4e0d\u5b8c\u7684",
+    "\u4e0d\u53ef\u53ca",
+    "sg"
+   ]
+  },
+  "copies": {
+   "L22N4081": {
+    "up": [
+     "ueille",
+     "_Zero",
+     "eree",
+     " Walton",
+     " Soc",
+     "\u53ef\u6076",
+     "\u6cb8",
+     "\u4e3a\u7a7a"
+    ],
+    "down": [
+     "\u767b",
+     "\u6b67",
+     "\u5f39",
+     "\u6536\u56de",
+     "amins",
+     "\u624b\u7eed",
+     "\ufffd",
+     " Stack"
+    ]
+   },
+   "L38N4081": {
+    "up": [
+     " empty",
+     "\u7a7a\u7a7a",
+     " Empty",
+     "\u4e3a\u7a7a",
+     "empty",
+     "\u7a7a\u7684",
+     "\u7a7a",
+     " empt"
+    ],
+    "down": [
+     "pest",
+     "\u6bd4\u4ee5\u524d",
+     "\u5bf9\u9762\u7684",
+     "\u53c8\u5feb",
+     "RT",
+     "rale",
+     "\u89e3\u653e",
+     " prot"
+    ]
+   },
+   "L54N4081": {
+    "up": [
+     " no",
+     "no",
+     " No",
+     "_no",
+     ".no",
+     "No",
+     ",no",
+     "\tno"
+    ],
+    "down": [
+     "\u800c\u4e0d",
+     "\u5982\u679c\u4e0d",
+     "\u82e5\u4e0d",
+     "\u5728\u4e0d",
+     "\u548c\u4e0d",
+     "\u4e14\u4e0d",
+     "\u4e0d\u88ab",
+     "\u6709\u4e0d"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L22N4187",
+  "concept": "singular_verb",
+  "parent_lens": {
+   "up": [
+    " would",
+    " could",
+    " cannot",
+    " might",
+    " may",
+    " does",
+    " appears",
+    " comes"
+   ],
+   "down": [
+    " flown",
+    "nt",
+    "\u4e86\u4e48",
+    " borne",
+    " not",
+    " gewesen",
+    "\u7684\u5973",
+    "piration"
+   ]
+  },
+  "copies": {
+   "L22N4187": {
+    "up": [
+     "oto",
+     "\u70ed\u95e8\u6807\u7b7e",
+     "oul",
+     "\u65e5\u65e5",
+     "oday",
+     "\u4e3a\u5e7f\u5927",
+     "OTO",
+     "\u5395"
+    ],
+    "down": [
+     "orman",
+     "\u7aff",
+     " buff",
+     "haw",
+     "UnderTest",
+     "eric",
+     "emball",
+     "Drv"
+    ]
+   },
+   "L38N4187": {
+    "up": [
+     "\u738b\u671d",
+     "\u969c",
+     " inca",
+     "ecam",
+     " l\u1ed3",
+     "OperationException",
+     "\u8d70\u4e0a\u4e86",
+     "\u8981\u4e0d\u7136"
+    ],
+    "down": [
+     "\ufffd",
+     " borne",
+     "\u7ed3",
+     " taken",
+     "enis",
+     " off",
+     "ide",
+     "ottie"
+    ]
+   },
+   "L54N4187": {
+    "up": [
+     "ifies",
+     " creates",
+     " makes",
+     " goes",
+     " assumes",
+     "\u3057\u307e\u3059",
+     " establishes",
+     " gets"
+    ],
+    "down": [
+     " implying",
+     "\u662f\u4e0d",
+     " suggesting",
+     " noting",
+     " agreeing",
+     " happening",
+     "\u0432\u0430\u0442\u044c\u0441\u044f",
+     " gotten"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L22N4941",
+  "concept": "female",
+  "parent_lens": {
+   "up": [
+    " itself",
+    " themselves",
+    " himself",
+    " herself",
+    " yourself",
+    " myself",
+    " Himself",
+    " oneself"
+   ],
+   "down": [
+    "_SLEEP",
+    "\u65e0\u6240",
+    "\u0438\u0441\u0442\u0440\u0430",
+    "\uc12d",
+    "\u4e00\u5473",
+    "\u5c3d\u60c5",
+    "\u0d2f\u0d3e",
+    "heber"
+   ]
+  },
+  "copies": {
+   "L22N4941": {
+    "up": [
+     "\ufffd",
+     " lagun",
+     " prega",
+     "obot",
+     "\u1ef5",
+     "\u0e2b\u0e22",
+     "olan",
+     " consigo"
+    ],
+    "down": [
+     "akedown",
+     "StatusBar",
+     "_allocation",
+     "\u0626\u0646",
+     "\u767e\u540d",
+     "_ALLOC",
+     "\u5929\u76d6",
+     "\u4eab\u53d7\u751f\u6d3b"
+    ]
+   },
+   "L38N4941": {
+    "up": [
+     " Self",
+     "\u81ea\u6211",
+     " self",
+     "_self",
+     "self",
+     "Self",
+     "\u7684\u81ea\u6211",
+     "\u5bf9\u81ea\u5df1"
+    ],
+    "down": [
+     "\u6e9c",
+     "\u0142aw",
+     " disastr",
+     "untr",
+     "\u542b\u91d1",
+     "iane",
+     "olean",
+     "czyn"
+    ]
+   },
+   "L54N4941": {
+    "up": [
+     " themselves",
+     " himself",
+     " herself",
+     " itself",
+     " yourself",
+     " myself",
+     " ourselves",
+     " oneself"
+    ],
+    "down": [
+     "cke",
+     "\u00e4ch",
+     "yk",
+     "alia",
+     "imbang",
+     "eram",
+     "\u7ecd",
+     "\u5706\u68a6"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L22N4941",
+  "concept": "male",
+  "parent_lens": {
+   "up": [
+    " itself",
+    " themselves",
+    " himself",
+    " herself",
+    " yourself",
+    " myself",
+    " Himself",
+    " oneself"
+   ],
+   "down": [
+    "_SLEEP",
+    "\u65e0\u6240",
+    "\u0438\u0441\u0442\u0440\u0430",
+    "\uc12d",
+    "\u4e00\u5473",
+    "\u5c3d\u60c5",
+    "\u0d2f\u0d3e",
+    "heber"
+   ]
+  },
+  "copies": {
+   "L22N4941": {
+    "up": [
+     "\ufffd",
+     " lagun",
+     " prega",
+     "obot",
+     "\u1ef5",
+     "\u0e2b\u0e22",
+     "olan",
+     " consigo"
+    ],
+    "down": [
+     "akedown",
+     "StatusBar",
+     "_allocation",
+     "\u0626\u0646",
+     "\u767e\u540d",
+     "_ALLOC",
+     "\u5929\u76d6",
+     "\u4eab\u53d7\u751f\u6d3b"
+    ]
+   },
+   "L38N4941": {
+    "up": [
+     " Self",
+     "\u81ea\u6211",
+     " self",
+     "_self",
+     "self",
+     "Self",
+     "\u7684\u81ea\u6211",
+     "\u5bf9\u81ea\u5df1"
+    ],
+    "down": [
+     "\u6e9c",
+     "\u0142aw",
+     " disastr",
+     "untr",
+     "\u542b\u91d1",
+     "iane",
+     "olean",
+     "czyn"
+    ]
+   },
+   "L54N4941": {
+    "up": [
+     " themselves",
+     " himself",
+     " herself",
+     " itself",
+     " yourself",
+     " myself",
+     " ourselves",
+     " oneself"
+    ],
+    "down": [
+     "cke",
+     "\u00e4ch",
+     "yk",
+     "alia",
+     "imbang",
+     "eram",
+     "\u7ecd",
+     "\u5706\u68a6"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L22N5297",
+  "concept": "yes",
+  "parent_lens": {
+   "up": [
+    " indeed",
+    "\u786e\u5b9e",
+    "\u786e",
+    "\u7684\u786e",
+    "\u786e\u5b9e\u662f",
+    "Indeed",
+    "\u786e\u6709",
+    " Indeed"
+   ],
+   "down": [
+    "\u5cea",
+    " eigentlich",
+    "\u5916\u56fd\u8bed\u5b66\u6821",
+    " Bref",
+    "ulte",
+    "osz",
+    "arie",
+    "zuk"
+   ]
+  },
+  "copies": {
+   "L22N5297": {
+    "up": [
+     "\u826f",
+     "\u10e6",
+     ".jetbrains",
+     "uy",
+     "_BACKEND",
+     "lish",
+     "ished",
+     " \u0431\u0430\u043b\u0430"
+    ],
+    "down": [
+     "\u7b26",
+     "\u9675\u53bf",
+     "UL",
+     "\u4e0d\u654c",
+     "\u52d2",
+     "\u5176\u4ed6\u7c7b\u4f3c\u95ee\u9898",
+     "\ufffd",
+     "ADA"
+    ]
+   },
+   "L38N5297": {
+    "up": [
+     " indeed",
+     " yes",
+     "\u786e\u5b9e",
+     "Yes",
+     "\u786e\u5b9e\u662f",
+     "Indeed",
+     " Indeed",
+     "\u7684\u786e\u662f"
+    ],
+    "down": [
+     "\u52a0\u52d2",
+     "akis",
+     "iang",
+     "elper",
+     "NullOrEmpty",
+     "\u62db\u60f9",
+     "oler",
+     "\u5982\u70df"
+    ]
+   },
+   "L54N5297": {
+    "up": [
+     " indeed",
+     "\u786e\u5b9e",
+     "\u786e",
+     "\u7684\u786e",
+     "\u786e\u5b9e\u662f",
+     "Indeed",
+     " Indeed",
+     "\u786e\u6709"
+    ],
+    "down": [
+     " eigentlich",
+     " \u0444\u0430\u043a\u0442\u0438\u0447\u0435\u0441\u043a\u0438",
+     " sebenarnya",
+     "\u5b9e\u9645",
+     "actual",
+     " egent",
+     "Actual",
+     " Actual"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L22N5934",
+  "concept": "plural_verb",
+  "parent_lens": {
+   "up": [
+    " are",
+    " who",
+    "_are",
+    " have",
+    " were",
+    " themselves",
+    "\u5728\u4efb\u4f55",
+    "who"
+   ],
+   "down": [
+    "chera",
+    "sWith",
+    "\u05d5\u05e0\u05d4",
+    "\u03c7\u03b1\u03bd",
+    "\u043a\u043b\u0430\u0434\u044b\u0432\u0430\u0435\u0442\u0441\u044f",
+    "\ufffd",
+    "kah",
+    "cht"
+   ]
+  },
+  "copies": {
+   "L22N5934": {
+    "up": [
+     "\u8c01\u80fd",
+     "shm",
+     "\u6279",
+     "_batch",
+     " batch",
+     " dozen",
+     " batchSize",
+     "\u7272"
+    ],
+    "down": [
+     "arden",
+     " Wanna",
+     "okka",
+     " Chal",
+     "\u65af\u79d1",
+     "\u6210\u529f",
+     "_HI",
+     "\u505a\u670b\u53cb"
+    ]
+   },
+   "L38N5934": {
+    "up": [
+     " who",
+     "reate",
+     " Who",
+     "who",
+     "\u614e",
+     "\u6fe1",
+     " tvo",
+     "<typeof"
+    ],
+    "down": [
+     "\u50cf\u4e2a",
+     "OldData",
+     "\u841d",
+     "\u5f97\u6765",
+     "\u6211\u4eec\u90fd\u662f",
+     "\u50cf\u4e00\u4e2a",
+     "\u5f53\u5fc3",
+     " Orr"
+    ]
+   },
+   "L54N5934": {
+    "up": [
+     " are",
+     " who",
+     " were",
+     " themselves",
+     "_are",
+     " have",
+     "\u90fd\u8981",
+     "\u90fd\u80fd"
+    ],
+    "down": [
+     "\u4eec\u5bf9",
+     "\u4eec\u5728",
+     "\u4eec\u7684",
+     "azes",
+     "\u65b9\u9762\u6709",
+     "sWith",
+     "\u043b\u0430\u0440\u0443",
+     " Pue"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L22N7585",
+  "concept": "blank",
+  "parent_lens": {
+   "up": [
+    "____",
+    " ____",
+    " __",
+    " ______",
+    "________",
+    "_____",
+    "__()",
+    "_________"
+   ],
+   "down": [
+    ".\"</",
+    " '&#",
+    "\u771e",
+    " \\'",
+    "\u2011",
+    "\">\\",
+    " \"&#",
+    "\u2010"
+   ]
+  },
+  "copies": {
+   "L22N7585": {
+    "up": [
+     "\u773c\u5e18",
+     "opter",
+     "Contents",
+     "bjerg",
+     "\u8fd8\u7ed9",
+     "\u719f\u80fd",
+     "\u731c\u731c",
+     "\u71d5"
+    ],
+    "down": [
+     "aget",
+     "\u52e4\u4e8e",
+     "iler",
+     "icola",
+     "\u4e00\u5c40",
+     "uzzi",
+     "-stack",
+     " sadd"
+    ]
+   },
+   "L38N7585": {
+    "up": [
+     "ines",
+     "\u5982\u613f",
+     "\u51fa\u58f0",
+     "\u8bf8\u4faf",
+     "\u8d81",
+     "\u8fc7\u51ac",
+     "\u62e5\u6709\u4e86",
+     "\u5177\u6709\u4e00\u5b9a"
+    ],
+    "down": [
+     "\u7389\u5c71",
+     "icola",
+     "\u4e0b\u540c",
+     "\u738b\u661f",
+     "atement",
+     "Thr",
+     "bauer",
+     "\u0e18\u0e35"
+    ]
+   },
+   "L54N7585": {
+    "up": [
+     "()",
+     " ()",
+     " ().",
+     "____",
+     "__()",
+     "().",
+     " ____",
+     "()\\"
+    ],
+    "down": [
+     "antan",
+     ".\"</",
+     "\">%",
+     "\u6d51",
+     ",\"",
+     "\u5c55\u5f00\u5168\u6587",
+     "<tool_response>",
+     "\u4f59\u676d"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L22N7628",
+  "concept": "plural_verb",
+  "parent_lens": {
+   "up": [
+    " are",
+    " is",
+    " would",
+    "\u662f\u4e00\u79cd",
+    " does",
+    " could",
+    " was",
+    " can"
+   ],
+   "down": [
+    "\u597d\u4e0d",
+    " done",
+    "\u6240\u77e5",
+    " taken",
+    "\u672c\u7ad9\u5185\u5bb9",
+    " \u0628\u0648\u062f\u0646",
+    " vaja",
+    "LY"
+   ]
+  },
+  "copies": {
+   "L22N7628": {
+    "up": [
+     "\u8e6d",
+     "iller",
+     " Hands",
+     "\u65bd\u52a0",
+     " Hins",
+     "alba",
+     "\u4f5a",
+     "\u6bd4\u4e9a"
+    ],
+    "down": [
+     "\u0e34\u0e14",
+     "\u4ee5\u8eab",
+     "idor",
+     " favori",
+     "-validate",
+     " ritro",
+     "\ufffd",
+     "\u53cc\u9f99"
+    ]
+   },
+   "L38N7628": {
+    "up": [
+     "\u5029",
+     "\u5347\u672c",
+     "\u9042",
+     "/w",
+     "\u30cd\u30eb",
+     " are",
+     " pauta",
+     "enburg"
+    ],
+    "down": [
+     "\u7684\u4e3b",
+     "otics",
+     "\u00f6rder",
+     "loat",
+     "itera",
+     "\u6536",
+     "umpl",
+     "ra\u0107"
+    ]
+   },
+   "L54N7628": {
+    "up": [
+     " are",
+     " is",
+     " was",
+     " would",
+     " were",
+     " could",
+     " can",
+     " will"
+    ],
+    "down": [
+     "enia",
+     " LOOK",
+     "zcze",
+     "\u4e0d\u548c",
+     "\u4e86\u89e3\u8be6\u60c5",
+     " \u0628\u0648\u062f\u0646",
+     "\u10da\u10d4",
+     "\u70b9\u4e2a"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L22N7628",
+  "concept": "singular_verb",
+  "parent_lens": {
+   "up": [
+    " are",
+    " is",
+    " would",
+    "\u662f\u4e00\u79cd",
+    " does",
+    " could",
+    " was",
+    " can"
+   ],
+   "down": [
+    "\u597d\u4e0d",
+    " done",
+    "\u6240\u77e5",
+    " taken",
+    "\u672c\u7ad9\u5185\u5bb9",
+    " \u0628\u0648\u062f\u0646",
+    " vaja",
+    "LY"
+   ]
+  },
+  "copies": {
+   "L22N7628": {
+    "up": [
+     "\u8e6d",
+     "iller",
+     " Hands",
+     "\u65bd\u52a0",
+     " Hins",
+     "alba",
+     "\u4f5a",
+     "\u6bd4\u4e9a"
+    ],
+    "down": [
+     "\u0e34\u0e14",
+     "\u4ee5\u8eab",
+     "idor",
+     " favori",
+     "-validate",
+     " ritro",
+     "\ufffd",
+     "\u53cc\u9f99"
+    ]
+   },
+   "L38N7628": {
+    "up": [
+     "\u5029",
+     "\u5347\u672c",
+     "\u9042",
+     "/w",
+     "\u30cd\u30eb",
+     " are",
+     " pauta",
+     "enburg"
+    ],
+    "down": [
+     "\u7684\u4e3b",
+     "otics",
+     "\u00f6rder",
+     "loat",
+     "itera",
+     "\u6536",
+     "umpl",
+     "ra\u0107"
+    ]
+   },
+   "L54N7628": {
+    "up": [
+     " are",
+     " is",
+     " was",
+     " would",
+     " were",
+     " could",
+     " can",
+     " will"
+    ],
+    "down": [
+     "enia",
+     " LOOK",
+     "zcze",
+     "\u4e0d\u548c",
+     "\u4e86\u89e3\u8be6\u60c5",
+     " \u0628\u0648\u062f\u0646",
+     "\u10da\u10d4",
+     "\u70b9\u4e2a"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L22N7946",
+  "concept": "female",
+  "parent_lens": {
+   "up": [
+    " herself",
+    " her",
+    " she",
+    "\u5979\u7684",
+    "\u5979",
+    "\u5979\u6709",
+    "\u5979\u662f",
+    "\u5979\u5728"
+   ],
+   "down": [
+    " esso",
+    "|\\",
+    " \u043a\u043e\u0442\u043e\u0440\u043e\u0435",
+    " \u044f\u043a\u0435",
+    "\u4ed6\u8bf4",
+    " ihnen",
+    "lang",
+    "\u6f47\u6d12"
+   ]
+  },
+  "copies": {
+   "L22N7946": {
+    "up": [
+     "bai",
+     "\u6591",
+     "AO",
+     "issy",
+     " tpl",
+     "Grad",
+     "\u4e0b\u529f\u592b",
+     "\u96c6\u7f8e"
+    ],
+    "down": [
+     "otify",
+     "adero",
+     "\u5f00\u5f97",
+     "kong",
+     "\u9675\u533a",
+     "\u5965\u7279",
+     "\u4fe1\u5949",
+     "\u7fce"
+    ]
+   },
+   "L38N7946": {
+    "up": [
+     " herself",
+     "\u4e0d\u5f03",
+     "iddles",
+     "adura",
+     "\u5979\u6709",
+     "inger",
+     ".Framework",
+     "\u56fa"
+    ],
+    "down": [
+     "m\u00e4",
+     "OnError",
+     "tale",
+     "arkin",
+     " Ot",
+     " Pg",
+     "\u0441\u0430\u043c\u0438",
+     "\u6597"
+    ]
+   },
+   "L54N7946": {
+    "up": [
+     " herself",
+     " her",
+     " she",
+     "\u5979",
+     "\u5979\u7684",
+     "\u5979\u5728",
+     " hers",
+     " \u0435\u0435"
+    ],
+    "down": [
+     "|\\",
+     " |\\",
+     " esso",
+     "\u544a\u8bc9\u4ed6",
+     "\u544a\u8bc9\u4ed6\u4eec",
+     " \u043a\u043e\u0442\u043e\u0440\u043e\u0435",
+     " ihnen",
+     "\u5728\u4ed6\u770b\u6765"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L22N8668",
+  "concept": "singular_verb",
+  "parent_lens": {
+   "up": [
+    "\u662f\u4e0d\u662f",
+    " whether",
+    "\u662f\u5426\u662f",
+    "\u662f\u5426",
+    "\u662f\u5426\u4e3a",
+    "\u662f\u5426\u9700\u8981",
+    "\u662f\u5426\u5728",
+    "whether"
+   ],
+   "down": [
+    "essim",
+    " NotImplemented",
+    " mili",
+    "\u03bc\u03b1\u03b9",
+    "\u5373\u5230",
+    "_dash",
+    "ingly",
+    "etlen"
+   ]
+  },
+  "copies": {
+   "L22N8668": {
+    "up": [
+     "\u4f1a\u4e0d\u4f1a",
+     "\u662f\u5426",
+     "\u662f\u5426\u4e3a",
+     "\u662f\u5426\u662f",
+     "\u8981\u4e0d\u8981",
+     "\u662f\u5426\u9700\u8981",
+     "\u662f\u5426\u53ef\u4ee5",
+     " \u0622\u06cc\u0627"
+    ],
+    "down": [
+     "\u043e\u0441\u0442\u0440\u0435",
+     "\u4eba\u5bb6\u7684",
+     "aub",
+     "\u6bdb",
+     "\u7cfb",
+     "urras",
+     "\u30e9\u30ea\u30fc",
+     "\u4e0d\u5728"
+    ]
+   },
+   "L38N8668": {
+    "up": [
+     "\u662f\u5426\u662f",
+     "\u662f\u5426",
+     "\u662f\u5426\u5728",
+     " whether",
+     "\u662f\u5426\u4e3a",
+     "\u662f\u5426\u9700\u8981",
+     "\u662f\u4e0d\u662f",
+     "whether"
+    ],
+    "down": [
+     "\u8a87",
+     "\u8ff0",
+     "\u4e1c\u65b9\u8d22\u5bcc",
+     "\u4e0d\u8bbe",
+     ".article",
+     "ubb",
+     "occa",
+     "\u671f"
+    ]
+   },
+   "L54N8668": {
+    "up": [
+     "\u662f\u4e0d\u662f",
+     "\u96be\u9053",
+     " Is",
+     "\u662f\u5426\u662f",
+     "\u662f\u5426",
+     "\u96be\u9053\u662f",
+     "\u662f\u5426\u4e3a",
+     "\u662f\u5426\u5728"
+    ],
+    "down": [
+     "\u53c8\u80fd",
+     "\u53ef\u80fd\u4f1a\u51fa\u73b0",
+     "\u03c7\u03ce",
+     "\u53ef\u80fd\u4f1a",
+     "\u65e2\u80fd",
+     "eful",
+     "\u548c\u7f8e",
+     "\u53ef\u80fd\u4f1a\u5bf9"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L22N9029",
+  "concept": "singular_verb",
+  "parent_lens": {
+   "up": [
+    " hasn",
+    " has",
+    " \u03b2\u03c1\u03af\u03c3\u03ba\u03b5\u03c4\u03b1\u03b9",
+    " does",
+    "does",
+    " Does",
+    " isn",
+    " doesn"
+   ],
+   "down": [
+    " are",
+    " were",
+    "\u4eba\u90fd",
+    "\u90fd\u53ef\u4ee5",
+    "\u90fd\u80fd",
+    "\u90fd\u53ef\u80fd",
+    "\u4ed6\u90fd",
+    "\u90fd\u4e0d\u80fd"
+   ]
+  },
+  "copies": {
+   "L22N9029": {
+    "up": [
+     " itself",
+     "was",
+     "\u0bb3\u0bcd\u0bb3\u0ba4\u0bc1",
+     " \u0628\u062f\u0648\u0631\u0647",
+     "orman",
+     "\u5bf9\u5927\u5bb6",
+     " \u0645\u06cc\u062a\u0648\u0627\u0646\u062f",
+     " \u06c1\u06d2"
+    ],
+    "down": [
+     " themselves",
+     " thems",
+     " \u0623\u0646\u0641\u0633\u0647\u0645",
+     " olduk",
+     " serem",
+     " \u043a\u043e\u0442\u043e\u0440\u044b\u0435",
+     " kojima",
+     "\u7ea6\u800c\u540c"
+    ]
+   },
+   "L38N9029": {
+    "up": [
+     " doesn",
+     " hasn",
+     "\u0bb3\u0bcd\u0bb3\u0ba4\u0bc1",
+     "avig",
+     " itself",
+     " wasn",
+     "\u0bbf\u0bb1\u0ba4\u0bc1",
+     "\u0434\u0430\u0435\u0442\u0441\u044f"
+    ],
+    "down": [
+     " are",
+     " themselves",
+     " \u0647\u0633\u062a\u0646\u062f",
+     "\u5b83\u4eec\u662f",
+     " serem",
+     " \u05d4\u05dd",
+     " were",
+     " s\u0105"
+    ]
+   },
+   "L54N9029": {
+    "up": [
+     " has",
+     " hasn",
+     " does",
+     " isn",
+     " doesn",
+     " \u062f\u0627\u0631\u062f",
+     " \u03b2\u03c1\u03af\u03c3\u03ba\u03b5\u03c4\u03b1\u03b9",
+     " \u0646\u062f\u0627\u0631\u062f"
+    ],
+    "down": [
+     " are",
+     " were",
+     "\u4eba\u90fd",
+     "\u90fd\u53ef\u80fd",
+     "\u4ed6\u90fd",
+     "\u90fd\u80fd",
+     "\u90fd\u4e0d\u53ef\u80fd",
+     "\u6211\u90fd"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L22N9148",
+  "concept": "yes",
+  "parent_lens": {
+   "up": [
+    " yes",
+    "\u5426",
+    "yes",
+    "\u662f\u7684",
+    " Yes",
+    "Yes",
+    " YES",
+    " oui"
+   ],
+   "down": [
+    "\u4f4d",
+    " Duffy",
+    "\u0432\u0430\u0439",
+    "\u6267",
+    "hoff",
+    "zugs",
+    "baugh",
+    "amac"
+   ]
+  },
+  "copies": {
+   "L22N9148": {
+    "up": [
+     " yes",
+     "\u662f\u7684",
+     "\u5426",
+     " Yes",
+     "yes",
+     " YES",
+     "Yes",
+     "edor"
+    ],
+    "down": [
+     "itori",
+     "tahan",
+     "onio",
+     "rello",
+     "\u56fe\u65af",
+     "\u062a\u0631\u0632",
+     "\u6d3b\u4e86",
+     " Mantan"
+    ]
+   },
+   "L38N9148": {
+    "up": [
+     "\u5426",
+     " yes",
+     "\u662f\u7684",
+     "yes",
+     "YES",
+     "Yes",
+     " Yes",
+     " YES"
+    ],
+    "down": [
+     " Bom",
+     "aits",
+     "\u76ee",
+     "(CC",
+     "\u8e0f",
+     "\u5929\u4e0b",
+     " bom",
+     "\u4e00\u5c0f"
+    ]
+   },
+   "L54N9148": {
+    "up": [
+     " yes",
+     "\u5426",
+     "yes",
+     "\u662f\u7684",
+     " Yes",
+     "Yes",
+     " YES",
+     "_yes"
+    ],
+    "down": [
+     "\u800c\u4e0d",
+     "\u800c\u672a",
+     "\u9694",
+     "elf",
+     "el",
+     "\u4e2d\u5177\u6709",
+     "eton",
+     "\u800c\u65e0\u6cd5"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L22N9493",
+  "concept": "male",
+  "parent_lens": {
+   "up": [
+    " ourselves",
+    " yourself",
+    " themselves",
+    " oneself",
+    " himself",
+    " myself",
+    " yourselves",
+    " \u0441\u0435\u0431\u044f"
+   ],
+   "down": [
+    "ovel",
+    "ypo",
+    "\u2557",
+    "\u534e\u9f99",
+    "ogy",
+    "enthal",
+    "\u30aa\u30eb",
+    "\u82ac"
+   ]
+  },
+  "copies": {
+   "L22N9493": {
+    "up": [
+     " siebie",
+     " \u0441\u0435\u0431\u044f",
+     "\u81ea\u6211",
+     "_self",
+     "\u7684\u81ea\u5df1",
+     "\u628a\u81ea\u5df1",
+     "\u66f4\u597d\u7684\u81ea\u5df1",
+     "-self"
+    ],
+    "down": [
+     "\u8349",
+     "\u638c\u63e1\u4e86",
+     "\u4e1d",
+     "\u4e0e\u4f17",
+     "OID",
+     "oid",
+     "\u7262",
+     " Grass"
+    ]
+   },
+   "L38N9493": {
+    "up": [
+     "self",
+     "\u81ea\u8eab",
+     "\u81ea\u6211",
+     " self",
+     "-self",
+     " Self",
+     " selves",
+     "\u7684\u81ea\u6211"
+    ],
+    "down": [
+     "\u9075\u5b88\u56fd\u5bb6",
+     "\u8ffd\u7a76\u5176",
+     "REP",
+     ".getResponse",
+     "NotFoundError",
+     "\u4f1a\u6240",
+     "agher",
+     " [[]"
+    ]
+   },
+   "L54N9493": {
+    "up": [
+     " yourself",
+     " oneself",
+     " ourselves",
+     " \u0441\u0435\u0431\u044f",
+     " themselves",
+     " himself",
+     " yourselves",
+     " Yourself"
+    ],
+    "down": [
+     "\u5929\u4e0b\u7b2c\u4e00",
+     "gist",
+     "\u628a\u6211\u7684",
+     "\u5c65\u884c\u804c\u8d23",
+     "\u66c9",
+     "\u534e\u8bde",
+     "\u4eba\u6240",
+     "uhl"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L23N10947",
+  "concept": "female",
+  "parent_lens": {
+   "up": [
+    " herself",
+    " \u043a\u043e\u0442\u043e\u0440\u0430\u044f",
+    " \u043a\u043e\u0442\u043e\u0440\u0443\u044e",
+    " \u043a\u043e\u0458\u0430",
+    " kterou",
+    " kt\u00f3ra",
+    "usada",
+    " koja"
+   ],
+   "down": [
+    " himself",
+    " \u044f\u043a\u0438\u0439",
+    " \u043a\u043e\u0442\u043e\u0440\u044b\u0439",
+    " Himself",
+    " ktor\u00fd",
+    " kuris",
+    " lequel",
+    " koji"
+   ]
+  },
+  "copies": {
+   "L23N10947": {
+    "up": [
+     " herself",
+     " \u043a\u043e\u0442\u043e\u0440\u0430\u044f",
+     "zinha",
+     "ifes",
+     " nullptr",
+     "\ufffd",
+     " \u0441\u043f\u043e\u0441\u043e\u0431\u043d\u0430",
+     " \u043a\u043e\u0442\u043e\u0440\u0443\u044e"
+    ],
+    "down": [
+     "\u7ec5\u58eb",
+     "landa",
+     " himself",
+     "bak",
+     "port",
+     "jo",
+     "\u81ea\u89c9",
+     "ernes"
+    ]
+   },
+   "L39N10947": {
+    "up": [
+     " \u043a\u043e\u0442\u043e\u0440\u0430\u044f",
+     "\ufffd",
+     "\ufffd\ufffd",
+     "avors",
+     " \u043a\u043e\u044f\u0442\u043e",
+     " herself",
+     "attie",
+     "\u94f6\u674f"
+    ],
+    "down": [
+     " himself",
+     "\u9a7b\u9a6c",
+     "kowski",
+     " refe",
+     "iket",
+     "occa",
+     "opic",
+     "\u5207\u5b9e\u7ef4\u62a4"
+    ]
+   },
+   "L55N10947": {
+    "up": [
+     " \u043a\u043e\u0442\u043e\u0440\u0430\u044f",
+     " kt\u00f3ra",
+     " \u043a\u043e\u0442\u043e\u0440\u0443\u044e",
+     " koja",
+     " ktor\u00e1",
+     " kojoj",
+     " kter\u00e1",
+     " \u043a\u043e\u0458\u0430"
+    ],
+    "down": [
+     " celui",
+     "\u90a3\u4e2a",
+     " quello",
+     "\u7684\u90a3\u4e2a",
+     " \u043a\u043e\u0442\u043e\u0440\u044b\u0439",
+     " Celui",
+     " lequel",
+     "\u90a3\u500b"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L23N1141",
+  "concept": "no",
+  "parent_lens": {
+   "up": [
+    "\u6ca1\u6709",
+    "\u662f\u6ca1\u6709",
+    "\u6c92\u6709",
+    "\u0e44\u0e21\u0e48\u0e21\u0e35",
+    "\u6ca1\u6709\u4e00\u4e2a",
+    "\u4e0a\u6ca1\u6709",
+    "\u4e2d\u6ca1\u6709",
+    "\u5c31\u6ca1\u6709"
+   ],
+   "down": [
+    "agre",
+    "neos",
+    " anything",
+    "agra",
+    "\u4e0d\u5b8c",
+    "\u064a\u0647",
+    "NotNull",
+    "\u4e0d\u53ef\u5ffd\u89c6"
+   ]
+  },
+  "copies": {
+   "L23N1141": {
+    "up": [
+     "\u4e0d\u7a33\u5b9a",
+     "\u6bb5\u4f4d",
+     " Bender",
+     "\u677e\u67cf",
+     "annis",
+     " unstable",
+     "\u4e0d\u8bbe",
+     " destabil"
+    ],
+    "down": [
+     "\u541b",
+     "\u6e05\u6d01\u536b\u751f",
+     "anden",
+     "\u9f13",
+     " Roth",
+     " CONNECT",
+     "\u51fa\u5947",
+     "\u541b\u7684"
+    ]
+   },
+   "L39N1141": {
+    "up": [
+     "\u662f\u6ca1\u6709",
+     "\u65e0",
+     "\u65e0\u4efb\u4f55",
+     "\u6ca1\u6709\u4e86",
+     "\u4e0d\u8bbe",
+     "\u65e0\u660e\u663e",
+     "\u6ca1\u6709\u4efb\u4f55",
+     "\u56e0\u4e3a\u6ca1\u6709"
+    ],
+    "down": [
+     "\u05db\u05d9",
+     "\u5b9d\u5251",
+     " Jennings",
+     "\u7ecf\u8fc7\u4e86",
+     "\u966a\u7740",
+     "RT",
+     "\u7e2e",
+     "\u5927\u53ef"
+    ]
+   },
+   "L55N1141": {
+    "up": [
+     " absence",
+     "absence",
+     "\u6ca1\u6709",
+     "\u4e0d\u5b58\u5728",
+     " \u043e\u0442\u0441\u0443\u0442\u0441\u0442\u0432\u0438\u0435",
+     "\u4e0a\u6ca1\u6709",
+     " ausencia",
+     " \u043e\u0442\u0441\u0443\u0442\u0441\u0442\u0432\u0438\u044f"
+    ],
+    "down": [
+     "\u4e0d\u80fd\u5b8c\u5168",
+     "\u4e0d\u52a8",
+     "\u4e0d\u5fd8",
+     "NotNil",
+     "\u4e0d\u53bb",
+     "\u4e0d\u5c3d",
+     "jo",
+     "\u0161ti"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L23N11740",
+  "concept": "male",
+  "parent_lens": {
+   "up": [
+    " himself",
+    " his",
+    "\u5f7c\u306f",
+    " \u0435\u0433\u043e",
+    "\u548c\u4ed6\u7684",
+    " its",
+    " itself",
+    " jego"
+   ],
+   "down": [
+    " themselves",
+    " leurs",
+    " their",
+    "their",
+    "\")))",
+    " Their",
+    "))).",
+    " leur"
+   ]
+  },
+  "copies": {
+   "L23N11740": {
+    "up": [
+     " himself",
+     "\u672c\u4eba",
+     "\u672c\u4eba\u7684",
+     " personally",
+     "\u4e2a\u4eba\u7684",
+     "\u672c\u4eba\u5728",
+     " herself",
+     "\u662f\u4e00\u540d"
+    ],
+    "down": [
+     " themselves",
+     "\u5404\u81ea",
+     " yourselves",
+     "\u5404\u81ea\u7684",
+     " their",
+     " leurs",
+     "\u4ed6\u4eec\u7684",
+     "Their"
+    ]
+   },
+   "L39N11740": {
+    "up": [
+     " himself",
+     "\u5f7c\u306f",
+     "\u5b83\u7684",
+     "\u548c\u4ed6\u7684",
+     "\u4ed6\u7684",
+     " seines",
+     "\u5f7c\u306e",
+     " seiner"
+    ],
+    "down": [
+     " themselves",
+     " their",
+     " Their",
+     " \u0438\u0445",
+     "\u4ed6\u4eec\u7684",
+     "their",
+     "Their",
+     " thems"
+    ]
+   },
+   "L55N11740": {
+    "up": [
+     " its",
+     " \u062e\u0648\u062f\u0634",
+     " itself",
+     " Its",
+     " himself",
+     "Its",
+     " \u0435\u0433\u043e",
+     "\u4ed6\u81ea\u5df1\u7684"
+    ],
+    "down": [
+     " themselves",
+     "\")))",
+     ")))",
+     "')))",
+     " their",
+     " Their",
+     "}}}",
+     ")))."
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L23N11843",
+  "concept": "no",
+  "parent_lens": {
+   "up": [
+    "\u7f3a\u4e4f",
+    " lack",
+    " Lack",
+    " lacks",
+    "lack",
+    "\u6ca1\u6709\u4efb\u4f55",
+    " lacking",
+    " lacked"
+   ],
+   "down": [
+    "\u4e0d\u628a",
+    "\u4e0d\u5f52",
+    "\u80fd\u4e0d",
+    "\u6c38\u4e0d",
+    "\u4e0d\u4ece",
+    "\u4e5f\u5e76\u4e0d",
+    "\u672a",
+    "\u80af\u5b9a\u4e0d\u4f1a"
+   ]
+  },
+  "copies": {
+   "L23N11843": {
+    "up": [
+     "\u5c11\u7684",
+     "\ufffd",
+     "\u51ed",
+     "\u5be5\u5be5",
+     "\u8fd9\u6837\u7684\u4eba",
+     "\u7f3a\u5c11",
+     "\u8fd9\u79cd\u4eba",
+     "\u5f97\u76ca"
+    ],
+    "down": [
+     "ston",
+     "viet",
+     "\u5f64",
+     "angelog",
+     " bip",
+     "\u8bf7\u76f4\u63a5",
+     "\u987d",
+     "\u65af"
+    ]
+   },
+   "L39N11843": {
+    "up": [
+     "\u7f3a\u4e4f",
+     " lack",
+     " Lack",
+     "\u56e0\u4e3a\u6ca1\u6709",
+     " lacking",
+     "\u7f3a\u5c11",
+     "\u5728\u6ca1\u6709",
+     " lacked"
+    ],
+    "down": [
+     "\u4e0d\u6b7b",
+     "\u4e0d\u5f52",
+     "\u5bbf",
+     "dah",
+     "-helper",
+     "\u4e0d\u518d",
+     " \u043d\u0435\u0434\u0432\u0438\u0436\u0438\u043c",
+     "armo"
+    ]
+   },
+   "L55N11843": {
+    "up": [
+     "\u7f3a\u4e4f",
+     " lack",
+     "\u6ca1\u6709",
+     " lacks",
+     " Lack",
+     "\u6ca1\u6709\u4efb\u4f55",
+     "\u6ca1\u6709\u5176\u4ed6",
+     " lacked"
+    ],
+    "down": [
+     "\u90fd\u4e0d",
+     "\u5e76\u4e0d",
+     "\u5979\u4e0d",
+     "\u4e5f\u4e0d",
+     "\u800c\u4e0d",
+     "\uc9c0\uc9c0",
+     " nicht",
+     "\u6211\u4e0d"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L23N2079",
+  "concept": "female",
+  "parent_lens": {
+   "up": [
+    " or",
+    "\u6216",
+    "/her",
+    " \u0438\u043b\u0438",
+    "\u0e2b\u0e23\u0e37\u0e2d",
+    " \u0623\u0648",
+    "/she",
+    " oder"
+   ],
+   "down": [
+    "\u4ee5\u53ca\u4e0e",
+    "\u4ee5\u53ca\u5728",
+    "\u53ca\u5bf9",
+    "\u4e3a\u8c01",
+    "\u8bf4\u4ec0\u4e48",
+    "alo",
+    "\u0686\u0647",
+    "\u53ca\u5e94\u7528"
+   ]
+  },
+  "copies": {
+   "L23N2079": {
+    "up": [
+     "-and",
+     "/",
+     "_and",
+     "and",
+     "And",
+     "\u9762\u5b50",
+     " And",
+     "&"
+    ],
+    "down": [
+     "onga",
+     "\u03c7\u03c1\u03b9",
+     "-mf",
+     "enant",
+     " \u20ac*",
+     "\u3063\u3053\u3046",
+     " (\"/",
+     "\u9648\u5148\u751f"
+    ]
+   },
+   "L39N2079": {
+    "up": [
+     "\u565c",
+     " ach",
+     "\u660e\u660e",
+     "\u6e1d",
+     "chern",
+     "UTOR",
+     " Pian",
+     "\u6682"
+    ],
+    "down": [
+     "\ufffd",
+     "ardy",
+     "reh",
+     "iele",
+     "arang",
+     "entered",
+     "\u17b6\u17c6\u1784",
+     " usah"
+    ]
+   },
+   "L55N2079": {
+    "up": [
+     " or",
+     "\u6216",
+     "_or",
+     "-or",
+     " \u0438\u043b\u0438",
+     "\uc774\ub098",
+     "\u0e2b\u0e23\u0e37\u0e2d",
+     "\u3084"
+    ],
+    "down": [
+     "kip",
+     " Isle",
+     "rocess",
+     "\u05d5\u05e0\u05d9\u05dd",
+     "\u5c0f\u7ec4\u6210\u5458",
+     "\u775b",
+     " Nob",
+     "\u4e0d\u540c\u65f6"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L23N2913",
+  "concept": "plural_verb",
+  "parent_lens": {
+   "up": [
+    " does",
+    " did",
+    "does",
+    " Does",
+    "did",
+    " do",
+    "Does",
+    "Did"
+   ],
+   "down": [
+    "\u0440\u043e\u043a\u0430",
+    "renc",
+    "\u53c8\u628a",
+    "ruk",
+    "ADS",
+    "=is",
+    "\u03c1\u03b5\u03cd",
+    "igna"
+   ]
+  },
+  "copies": {
+   "L23N2913": {
+    "up": [
+     "\ufffd",
+     "wig",
+     "\u5927\u5178",
+     "\u60ef\u4e86",
+     "_INF",
+     "ivers",
+     "\u5f97\u4e0a",
+     "\u4fbf\u53ef"
+    ],
+    "down": [
+     "WithString",
+     "\u63d0\u62c9",
+     "erede",
+     " scor",
+     "\u8212",
+     "\u897f\u5c71",
+     "oir",
+     "\u6064"
+    ]
+   },
+   "L39N2913": {
+    "up": [
+     "olib",
+     "\u05d5\u05d9",
+     "ieren",
+     "AREA",
+     "\u5feb\u4e86",
+     "\u7ef0",
+     "anted",
+     "\u5916\u4e8b"
+    ],
+    "down": [
+     "\u0643\u0631\u0648\u0646",
+     "iona",
+     "\u53d1\u751f\u7684\u4e8b\u60c5",
+     "_MAXIMUM",
+     "\u67b6\u7a7a",
+     "\u5343\u767e",
+     "_ASSUME",
+     "\u522b\u8bf4"
+    ]
+   },
+   "L55N2913": {
+    "up": [
+     " does",
+     "does",
+     " did",
+     " do",
+     " Does",
+     "_does",
+     "Does",
+     "did"
+    ],
+    "down": [
+     " betrif",
+     " \u03ad\u03b3\u03b9",
+     "visor",
+     "\u0432\u043e\u0434\u0438\u0442\u0441\u044f",
+     "\u53ef\u4ee5\u5417",
+     "Exists",
+     "\u6709\u597d",
+     "Allows"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L23N2913",
+  "concept": "singular_verb",
+  "parent_lens": {
+   "up": [
+    " does",
+    " did",
+    "does",
+    " Does",
+    "did",
+    " do",
+    "Does",
+    "Did"
+   ],
+   "down": [
+    "\u0440\u043e\u043a\u0430",
+    "renc",
+    "\u53c8\u628a",
+    "ruk",
+    "ADS",
+    "=is",
+    "\u03c1\u03b5\u03cd",
+    "igna"
+   ]
+  },
+  "copies": {
+   "L23N2913": {
+    "up": [
+     "\ufffd",
+     "wig",
+     "\u5927\u5178",
+     "\u60ef\u4e86",
+     "_INF",
+     "ivers",
+     "\u5f97\u4e0a",
+     "\u4fbf\u53ef"
+    ],
+    "down": [
+     "WithString",
+     "\u63d0\u62c9",
+     "erede",
+     " scor",
+     "\u8212",
+     "\u897f\u5c71",
+     "oir",
+     "\u6064"
+    ]
+   },
+   "L39N2913": {
+    "up": [
+     "olib",
+     "\u05d5\u05d9",
+     "ieren",
+     "AREA",
+     "\u5feb\u4e86",
+     "\u7ef0",
+     "anted",
+     "\u5916\u4e8b"
+    ],
+    "down": [
+     "\u0643\u0631\u0648\u0646",
+     "iona",
+     "\u53d1\u751f\u7684\u4e8b\u60c5",
+     "_MAXIMUM",
+     "\u67b6\u7a7a",
+     "\u5343\u767e",
+     "_ASSUME",
+     "\u522b\u8bf4"
+    ]
+   },
+   "L55N2913": {
+    "up": [
+     " does",
+     "does",
+     " did",
+     " do",
+     " Does",
+     "_does",
+     "Does",
+     "did"
+    ],
+    "down": [
+     " betrif",
+     " \u03ad\u03b3\u03b9",
+     "visor",
+     "\u0432\u043e\u0434\u0438\u0442\u0441\u044f",
+     "\u53ef\u4ee5\u5417",
+     "Exists",
+     "\u6709\u597d",
+     "Allows"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L23N2991",
+  "concept": "plural_verb",
+  "parent_lens": {
+   "up": [
+    " were",
+    " weren",
+    " h\u00e4tten",
+    "\u0434\u0430\u044e\u0442",
+    " hatten",
+    "\u90fd\u5c06",
+    "\u90fd\u53ef\u80fd",
+    "\u90fd\u80fd"
+   ],
+   "down": [
+    "Does",
+    " Does",
+    "does",
+    " \u062f\u0627\u0631\u062f",
+    " does",
+    " DOES",
+    " \u0646\u062f\u0627\u0631\u062f",
+    "doesn"
+   ]
+  },
+  "copies": {
+   "L23N2991": {
+    "up": [
+     "fst",
+     "accio",
+     "\ufffd",
+     "ANE",
+     "ovah",
+     "\u7566",
+     "occhi",
+     "\u4e0d\u53c2\u52a0"
+    ],
+    "down": [
+     "resso",
+     "utin",
+     "\u8fd9\u4f4d",
+     "\u5fc3\u6709",
+     "/tasks",
+     "\ucc2c",
+     "\u90a3\u4f4d",
+     "ress"
+    ]
+   },
+   "L39N2991": {
+    "up": [
+     "gh",
+     "waran",
+     "\u7bc4",
+     "\ufffd",
+     "uchy",
+     " ejer",
+     "ohan",
+     "usercontent"
+    ],
+    "down": [
+     "\u53f7",
+     "inder",
+     "\u6570\u662f",
+     " Guan",
+     " jugg",
+     "\u5c71\u6751",
+     "\u5c4a",
+     "bruck"
+    ]
+   },
+   "L55N2991": {
+    "up": [
+     " are",
+     " were",
+     " \u0111\u1ec1u",
+     " \u0647\u0633\u062a\u0646\u062f",
+     " s\u0105",
+     "\u90fd\u662f",
+     " sind",
+     " Are"
+    ],
+    "down": [
+     " is",
+     " was",
+     " Was",
+     "was",
+     "\u03af\u03b6\u03b5\u03c4\u03b1\u03b9",
+     " \u03b2\u03c1\u03af\u03c3\u03ba\u03b5\u03c4\u03b1\u03b9",
+     "\u03b6\u03b5\u03c4\u03b1\u03b9",
+     "Was"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L23N326",
+  "concept": "plural_verb",
+  "parent_lens": {
+   "up": [
+    "\u90fd",
+    "\u90fd\u53ef\u80fd",
+    "\u90fd\u4e0d",
+    "\u90fd\u80fd",
+    "\u90fd\u6709",
+    "\u90fd\u6ca1\u6709",
+    "\u90fd\u4e0d\u80fd",
+    "\u90fd\u8981"
+   ],
+   "down": [
+    "\u03c1\u03af\u03b6\u03b5\u03b9",
+    "\u03c9\u03b8\u03b5\u03af",
+    "was",
+    " wasn",
+    " was",
+    " vaut",
+    " Was",
+    "\u0bbf\u0bb1\u0ba4\u0bc1"
+   ]
+  },
+  "copies": {
+   "L23N326": {
+    "up": [
+     "[opt",
+     " senz",
+     "_ATTACHMENT",
+     "_SAFE",
+     "\u4e09\u66f4",
+     "\ufffd",
+     " Watkins",
+     " Vaults"
+    ],
+    "down": [
+     "pear",
+     "ITE",
+     "\u95ea\u4eae",
+     "aml",
+     "\u0646\u0627",
+     "\u751f\u4ea7\u9500\u552e",
+     " Raz",
+     "\u4e2d\u6587\u540d"
+    ]
+   },
+   "L39N326": {
+    "up": [
+     "een",
+     "abwe",
+     "\u043e\u0447\u0435",
+     " Sond",
+     "\u8301",
+     "\u51eb",
+     "\u65e0\u9650\u7684",
+     ".alt"
+    ],
+    "down": [
+     "\u5373\u4f7f\u662f",
+     " even",
+     "\u5373\u4fbf\u5982\u6b64",
+     "\u54ea\u6015",
+     " Even",
+     "\u5373\u4f7f\u5728",
+     "\u751a\u81f3\u8fde",
+     "\u5373\u4fbf\u662f"
+    ]
+   },
+   "L55N326": {
+    "up": [
+     "\u90fd\u4e0d",
+     "\u90fd\u6ca1",
+     "\u90fd\u6ca1\u6709",
+     "\u90fd\u4e0d\u80fd",
+     "\u90fd",
+     "\u90fd\u4e0d\u597d",
+     "\u90fd\u4e0d\u4f1a",
+     "\u90fd\u4e0d\u60f3"
+    ],
+    "down": [
+     "\u5168\u662f",
+     "\u5168\u90e8\u90fd\u662f",
+     "\u5168\u90fd\u662f",
+     "\u57fa\u672c\u90fd\u662f",
+     "\u51e0\u4e4e\u90fd\u662f",
+     "\u5927\u90e8\u5206\u90fd\u662f",
+     "\u5747\u4e3a",
+     "\u591a\u4e3a"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L23N4829",
+  "concept": "plural_verb",
+  "parent_lens": {
+   "up": [
+    " were",
+    " are",
+    " \u0647\u0633\u062a\u0646\u062f",
+    "were",
+    " \u0111\u1ec1u",
+    " weren",
+    "\u90fd\u6bd4",
+    "\u90fd\u5f88"
+   ],
+   "down": [
+    " isn",
+    " Does",
+    "does",
+    " is",
+    ",is",
+    " hasn",
+    " does",
+    " wasn"
+   ]
+  },
+  "copies": {
+   "L23N4829": {
+    "up": [
+     "\u4eec",
+     "\u5011",
+     "\u4eec\u7684",
+     "\u4eec\u90fd",
+     "\u4eec\u5bf9",
+     "\u4eec\u5728",
+     "\ub4e4\uc744",
+     "\u5011\u7684"
+    ],
+    "down": [
+     "antu",
+     "\u559c\u6b22\u5728",
+     "odie",
+     "\u5916\u56fd\u8bed\u5b66\u6821",
+     "\u4fbf\u80fd",
+     "\u5b89\u6eaa",
+     "\u5c9a",
+     "aly"
+    ]
+   },
+   "L39N4829": {
+    "up": [
+     " ones",
+     "\u90a3\u4e9b",
+     "ones",
+     " those",
+     " nh\u1eefng",
+     "\u8fd9\u4e9b",
+     "\u5b83\u4eec",
+     "\u0430\u043d\u043d\u044b\u0435"
+    ],
+    "down": [
+     " alike",
+     "\u03cc\u03bc\u03b5\u03bd\u03bf",
+     "\u7109",
+     "\u5728\u4ed6\u4eec\u7684",
+     "\"]))",
+     "\u662f\u4ed6\u4eec",
+     " }}}",
+     "\u8e4b"
+    ]
+   },
+   "L55N4829": {
+    "up": [
+     " are",
+     " were",
+     " \u0647\u0633\u062a\u0646\u062f",
+     " \u0111\u1ec1u",
+     "\u90fd\u53ef\u80fd",
+     "\u90fd\u9700\u8981",
+     "\u90fd\u53ef\u4ee5",
+     " sind"
+    ],
+    "down": [
+     " has",
+     " does",
+     " Does",
+     " \u062f\u0627\u0631\u062f",
+     "-has",
+     " \u03ad\u03c7\u03b5\u03b9",
+     "has",
+     " Has"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L23N5451",
+  "concept": "singular_verb",
+  "parent_lens": {
+   "up": [
+    " hasn",
+    " isn",
+    " \u03b2\u03c1\u03af\u03c3\u03ba\u03b5\u03c4\u03b1\u03b9",
+    " does",
+    " wasn",
+    "does",
+    " isnt",
+    " Does"
+   ],
+   "down": [
+    " are",
+    " were",
+    "\u90fd\u6709",
+    "\u4ed6\u90fd",
+    "\u90fd\u53ef\u80fd",
+    "\u4eba\u90fd",
+    "\u90fd\u80fd",
+    "\u90fd\u53ef\u4ee5"
+   ]
+  },
+  "copies": {
+   "L23N5451": {
+    "up": [
+     "\u4eec\u90fd",
+     "\u4eec\u7684",
+     "\u4eec",
+     " laquelle",
+     "\u80a0",
+     "chr",
+     " Bair",
+     "\u5011"
+    ],
+    "down": [
+     "\u7c4d",
+     "\u5404\u81ea\u7684",
+     "\u76f8\u5173\u63a8\u8350",
+     " themselves",
+     "\u8fd9\u4e24\u79cd",
+     "\u5404\u6709",
+     "\u5206\u522b\u5728",
+     "\u662f\u4e0d\u540c\u7684"
+    ]
+   },
+   "L39N5451": {
+    "up": [
+     "\u4eec\u90fd",
+     "\u4eec\u7684",
+     "\u5011",
+     "\u4eec\u5728",
+     "\u4eec",
+     " itself",
+     "was",
+     " kojem"
+    ],
+    "down": [
+     " themselves",
+     "ington",
+     "\u88ab\u79f0\u4e3a",
+     " \u03b5\u03af\u03bd\u03b1\u03b9",
+     "\u97f6",
+     "\u662f\u7f8e\u56fd",
+     "\u662f\u88ab",
+     "\u662f\u672c"
+    ]
+   },
+   "L55N5451": {
+    "up": [
+     " isn",
+     " does",
+     " hasn",
+     " Does",
+     " has",
+     "does",
+     " is",
+     " doesn"
+    ],
+    "down": [
+     " are",
+     " were",
+     "\u6211\u90fd",
+     " \u0647\u0633\u062a\u0646\u062f",
+     "\u4eba\u90fd",
+     "\u90fd\u6709",
+     "\u90fd\u80fd",
+     "\u90fd\u53ef\u80fd"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L23N5961",
+  "concept": "female",
+  "parent_lens": {
+   "up": [
+    " \u043a\u043e\u0442\u043e\u0440\u0430\u044f",
+    " herself",
+    " \u043a\u043e\u0442\u043e\u0440\u0443\u044e",
+    " koja",
+    " \u043a\u043e\u0458\u0430",
+    " kt\u00f3r\u0105",
+    " kt\u00f3ra",
+    " laquelle"
+   ],
+   "down": [
+    " \u043a\u043e\u0442\u043e\u0440\u043e\u0435",
+    " \u044f\u043a\u0435",
+    " lequel",
+    " welches",
+    " kuris",
+    " \u044f\u043a\u0438\u0439",
+    " \u03bf\u03c0\u03bf\u03af\u03bf",
+    " \u043a\u043e\u0442\u043e\u0440\u044b\u0439"
+   ]
+  },
+  "copies": {
+   "L23N5961": {
+    "up": [
+     " trab",
+     "\u0431\u0430\u043a",
+     "inz",
+     "enary",
+     "\u5c0f\u8bf4\u7f51",
+     "\u5192",
+     "izzi",
+     ".Obj"
+    ],
+    "down": [
+     "CIL",
+     "\u5e8f",
+     "taus",
+     "ameron",
+     " Setia",
+     "incer",
+     "\u597d\u4e0d\u5bb9\u6613",
+     "\u589e\u91cf"
+    ]
+   },
+   "L39N5961": {
+    "up": [
+     "\u0144ska",
+     "entine",
+     " Haram",
+     "arro",
+     "ctions",
+     "otte",
+     "\u043b\u043e\u0432\u0430\u044f",
+     "ocket"
+    ],
+    "down": [
+     "\u4e86\u4e24\u4e2a",
+     "\u4e24\u4e2a",
+     "\u4e86\u8fd9\u4e2a",
+     "\u4e07\u4e2a",
+     "TECT",
+     "\ufffd",
+     "\u53e6\u4e00\u4e2a",
+     "\u4ee5\u8f7b"
+    ]
+   },
+   "L55N5961": {
+    "up": [
+     " \u043a\u043e\u0442\u043e\u0440\u0430\u044f",
+     " \u043a\u043e\u0442\u043e\u0440\u0443\u044e",
+     " koja",
+     " koju",
+     " \u043a\u043e\u044f\u0442\u043e",
+     " \u043a\u043e\u0458\u0430",
+     " kt\u00f3ra",
+     " kter\u00e1"
+    ],
+    "down": [
+     " lequel",
+     " \u043a\u043e\u0442\u043e\u0440\u043e\u0435",
+     " \u043a\u043e\u0442\u043e\u0440\u043e\u043c",
+     " \u044f\u043a\u0435",
+     " \u043a\u043e\u0442\u043e\u0440\u044b\u0439",
+     " welches",
+     " kuris",
+     " \u03bf\u03c0\u03bf\u03af\u03bf"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L23N6830",
+  "concept": "no",
+  "parent_lens": {
+   "up": [
+    " fewer",
+    " no",
+    "\u591a\u4e2a",
+    "no",
+    " multiple",
+    "\u591a\u5c11\u4e2a",
+    " few",
+    " plenty"
+   ],
+   "down": [
+    " WITHOUT",
+    " there",
+    " There",
+    " THERE",
+    "\u4e00\u5171\u6709",
+    "there",
+    "\u6709\u5f88\u591a",
+    "\u5171\u6709"
+   ]
+  },
+  "copies": {
+   "L23N6830": {
+    "up": [
+     "_LOADED",
+     "\u5145\u6c9b",
+     "trup",
+     "\u043c\u0430\u043b\u044c",
+     "\u542b",
+     "\u00edze",
+     " Loaded",
+     "isse"
+    ],
+    "down": [
+     "AA",
+     "oger",
+     "\uac04",
+     "\ufffd",
+     "ABB",
+     "\u60ee",
+     "\u81ea\u5df1\u7684\u80fd\u529b",
+     " Roos"
+    ]
+   },
+   "L39N6830": {
+    "up": [
+     "\u591a\u5c11",
+     " fewer",
+     "\u591a\u5c11\u4e2a",
+     "\u8fd9\u4e48\u591a",
+     "leit",
+     "\u6700\u591a",
+     "\ufffd",
+     "elly"
+    ],
+    "down": [
+     "\u8338",
+     "\u840d",
+     "\u0111a",
+     "\u4e0d\u601d",
+     "\u83ba",
+     "xcd",
+     " Lomba",
+     "\u1ed1c"
+    ]
+   },
+   "L55N6830": {
+    "up": [
+     " fewer",
+     " no",
+     " plenty",
+     "\u82e5\u5e72",
+     "\u591a\u5c11\u4e2a",
+     "\u8fd9\u4e48\u591a",
+     "\u592a\u591a",
+     " few"
+    ],
+    "down": [
+     "\u6709\u4e09",
+     "\u6709\u4e24\u4e2a",
+     "\u6709\u4e24",
+     " There",
+     "\u6709\u4e8c",
+     "\u6709\u56db",
+     " there",
+     "there"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L23N704",
+  "concept": "no",
+  "parent_lens": {
+   "up": [
+    " nothing",
+    " neither",
+    " none",
+    "nothing",
+    " keine",
+    " keinem",
+    " nobody",
+    " nowhere"
+   ],
+   "down": [
+    "\u6709\u4efb\u4f55",
+    " any",
+    " anywhere",
+    "any",
+    " anything",
+    " ever",
+    " anyone",
+    " ANY"
+   ]
+  },
+  "copies": {
+   "L23N704": {
+    "up": [
+     " kh\u00f4ng",
+     " not",
+     " n\u00e3o",
+     " \u043d\u0435",
+     " tidak",
+     " no",
+     " nicht",
+     "\u4e0d\u5728"
+    ],
+    "down": [
+     "\u6216\u5c11",
+     " necessarily",
+     "\u8f9c\u8d1f",
+     "__$",
+     "\u63d0\u4f9b\u4efb\u4f55",
+     "\u671d\u5929",
+     "\u6240\u5e78",
+     "weile"
+    ]
+   },
+   "L39N704": {
+    "up": [
+     " not",
+     " n\u00e3o",
+     " tidak",
+     " kh\u00f4ng",
+     " nicht",
+     "\u4e0d\u5728",
+     " no",
+     "\u4e0d\u662f\u4f60"
+    ],
+    "down": [
+     "\u0645\u06cc\u0646",
+     "anding",
+     "adius",
+     "\u00e9n\u00e9",
+     " begitu",
+     "\u91cd\u91cd",
+     "\u4e8e\u884c",
+     "\u00e9tique"
+    ]
+   },
+   "L55N704": {
+    "up": [
+     " nothing",
+     " no",
+     "\u6ca1\u6709\u4ec0\u4e48",
+     "\u6ca1\u4ec0\u4e48",
+     " keine",
+     "\u6ca1\u6709\u4efb\u4f55",
+     " nowhere",
+     "nothing"
+    ],
+    "down": [
+     "\u6709\u4efb\u4f55",
+     " any",
+     " anything",
+     "anything",
+     " Anything",
+     "Anything",
+     "\u4efb\u4f55",
+     "any"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L23N7868",
+  "concept": "yes",
+  "parent_lens": {
+   "up": [
+    "Yes",
+    " Yes",
+    "yes",
+    "\u201cYes",
+    " yes",
+    "\u662f\u7684",
+    "YES",
+    "\"Yes"
+   ],
+   "down": [
+    "lish",
+    "\u597d\u5b66",
+    "lettes",
+    " \u0627\u0644\u0625\u0641",
+    " Abram",
+    " Monta",
+    "\u7684\u68a6\u60f3",
+    "aghetti"
+   ]
+  },
+  "copies": {
+   "L23N7868": {
+    "up": [
+     "ero",
+     "onda",
+     "\u6492",
+     " colle",
+     " Maret",
+     " Sung",
+     "ovia",
+     "\u70c2"
+    ],
+    "down": [
+     "eti",
+     "\u7eb6",
+     "\u8f85",
+     "agnes",
+     "stk",
+     "_GT",
+     "lios",
+     "\u89c1\u4eba"
+    ]
+   },
+   "L39N7868": {
+    "up": [
+     "anten",
+     "imon",
+     "\u6d4f\u89c8\u6b21\u6570",
+     "\u4f7f\u7528\u8d77\u6765",
+     "asp",
+     "\u54c8\u62c9",
+     "engo",
+     " Carvalho"
+    ],
+    "down": [
+     "FO",
+     "\uc784",
+     "\u5019",
+     "\u62e5",
+     "\u4e00\u8eab",
+     "\u76f4\u8fbe",
+     "exo",
+     "\u4ea7\u4e1a"
+    ]
+   },
+   "L55N7868": {
+    "up": [
+     "Yes",
+     " yes",
+     " Yes",
+     "yes",
+     "\u662f\u7684",
+     "\u201cYes",
+     "\"Yes",
+     " YES"
+    ],
+    "down": [
+     "\u72f8",
+     "apot",
+     "illin",
+     "illo",
+     "\u5b66\u672f",
+     "illi",
+     "ucher",
+     "kea"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L23N8625",
+  "concept": "plural_verb",
+  "parent_lens": {
+   "up": [
+    " does",
+    "does",
+    " did",
+    " do",
+    " Does",
+    "did",
+    "Does",
+    "_does"
+   ],
+   "down": [
+    "\u5982\u679c\u4e0d\u662f",
+    "\u82e5\u4e0d\u662f",
+    "\u90fd\u4e0d\u662f",
+    "aren",
+    "\u540c\u65f6\u4e5f\u662f",
+    "\u5df2\u7ecf\u4e0d\u662f",
+    "\ufffd\ufffd",
+    "\u4e5f\u53ef\u4ee5\u662f"
+   ]
+  },
+  "copies": {
+   "L23N8625": {
+    "up": [
+     "\ufffd",
+     "\u548c\u6307\u5bfc",
+     "\u7ea2\u7684",
+     " Br",
+     "\u86cb\u9ec4",
+     " du",
+     " em",
+     " Rue"
+    ],
+    "down": [
+     "lices",
+     "elai",
+     "\u7aef\u7740",
+     "\u043e\u0441\u043e",
+     "omes",
+     "\u523a",
+     "\u6fc3\u539a",
+     "\u5929\u5143"
+    ]
+   },
+   "L39N8625": {
+    "up": [
+     "\u4e0a\u4eba",
+     "ufa",
+     "bib",
+     "voli",
+     " Raffa",
+     "\u5176\u4ed6\u4eba\u7684",
+     "etten",
+     " theirs"
+    ],
+    "down": [
+     "\u51e1",
+     "outh",
+     "\ufffd",
+     " \"></",
+     "/../",
+     "\u9ecd",
+     "\u610f\u89c1\u53cd\u9988",
+     "\u6893"
+    ]
+   },
+   "L55N8625": {
+    "up": [
+     " does",
+     "does",
+     " do",
+     " Does",
+     " did",
+     "Does",
+     "did",
+     "do"
+    ],
+    "down": [
+     "\u4e5f\u53ef\u4ee5\u662f",
+     "\u4e5f\u53ef\u80fd\u662f",
+     "\u5982\u679c\u4e0d\u662f",
+     "\u1ea6",
+     "\u4f9b",
+     "orton",
+     "\u4e3b\u6301\u53ec\u5f00",
+     "resher"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L23N8625",
+  "concept": "singular_verb",
+  "parent_lens": {
+   "up": [
+    " does",
+    "does",
+    " did",
+    " do",
+    " Does",
+    "did",
+    "Does",
+    "_does"
+   ],
+   "down": [
+    "\u5982\u679c\u4e0d\u662f",
+    "\u82e5\u4e0d\u662f",
+    "\u90fd\u4e0d\u662f",
+    "aren",
+    "\u540c\u65f6\u4e5f\u662f",
+    "\u5df2\u7ecf\u4e0d\u662f",
+    "\ufffd\ufffd",
+    "\u4e5f\u53ef\u4ee5\u662f"
+   ]
+  },
+  "copies": {
+   "L23N8625": {
+    "up": [
+     "\ufffd",
+     "\u548c\u6307\u5bfc",
+     "\u7ea2\u7684",
+     " Br",
+     "\u86cb\u9ec4",
+     " du",
+     " em",
+     " Rue"
+    ],
+    "down": [
+     "lices",
+     "elai",
+     "\u7aef\u7740",
+     "\u043e\u0441\u043e",
+     "omes",
+     "\u523a",
+     "\u6fc3\u539a",
+     "\u5929\u5143"
+    ]
+   },
+   "L39N8625": {
+    "up": [
+     "\u4e0a\u4eba",
+     "ufa",
+     "bib",
+     "voli",
+     " Raffa",
+     "\u5176\u4ed6\u4eba\u7684",
+     "etten",
+     " theirs"
+    ],
+    "down": [
+     "\u51e1",
+     "outh",
+     "\ufffd",
+     " \"></",
+     "/../",
+     "\u9ecd",
+     "\u610f\u89c1\u53cd\u9988",
+     "\u6893"
+    ]
+   },
+   "L55N8625": {
+    "up": [
+     " does",
+     "does",
+     " do",
+     " Does",
+     " did",
+     "Does",
+     "did",
+     "do"
+    ],
+    "down": [
+     "\u4e5f\u53ef\u4ee5\u662f",
+     "\u4e5f\u53ef\u80fd\u662f",
+     "\u5982\u679c\u4e0d\u662f",
+     "\u1ea6",
+     "\u4f9b",
+     "orton",
+     "\u4e3b\u6301\u53ec\u5f00",
+     "resher"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L23N9187",
+  "concept": "blank",
+  "parent_lens": {
+   "up": [
+    " **",
+    "-**",
+    "**",
+    " _",
+    " __",
+    " *",
+    "<strong",
+    "...**"
+   ],
+   "down": [
+    " (\"/",
+    " `\"",
+    " (\"-",
+    " (\"",
+    " *\"",
+    " (\u201c",
+    "\uff1a\u201c",
+    " $\""
+   ]
+  },
+  "copies": {
+   "L23N9187": {
+    "up": [
+     "illard",
+     "ogs",
+     "\u65bd\u5de5\u7684",
+     "oge",
+     "\u7a81\u7136\u95f4",
+     " Morm",
+     "halter",
+     "ake"
+    ],
+    "down": [
+     "\u57a3",
+     "\u064a\u0648",
+     "aterno",
+     "\ufffd",
+     " wandered",
+     "\u5f39",
+     "\ufffd",
+     "_si"
+    ]
+   },
+   "L39N9187": {
+    "up": [
+     " '",
+     "\u4ec0\u4e48\u7684",
+     " *",
+     "\u851a",
+     " `",
+     "ogs",
+     "\u300c",
+     "\u91d1\u68ee"
+    ],
+    "down": [
+     "elper",
+     "\u5c31\u8c61",
+     "\ufffd",
+     " investig",
+     "\u8d76\u8def",
+     ".invoke",
+     " thai",
+     "amarin"
+    ]
+   },
+   "L55N9187": {
+    "up": [
+     " **",
+     "**",
+     " *",
+     " _",
+     "-**",
+     "****",
+     " __",
+     " <"
+    ],
+    "down": [
+     " `\"",
+     " `'",
+     " ($.",
+     "iscard",
+     " `[",
+     "gger",
+     "\u4f46\u4e0d\u9650\u4e8e",
+     "lopedia"
+    ]
+   }
+  }
+ },
+ {
+  "parent": "L23N9198",
+  "concept": "no",
+  "parent_lens": {
+   "up": [
+    " no",
+    "no",
+    " none",
+    ".no",
+    "\tno",
+    " \u043d\u0438\u0447",
+    "_no",
+    "\u4e0d\u4f4e\u4e8e"
+   ],
+   "down": [
+    "enstein",
+    "_SCOPE",
+    "\u4e5f\u66f4",
+    "iel",
+    "pron",
+    "acy",
+    "\u672c\u7ea7",
+    "\u4e5f\u66f4\u52a0"
+   ]
+  },
+  "copies": {
+   "L23N9198": {
+    "up": [
+     "igia",
+     "\u622a\u6b62\u76ee\u524d",
+     "aner",
+     "\u304b\u308b",
+     "usercontent",
+     "ovsky",
+     "alie",
+     "-ie"
+    ],
+    "down": [
+     "aid",
+     "\u5bbe",
+     "bill",
+     "\u8bb0",
+     "\u51c9\u6c34",
+     "\u1eacP",
+     " cv",
+     "acey"
+    ]
+   },
+   "L39N9198": {
+    "up": [
+     "\u4e0d\u5dee",
+     "\u4e0d\u79bb",
+     "\u4e0d\u7f3a",
+     "\u4e0d\u51cf",
+     "\u6beb\u4e0d",
+     "\u4e0d\u59a8",
+     "\u65e0\u5f02",
+     "\u4e0d\u96be"
+    ],
+    "down": [
+     "quez",
+     "\u5929\u5e08",
+     "anca",
+     "raje",
+     "\u6c40",
+     "\ufffd",
+     "\u8fbe\u5cf0",
+     "abil"
+    ]
+   },
+   "L55N9198": {
+    "up": [
+     " no",
+     "no",
+     ".no",
+     "_no",
+     "\tno",
+     " No",
+     ",no",
+     "-no"
+    ],
+    "down": [
+     "\u5c0f\u4e8e",
+     "\u800c\u672a",
+     " Less",
+     "\u5927\u4e8e",
+     " less",
+     "-less",
+     "\u1ed3ng",
+     "Less"
+    ]
+   }
+  }
+ }
+]

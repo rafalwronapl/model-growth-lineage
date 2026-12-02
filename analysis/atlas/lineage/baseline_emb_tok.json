@@ -1,0 +1,205 @@
+{
+ "01-ai/Yi-1.5-9B__01-ai/Yi-1.5-34B": {
+  "pass_layers": 0,
+  "n_layers": 24,
+  "emb_diag": -0.0006667008274234831,
+  "emb_null": 0.012296471744775772,
+  "tok_same_id": 1.0
+ },
+ "01-ai/Yi-6B__01-ai/Yi-9B": {
+  "pass_layers": 16,
+  "n_layers": 16,
+  "emb_diag": 0.9158194065093994,
+  "emb_null": 0.020538078621029854,
+  "tok_same_id": 1.0
+ },
+ "allenai/OLMo-2-1124-7B__allenai/OLMo-2-1124-13B": {
+  "pass_layers": 0,
+  "n_layers": 8,
+  "emb_diag": 0.00022227890440262854,
+  "emb_null": 0.012104983441531658,
+  "tok_same_id": 1.0
+ },
+ "google/gemma-2-2b__google/gemma-2-9b": {
+  "pass_layers": 0,
+  "n_layers": 13,
+  "emb_diag": null,
+  "emb_null": null,
+  "tok_same_id": null
+ },
+ "google/gemma-2-9b__google/gemma-2-27b": {
+  "pass_layers": 0,
+  "n_layers": 21,
+  "emb_diag": null,
+  "emb_null": null,
+  "tok_same_id": null
+ },
+ "HuggingFaceTB/SmolLM2-135M__HuggingFaceTB/SmolLM2-360M": {
+  "pass_layers": 0,
+  "n_layers": 15,
+  "emb_diag": 0.0076704565435647964,
+  "emb_null": 0.03282652050256729,
+  "tok_same_id": 1.0
+ },
+ "HuggingFaceTB/SmolLM2-360M__HuggingFaceTB/SmolLM2-1.7B": {
+  "pass_layers": 0,
+  "n_layers": 16,
+  "emb_diag": 0.0015191073762252927,
+  "emb_null": 0.02591286227107048,
+  "tok_same_id": 1.0
+ },
+ "microsoft/Phi-3-mini-4k-instruct__microsoft/Phi-3-medium-4k-instruct": {
+  "pass_layers": 0,
+  "n_layers": 16,
+  "emb_diag": -0.00019195789354853332,
+  "emb_null": 0.014406202360987663,
+  "tok_same_id": 1.0
+ },
+ "mistralai/Mistral-7B-v0.1__mistralai/Mistral-Nemo-Base-2407": {
+  "pass_layers": 0,
+  "n_layers": 16,
+  "emb_diag": -0.0005467245355248451,
+  "emb_null": 0.012537996284663677,
+  "tok_same_id": 9.375e-05
+ },
+ "Qwen/Qwen2.5-0.5B__Qwen/Qwen2.5-1.5B": {
+  "pass_layers": 0,
+  "n_layers": 12,
+  "emb_diag": 0.003973156679421663,
+  "emb_null": 0.025699244812130928,
+  "tok_same_id": 1.0
+ },
+ "Qwen/Qwen2.5-1.5B__Qwen/Qwen2.5-3B": {
+  "pass_layers": 0,
+  "n_layers": 14,
+  "emb_diag": -0.0005970256170257926,
+  "emb_null": 0.020116714760661125,
+  "tok_same_id": 1.0
+ },
+ "Qwen/Qwen2.5-14B__Qwen/Qwen2.5-32B": {
+  "pass_layers": 11,
+  "n_layers": 12,
+  "emb_diag": 0.5688678622245789,
+  "emb_null": 0.02075229212641716,
+  "tok_same_id": 1.0
+ },
+ "Qwen/Qwen2.5-14B__Qwen/Qwen3-14B": {
+  "pass_layers": 0,
+  "n_layers": 12,
+  "emb_diag": -0.0007071873405948281,
+  "emb_null": 0.010733217000961304,
+  "tok_same_id": 1.0
+ },
+ "Qwen/Qwen2.5-32B__Qwen/Qwen2.5-14B": {
+  "pass_layers": 60,
+  "n_layers": 64,
+  "emb_diag": 0.5688678622245789,
+  "emb_null": 0.020110156387090683,
+  "tok_same_id": 1.0
+ },
+ "Qwen/Qwen2.5-32B__Qwen/Qwen2.5-72B": {
+  "pass_layers": 0,
+  "n_layers": 16,
+  "emb_diag": 0.0008876001229509711,
+  "emb_null": 0.01154629047960043,
+  "tok_same_id": 1.0
+ },
+ "Qwen/Qwen2.5-7B__Qwen/Qwen2.5-14B": {
+  "pass_layers": 0,
+  "n_layers": 7,
+  "emb_diag": -0.00016628336743451655,
+  "emb_null": 0.013414437882602215,
+  "tok_same_id": 1.0
+ },
+ "Qwen/Qwen3-0.6B__Qwen/Qwen3-1.7B": {
+  "pass_layers": 0,
+  "n_layers": 14,
+  "emb_diag": 0.0010297324042767286,
+  "emb_null": 0.02449815161526203,
+  "tok_same_id": 1.0
+ },
+ "Qwen/Qwen3-14B__Qwen/Qwen3-32B": {
+  "pass_layers": 18,
+  "n_layers": 20,
+  "emb_diag": 0.5971333980560303,
+  "emb_null": 0.0369236022233963,
+  "tok_same_id": 1.0
+ },
+ "Qwen/Qwen3-14B__Qwen/Qwen3.5-27B": {
+  "pass_layers": 0,
+  "n_layers": 20,
+  "emb_diag": 0.0006618509069085121,
+  "emb_null": 0.010787433944642544,
+  "tok_same_id": 0.0018530364078790317
+ },
+ "Qwen/Qwen3-32B__Qwen/Qwen3-14B": {
+  "pass_layers": 60,
+  "n_layers": 64,
+  "emb_diag": 0.5971333980560303,
+  "emb_null": 0.03541795164346695,
+  "tok_same_id": 1.0
+ },
+ "Qwen/Qwen3-8B__Qwen/Qwen3-14B": {
+  "pass_layers": 0,
+  "n_layers": 9,
+  "emb_diag": -0.0005081197596155107,
+  "emb_null": 0.01237090677022934,
+  "tok_same_id": 1.0
+ },
+ "Qwen/Qwen3.5-0.8B-Base__Qwen/Qwen3.5-2B-Base": {
+  "pass_layers": 0,
+  "n_layers": 12,
+  "emb_diag": 0.0006654139724560082,
+  "emb_null": 0.024457408115267754,
+  "tok_same_id": 1.0
+ },
+ "Qwen/Qwen3.5-27B__Qwen/Qwen3.5-9B-Base": {
+  "pass_layers": 63,
+  "n_layers": 64,
+  "emb_diag": 0.4540468752384186,
+  "emb_null": 0.026317661628127098,
+  "tok_same_id": 1.0
+ },
+ "Qwen/Qwen3.5-4B-Base__Qwen/Qwen3.5-9B-Base": {
+  "pass_layers": 0,
+  "n_layers": 16,
+  "emb_diag": 4.0795661334414035e-05,
+  "emb_null": 0.0157634224742651,
+  "tok_same_id": 1.0
+ },
+ "Qwen/Qwen3.5-9B-Base__Qwen/Qwen3.5-27B": {
+  "pass_layers": 15,
+  "n_layers": 16,
+  "emb_diag": 0.4540468752384186,
+  "emb_null": 0.026210540905594826,
+  "tok_same_id": 1.0
+ },
+ "tiiuae/Falcon3-7B-Base__tiiuae/Falcon3-10B-Base": {
+  "pass_layers": 14,
+  "n_layers": 14,
+  "emb_diag": 0.4633631706237793,
+  "emb_null": 0.006346460431814194,
+  "tok_same_id": 0.9999923706054688
+ },
+ "unsloth/gemma-3-1b-pt__unsloth/gemma-3-4b-pt": {
+  "pass_layers": 0,
+  "n_layers": 13,
+  "emb_diag": -0.0011066992301493883,
+  "emb_null": 0.0242200568318367,
+  "tok_same_id": 1.0
+ },
+ "unsloth/Llama-3.2-1B__unsloth/Llama-3.2-3B": {
+  "pass_layers": 0,
+  "n_layers": 8,
+  "emb_diag": 0.0005892890621908009,
+  "emb_null": 0.017730286344885826,
+  "tok_same_id": 1.0
+ },
+ "upstage/SOLAR-10.7B-v1.0__mistralai/Mistral-7B-v0.1": {
+  "pass_layers": 24,
+  "n_layers": 24,
+  "emb_diag": 0.8979204297065735,
+  "emb_null": 0.026859097182750702,
+  "tok_same_id": 1.0
+ }
+}

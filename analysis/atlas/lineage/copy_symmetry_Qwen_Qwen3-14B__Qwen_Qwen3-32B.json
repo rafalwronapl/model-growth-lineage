@@ -1,0 +1,242 @@
+[
+ {
+  "parent": "L32N6197",
+  "concept": "yes",
+  "old": "L56N6197",
+  "new": "L56N23605",
+  "gate": {
+   "old_new": 0.407,
+   "old_parent": 0.714,
+   "new_parent": 0.671
+  },
+  "up": {
+   "old_new": 0.229,
+   "old_parent": 0.676,
+   "new_parent": 0.561
+  }
+ },
+ {
+  "parent": "L33N5762",
+  "concept": "female",
+  "old": "L57N5762",
+  "new": "L57N23170",
+  "gate": {
+   "old_new": 0.495,
+   "old_parent": 0.814,
+   "new_parent": 0.655
+  },
+  "up": {
+   "old_new": 0.277,
+   "old_parent": 0.784,
+   "new_parent": 0.498
+  }
+ },
+ {
+  "parent": "L33N8122",
+  "concept": "no",
+  "old": "L57N8122",
+  "new": "L57N25530",
+  "gate": {
+   "old_new": 0.456,
+   "old_parent": 0.717,
+   "new_parent": 0.724
+  },
+  "up": {
+   "old_new": 0.283,
+   "old_parent": 0.691,
+   "new_parent": 0.613
+  }
+ },
+ {
+  "parent": "L34N5163",
+  "concept": "male",
+  "old": "L58N5163",
+  "new": "L58N22571",
+  "gate": {
+   "old_new": 0.459,
+   "old_parent": 0.746,
+   "new_parent": 0.708
+  },
+  "up": {
+   "old_new": 0.359,
+   "old_parent": 0.791,
+   "new_parent": 0.609
+  }
+ },
+ {
+  "parent": "L35N5351",
+  "concept": "male",
+  "old": "L59N5351",
+  "new": "L59N22759",
+  "gate": {
+   "old_new": 0.499,
+   "old_parent": 0.777,
+   "new_parent": 0.734
+  },
+  "up": {
+   "old_new": 0.117,
+   "old_parent": 0.584,
+   "new_parent": 0.536
+  }
+ },
+ {
+  "parent": "L38N26",
+  "concept": "singular_verb",
+  "old": "L62N26",
+  "new": "L62N17434",
+  "gate": {
+   "old_new": 0.368,
+   "old_parent": 0.752,
+   "new_parent": 0.509
+  },
+  "up": {
+   "old_new": 0.292,
+   "old_parent": 0.757,
+   "new_parent": 0.509
+  }
+ },
+ {
+  "parent": "L38N2065",
+  "concept": "plural_verb",
+  "old": "L62N2065",
+  "new": "L62N19473",
+  "gate": {
+   "old_new": 0.192,
+   "old_parent": 0.643,
+   "new_parent": 0.451
+  },
+  "up": {
+   "old_new": 0.187,
+   "old_parent": 0.706,
+   "new_parent": 0.435
+  }
+ },
+ {
+  "parent": "L38N2567",
+  "concept": "yes",
+  "old": "L62N2567",
+  "new": "L62N19975",
+  "gate": {
+   "old_new": 0.454,
+   "old_parent": 0.79,
+   "new_parent": 0.691
+  },
+  "up": {
+   "old_new": 0.155,
+   "old_parent": 0.689,
+   "new_parent": 0.548
+  }
+ },
+ {
+  "parent": "L38N5990",
+  "concept": "singular_verb",
+  "old": "L62N5990",
+  "new": "L62N23398",
+  "gate": {
+   "old_new": 0.627,
+   "old_parent": 0.848,
+   "new_parent": 0.828
+  },
+  "up": {
+   "old_new": 0.078,
+   "old_parent": 0.602,
+   "new_parent": 0.58
+  }
+ },
+ {
+  "parent": "L39N173",
+  "concept": "yes",
+  "old": "L63N173",
+  "new": "L63N17581",
+  "gate": {
+   "old_new": 0.446,
+   "old_parent": 0.817,
+   "new_parent": 0.587
+  },
+  "up": {
+   "old_new": 0.229,
+   "old_parent": 0.817,
+   "new_parent": 0.409
+  }
+ },
+ {
+  "parent": "L39N1517",
+  "concept": "plural_verb",
+  "old": "L63N1517",
+  "new": "L63N18925",
+  "gate": {
+   "old_new": 0.484,
+   "old_parent": 0.641,
+   "new_parent": 0.706
+  },
+  "up": {
+   "old_new": 0.284,
+   "old_parent": 0.548,
+   "new_parent": 0.503
+  }
+ },
+ {
+  "parent": "L39N1517",
+  "concept": "singular_verb",
+  "old": "L63N1517",
+  "new": "L63N18925",
+  "gate": {
+   "old_new": 0.484,
+   "old_parent": 0.641,
+   "new_parent": 0.706
+  },
+  "up": {
+   "old_new": 0.284,
+   "old_parent": 0.548,
+   "new_parent": 0.503
+  }
+ },
+ {
+  "parent": "L39N3873",
+  "concept": "male",
+  "old": "L63N3873",
+  "new": "L63N21281",
+  "gate": {
+   "old_new": 0.574,
+   "old_parent": 0.909,
+   "new_parent": 0.667
+  },
+  "up": {
+   "old_new": 0.273,
+   "old_parent": 0.784,
+   "new_parent": 0.358
+  }
+ },
+ {
+  "parent": "L39N6034",
+  "concept": "plural_verb",
+  "old": "L63N6034",
+  "new": "L63N23442",
+  "gate": {
+   "old_new": 0.417,
+   "old_parent": 0.9,
+   "new_parent": 0.543
+  },
+  "up": {
+   "old_new": 0.338,
+   "old_parent": 0.849,
+   "new_parent": 0.464
+  }
+ },
+ {
+  "parent": "L39N7313",
+  "concept": "female",
+  "old": "L63N7313",
+  "new": "L63N24721",
+  "gate": {
+   "old_new": 0.726,
+   "old_parent": 0.928,
+   "new_parent": 0.781
+  },
+  "up": {
+   "old_new": 0.234,
+   "old_parent": 0.897,
+   "new_parent": 0.421
+  }
+ }
+]

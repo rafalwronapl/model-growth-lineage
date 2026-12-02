@@ -1,0 +1,114 @@
+{
+ "A": "Qwen/Qwen3.5-0.8B-Base",
+ "B": "Qwen/Qwen3.5-2B-Base",
+ "nA": 24,
+ "nB": 24,
+ "shapeA": [
+  3584,
+  1024
+ ],
+ "shapeB": [
+  6144,
+  2048
+ ],
+ "R": 256,
+ "d_used": 1024,
+ "layers": [
+  {
+   "la": 0,
+   "best_lb": 23,
+   "offset": 23,
+   "best_diag": 0.00259857764467597,
+   "null_at_best": 0.024227075278759003,
+   "median_diag_other": -0.001249858527444303
+  },
+  {
+   "la": 2,
+   "best_lb": 7,
+   "offset": 5,
+   "best_diag": 0.0031422190368175507,
+   "null_at_best": 0.025503963232040405,
+   "median_diag_other": -0.002345732180401683
+  },
+  {
+   "la": 4,
+   "best_lb": 5,
+   "offset": 1,
+   "best_diag": 0.003462056163698435,
+   "null_at_best": 0.022922566160559654,
+   "median_diag_other": -0.0004689099150709808
+  },
+  {
+   "la": 6,
+   "best_lb": 10,
+   "offset": 4,
+   "best_diag": 0.004141184035688639,
+   "null_at_best": 0.02564876899123192,
+   "median_diag_other": -0.00020199199207127094
+  },
+  {
+   "la": 8,
+   "best_lb": 1,
+   "offset": -7,
+   "best_diag": 0.0037193400785326958,
+   "null_at_best": 0.02453608065843582,
+   "median_diag_other": -0.00022924982476979494
+  },
+  {
+   "la": 10,
+   "best_lb": 1,
+   "offset": -9,
+   "best_diag": 0.0038349716924130917,
+   "null_at_best": 0.026333848014473915,
+   "median_diag_other": -0.00029054193873889744
+  },
+  {
+   "la": 12,
+   "best_lb": 14,
+   "offset": 2,
+   "best_diag": 0.003913721069693565,
+   "null_at_best": 0.024131450802087784,
+   "median_diag_other": 0.0013061708305031061
+  },
+  {
+   "la": 14,
+   "best_lb": 11,
+   "offset": -3,
+   "best_diag": 0.0046331677585840225,
+   "null_at_best": 0.023892775177955627,
+   "median_diag_other": 0.00017548908363096416
+  },
+  {
+   "la": 16,
+   "best_lb": 22,
+   "offset": 6,
+   "best_diag": 0.005276310257613659,
+   "null_at_best": 0.025555849075317383,
+   "median_diag_other": -7.75640073698014e-05
+  },
+  {
+   "la": 18,
+   "best_lb": 21,
+   "offset": 3,
+   "best_diag": 0.0024245022796094418,
+   "null_at_best": 0.0230405293405056,
+   "median_diag_other": -7.79832189437002e-05
+  },
+  {
+   "la": 20,
+   "best_lb": 21,
+   "offset": 1,
+   "best_diag": 0.005077737383544445,
+   "null_at_best": 0.026330415159463882,
+   "median_diag_other": -0.00010075132013298571
+  },
+  {
+   "la": 22,
+   "best_lb": 16,
+   "offset": -6,
+   "best_diag": 0.0036268618423491716,
+   "null_at_best": 0.02696217969059944,
+   "median_diag_other": -0.00023290549870580435
+  }
+ ]
+}
