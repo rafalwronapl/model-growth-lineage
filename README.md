@@ -47,7 +47,7 @@ python scripts/analysis/b1_draw_correlations.py results/controls_a3/WYNIK_NORMMA
 | Section 4.3, old slots and twins (19 pairs) | `analysis/twin_vs_old_prospective_20261118/result.json`, `RESULT.md`, `PREREG.md` | `predict.py`, `run.py` (need models), `analyze.py` | read |
 | Section 5.1, departure from control | `results/analysis/residual_check.json` | `scripts/analysis/residual_check.py` | regenerated |
 | Section 5.1, correlations between draws | `results/analysis/b1_draw_correlations.json` | `scripts/analysis/b1_draw_correlations.py` | regenerated |
-| Section 5.2, identifying a copy by its profile (P4) | `analysis/kolejne_B_LINEAGE_20261202/P4_SENTIMENT_DIRECT_V1/prospective/result.json`, `PROTOKOL*.md`, `FROZEN_DESIGN.json` | `p4_panel_worker.py`, `p4_panel_analysis.py` in the same directory (need models; per-prompt unit arrays not included) | read; independently recomputed in review |
+| Section 5.2, identifying a copy by its profile (P4) | `analysis/kolejne_B_LINEAGE_20261202/P4_SENTIMENT_DIRECT_V1/prospective/result.json`, `PROTOKOL*.md`, `FROZEN_DESIGN.json` | `analysis/kolejne_B_LINEAGE_20261202/P4_SENTIMENT_DIRECT_V1/p4_panel_worker.py`, `p4_panel_analysis.py` (protocol and scripts in `P4_SENTIMENT_DIRECT_V1/`, result in its `prospective/`; need models; per-prompt unit arrays not included) | read; independently recomputed in review |
 | Tables 6 and 9, depth clones | `results/midblock_yi/WYNIK_MIDBLOCK_YI.json`, `results/midblock_solar/WYNIK_MIDBLOCK_SOLAR.json`, `units/*.npz` | `scripts/midblock_yi/`, `scripts/midblock_solar/`, `check_release.py` | classifications checked |
 | Table 7, tasks | `atlas/tasks.py`, `scripts/core/e3_tasks.py`, `tasks_new.py`, `plans/I35_tasks_2026-11-16.json` | — | located |
 | Table 8, shifted block | `results/core/e3b_WYNIK_E3b.json` (Yi), `results/core/E3b_SOLAR_CUDA_MAIN/WYNIK_E3b_SOLAR.json` | `scripts/core/run_e3b.py`, `analyze_e3b.py`, `run_e3b_solar.py`, `scripts/core/runpod_solar/` | cohorts and medians checked |
@@ -72,10 +72,10 @@ Weight scans, ablations, screens and the γ controls need the public checkpoints
 
 ## Limits of the evidence
 
-- The matched-direction control was run in one growth pair (Qwen2.5-14B→32B), with four nearly equivalent draws per cell. It compares the copied direction with random directions, not with other neurons of the same layer.
+- The matched-direction control for γ was run in one growth pair (Qwen2.5-14B→32B), with four nearly equivalent draws per cell. It compares the copied direction with random directions, not with other neurons of the same layer. The Yi profile-identification test used its own five matched random directions.
 - Activity floors for the clone test were set per family; one Yi pair sits on the threshold.
 - Yi and SOLAR have no released step-zero checkpoint, so the development of the later-clone pattern could not be dated.
-- All interventions remove single MLP coordinates at the last token of synthetic prompts, and all outcomes are two-token logit margins.
+- Source ablations remove single MLP coordinates (or designated pairs) at the last token of synthetic prompts; the directional controls and the P4 restoration add residual writes. Ablation and restoration effects are two-token logit margins; the Yi identification test ranks candidates by cosine similarity of downstream response profiles.
 
 ## Changes from the first release
 
