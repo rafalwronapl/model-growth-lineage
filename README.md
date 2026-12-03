@@ -1,43 +1,87 @@
-# Model Growth Lineage — Replication Package
+# Model Growth Lineage — replication package
 
-Code, frozen experimental manifests, and verified result summaries for:
+Code, frozen specifications and result records for
 
-> **What Survives Model Growth? Causal Continuity and Downstream Compensation of Copied Neurons**  
+> **Following a Neuron through Model Growth**
 > Rafał Wrona (2026)
 
-This repository contains **code, frozen manifests, and machine-readable JSON results only** (no model weights and no manuscript PDF/LaTeX sources).
+Some language models are built by copying layers of a smaller checkpoint and training on. The paper asks what a neuron studied in the smaller model tells you about its copy in the larger one.
 
-## Repository Structure
+This repository holds code, frozen manifests and machine-readable results. It contains no model weights and no manuscript sources.
 
-```text
-model-growth-lineage/
-├── manifests/              # Frozen experimental specifications (SHA-256 / Z1–Z3 gates)
-├── scripts/
-│   ├── core/               # Shifted top-block causal ablation, compensation (gamma), and budget scripts
-│   ├── midblock_yi/        # Duplicated middle-block DUS test: Yi-6B -> Yi-9B
-│   ├── midblock_solar/     # Duplicated middle-block DUS test: Mistral-7B -> SOLAR-10.7B
-│   └── controls_a3/        # Synthetic write-direction control & mean-ablation sanity check
-└── results/
-    ├── core/               # Verified summary JSONs for E0, E3, E3b, specificity, and budget ceiling
-    ├── midblock_yi/        # Yi-6B -> Yi-9B duplicated middle-block results (36/36 units)
-    ├── midblock_solar/     # Mistral-7B -> SOLAR-10.7B duplicated middle-block results (36/36 units)
-    └── controls_a3/        # Synthetic write-direction & mean-ablation verified results (Qwen2.5-14B -> 32B)
+## Results, as stated in the paper
+
+- **Layer maps.** A same-index scan of `gate_proj` rows over 26 checkpoint pairs finds layer copying in six (Qwen2.5-14B→32B, Qwen3-14B→32B, Qwen3.5-9B→27B, Yi-6B→9B, Mistral-7B→SOLAR-10.7B, Falcon3-7B→10B). Twenty pairs show none; three further scans are reverse-direction checks.
+- **Sign of the ablation effect.** Forecasts from parent-confirmed neurons kept their sign in 15/15 cases in Qwen2.5 and 17/18 in Qwen3.
+- **Recall.** The inherited addresses found 3 of 12 neurons that an independent screen of the child turned up in Qwen2.5 (retrospective) and 13 of 15 in Qwen3. On eight new tasks in Qwen2.5, 12 of 21 forecasts were confirmed against 0 of 80 random controls, and the addresses recovered 7 of 17 child discoveries.
+- **Downstream compensation (γ).** Parent and copy agree at r = 0.956 over 27 cells. A random perturbation matched in direct write and norm agrees at r = 0.951, so that correlation alone is not evidence about the copied neuron. The neuron's departure from its matched control is similar in parent and copy (r = 0.94, exploratory); whether this is specific to the copied direction is open.
+- **Depth clones in Yi and SOLAR.** 23 of 30 clone pairs were active. 19 met the criterion for one-sided dominance, 18 of them by the later clone. No pair passed the joint-ablation test for backup. The four remaining SOLAR cases are heterogeneous; two reverse the sign of the parent effect.
+- **Step zero.** A duplication experiment in a small model, run to see how the clones start out, was inconclusive.
+
+## Checking the numbers without any model
+
+```
+python check_release.py .
 ```
 
-## Key Experimental Modules & Verified Results
+Standard library only. It recomputes the Yi and SOLAR clone classifications from the released means and thresholds, the two γ correlations (0.955752 and 0.950594) and the matching diagnostics. Two further analyses run on released JSON:
 
-1. **Shifted Top-Block Continuity & Downstream Compensation (`scripts/core/`, `results/core/`):**
-   - Causal ablation and direct logit attribution ($d = a + b$, $\gamma = 1 - d/a$) across grown model pairs (`Qwen2.5-14B -> 32B`, `Qwen3-14B -> 32B`, `Yi-6B -> 9B`, `Mistral-7B -> SOLAR-10.7B`, `Qwen3.5`, `Falcon3`).
-   - Within-neuron polarity flip analysis, matched-control specificity, and equal-budget parent-atlas vs. child-first DLA comparison.
-2. **Duplicated Middle-Block Clone Interaction (`scripts/midblock_yi/`, `scripts/midblock_solar/`):**
-   - Joint vs. single-clone ablations (`clone_1` at layer $L$, `clone_2` at layer $L+\Delta$, and joint `clone_1 + clone_2`) across 30 parent-selected clone pairs in two independent depth-upscaled (DUS) families:
-     - `Yi-6B -> Yi-9B` (`results/midblock_yi/WYNIK_MIDBLOCK_YI.json`): 9/15 active pairs in child, **9/9 (100%)** unilateral winner-take-all silencing (**8/9** `clone_1` silenced in favor of later `clone_2`), 0/9 split, **0/9** OR-gate.
-     - `Mistral-7B -> SOLAR-10.7B` (`results/midblock_solar/WYNIK_MIDBLOCK_SOLAR.json`): 14/15 active pairs in child, **10/14 (71%)** unilateral winner-take-all silencing (**10/10 = 100%** `clone_1` silenced in favor of later `clone_2`), **4/14 (29%)** additive function split (all 4 in `num_close`), **0/14** OR-gate.
-   - Combined: **0/23** OR-gate redundancy; **19/23 (83%)** winner-take-all silencing, with **18/19 (95%)** silencing the earlier `clone_1` in favor of the later `clone_2`.
-3. **Methodological Controls (`scripts/controls_a3/`, `results/controls_a3/`):**
-   - **Synthetic write-direction injection (`synth_writedir_WYNIK_SYNTH_WRITEDIR.json`, Qwen2.5-32B, $n=27$):** exact amplitude match $|a_{\mathrm{ctrl}}/a_{\mathrm{copy}}| \in [0.999991, 1.000003]$; `copy_dir_exact` $r = 0.956$ (layer-demeaned $r = 0.967, p = 0.0001$) vs. `matched_a_random_wdown` $r = 0.020$ ($p = 0.974$) and `shuffled_wdown_dir` $r = -0.072$ ($p = 0.546$).
-   - **Mean-ablation sanity check (`mean_ablation_WYNIK_MEAN_ABL.json`, Qwen2.5-14B -> 32B, $n=27$):** mean-ablation $\gamma$ transfer $r = 0.957$ (layer-demeaned $r = 0.969, p = 0.0001$, matching zero-ablation $r = 0.956$), 6/6 within-neuron polarity-shift sign agreement (`L44N4272`: $+1.082/-0.394 \to +1.088/-0.371$).
+```
+python scripts/analysis/residual_check.py
+python scripts/analysis/b1_draw_correlations.py results/controls_a3/WYNIK_NORMMATCHED_SHARED.json out.json
+```
+
+## Where each table and figure comes from
+
+"Checked" means the numbers were read from the file or regenerated by the script when this package was assembled. "Located" means the file holds the data but not every number was compared.
+
+| Paper element | Result files | Script | Status |
+|---|---|---|---|
+| Table 1, layer maps | `analysis/atlas/lineage/<A>__<B>.json`, `triangle_*.json`; `analysis/families_20261118/dus_map_*.json`; `analysis/lineage_maps_review_20261126/out/` | `python -m atlas.lineage <repoA> <repoB>`, `atlas/lineage_triangle.py`, `verify_dus_map.py`, `recompute_maps.py` | Qwen2.5, Qwen3, Falcon3 checked; Yi, SOLAR, Qwen3.5 located |
+| Table 2, sign transfer | `analysis/atlas/heavy_1110/I/`, `I_qwen3/`, `analysis/atlas/heavy_1116/I35/` (`prediction.json`, `result.json`) | `atlas/heavy_I_*.py`, `heavy_I3_*`, `heavy_I35_*` (need models) | counts checked |
+| Table 3, retrospective screen | `analysis/atlas_transfer_full_20261118/stageA_*.json` | `stageA_*.py` in the same directory | regenerated byte for byte |
+| Table 4, prospective screen | `analysis/atlas_transfer_prospective_old_20261119/` (`FROZEN*.json`, `pred_`, `child_`, `result_Qwen2.5_N.json`, `run_Qwen2.5/`); `analysis/old_pairs_annex_explo_20261121/`; `analysis/lineage_budget_ceiling_20261125/result.json` | `run.py`, `select.py`, `tasks_new.py`, `analyze.py Qwen2.5 N`, `analyze_dup.py` | main rows regenerated byte for byte; budget comparison read only |
+| Table 5, γ controls | `results/controls_a3/WYNIK_NORMMATCHED_SHARED.json`, `mean_ablation_WYNIK_MEAN_ABL.json`, `*_units/` | `scripts/controls_a3/`, `check_release.py` | 0.956 and 0.951 checked |
+| Section 5.1, departure from control | `results/analysis/residual_check.json` | `scripts/analysis/residual_check.py` | regenerated |
+| Section 5.1, correlations between draws | `results/analysis/b1_draw_correlations.json` | `scripts/analysis/b1_draw_correlations.py` | regenerated |
+| Tables 6 and 9, depth clones | `results/midblock_yi/WYNIK_MIDBLOCK_YI.json`, `results/midblock_solar/WYNIK_MIDBLOCK_SOLAR.json`, `units/*.npz` | `scripts/midblock_yi/`, `scripts/midblock_solar/`, `check_release.py` | classifications checked |
+| Table 7, tasks | `atlas/tasks.py`, `scripts/core/e3_tasks.py`, `tasks_new.py`, `plans/I35_tasks_2026-11-16.json` | — | located |
+| Table 8, shifted block | `results/core/e3b_WYNIK_E3b.json` (Yi), `results/core/E3b_SOLAR_CUDA_MAIN/WYNIK_E3b_SOLAR.json` | `scripts/core/run_e3b.py`, `analyze_e3b.py`, `run_e3b_solar.py`, `scripts/core/runpod_solar/` | cohorts and medians checked |
+| Table 10, amplitude-only control | `results/controls_a3/synth_writedir_WYNIK_SYNTH_WRITEDIR.json` | `scripts/controls_a3/run_synth_writedir_a3.py` | located |
+| Table 11, all 29 scans | `analysis/atlas/lineage/*.json`, `analysis/atlas/heavy_1110/C1/result.json` | `atlas/lineage.py`, `lineage_small.py`, `heavy_C1_perm.py` | checked |
+| Section 6.2, step zero | `analysis/kolejne_B_LINEAGE_20261202/P10_dus_zero/` | `run_p10.py` | numbers read, script not rerun |
+| Figures | inputs as above | `scripts/figures/` | scripts run |
+
+## Layout
+
+Material from the first release stays under `scripts/<x>` and `results/<x>`. Everything added later sits under the path it had in the research tree (`atlas/`, `analysis/...`, `plans/`), because the scripts refer to those paths and were copied without edits. Some directory names and working reports are in Polish (`WYNIK` = result).
+
+## What needs models
+
+Weight scans, ablations, screens and the γ controls need the public checkpoints from Hugging Face (up to Qwen 32B, SOLAR-10.7B, Yi-9B) and enough memory to run them. The scripts expect them in a local `models/` directory. None of that is needed for the checks above.
+
+## Not included
+
+- Two score arrays of the prospective screen (`scores_childN.npz`, 92 MB; `scores_parentN.npz`, 34 MB). Without them `budget_ceiling.py` and `annex_explo.py` cannot be rerun; their JSON outputs are here.
+- SOLAR direct-attribution arrays (24 files, 104 MB) and one partial Qwen3.5 atlas file (181 MB).
+- Review files that some `FROZEN*.json` manifests list by hash, and the text corpus used by the step-zero experiment.
+- Files of the first release are stored with LF line endings; the hashes in `manifests/FROZEN*.json` were taken on CRLF copies and match only with `core.autocrlf=true`.
+
+## Limits of the evidence
+
+- The matched-direction control was run in one growth pair (Qwen2.5-14B→32B), with four nearly equivalent draws per cell. It compares the copied direction with random directions, not with other neurons of the same layer.
+- Activity floors for the clone test were set per family; one Yi pair sits on the threshold.
+- Yi and SOLAR have no released step-zero checkpoint, so the development of the later-clone pattern could not be dated.
+- All interventions remove single MLP coordinates at the last token of synthetic prompts, and all outcomes are two-token logit margins.
+
+## Changes from the first release
+
+The first README carried an earlier title ("What Survives Model Growth?"). It described the four residual SOLAR cases as additive function splits and the one-sided cases as winner-take-all silencing, and it presented the amplitude-only control (r = 0.020) as evidence of specificity. The paper does not support those readings: that control inflates the perturbation norm 71–89 times, and the norm-matched control replaces it.
+
+## Use of AI tools
+
+AI assistants contributed to software, analysis and verification. Rafał Wrona is the author and is responsible for the scientific claims.
 
 ## License
 
-MIT License — see `LICENSE`.
+MIT — see `LICENSE`.
