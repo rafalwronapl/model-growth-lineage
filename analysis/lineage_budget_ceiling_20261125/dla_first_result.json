@@ -1,0 +1,96 @@
+{
+ "budget": 21,
+ "parent_hits": 12,
+ "child_expected_uniform": 7.25,
+ "child_expected_dla_first": 13.25,
+ "per_task": [
+  {
+   "task": "add1",
+   "budget": 0,
+   "dla": 4,
+   "dla_hits": 1,
+   "other": 4,
+   "other_hits": 0,
+   "expected_uniform": 0.0,
+   "expected_dla_first": 0.0,
+   "parent_hits": 0
+  },
+  {
+   "task": "animal_sound",
+   "budget": 3,
+   "dla": 4,
+   "dla_hits": 1,
+   "other": 0,
+   "other_hits": 0,
+   "expected_uniform": 0.75,
+   "expected_dla_first": 0.75,
+   "parent_hits": 1
+  },
+  {
+   "task": "cmp_num",
+   "budget": 4,
+   "dla": 4,
+   "dla_hits": 3,
+   "other": 4,
+   "other_hits": 0,
+   "expected_uniform": 1.5,
+   "expected_dla_first": 3.0,
+   "parent_hits": 2
+  },
+  {
+   "task": "copy_seq",
+   "budget": 2,
+   "dla": 4,
+   "dla_hits": 1,
+   "other": 4,
+   "other_hits": 0,
+   "expected_uniform": 0.25,
+   "expected_dla_first": 0.5,
+   "parent_hits": 0
+  },
+  {
+   "task": "ioi",
+   "budget": 2,
+   "dla": 4,
+   "dla_hits": 1,
+   "other": 0,
+   "other_hits": 0,
+   "expected_uniform": 0.5,
+   "expected_dla_first": 0.5,
+   "parent_hits": 2
+  },
+  {
+   "task": "pronoun_his",
+   "budget": 4,
+   "dla": 4,
+   "dla_hits": 4,
+   "other": 4,
+   "other_hits": 0,
+   "expected_uniform": 2.0,
+   "expected_dla_first": 4.0,
+   "parent_hits": 4
+  },
+  {
+   "task": "sva_that",
+   "budget": 3,
+   "dla": 4,
+   "dla_hits": 3,
+   "other": 4,
+   "other_hits": 0,
+   "expected_uniform": 1.125,
+   "expected_dla_first": 2.25,
+   "parent_hits": 1
+  },
+  {
+   "task": "truefalse",
+   "budget": 3,
+   "dla": 4,
+   "dla_hits": 3,
+   "other": 4,
+   "other_hits": 0,
+   "expected_uniform": 1.125,
+   "expected_dla_first": 2.25,
+   "parent_hits": 2
+  }
+ ]
+}

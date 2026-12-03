@@ -1,0 +1,2457 @@
+{
+  "scope": "fixed parent FIT predictions for 12 sources; no prospective outcomes",
+  "task": "sentiment",
+  "cls": "neg",
+  "parents": "Yi-6B",
+  "child": "Yi-9B",
+  "cells": [
+    {
+      "source": "L24N2454",
+      "parent_layer": 24,
+      "child_layer": 40,
+      "neuron": 2454,
+      "prediction_sign": -1,
+      "targets": [
+        {
+          "parent_layer": 25,
+          "child_layer": 41,
+          "neuron": 528,
+          "predicted_write": -0.0012393312339445295
+        },
+        {
+          "parent_layer": 25,
+          "child_layer": 41,
+          "neuron": 7126,
+          "predicted_write": -0.0010070645709223448
+        },
+        {
+          "parent_layer": 25,
+          "child_layer": 41,
+          "neuron": 4214,
+          "predicted_write": 0.000756609078292314
+        },
+        {
+          "parent_layer": 25,
+          "child_layer": 41,
+          "neuron": 1290,
+          "predicted_write": -0.000673185713699631
+        },
+        {
+          "parent_layer": 31,
+          "child_layer": 47,
+          "neuron": 9203,
+          "predicted_write": 0.0004365273218631671
+        }
+      ],
+      "control_arms": [
+        [
+          {
+            "parent_layer": 25,
+            "child_layer": 41,
+            "neuron": 7012
+          },
+          {
+            "parent_layer": 25,
+            "child_layer": 41,
+            "neuron": 5770
+          },
+          {
+            "parent_layer": 25,
+            "child_layer": 41,
+            "neuron": 6392
+          },
+          {
+            "parent_layer": 25,
+            "child_layer": 41,
+            "neuron": 2817
+          },
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 10577
+          }
+        ],
+        [
+          {
+            "parent_layer": 25,
+            "child_layer": 41,
+            "neuron": 10130
+          },
+          {
+            "parent_layer": 25,
+            "child_layer": 41,
+            "neuron": 4543
+          },
+          {
+            "parent_layer": 25,
+            "child_layer": 41,
+            "neuron": 4823
+          },
+          {
+            "parent_layer": 25,
+            "child_layer": 41,
+            "neuron": 6906
+          },
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 6612
+          }
+        ],
+        [
+          {
+            "parent_layer": 25,
+            "child_layer": 41,
+            "neuron": 5228
+          },
+          {
+            "parent_layer": 25,
+            "child_layer": 41,
+            "neuron": 337
+          },
+          {
+            "parent_layer": 25,
+            "child_layer": 41,
+            "neuron": 5783
+          },
+          {
+            "parent_layer": 25,
+            "child_layer": 41,
+            "neuron": 1912
+          },
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 3948
+          }
+        ],
+        [
+          {
+            "parent_layer": 25,
+            "child_layer": 41,
+            "neuron": 1487
+          },
+          {
+            "parent_layer": 25,
+            "child_layer": 41,
+            "neuron": 7685
+          },
+          {
+            "parent_layer": 25,
+            "child_layer": 41,
+            "neuron": 9410
+          },
+          {
+            "parent_layer": 25,
+            "child_layer": 41,
+            "neuron": 5236
+          },
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 788
+          }
+        ],
+        [
+          {
+            "parent_layer": 25,
+            "child_layer": 41,
+            "neuron": 2746
+          },
+          {
+            "parent_layer": 25,
+            "child_layer": 41,
+            "neuron": 4481
+          },
+          {
+            "parent_layer": 25,
+            "child_layer": 41,
+            "neuron": 7204
+          },
+          {
+            "parent_layer": 25,
+            "child_layer": 41,
+            "neuron": 1045
+          },
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 4367
+          }
+        ]
+      ],
+      "raw_donor_to_target_direct_ratio": [
+        0.027180776259581693,
+        0.02091596831261852,
+        0.040053655333216205,
+        0.038493295884137975,
+        0.03572204749231191,
+        0.02184333369632215,
+        0.044764243598709064,
+        0.025408059913240664,
+        0.041940774733321334,
+        0.02976544947005782,
+        0.11349446943821727,
+        0.03937918971789486,
+        0.0254779906446846,
+        0.030810529359137844,
+        0.09374436013986431,
+        0.5429482024083323,
+        0.1453148453801364,
+        0.2183051960705841,
+        0.06154761458874638,
+        0.09037834035074792,
+        0.05493732219000415,
+        0.07312017067440471,
+        0.06410463678490068,
+        0.16603121249590688,
+        0.03208563579821581
+      ],
+      "origin": "strong_fit_first/result.json"
+    },
+    {
+      "source": "L24N1951",
+      "parent_layer": 24,
+      "child_layer": 40,
+      "neuron": 1951,
+      "prediction_sign": 1,
+      "targets": [
+        {
+          "parent_layer": 25,
+          "child_layer": 41,
+          "neuron": 4214,
+          "predicted_write": 0.0006729367573102607
+        },
+        {
+          "parent_layer": 25,
+          "child_layer": 41,
+          "neuron": 528,
+          "predicted_write": 0.00037315143388267914
+        },
+        {
+          "parent_layer": 25,
+          "child_layer": 41,
+          "neuron": 7126,
+          "predicted_write": -0.0002523274719613555
+        },
+        {
+          "parent_layer": 25,
+          "child_layer": 41,
+          "neuron": 1290,
+          "predicted_write": -0.00023920262820427142
+        },
+        {
+          "parent_layer": 26,
+          "child_layer": 42,
+          "neuron": 186,
+          "predicted_write": 0.0001885818494364866
+        }
+      ],
+      "control_arms": [
+        [
+          {
+            "parent_layer": 25,
+            "child_layer": 41,
+            "neuron": 8507
+          },
+          {
+            "parent_layer": 25,
+            "child_layer": 41,
+            "neuron": 5228
+          },
+          {
+            "parent_layer": 25,
+            "child_layer": 41,
+            "neuron": 6392
+          },
+          {
+            "parent_layer": 25,
+            "child_layer": 41,
+            "neuron": 3101
+          },
+          {
+            "parent_layer": 26,
+            "child_layer": 42,
+            "neuron": 9480
+          }
+        ],
+        [
+          {
+            "parent_layer": 25,
+            "child_layer": 41,
+            "neuron": 7685
+          },
+          {
+            "parent_layer": 25,
+            "child_layer": 41,
+            "neuron": 8950
+          },
+          {
+            "parent_layer": 25,
+            "child_layer": 41,
+            "neuron": 3874
+          },
+          {
+            "parent_layer": 25,
+            "child_layer": 41,
+            "neuron": 10107
+          },
+          {
+            "parent_layer": 26,
+            "child_layer": 42,
+            "neuron": 1913
+          }
+        ],
+        [
+          {
+            "parent_layer": 25,
+            "child_layer": 41,
+            "neuron": 9410
+          },
+          {
+            "parent_layer": 25,
+            "child_layer": 41,
+            "neuron": 4238
+          },
+          {
+            "parent_layer": 25,
+            "child_layer": 41,
+            "neuron": 10941
+          },
+          {
+            "parent_layer": 25,
+            "child_layer": 41,
+            "neuron": 537
+          },
+          {
+            "parent_layer": 26,
+            "child_layer": 42,
+            "neuron": 4213
+          }
+        ],
+        [
+          {
+            "parent_layer": 25,
+            "child_layer": 41,
+            "neuron": 4543
+          },
+          {
+            "parent_layer": 25,
+            "child_layer": 41,
+            "neuron": 7012
+          },
+          {
+            "parent_layer": 25,
+            "child_layer": 41,
+            "neuron": 9302
+          },
+          {
+            "parent_layer": 25,
+            "child_layer": 41,
+            "neuron": 6636
+          },
+          {
+            "parent_layer": 26,
+            "child_layer": 42,
+            "neuron": 8371
+          }
+        ],
+        [
+          {
+            "parent_layer": 25,
+            "child_layer": 41,
+            "neuron": 3002
+          },
+          {
+            "parent_layer": 25,
+            "child_layer": 41,
+            "neuron": 3277
+          },
+          {
+            "parent_layer": 25,
+            "child_layer": 41,
+            "neuron": 7577
+          },
+          {
+            "parent_layer": 25,
+            "child_layer": 41,
+            "neuron": 5236
+          },
+          {
+            "parent_layer": 26,
+            "child_layer": 42,
+            "neuron": 7549
+          }
+        ]
+      ],
+      "raw_donor_to_target_direct_ratio": [
+        0.013628950092864581,
+        0.03743436532508291,
+        0.012341645804078176,
+        0.08567255023719542,
+        0.031418202098717936,
+        0.07398035420436737,
+        0.02726980912475323,
+        0.03612281093360972,
+        0.049346050064915936,
+        0.01711055695733179,
+        0.06272175763639788,
+        0.4902688270753574,
+        0.20819625696234995,
+        0.04283412549486264,
+        0.07391412909228413,
+        0.05805085391938638,
+        0.07380638518402143,
+        0.04201132166420433,
+        0.030467210857224432,
+        0.04161131120971979,
+        0.15866656013758376,
+        0.3145481135900574,
+        0.1011709594088622,
+        0.06964131240667709,
+        0.09609248394068581
+      ],
+      "origin": "strong_fit_remaining/L24N1951/result.json"
+    },
+    {
+      "source": "L24N1865",
+      "parent_layer": 24,
+      "child_layer": 40,
+      "neuron": 1865,
+      "prediction_sign": -1,
+      "targets": [
+        {
+          "parent_layer": 25,
+          "child_layer": 41,
+          "neuron": 4214,
+          "predicted_write": -0.0012574016062691484
+        },
+        {
+          "parent_layer": 25,
+          "child_layer": 41,
+          "neuron": 528,
+          "predicted_write": -0.0003296575750654007
+        },
+        {
+          "parent_layer": 31,
+          "child_layer": 47,
+          "neuron": 9203,
+          "predicted_write": 0.00024096618006232972
+        },
+        {
+          "parent_layer": 30,
+          "child_layer": 46,
+          "neuron": 4228,
+          "predicted_write": 0.00019243079432084697
+        },
+        {
+          "parent_layer": 25,
+          "child_layer": 41,
+          "neuron": 1290,
+          "predicted_write": -0.0001722394356927559
+        }
+      ],
+      "control_arms": [
+        [
+          {
+            "parent_layer": 25,
+            "child_layer": 41,
+            "neuron": 6152
+          },
+          {
+            "parent_layer": 25,
+            "child_layer": 41,
+            "neuron": 1253
+          },
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 8709
+          },
+          {
+            "parent_layer": 30,
+            "child_layer": 46,
+            "neuron": 3495
+          },
+          {
+            "parent_layer": 25,
+            "child_layer": 41,
+            "neuron": 2117
+          }
+        ],
+        [
+          {
+            "parent_layer": 25,
+            "child_layer": 41,
+            "neuron": 9299
+          },
+          {
+            "parent_layer": 25,
+            "child_layer": 41,
+            "neuron": 875
+          },
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 4467
+          },
+          {
+            "parent_layer": 30,
+            "child_layer": 46,
+            "neuron": 7346
+          },
+          {
+            "parent_layer": 25,
+            "child_layer": 41,
+            "neuron": 6906
+          }
+        ],
+        [
+          {
+            "parent_layer": 25,
+            "child_layer": 41,
+            "neuron": 4543
+          },
+          {
+            "parent_layer": 25,
+            "child_layer": 41,
+            "neuron": 2746
+          },
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 788
+          },
+          {
+            "parent_layer": 30,
+            "child_layer": 46,
+            "neuron": 10461
+          },
+          {
+            "parent_layer": 25,
+            "child_layer": 41,
+            "neuron": 9229
+          }
+        ],
+        [
+          {
+            "parent_layer": 25,
+            "child_layer": 41,
+            "neuron": 4823
+          },
+          {
+            "parent_layer": 25,
+            "child_layer": 41,
+            "neuron": 680
+          },
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 6612
+          },
+          {
+            "parent_layer": 30,
+            "child_layer": 46,
+            "neuron": 898
+          },
+          {
+            "parent_layer": 25,
+            "child_layer": 41,
+            "neuron": 1912
+          }
+        ],
+        [
+          {
+            "parent_layer": 25,
+            "child_layer": 41,
+            "neuron": 6392
+          },
+          {
+            "parent_layer": 25,
+            "child_layer": 41,
+            "neuron": 10130
+          },
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 10577
+          },
+          {
+            "parent_layer": 30,
+            "child_layer": 46,
+            "neuron": 5754
+          },
+          {
+            "parent_layer": 25,
+            "child_layer": 41,
+            "neuron": 3101
+          }
+        ]
+      ],
+      "raw_donor_to_target_direct_ratio": [
+        0.09064928586814336,
+        0.012430215330314194,
+        0.011581988157881277,
+        0.016812256572998136,
+        0.035198099456451006,
+        0.05279034754685089,
+        0.03974017788062355,
+        0.03053989660293288,
+        0.026015103577294668,
+        0.04480053761653677,
+        0.03136792222297141,
+        0.034038849092000965,
+        0.15095138851221493,
+        0.03508040419304439,
+        0.06266590878029026,
+        0.10147769774911276,
+        0.07152552658413304,
+        0.047726649571533546,
+        0.09360362040604527,
+        0.14713121158377693,
+        0.08624157481781886,
+        0.12754421675805094,
+        0.06456009148796339,
+        0.13344708546129333,
+        0.1414607671807734
+      ],
+      "origin": "strong_fit_remaining/L24N1865/result.json"
+    },
+    {
+      "source": "L24N5080",
+      "parent_layer": 24,
+      "child_layer": 40,
+      "neuron": 5080,
+      "prediction_sign": -1,
+      "targets": [
+        {
+          "parent_layer": 31,
+          "child_layer": 47,
+          "neuron": 9203,
+          "predicted_write": 0.0004255905889280598
+        },
+        {
+          "parent_layer": 25,
+          "child_layer": 41,
+          "neuron": 7126,
+          "predicted_write": -0.000394149772324659
+        },
+        {
+          "parent_layer": 30,
+          "child_layer": 46,
+          "neuron": 655,
+          "predicted_write": -0.0002788648751904432
+        },
+        {
+          "parent_layer": 31,
+          "child_layer": 47,
+          "neuron": 9372,
+          "predicted_write": -0.00018131310809380575
+        },
+        {
+          "parent_layer": 25,
+          "child_layer": 41,
+          "neuron": 4214,
+          "predicted_write": 0.00016816744031213914
+        }
+      ],
+      "control_arms": [
+        [
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 2002
+          },
+          {
+            "parent_layer": 25,
+            "child_layer": 41,
+            "neuron": 7204
+          },
+          {
+            "parent_layer": 30,
+            "child_layer": 46,
+            "neuron": 898
+          },
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 8444
+          },
+          {
+            "parent_layer": 25,
+            "child_layer": 41,
+            "neuron": 4543
+          }
+        ],
+        [
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 3948
+          },
+          {
+            "parent_layer": 25,
+            "child_layer": 41,
+            "neuron": 3383
+          },
+          {
+            "parent_layer": 30,
+            "child_layer": 46,
+            "neuron": 10186
+          },
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 9068
+          },
+          {
+            "parent_layer": 25,
+            "child_layer": 41,
+            "neuron": 6392
+          }
+        ],
+        [
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 4361
+          },
+          {
+            "parent_layer": 25,
+            "child_layer": 41,
+            "neuron": 10510
+          },
+          {
+            "parent_layer": 30,
+            "child_layer": 46,
+            "neuron": 1010
+          },
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 6716
+          },
+          {
+            "parent_layer": 25,
+            "child_layer": 41,
+            "neuron": 8507
+          }
+        ],
+        [
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 2669
+          },
+          {
+            "parent_layer": 25,
+            "child_layer": 41,
+            "neuron": 4481
+          },
+          {
+            "parent_layer": 30,
+            "child_layer": 46,
+            "neuron": 3495
+          },
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 4454
+          },
+          {
+            "parent_layer": 25,
+            "child_layer": 41,
+            "neuron": 6152
+          }
+        ],
+        [
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 10577
+          },
+          {
+            "parent_layer": 25,
+            "child_layer": 41,
+            "neuron": 9302
+          },
+          {
+            "parent_layer": 30,
+            "child_layer": 46,
+            "neuron": 2411
+          },
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 1312
+          },
+          {
+            "parent_layer": 25,
+            "child_layer": 41,
+            "neuron": 1966
+          }
+        ]
+      ],
+      "raw_donor_to_target_direct_ratio": [
+        0.01405688053435998,
+        0.0512905008502763,
+        0.016733099484381477,
+        0.027681285994057694,
+        0.10947653420720749,
+        0.04096452146038077,
+        0.03634288953641019,
+        0.03235302053702801,
+        0.02871528593838149,
+        0.2609298164780801,
+        0.06399852743282808,
+        0.031119121953731274,
+        0.1903152975063659,
+        0.0624133769789594,
+        0.0471954697670775,
+        0.27783089242635933,
+        0.19169299160681735,
+        0.06524712905911512,
+        0.1318118453070126,
+        0.09163999692551975,
+        0.07116848561757826,
+        0.14644429488455044,
+        0.058841626267070984,
+        0.4792648308532306,
+        0.07807795512958024
+      ],
+      "origin": "strong_fit_remaining/L24N5080/result.json"
+    },
+    {
+      "source": "L25N9102",
+      "parent_layer": 25,
+      "child_layer": 41,
+      "neuron": 9102,
+      "prediction_sign": 1,
+      "targets": [
+        {
+          "parent_layer": 31,
+          "child_layer": 47,
+          "neuron": 9203,
+          "predicted_write": 0.0047010980204078125
+        },
+        {
+          "parent_layer": 26,
+          "child_layer": 42,
+          "neuron": 4730,
+          "predicted_write": 0.0017096740230697848
+        },
+        {
+          "parent_layer": 30,
+          "child_layer": 46,
+          "neuron": 655,
+          "predicted_write": -0.0013447302498340364
+        },
+        {
+          "parent_layer": 26,
+          "child_layer": 42,
+          "neuron": 5998,
+          "predicted_write": 0.00078547642264577
+        },
+        {
+          "parent_layer": 29,
+          "child_layer": 45,
+          "neuron": 10807,
+          "predicted_write": -0.00075786394280609
+        }
+      ],
+      "control_arms": [
+        [
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 3948
+          },
+          {
+            "parent_layer": 26,
+            "child_layer": 42,
+            "neuron": 5613
+          },
+          {
+            "parent_layer": 30,
+            "child_layer": 46,
+            "neuron": 3671
+          },
+          {
+            "parent_layer": 26,
+            "child_layer": 42,
+            "neuron": 8205
+          },
+          {
+            "parent_layer": 29,
+            "child_layer": 45,
+            "neuron": 430
+          }
+        ],
+        [
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 8709
+          },
+          {
+            "parent_layer": 26,
+            "child_layer": 42,
+            "neuron": 8695
+          },
+          {
+            "parent_layer": 30,
+            "child_layer": 46,
+            "neuron": 3098
+          },
+          {
+            "parent_layer": 26,
+            "child_layer": 42,
+            "neuron": 8883
+          },
+          {
+            "parent_layer": 29,
+            "child_layer": 45,
+            "neuron": 9901
+          }
+        ],
+        [
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 10577
+          },
+          {
+            "parent_layer": 26,
+            "child_layer": 42,
+            "neuron": 10632
+          },
+          {
+            "parent_layer": 30,
+            "child_layer": 46,
+            "neuron": 898
+          },
+          {
+            "parent_layer": 26,
+            "child_layer": 42,
+            "neuron": 7549
+          },
+          {
+            "parent_layer": 29,
+            "child_layer": 45,
+            "neuron": 5512
+          }
+        ],
+        [
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 2002
+          },
+          {
+            "parent_layer": 26,
+            "child_layer": 42,
+            "neuron": 221
+          },
+          {
+            "parent_layer": 30,
+            "child_layer": 46,
+            "neuron": 1010
+          },
+          {
+            "parent_layer": 26,
+            "child_layer": 42,
+            "neuron": 8187
+          },
+          {
+            "parent_layer": 29,
+            "child_layer": 45,
+            "neuron": 2917
+          }
+        ],
+        [
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 6612
+          },
+          {
+            "parent_layer": 26,
+            "child_layer": 42,
+            "neuron": 6397
+          },
+          {
+            "parent_layer": 30,
+            "child_layer": 46,
+            "neuron": 2423
+          },
+          {
+            "parent_layer": 26,
+            "child_layer": 42,
+            "neuron": 8563
+          },
+          {
+            "parent_layer": 29,
+            "child_layer": 45,
+            "neuron": 10215
+          }
+        ]
+      ],
+      "raw_donor_to_target_direct_ratio": [
+        0.0314459653992657,
+        0.027637304552036807,
+        0.049051840268045356,
+        0.02607590749594593,
+        0.018931335705300915,
+        0.08427613183579744,
+        0.090092424296575,
+        0.06718154381937934,
+        0.3360021122396768,
+        0.0825149410927088,
+        0.3347379979792525,
+        0.1076288268883455,
+        0.19476113853194363,
+        0.1711599704360732,
+        0.16416584876571524,
+        0.10957981870952563,
+        0.8036562771108509,
+        0.2975782858216247,
+        0.3594903911937289,
+        0.4653824354116022,
+        0.14482134847277903,
+        0.1226501442116969,
+        0.22349291096537346,
+        0.30090445357896795,
+        0.3646803453563073
+      ],
+      "origin": "strong_fit_remaining/L25N9102/result.json"
+    },
+    {
+      "source": "L25N9734",
+      "parent_layer": 25,
+      "child_layer": 41,
+      "neuron": 9734,
+      "prediction_sign": -1,
+      "targets": [
+        {
+          "parent_layer": 31,
+          "child_layer": 47,
+          "neuron": 9372,
+          "predicted_write": -0.0004619047584891123
+        },
+        {
+          "parent_layer": 27,
+          "child_layer": 43,
+          "neuron": 6426,
+          "predicted_write": -0.00035354356155909426
+        },
+        {
+          "parent_layer": 30,
+          "child_layer": 46,
+          "neuron": 655,
+          "predicted_write": 0.0002660045965576785
+        },
+        {
+          "parent_layer": 26,
+          "child_layer": 42,
+          "neuron": 8883,
+          "predicted_write": -0.00022183043390835432
+        },
+        {
+          "parent_layer": 26,
+          "child_layer": 42,
+          "neuron": 4730,
+          "predicted_write": 0.00021376741330394466
+        }
+      ],
+      "control_arms": [
+        [
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 9068
+          },
+          {
+            "parent_layer": 27,
+            "child_layer": 43,
+            "neuron": 8595
+          },
+          {
+            "parent_layer": 30,
+            "child_layer": 46,
+            "neuron": 3098
+          },
+          {
+            "parent_layer": 26,
+            "child_layer": 42,
+            "neuron": 4659
+          },
+          {
+            "parent_layer": 26,
+            "child_layer": 42,
+            "neuron": 4116
+          }
+        ],
+        [
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 2828
+          },
+          {
+            "parent_layer": 27,
+            "child_layer": 43,
+            "neuron": 2833
+          },
+          {
+            "parent_layer": 30,
+            "child_layer": 46,
+            "neuron": 3495
+          },
+          {
+            "parent_layer": 26,
+            "child_layer": 42,
+            "neuron": 4945
+          },
+          {
+            "parent_layer": 26,
+            "child_layer": 42,
+            "neuron": 3539
+          }
+        ],
+        [
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 405
+          },
+          {
+            "parent_layer": 27,
+            "child_layer": 43,
+            "neuron": 7208
+          },
+          {
+            "parent_layer": 30,
+            "child_layer": 46,
+            "neuron": 1010
+          },
+          {
+            "parent_layer": 26,
+            "child_layer": 42,
+            "neuron": 2248
+          },
+          {
+            "parent_layer": 26,
+            "child_layer": 42,
+            "neuron": 778
+          }
+        ],
+        [
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 1312
+          },
+          {
+            "parent_layer": 27,
+            "child_layer": 43,
+            "neuron": 6407
+          },
+          {
+            "parent_layer": 30,
+            "child_layer": 46,
+            "neuron": 3671
+          },
+          {
+            "parent_layer": 26,
+            "child_layer": 42,
+            "neuron": 10482
+          },
+          {
+            "parent_layer": 26,
+            "child_layer": 42,
+            "neuron": 10185
+          }
+        ],
+        [
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 2690
+          },
+          {
+            "parent_layer": 27,
+            "child_layer": 43,
+            "neuron": 2584
+          },
+          {
+            "parent_layer": 30,
+            "child_layer": 46,
+            "neuron": 898
+          },
+          {
+            "parent_layer": 26,
+            "child_layer": 42,
+            "neuron": 10168
+          },
+          {
+            "parent_layer": 26,
+            "child_layer": 42,
+            "neuron": 5613
+          }
+        ]
+      ],
+      "raw_donor_to_target_direct_ratio": [
+        0.0791042139674667,
+        0.05164990214379642,
+        0.0984699913297461,
+        0.06899233124357157,
+        0.07076154743430353,
+        0.19488932547305043,
+        0.19132500271749553,
+        0.3276340726868685,
+        0.2980316332140735,
+        0.15343128950729482,
+        0.17908943078474454,
+        0.17539655567303503,
+        0.1150092072361101,
+        0.3227678129770821,
+        0.09538194136457623,
+        0.5737173038701872,
+        0.1912631160247531,
+        0.1779786883225139,
+        0.3425446306676702,
+        0.18822466604495097,
+        0.2537700295220932,
+        0.38216546928964573,
+        0.3038586181729693,
+        0.29824050874213376,
+        0.1543994336854036
+      ],
+      "origin": "strong_fit_remaining/L25N9734/result.json"
+    },
+    {
+      "source": "L25N2563",
+      "parent_layer": 25,
+      "child_layer": 41,
+      "neuron": 2563,
+      "prediction_sign": -1,
+      "targets": [
+        {
+          "parent_layer": 31,
+          "child_layer": 47,
+          "neuron": 9203,
+          "predicted_write": -0.00018558270282511557
+        },
+        {
+          "parent_layer": 31,
+          "child_layer": 47,
+          "neuron": 9386,
+          "predicted_write": -5.855278988313728e-05
+        },
+        {
+          "parent_layer": 26,
+          "child_layer": 42,
+          "neuron": 4730,
+          "predicted_write": -5.83684431688658e-05
+        },
+        {
+          "parent_layer": 29,
+          "child_layer": 45,
+          "neuron": 7454,
+          "predicted_write": -3.892186377996154e-05
+        },
+        {
+          "parent_layer": 31,
+          "child_layer": 47,
+          "neuron": 9372,
+          "predicted_write": 3.8856751118832024e-05
+        }
+      ],
+      "control_arms": [
+        [
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 6612
+          },
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 5754
+          },
+          {
+            "parent_layer": 26,
+            "child_layer": 42,
+            "neuron": 3539
+          },
+          {
+            "parent_layer": 29,
+            "child_layer": 45,
+            "neuron": 8343
+          },
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 9045
+          }
+        ],
+        [
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 2669
+          },
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 2152
+          },
+          {
+            "parent_layer": 26,
+            "child_layer": 42,
+            "neuron": 2045
+          },
+          {
+            "parent_layer": 29,
+            "child_layer": 45,
+            "neuron": 3450
+          },
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 1312
+          }
+        ],
+        [
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 3948
+          },
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 1555
+          },
+          {
+            "parent_layer": 26,
+            "child_layer": 42,
+            "neuron": 5012
+          },
+          {
+            "parent_layer": 29,
+            "child_layer": 45,
+            "neuron": 2549
+          },
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 325
+          }
+        ],
+        [
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 2002
+          },
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 10556
+          },
+          {
+            "parent_layer": 26,
+            "child_layer": 42,
+            "neuron": 778
+          },
+          {
+            "parent_layer": 29,
+            "child_layer": 45,
+            "neuron": 9505
+          },
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 9068
+          }
+        ],
+        [
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 10577
+          },
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 3998
+          },
+          {
+            "parent_layer": 26,
+            "child_layer": 42,
+            "neuron": 7554
+          },
+          {
+            "parent_layer": 29,
+            "child_layer": 45,
+            "neuron": 2063
+          },
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 8444
+          }
+        ]
+      ],
+      "raw_donor_to_target_direct_ratio": [
+        0.01373082145299151,
+        0.0156363296987287,
+        0.06433026024490891,
+        0.014108979467426912,
+        0.04700442328748192,
+        0.05443533617886778,
+        0.18761503768317836,
+        0.06809280955806765,
+        0.05598414526773001,
+        0.16840212952367287,
+        0.07483537846368353,
+        0.07797924001337546,
+        0.2749739379028101,
+        0.1755511122157805,
+        0.15344465639432278,
+        0.2655045600095386,
+        0.1080948877657766,
+        0.11435221697213953,
+        0.10716094259562463,
+        0.3404388719855366,
+        0.1147703642670905,
+        0.1939749692704169,
+        0.17841402711832713,
+        0.12466991577594061,
+        0.17573566097668636
+      ],
+      "origin": "strong_fit_remaining/L25N2563/result.json"
+    },
+    {
+      "source": "L25N931",
+      "parent_layer": 25,
+      "child_layer": 41,
+      "neuron": 931,
+      "prediction_sign": 1,
+      "targets": [
+        {
+          "parent_layer": 30,
+          "child_layer": 46,
+          "neuron": 655,
+          "predicted_write": 6.600612712901466e-05
+        },
+        {
+          "parent_layer": 29,
+          "child_layer": 45,
+          "neuron": 7998,
+          "predicted_write": 4.575222405683865e-05
+        },
+        {
+          "parent_layer": 27,
+          "child_layer": 43,
+          "neuron": 4604,
+          "predicted_write": 4.0853916589602554e-05
+        },
+        {
+          "parent_layer": 26,
+          "child_layer": 42,
+          "neuron": 6680,
+          "predicted_write": -3.7197927185006475e-05
+        },
+        {
+          "parent_layer": 31,
+          "child_layer": 47,
+          "neuron": 9372,
+          "predicted_write": -3.684723997184891e-05
+        }
+      ],
+      "control_arms": [
+        [
+          {
+            "parent_layer": 30,
+            "child_layer": 46,
+            "neuron": 2411
+          },
+          {
+            "parent_layer": 29,
+            "child_layer": 45,
+            "neuron": 6761
+          },
+          {
+            "parent_layer": 27,
+            "child_layer": 43,
+            "neuron": 8063
+          },
+          {
+            "parent_layer": 26,
+            "child_layer": 42,
+            "neuron": 600
+          },
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 1312
+          }
+        ],
+        [
+          {
+            "parent_layer": 30,
+            "child_layer": 46,
+            "neuron": 3671
+          },
+          {
+            "parent_layer": 29,
+            "child_layer": 45,
+            "neuron": 30
+          },
+          {
+            "parent_layer": 27,
+            "child_layer": 43,
+            "neuron": 6782
+          },
+          {
+            "parent_layer": 26,
+            "child_layer": 42,
+            "neuron": 5325
+          },
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 8444
+          }
+        ],
+        [
+          {
+            "parent_layer": 30,
+            "child_layer": 46,
+            "neuron": 3495
+          },
+          {
+            "parent_layer": 29,
+            "child_layer": 45,
+            "neuron": 8035
+          },
+          {
+            "parent_layer": 27,
+            "child_layer": 43,
+            "neuron": 8390
+          },
+          {
+            "parent_layer": 26,
+            "child_layer": 42,
+            "neuron": 10829
+          },
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 2690
+          }
+        ],
+        [
+          {
+            "parent_layer": 30,
+            "child_layer": 46,
+            "neuron": 1010
+          },
+          {
+            "parent_layer": 29,
+            "child_layer": 45,
+            "neuron": 10349
+          },
+          {
+            "parent_layer": 27,
+            "child_layer": 43,
+            "neuron": 6318
+          },
+          {
+            "parent_layer": 26,
+            "child_layer": 42,
+            "neuron": 3536
+          },
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 7046
+          }
+        ],
+        [
+          {
+            "parent_layer": 30,
+            "child_layer": 46,
+            "neuron": 9286
+          },
+          {
+            "parent_layer": 29,
+            "child_layer": 45,
+            "neuron": 81
+          },
+          {
+            "parent_layer": 27,
+            "child_layer": 43,
+            "neuron": 1817
+          },
+          {
+            "parent_layer": 26,
+            "child_layer": 42,
+            "neuron": 6959
+          },
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 1331
+          }
+        ]
+      ],
+      "raw_donor_to_target_direct_ratio": [
+        0.08689017457834344,
+        0.08331782463289,
+        0.18531285155892688,
+        0.27105858092637086,
+        0.06514788240766795,
+        0.11839707554798527,
+        0.10690843396814824,
+        0.09681238849058621,
+        0.09547205518466494,
+        0.0980987791237025,
+        0.08579472429931899,
+        0.18803937445562904,
+        0.14820626597791464,
+        0.1920084098396829,
+        0.06588886618252222,
+        0.11966500529902047,
+        0.4251714877474206,
+        0.3522511320132343,
+        0.1496747311161629,
+        0.08891594388883638,
+        0.31263922255254684,
+        0.539108923821795,
+        0.34408060943996677,
+        0.8516723178451351,
+        0.18234097652464273
+      ],
+      "origin": "strong_fit_remaining/L25N931/result.json"
+    },
+    {
+      "source": "L26N5998",
+      "parent_layer": 26,
+      "child_layer": 42,
+      "neuron": 5998,
+      "prediction_sign": 1,
+      "targets": [
+        {
+          "parent_layer": 31,
+          "child_layer": 47,
+          "neuron": 9203,
+          "predicted_write": 0.0039711181157855435
+        },
+        {
+          "parent_layer": 30,
+          "child_layer": 46,
+          "neuron": 3671,
+          "predicted_write": -0.0021301063652155784
+        },
+        {
+          "parent_layer": 30,
+          "child_layer": 46,
+          "neuron": 6548,
+          "predicted_write": 0.0012233940391646937
+        },
+        {
+          "parent_layer": 27,
+          "child_layer": 43,
+          "neuron": 10081,
+          "predicted_write": -0.001192334976982043
+        },
+        {
+          "parent_layer": 27,
+          "child_layer": 43,
+          "neuron": 6407,
+          "predicted_write": -0.0010409092322880508
+        }
+      ],
+      "control_arms": [
+        [
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 2002
+          },
+          {
+            "parent_layer": 30,
+            "child_layer": 46,
+            "neuron": 655
+          },
+          {
+            "parent_layer": 30,
+            "child_layer": 46,
+            "neuron": 2802
+          },
+          {
+            "parent_layer": 27,
+            "child_layer": 43,
+            "neuron": 9789
+          },
+          {
+            "parent_layer": 27,
+            "child_layer": 43,
+            "neuron": 2906
+          }
+        ],
+        [
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 6421
+          },
+          {
+            "parent_layer": 30,
+            "child_layer": 46,
+            "neuron": 9696
+          },
+          {
+            "parent_layer": 30,
+            "child_layer": 46,
+            "neuron": 4793
+          },
+          {
+            "parent_layer": 27,
+            "child_layer": 43,
+            "neuron": 2584
+          },
+          {
+            "parent_layer": 27,
+            "child_layer": 43,
+            "neuron": 3422
+          }
+        ],
+        [
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 788
+          },
+          {
+            "parent_layer": 30,
+            "child_layer": 46,
+            "neuron": 898
+          },
+          {
+            "parent_layer": 30,
+            "child_layer": 46,
+            "neuron": 1780
+          },
+          {
+            "parent_layer": 27,
+            "child_layer": 43,
+            "neuron": 10773
+          },
+          {
+            "parent_layer": 27,
+            "child_layer": 43,
+            "neuron": 6426
+          }
+        ],
+        [
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 6612
+          },
+          {
+            "parent_layer": 30,
+            "child_layer": 46,
+            "neuron": 2423
+          },
+          {
+            "parent_layer": 30,
+            "child_layer": 46,
+            "neuron": 10655
+          },
+          {
+            "parent_layer": 27,
+            "child_layer": 43,
+            "neuron": 8304
+          },
+          {
+            "parent_layer": 27,
+            "child_layer": 43,
+            "neuron": 5959
+          }
+        ],
+        [
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 5540
+          },
+          {
+            "parent_layer": 30,
+            "child_layer": 46,
+            "neuron": 1010
+          },
+          {
+            "parent_layer": 30,
+            "child_layer": 46,
+            "neuron": 1490
+          },
+          {
+            "parent_layer": 27,
+            "child_layer": 43,
+            "neuron": 4954
+          },
+          {
+            "parent_layer": 27,
+            "child_layer": 43,
+            "neuron": 4356
+          }
+        ]
+      ],
+      "raw_donor_to_target_direct_ratio": [
+        0.0257899248067315,
+        0.01882413828395784,
+        0.023872908967570095,
+        0.033731682569414584,
+        0.04959672825137097,
+        0.566940805408486,
+        0.11300532726867113,
+        0.11430910328662018,
+        0.07259462159709835,
+        0.3255972987678819,
+        0.2627312713866005,
+        0.11848146282104716,
+        0.09262404560226642,
+        0.11846633051570067,
+        0.056417016912856124,
+        0.13274325073136098,
+        0.07181731551797309,
+        0.19559612189586134,
+        0.07124689187722004,
+        0.2692273059203056,
+        0.26393219109258537,
+        0.1881137817024472,
+        0.41376410421649334,
+        0.12135562892560624,
+        0.16952045225326332
+      ],
+      "origin": "strong_fit_remaining/L26N5998/result.json"
+    },
+    {
+      "source": "L26N1384",
+      "parent_layer": 26,
+      "child_layer": 42,
+      "neuron": 1384,
+      "prediction_sign": 1,
+      "targets": [
+        {
+          "parent_layer": 31,
+          "child_layer": 47,
+          "neuron": 9203,
+          "predicted_write": 0.0008767667392362455
+        },
+        {
+          "parent_layer": 30,
+          "child_layer": 46,
+          "neuron": 655,
+          "predicted_write": -0.0006171398654126747
+        },
+        {
+          "parent_layer": 27,
+          "child_layer": 43,
+          "neuron": 7218,
+          "predicted_write": 0.0004090478431296729
+        },
+        {
+          "parent_layer": 28,
+          "child_layer": 44,
+          "neuron": 5421,
+          "predicted_write": 0.00029801530173506824
+        },
+        {
+          "parent_layer": 31,
+          "child_layer": 47,
+          "neuron": 9386,
+          "predicted_write": -0.0002863134628645625
+        }
+      ],
+      "control_arms": [
+        [
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 3948
+          },
+          {
+            "parent_layer": 30,
+            "child_layer": 46,
+            "neuron": 1780
+          },
+          {
+            "parent_layer": 27,
+            "child_layer": 43,
+            "neuron": 8171
+          },
+          {
+            "parent_layer": 28,
+            "child_layer": 44,
+            "neuron": 7921
+          },
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 1555
+          }
+        ],
+        [
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 1340
+          },
+          {
+            "parent_layer": 30,
+            "child_layer": 46,
+            "neuron": 898
+          },
+          {
+            "parent_layer": 27,
+            "child_layer": 43,
+            "neuron": 4547
+          },
+          {
+            "parent_layer": 28,
+            "child_layer": 44,
+            "neuron": 2225
+          },
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 1741
+          }
+        ],
+        [
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 4467
+          },
+          {
+            "parent_layer": 30,
+            "child_layer": 46,
+            "neuron": 1010
+          },
+          {
+            "parent_layer": 27,
+            "child_layer": 43,
+            "neuron": 8832
+          },
+          {
+            "parent_layer": 28,
+            "child_layer": 44,
+            "neuron": 28
+          },
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 1354
+          }
+        ],
+        [
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 2251
+          },
+          {
+            "parent_layer": 30,
+            "child_layer": 46,
+            "neuron": 9374
+          },
+          {
+            "parent_layer": 27,
+            "child_layer": 43,
+            "neuron": 6359
+          },
+          {
+            "parent_layer": 28,
+            "child_layer": 44,
+            "neuron": 4749
+          },
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 1152
+          }
+        ],
+        [
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 788
+          },
+          {
+            "parent_layer": 30,
+            "child_layer": 46,
+            "neuron": 6548
+          },
+          {
+            "parent_layer": 27,
+            "child_layer": 43,
+            "neuron": 7048
+          },
+          {
+            "parent_layer": 28,
+            "child_layer": 44,
+            "neuron": 1680
+          },
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 2566
+          }
+        ]
+      ],
+      "raw_donor_to_target_direct_ratio": [
+        0.030858897813416136,
+        0.10251438138051455,
+        0.02132549955536864,
+        0.024285283665722843,
+        0.07671134311642623,
+        0.06445583879019802,
+        0.13090365522311706,
+        0.3741019665824421,
+        0.05098618831798955,
+        0.46164390754998813,
+        0.11398748624549056,
+        0.12683654515003698,
+        0.08338864324953728,
+        0.09724488831781156,
+        0.21344486698221052,
+        0.15372198977054047,
+        0.11988888337860282,
+        0.15376411115173483,
+        0.10870834758420554,
+        0.1538753870711541,
+        0.165983589037126,
+        0.13659775424971818,
+        0.12662737438649074,
+        0.06682619917427628,
+        0.0928334630088117
+      ],
+      "origin": "strong_fit_remaining/L26N1384/result.json"
+    },
+    {
+      "source": "L26N5660",
+      "parent_layer": 26,
+      "child_layer": 42,
+      "neuron": 5660,
+      "prediction_sign": 1,
+      "targets": [
+        {
+          "parent_layer": 31,
+          "child_layer": 47,
+          "neuron": 9203,
+          "predicted_write": 0.0004887712326119952
+        },
+        {
+          "parent_layer": 30,
+          "child_layer": 46,
+          "neuron": 655,
+          "predicted_write": 0.0004121480767290464
+        },
+        {
+          "parent_layer": 28,
+          "child_layer": 44,
+          "neuron": 5421,
+          "predicted_write": 0.00025850569328029485
+        },
+        {
+          "parent_layer": 31,
+          "child_layer": 47,
+          "neuron": 9372,
+          "predicted_write": -0.0002471723486822952
+        },
+        {
+          "parent_layer": 30,
+          "child_layer": 46,
+          "neuron": 8033,
+          "predicted_write": -0.00017934694413682846
+        }
+      ],
+      "control_arms": [
+        [
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 2669
+          },
+          {
+            "parent_layer": 30,
+            "child_layer": 46,
+            "neuron": 1010
+          },
+          {
+            "parent_layer": 28,
+            "child_layer": 44,
+            "neuron": 7021
+          },
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 1331
+          },
+          {
+            "parent_layer": 30,
+            "child_layer": 46,
+            "neuron": 8727
+          }
+        ],
+        [
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 10577
+          },
+          {
+            "parent_layer": 30,
+            "child_layer": 46,
+            "neuron": 3098
+          },
+          {
+            "parent_layer": 28,
+            "child_layer": 44,
+            "neuron": 4914
+          },
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 4454
+          },
+          {
+            "parent_layer": 30,
+            "child_layer": 46,
+            "neuron": 5813
+          }
+        ],
+        [
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 8709
+          },
+          {
+            "parent_layer": 30,
+            "child_layer": 46,
+            "neuron": 4940
+          },
+          {
+            "parent_layer": 28,
+            "child_layer": 44,
+            "neuron": 3553
+          },
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 7046
+          },
+          {
+            "parent_layer": 30,
+            "child_layer": 46,
+            "neuron": 4874
+          }
+        ],
+        [
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 2002
+          },
+          {
+            "parent_layer": 30,
+            "child_layer": 46,
+            "neuron": 2423
+          },
+          {
+            "parent_layer": 28,
+            "child_layer": 44,
+            "neuron": 4639
+          },
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 9045
+          },
+          {
+            "parent_layer": 30,
+            "child_layer": 46,
+            "neuron": 1275
+          }
+        ],
+        [
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 2389
+          },
+          {
+            "parent_layer": 30,
+            "child_layer": 46,
+            "neuron": 3671
+          },
+          {
+            "parent_layer": 28,
+            "child_layer": 44,
+            "neuron": 4749
+          },
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 96
+          },
+          {
+            "parent_layer": 30,
+            "child_layer": 46,
+            "neuron": 9273
+          }
+        ]
+      ],
+      "raw_donor_to_target_direct_ratio": [
+        0.05681544107713944,
+        0.14369677536050207,
+        0.05149043798649459,
+        0.03458660626743657,
+        0.04622094891797177,
+        0.22342656218457752,
+        0.07793051302842328,
+        0.1439205013944484,
+        0.04294402301218551,
+        0.07179397929938744,
+        0.24832921743092873,
+        0.18761227190996416,
+        0.1386037395055612,
+        0.2820910209609989,
+        0.11769004206136062,
+        0.11646700621901482,
+        0.17830909811013973,
+        0.5687144533089713,
+        0.11830394898049047,
+        0.3829396719929287,
+        0.24689639784035097,
+        0.0919969927146388,
+        0.0980560077272215,
+        0.13143553387177695,
+        0.11518776451317331
+      ],
+      "origin": "strong_fit_remaining/L26N5660/result.json"
+    },
+    {
+      "source": "L26N7392",
+      "parent_layer": 26,
+      "child_layer": 42,
+      "neuron": 7392,
+      "prediction_sign": -1,
+      "targets": [
+        {
+          "parent_layer": 30,
+          "child_layer": 46,
+          "neuron": 655,
+          "predicted_write": -0.0003022232356999055
+        },
+        {
+          "parent_layer": 30,
+          "child_layer": 46,
+          "neuron": 6548,
+          "predicted_write": -0.0002581521307424506
+        },
+        {
+          "parent_layer": 31,
+          "child_layer": 47,
+          "neuron": 9203,
+          "predicted_write": 0.0002115011153765778
+        },
+        {
+          "parent_layer": 27,
+          "child_layer": 43,
+          "neuron": 4568,
+          "predicted_write": -0.0002101757984064847
+        },
+        {
+          "parent_layer": 31,
+          "child_layer": 47,
+          "neuron": 5924,
+          "predicted_write": -0.00018118467021253082
+        }
+      ],
+      "control_arms": [
+        [
+          {
+            "parent_layer": 30,
+            "child_layer": 46,
+            "neuron": 1010
+          },
+          {
+            "parent_layer": 30,
+            "child_layer": 46,
+            "neuron": 1490
+          },
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 5554
+          },
+          {
+            "parent_layer": 27,
+            "child_layer": 43,
+            "neuron": 6286
+          },
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 7288
+          }
+        ],
+        [
+          {
+            "parent_layer": 30,
+            "child_layer": 46,
+            "neuron": 5802
+          },
+          {
+            "parent_layer": 30,
+            "child_layer": 46,
+            "neuron": 62
+          },
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 4361
+          },
+          {
+            "parent_layer": 27,
+            "child_layer": 43,
+            "neuron": 9891
+          },
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 421
+          }
+        ],
+        [
+          {
+            "parent_layer": 30,
+            "child_layer": 46,
+            "neuron": 9696
+          },
+          {
+            "parent_layer": 30,
+            "child_layer": 46,
+            "neuron": 7500
+          },
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 4367
+          },
+          {
+            "parent_layer": 27,
+            "child_layer": 43,
+            "neuron": 9549
+          },
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 9725
+          }
+        ],
+        [
+          {
+            "parent_layer": 30,
+            "child_layer": 46,
+            "neuron": 4228
+          },
+          {
+            "parent_layer": 30,
+            "child_layer": 46,
+            "neuron": 2802
+          },
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 788
+          },
+          {
+            "parent_layer": 27,
+            "child_layer": 43,
+            "neuron": 2058
+          },
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 9968
+          }
+        ],
+        [
+          {
+            "parent_layer": 30,
+            "child_layer": 46,
+            "neuron": 4940
+          },
+          {
+            "parent_layer": 30,
+            "child_layer": 46,
+            "neuron": 10655
+          },
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 2002
+          },
+          {
+            "parent_layer": 27,
+            "child_layer": 43,
+            "neuron": 8791
+          },
+          {
+            "parent_layer": 31,
+            "child_layer": 47,
+            "neuron": 6587
+          }
+        ]
+      ],
+      "raw_donor_to_target_direct_ratio": [
+        0.21801826578903946,
+        0.052598176578641284,
+        0.06807931834165436,
+        0.5850009664121129,
+        0.08326017148809862,
+        0.03439452925584728,
+        0.0381932915699692,
+        0.05200225427868613,
+        0.11985196461996,
+        0.034333211163752965,
+        0.0642987063823898,
+        0.05094516364846984,
+        0.04413007967551455,
+        0.04544989558388382,
+        0.05801927473817197,
+        0.03837377238301812,
+        0.05311637314912951,
+        0.08799596668206613,
+        0.032265823773777534,
+        0.048506543398102515,
+        0.0619842656365177,
+        0.199691455270962,
+        0.12602168475914477,
+        0.15985985421434357,
+        0.20838667541851308
+      ],
+      "origin": "strong_fit_remaining/L26N7392/result.json"
+    }
+  ]
+}

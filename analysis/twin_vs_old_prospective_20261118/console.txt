@@ -1,0 +1,433 @@
+{
+ "n_pairs": 34,
+ "n_evaluable": null,
+ "n_evaluable_clean": null,
+ "n_clean": 11,
+ "evaluable_by_task": null,
+ "fresh_rows": null,
+ "n_A": 19,
+ "n_B": 15,
+ "twin_already_ablated_in_child_atlas": [
+  "emotion|L54N18284",
+  "emotion|L62N16794",
+  "reflexive|L56N18761",
+  "tense|L63N14381",
+  "yesno|L59N23898"
+ ],
+ "n_with_cached_cos": 34,
+ "cached_predictions": {
+  "attractor|L44N12747": "OLD",
+  "attractor|L47N6875": "OLD",
+  "capital|L46N157": "OLD",
+  "capital|L47N4429": "OLD",
+  "color|L38N9718": "OLD",
+  "color|L41N2092": "OLD",
+  "color|L42N201": "OLD",
+  "color|L46N3560": "OLD",
+  "emotion|L38N4460": "OLD",
+  "emotion|L46N2970": "TWIN",
+  "emotion|L47N8437": "OLD",
+  "gender_noun_pronoun|L40N1814": "OLD",
+  "gender_noun_pronoun|L47N8413": "OLD",
+  "language|L41N1357": "OLD",
+  "pronoun_so|L40N1814": "OLD",
+  "pronoun_so|L43N4300": "OLD",
+  "pronoun_so|L47N8413": "OLD",
+  "reflexive|L40N4937": "OLD",
+  "reflexive|L41N3998": "OLD",
+  "reflexive|L46N3194": "OLD",
+  "sva_has|L44N4140": "OLD",
+  "sva_has|L46N4580": "OLD",
+  "sva_has|L47N6806": "OLD",
+  "sva_was|L39N4757": "OLD",
+  "sva_was|L44N11620": "OLD",
+  "sva_was|L45N2115": "OLD",
+  "sva_was|L47N2456": "OLD",
+  "sva_was|L47N6875": "OLD",
+  "tense|L47N557": "TWIN",
+  "tense|L47N9438": "OLD",
+  "yesno|L43N10074": "TWIN",
+  "yesno|L43N7386": "OLD",
+  "yesno|L45N2127": "OLD",
+  "yesno|L46N8225": "OLD"
+ },
+ "cost": {
+  "n_variants_32B": 204,
+  "L0": 54,
+  "layer0_equivalent_variants": 43.9,
+  "hours": [
+   3.29,
+   4.39
+  ],
+  "parent_14B_variants": 46,
+  "testI_crosscheck_s_per_variant_384rows": 38.9,
+  "note": "t0 = 4.5-6 min per full-depth variant (lab logs); 14B side extra (<1 h); evaluable tasks only would be cheaper"
+ },
+ "rules": {
+  "predictor": "PRIMARY (round 2, B3): one-sided permutation Spearman rho(dgate, u), dgate = cos_gate_twin - cos_gate_old, u = twin share; sign classification (dgate>0; and dgate>-0.07) and AUC DESCRIPTIVE only; cos_down = secondary. Round 3 (R2-H1): GATE_PREDICTS_SHARE additionally needs rho>=0.40 within group A (n_u>=8); all-19 passes but A fails -> REPLICATES_TEST_I_ONLY; A n_u<8 -> A_UNDERPOWERED",
+  "variants_per_pair": [
+   "old",
+   "twin",
+   "both(old+twin)",
+   "fake1",
+   "fake2",
+   "fake3"
+  ],
+  "per_task_extra": [
+   "baseline (no ablation)"
+  ],
+  "parent_side": "14B: ablation of the parent neuron on the same fresh rows (1 variant per pair) for the additivity ratio Q"
+ }
+}
+{
+ "n_pairs": 34,
+ "n_evaluable": 19,
+ "n_evaluable_clean": 8,
+ "n_clean": 11,
+ "evaluable_by_task": {
+  "attractor": 2,
+  "emotion": 3,
+  "gender_noun_pronoun": 2,
+  "reflexive": 1,
+  "sva_has": 3,
+  "sva_was": 5,
+  "yesno": 3
+ },
+ "fresh_rows": {
+  "attractor": {
+   "n_rows": 64,
+   "n_blocks": 24,
+   "one_row_per_block": false,
+   "evaluable": true,
+   "new_blocks": false,
+   "classes": [
+    "cong",
+    "inc"
+   ]
+  },
+  "capital": {
+   "n_rows": 0,
+   "n_blocks": 0,
+   "one_row_per_block": true,
+   "evaluable": false,
+   "new_blocks": false,
+   "classes": []
+  },
+  "color": {
+   "n_rows": 0,
+   "n_blocks": 0,
+   "one_row_per_block": true,
+   "evaluable": false,
+   "new_blocks": false,
+   "classes": []
+  },
+  "emotion": {
+   "n_rows": 64,
+   "n_blocks": 12,
+   "one_row_per_block": false,
+   "evaluable": true,
+   "new_blocks": false,
+   "classes": [
+    "happy",
+    "sad"
+   ]
+  },
+  "gender_noun_pronoun": {
+   "n_rows": 58,
+   "n_blocks": 14,
+   "one_row_per_block": false,
+   "evaluable": true,
+   "new_blocks": false,
+   "classes": [
+    "female",
+    "male"
+   ]
+  },
+  "language": {
+   "n_rows": 0,
+   "n_blocks": 0,
+   "one_row_per_block": true,
+   "evaluable": false,
+   "new_blocks": false,
+   "classes": []
+  },
+  "pronoun_so": {
+   "n_rows": 17,
+   "n_blocks": 17,
+   "one_row_per_block": true,
+   "evaluable": true,
+   "new_blocks": true,
+   "classes": [
+    "female",
+    "male"
+   ]
+  },
+  "reflexive": {
+   "n_rows": 15,
+   "n_blocks": 15,
+   "one_row_per_block": true,
+   "evaluable": true,
+   "new_blocks": true,
+   "classes": [
+    "female",
+    "male"
+   ]
+  },
+  "sva_has": {
+   "n_rows": 64,
+   "n_blocks": 59,
+   "one_row_per_block": false,
+   "evaluable": true,
+   "new_blocks": false,
+   "classes": [
+    "pl",
+    "sg"
+   ]
+  },
+  "sva_was": {
+   "n_rows": 64,
+   "n_blocks": 59,
+   "one_row_per_block": false,
+   "evaluable": true,
+   "new_blocks": false,
+   "classes": [
+    "pl",
+    "sg"
+   ]
+  },
+  "tense": {
+   "n_rows": 0,
+   "n_blocks": 0,
+   "one_row_per_block": true,
+   "evaluable": false,
+   "new_blocks": false,
+   "classes": []
+  },
+  "yesno": {
+   "n_rows": 64,
+   "n_blocks": 32,
+   "one_row_per_block": false,
+   "evaluable": true,
+   "new_blocks": false,
+   "classes": [
+    "no",
+    "yes"
+   ]
+  }
+ },
+ "n_A": 19,
+ "n_B": 15,
+ "twin_already_ablated_in_child_atlas": [
+  "emotion|L54N18284",
+  "emotion|L62N16794",
+  "reflexive|L56N18761",
+  "tense|L63N14381",
+  "yesno|L59N23898"
+ ],
+ "n_with_cached_cos": 34,
+ "cached_predictions": {
+  "attractor|L44N12747": "OLD",
+  "attractor|L47N6875": "OLD",
+  "capital|L46N157": "OLD",
+  "capital|L47N4429": "OLD",
+  "color|L38N9718": "OLD",
+  "color|L41N2092": "OLD",
+  "color|L42N201": "OLD",
+  "color|L46N3560": "OLD",
+  "emotion|L38N4460": "OLD",
+  "emotion|L46N2970": "TWIN",
+  "emotion|L47N8437": "OLD",
+  "gender_noun_pronoun|L40N1814": "OLD",
+  "gender_noun_pronoun|L47N8413": "OLD",
+  "language|L41N1357": "OLD",
+  "pronoun_so|L40N1814": "OLD",
+  "pronoun_so|L43N4300": "OLD",
+  "pronoun_so|L47N8413": "OLD",
+  "reflexive|L40N4937": "OLD",
+  "reflexive|L41N3998": "OLD",
+  "reflexive|L46N3194": "OLD",
+  "sva_has|L44N4140": "OLD",
+  "sva_has|L46N4580": "OLD",
+  "sva_has|L47N6806": "OLD",
+  "sva_was|L39N4757": "OLD",
+  "sva_was|L44N11620": "OLD",
+  "sva_was|L45N2115": "OLD",
+  "sva_was|L47N2456": "OLD",
+  "sva_was|L47N6875": "OLD",
+  "tense|L47N557": "TWIN",
+  "tense|L47N9438": "OLD",
+  "yesno|L43N10074": "TWIN",
+  "yesno|L43N7386": "OLD",
+  "yesno|L45N2127": "OLD",
+  "yesno|L46N8225": "OLD"
+ },
+ "cost": {
+  "n_variants_32B": 114,
+  "L0": 54,
+  "layer0_equivalent_variants": 24.8,
+  "hours": [
+   1.86,
+   2.48
+  ],
+  "parent_14B_variants": 26,
+  "testI_crosscheck_s_per_variant_384rows": 38.9,
+  "note": "t0 = 4.5-6 min per full-depth variant (lab logs); 14B side extra (<1 h); evaluable tasks only would be cheaper"
+ },
+ "rules": {
+  "predictor": "PRIMARY (round 2, B3): one-sided permutation Spearman rho(dgate, u), dgate = cos_gate_twin - cos_gate_old, u = twin share; sign classification (dgate>0; and dgate>-0.07) and AUC DESCRIPTIVE only; cos_down = secondary. Round 3 (R2-H1): GATE_PREDICTS_SHARE additionally needs rho>=0.40 within group A (n_u>=8); all-19 passes but A fails -> REPLICATES_TEST_I_ONLY; A n_u<8 -> A_UNDERPOWERED",
+  "variants_per_pair": [
+   "old",
+   "twin",
+   "both(old+twin)",
+   "fake1",
+   "fake2",
+   "fake3"
+  ],
+  "per_task_extra": [
+   "baseline (no ablation)"
+  ],
+  "parent_side": "14B: ablation of the parent neuron on the same fresh rows (1 variant per pair) for the additivity ratio Q"
+ }
+}
+11-18 08:54:26 model Qwen2.5-32B pairs 19 tasks ['attractor', 'emotion', 'gender_noun_pronoun', 'reflexive', 'sva_has', 'sva_was', 'yesno'] rows 393 variants 112 
+11-18 08:54:37 model loaded; L0 54 groups 19 start layer 0
+11-18 08:55:14 layer 0 38s
+11-18 08:55:45 layer 1 69s
+11-18 08:56:13 layer 2 97s
+11-18 08:56:41 layer 3 125s
+11-18 08:57:10 layer 4 154s
+11-18 08:57:38 layer 5 182s
+11-18 08:58:06 layer 6 210s
+11-18 08:58:38 layer 7 242s
+11-18 08:59:07 layer 8 271s
+11-18 08:59:37 layer 9 301s
+11-18 09:00:05 layer 10 329s
+11-18 09:00:34 layer 11 358s
+11-18 09:01:03 layer 12 386s
+11-18 09:01:33 layer 13 417s
+11-18 09:02:01 layer 14 445s
+11-18 09:02:29 layer 15 473s
+11-18 09:02:57 layer 16 501s
+11-18 09:03:26 layer 17 530s
+11-18 09:03:57 layer 18 561s
+11-18 09:04:27 layer 19 591s
+11-18 09:04:58 layer 20 621s
+11-18 09:05:28 layer 21 652s
+11-18 09:05:58 layer 22 682s
+11-18 09:06:29 layer 23 712s
+11-18 09:06:59 layer 24 743s
+11-18 09:07:30 layer 25 773s
+11-18 09:07:59 layer 26 803s
+11-18 09:08:28 layer 27 832s
+11-18 09:08:58 layer 28 861s
+11-18 09:09:27 layer 29 891s
+11-18 09:09:59 layer 30 923s
+11-18 09:10:31 layer 31 955s
+11-18 09:11:05 layer 32 989s
+11-18 09:11:36 layer 33 1020s
+11-18 09:12:08 layer 34 1052s
+11-18 09:12:40 layer 35 1084s
+11-18 09:13:12 layer 36 1116s
+11-18 09:13:44 layer 37 1147s
+11-18 09:14:15 layer 38 1178s
+11-18 09:14:46 layer 39 1210s
+11-18 09:15:17 layer 40 1240s
+11-18 09:15:47 layer 41 1271s
+11-18 09:16:19 layer 42 1303s
+11-18 09:16:51 layer 43 1335s
+11-18 09:17:23 layer 44 1366s
+11-18 09:17:54 layer 45 1398s
+11-18 09:18:25 layer 46 1429s
+11-18 09:18:56 layer 47 1460s
+11-18 09:19:27 layer 48 1491s
+11-18 09:19:59 layer 49 1522s
+11-18 09:20:29 layer 50 1553s
+11-18 09:21:01 layer 51 1585s
+11-18 09:21:33 layer 52 1617s
+11-18 09:22:04 layer 53 1648s
+11-18 09:29:39 layer 54 2103s
+11-18 09:37:24 layer 55 2568s
+11-18 09:45:15 layer 56 3038s
+11-18 09:53:13 layer 57 3517s
+11-18 10:00:49 layer 58 3973s
+11-18 10:08:36 layer 59 4440s
+11-18 10:15:46 layer 60 4869s
+11-18 10:24:18 layer 61 5382s
+11-18 10:37:33 layer 62 6177s
+11-18 10:48:27 layer 63 6831s
+11-18 10:51:16 checkpoint kept until result verified: partial_Qwen2.5-32B.ckpt
+11-18 10:51:16 DONE Qwen2.5-32B 119 variants 6999s
+11-18 10:51:56 model Qwen2.5-14B pairs 19 tasks ['attractor', 'emotion', 'gender_noun_pronoun', 'reflexive', 'sva_has', 'sva_was', 'yesno'] rows 393 variants 19 
+11-18 10:51:56 waiting for >=8 GiB free RAM
+11-18 10:52:56 waiting for >=8 GiB free RAM
+11-18 10:53:56 waiting for >=8 GiB free RAM
+11-18 10:54:56 waiting for >=8 GiB free RAM
+11-18 10:55:56 waiting for >=8 GiB free RAM
+11-18 10:56:56 waiting for >=8 GiB free RAM
+11-18 10:57:56 waiting for >=8 GiB free RAM
+11-18 10:58:56 waiting for >=8 GiB free RAM
+11-18 10:59:56 waiting for >=8 GiB free RAM
+11-18 11:00:56 waiting for >=8 GiB free RAM
+11-18 11:01:56 waiting for >=8 GiB free RAM
+11-18 11:02:56 waiting for >=8 GiB free RAM
+11-18 11:03:56 waiting for >=8 GiB free RAM
+11-18 11:04:56 waiting for >=8 GiB free RAM
+11-18 11:05:56 waiting for >=8 GiB free RAM
+11-18 11:06:56 waiting for >=8 GiB free RAM
+11-18 11:08:07 model loaded; L0 38 groups 19 start layer 0
+11-18 11:08:26 layer 0 21s
+11-18 11:08:45 layer 1 39s
+11-18 11:09:02 layer 2 56s
+11-18 11:09:19 layer 3 73s
+11-18 11:09:35 layer 4 89s
+11-18 11:09:51 layer 5 105s
+11-18 11:10:07 layer 6 121s
+11-18 11:10:23 layer 7 137s
+11-18 11:10:40 layer 8 155s
+11-18 11:10:56 layer 9 170s
+11-18 11:11:13 layer 10 188s
+11-18 11:11:30 layer 11 204s
+11-18 11:11:46 layer 12 221s
+11-18 11:12:05 layer 13 240s
+11-18 11:12:21 layer 14 255s
+11-18 11:12:39 layer 15 273s
+11-18 11:12:56 layer 16 291s
+11-18 11:13:20 layer 17 314s
+11-18 11:13:41 layer 18 335s
+11-18 11:13:59 layer 19 354s
+11-18 11:14:19 layer 20 374s
+11-18 11:14:39 layer 21 393s
+11-18 11:14:56 layer 22 411s
+11-18 11:15:15 layer 23 429s
+11-18 11:15:32 layer 24 446s
+11-18 11:15:49 layer 25 464s
+11-18 11:16:10 layer 26 485s
+11-18 11:16:31 layer 27 506s
+11-18 11:16:52 layer 28 526s
+11-18 11:17:13 layer 29 548s
+11-18 11:17:36 layer 30 571s
+11-18 11:18:02 layer 31 597s
+11-18 11:18:27 layer 32 621s
+11-18 11:18:50 layer 33 645s
+11-18 11:19:20 layer 34 675s
+11-18 11:19:59 layer 35 714s
+11-18 11:20:27 layer 36 741s
+11-18 11:20:51 layer 37 766s
+11-18 11:22:12 layer 38 846s
+11-18 11:23:18 layer 39 913s
+11-18 11:24:28 layer 40 983s
+11-18 11:25:39 layer 41 1053s
+11-18 11:27:14 layer 42 1148s
+11-18 11:29:10 layer 43 1264s
+11-18 11:30:39 layer 44 1353s
+11-18 11:31:48 layer 45 1423s
+11-18 11:33:02 layer 46 1497s
+11-18 11:34:12 layer 47 1567s
+11-18 11:34:53 checkpoint kept until result verified: partial_Qwen2.5-14B.ckpt
+11-18 11:34:53 DONE Qwen2.5-14B 26 variants 1607s
+# Twin vs old — result
+
+Primary: **REPLICATES_TEST_I_ONLY** {"n_u": 19, "rho_all": 0.7140350877192982, "p_all": 0.00039996000399960006, "n_u_A": 11, "rho_A": 0.3272727272727273, "verdict": "REPLICATES_TEST_I_ONLY", "rho_clean": 0.1666666666666667, "n_u_clean": 8, "rho_within_task": 0.7140350877192982, "p_within_task": 0.0301969803019698, "rho_one_per_neuron": 0.7234262125902993, "n_one_per_neuron": 18, "rho_down_secondary": 0.6561403508771929}
+
+Descriptive: {"n_decided": 19, "twin": 3, "old": 16, "ties": 0, "majority_rate": 0.8421052631578947, "acc_dgate0": 16, "acc_dgate_m007": 17, "auc": 0.9583333333333334, "reference": "Test I: 11/15 at majority 0.60", "fake_sign_test": {"twin_better": 7, "twin_worse": 0, "p_one_sided": 0.0078125}, "additivity_R": {"verdict": "ADDITIVE", "n": 19, "median": 0.9999960013921929, "ci": [0.9999571927329596, 1.0068182870199274]}, "sum_vs_parent_Q": {"verdict": "INCONCLUSIVE", "n": 19, "median": 0.6606210541490769, "ci": [0.5059214623483439, 0.8194409092668915]}}
+

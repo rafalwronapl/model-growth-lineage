@@ -1,0 +1,10 @@
+﻿02.12.2026. Przyjmuję wynik przesiewu rodzica Yi-6B na FIT jako wybór 12 źródeł.
+
+Niezależne przeliczenie z 102 plików jednostkowych objęło 1020 skończonych różnic marginesu i dokładnie te same dziesięć ujemnych bloków w ustalonej kolejności. Zweryfikowałem każdy adres, klucz wejść i średnią, kompletność względem SEL/sentiment i wykluczenia historycznych źródeł oraz L24N96. Sprawdziłem także SHA trzech jednostek pilota i dodatkowej bazy. Wszystkie 12 pozycji result.json i selection.json zgadza się z sortowaniem według malejącego modułu średniej zmiany ze znakiem.
+
+Warstwa | N kandydatów | adresy neuronów w kolejności 1–4 | miejsce 5 | moduł średniej na miejscach 4 i 5 | odstęp
+L24 | 29 | N2454, N1951, N1865, N5080 | N4309 | 0,001283598 i 0,001028585 | 0,000255013
+L25 | 39 | N9102, N9734, N2563, N931 | N4396 | 0,001434398 i 0,001210856 | 0,000223541
+L26 | 34 | N5998, N1384, N5660, N7392 | N5894 | 0,001430106 i 0,001183391 | 0,000246716
+
+Żadna granica wyboru nie wymagała rozstrzygania remisu. Odstępy podano w logitach dla tych bloków FIT. Ich rozmiar nie mierzy stabilności wyboru na nowej próbie. Selekcja odnosi się do jednego modelu, jednej klasy i jednego szablonu. Pytania o identyfikację w dziecku i efekt przywrócenia pozostają otwarte. Recenzja bez nowych forwardów i bez użycia prospektywnego TEST.

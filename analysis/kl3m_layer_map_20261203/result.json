@@ -1,0 +1,2187 @@
+{
+ "statistic": "mean cosine of first 256 gate_proj rows, all hidden coordinates, FP64",
+ "step0": {
+  "n_child_layers": 120,
+  "n_parent_layers": 30,
+  "best_is_mapped": 120,
+  "min_best_cos": 1.0,
+  "min_lead": 0.9917787554160195,
+  "tensors_bitwise_equal_to_mapped": 1080,
+  "tensors_total": 1080,
+  "whole_layers_bitwise_equal_to_any_parent": 120,
+  "layers": [
+   {
+    "child_layer": 0,
+    "mapped_parent": 0,
+    "best_parent": 0,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9942135780125082,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 1,
+    "mapped_parent": 1,
+    "best_parent": 1,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9945572961281353,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 2,
+    "mapped_parent": 2,
+    "best_parent": 2,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9947019069002082,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 3,
+    "mapped_parent": 3,
+    "best_parent": 3,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9958661429533263,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 4,
+    "mapped_parent": 4,
+    "best_parent": 4,
+    "best_cos": 1.0000000000000004,
+    "lead": 0.9950032569848638,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 5,
+    "mapped_parent": 5,
+    "best_parent": 5,
+    "best_cos": 1.0000000000000004,
+    "lead": 0.9925799359956902,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 6,
+    "mapped_parent": 6,
+    "best_parent": 6,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9925777080702562,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 7,
+    "mapped_parent": 7,
+    "best_parent": 7,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9943114272221825,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 8,
+    "mapped_parent": 8,
+    "best_parent": 8,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9943114272221825,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 9,
+    "mapped_parent": 9,
+    "best_parent": 9,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9957455030258174,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 10,
+    "mapped_parent": 10,
+    "best_parent": 10,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9925799359956899,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 11,
+    "mapped_parent": 11,
+    "best_parent": 11,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9945572961281353,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 12,
+    "mapped_parent": 12,
+    "best_parent": 12,
+    "best_cos": 1.0000000000000004,
+    "lead": 0.9965883775861695,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 13,
+    "mapped_parent": 13,
+    "best_parent": 13,
+    "best_cos": 1.0000000000000004,
+    "lead": 0.9947953599940914,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 14,
+    "mapped_parent": 14,
+    "best_parent": 14,
+    "best_cos": 1.0,
+    "lead": 0.9955095908372519,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 15,
+    "mapped_parent": 15,
+    "best_parent": 15,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9945856086906637,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 16,
+    "mapped_parent": 16,
+    "best_parent": 16,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9948541914752201,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 17,
+    "mapped_parent": 17,
+    "best_parent": 17,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9955566907555248,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 18,
+    "mapped_parent": 18,
+    "best_parent": 18,
+    "best_cos": 1.0000000000000004,
+    "lead": 0.9947953599940914,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 19,
+    "mapped_parent": 19,
+    "best_parent": 19,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9945856086906637,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 20,
+    "mapped_parent": 20,
+    "best_parent": 20,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9941733876466216,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 21,
+    "mapped_parent": 21,
+    "best_parent": 21,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9949560085754535,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 22,
+    "mapped_parent": 22,
+    "best_parent": 22,
+    "best_cos": 1.0000000000000004,
+    "lead": 0.9925777080702565,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 23,
+    "mapped_parent": 23,
+    "best_parent": 23,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9931484306333457,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 24,
+    "mapped_parent": 24,
+    "best_parent": 24,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9917787554160195,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 25,
+    "mapped_parent": 25,
+    "best_parent": 25,
+    "best_cos": 1.0000000000000004,
+    "lead": 0.9938693493684706,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 26,
+    "mapped_parent": 26,
+    "best_parent": 26,
+    "best_cos": 1.0000000000000004,
+    "lead": 0.9931484306333459,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 27,
+    "mapped_parent": 27,
+    "best_parent": 27,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9948415159572567,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 28,
+    "mapped_parent": 28,
+    "best_parent": 28,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9925800654158896,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 29,
+    "mapped_parent": 29,
+    "best_parent": 29,
+    "best_cos": 1.0000000000000004,
+    "lead": 0.9917787554160197,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 30,
+    "mapped_parent": 0,
+    "best_parent": 0,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9942135780125082,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 31,
+    "mapped_parent": 1,
+    "best_parent": 1,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9945572961281353,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 32,
+    "mapped_parent": 2,
+    "best_parent": 2,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9947019069002082,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 33,
+    "mapped_parent": 3,
+    "best_parent": 3,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9958661429533263,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 34,
+    "mapped_parent": 4,
+    "best_parent": 4,
+    "best_cos": 1.0000000000000004,
+    "lead": 0.9950032569848638,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 35,
+    "mapped_parent": 5,
+    "best_parent": 5,
+    "best_cos": 1.0000000000000004,
+    "lead": 0.9925799359956902,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 36,
+    "mapped_parent": 6,
+    "best_parent": 6,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9925777080702562,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 37,
+    "mapped_parent": 7,
+    "best_parent": 7,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9943114272221825,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 38,
+    "mapped_parent": 8,
+    "best_parent": 8,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9943114272221825,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 39,
+    "mapped_parent": 9,
+    "best_parent": 9,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9957455030258174,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 40,
+    "mapped_parent": 10,
+    "best_parent": 10,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9925799359956899,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 41,
+    "mapped_parent": 11,
+    "best_parent": 11,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9945572961281353,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 42,
+    "mapped_parent": 12,
+    "best_parent": 12,
+    "best_cos": 1.0000000000000004,
+    "lead": 0.9965883775861695,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 43,
+    "mapped_parent": 13,
+    "best_parent": 13,
+    "best_cos": 1.0000000000000004,
+    "lead": 0.9947953599940914,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 44,
+    "mapped_parent": 14,
+    "best_parent": 14,
+    "best_cos": 1.0,
+    "lead": 0.9955095908372519,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 45,
+    "mapped_parent": 15,
+    "best_parent": 15,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9945856086906637,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 46,
+    "mapped_parent": 16,
+    "best_parent": 16,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9948541914752201,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 47,
+    "mapped_parent": 17,
+    "best_parent": 17,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9955566907555248,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 48,
+    "mapped_parent": 18,
+    "best_parent": 18,
+    "best_cos": 1.0000000000000004,
+    "lead": 0.9947953599940914,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 49,
+    "mapped_parent": 19,
+    "best_parent": 19,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9945856086906637,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 50,
+    "mapped_parent": 20,
+    "best_parent": 20,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9941733876466216,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 51,
+    "mapped_parent": 21,
+    "best_parent": 21,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9949560085754535,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 52,
+    "mapped_parent": 22,
+    "best_parent": 22,
+    "best_cos": 1.0000000000000004,
+    "lead": 0.9925777080702565,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 53,
+    "mapped_parent": 23,
+    "best_parent": 23,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9931484306333457,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 54,
+    "mapped_parent": 24,
+    "best_parent": 24,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9917787554160195,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 55,
+    "mapped_parent": 25,
+    "best_parent": 25,
+    "best_cos": 1.0000000000000004,
+    "lead": 0.9938693493684706,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 56,
+    "mapped_parent": 26,
+    "best_parent": 26,
+    "best_cos": 1.0000000000000004,
+    "lead": 0.9931484306333459,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 57,
+    "mapped_parent": 27,
+    "best_parent": 27,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9948415159572567,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 58,
+    "mapped_parent": 28,
+    "best_parent": 28,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9925800654158896,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 59,
+    "mapped_parent": 29,
+    "best_parent": 29,
+    "best_cos": 1.0000000000000004,
+    "lead": 0.9917787554160197,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 60,
+    "mapped_parent": 0,
+    "best_parent": 0,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9942135780125082,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 61,
+    "mapped_parent": 1,
+    "best_parent": 1,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9945572961281353,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 62,
+    "mapped_parent": 2,
+    "best_parent": 2,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9947019069002082,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 63,
+    "mapped_parent": 3,
+    "best_parent": 3,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9958661429533263,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 64,
+    "mapped_parent": 4,
+    "best_parent": 4,
+    "best_cos": 1.0000000000000004,
+    "lead": 0.9950032569848638,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 65,
+    "mapped_parent": 5,
+    "best_parent": 5,
+    "best_cos": 1.0000000000000004,
+    "lead": 0.9925799359956902,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 66,
+    "mapped_parent": 6,
+    "best_parent": 6,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9925777080702562,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 67,
+    "mapped_parent": 7,
+    "best_parent": 7,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9943114272221825,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 68,
+    "mapped_parent": 8,
+    "best_parent": 8,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9943114272221825,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 69,
+    "mapped_parent": 9,
+    "best_parent": 9,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9957455030258174,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 70,
+    "mapped_parent": 10,
+    "best_parent": 10,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9925799359956899,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 71,
+    "mapped_parent": 11,
+    "best_parent": 11,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9945572961281353,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 72,
+    "mapped_parent": 12,
+    "best_parent": 12,
+    "best_cos": 1.0000000000000004,
+    "lead": 0.9965883775861695,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 73,
+    "mapped_parent": 13,
+    "best_parent": 13,
+    "best_cos": 1.0000000000000004,
+    "lead": 0.9947953599940914,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 74,
+    "mapped_parent": 14,
+    "best_parent": 14,
+    "best_cos": 1.0,
+    "lead": 0.9955095908372519,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 75,
+    "mapped_parent": 15,
+    "best_parent": 15,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9945856086906637,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 76,
+    "mapped_parent": 16,
+    "best_parent": 16,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9948541914752201,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 77,
+    "mapped_parent": 17,
+    "best_parent": 17,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9955566907555248,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 78,
+    "mapped_parent": 18,
+    "best_parent": 18,
+    "best_cos": 1.0000000000000004,
+    "lead": 0.9947953599940914,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 79,
+    "mapped_parent": 19,
+    "best_parent": 19,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9945856086906637,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 80,
+    "mapped_parent": 20,
+    "best_parent": 20,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9941733876466216,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 81,
+    "mapped_parent": 21,
+    "best_parent": 21,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9949560085754535,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 82,
+    "mapped_parent": 22,
+    "best_parent": 22,
+    "best_cos": 1.0000000000000004,
+    "lead": 0.9925777080702565,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 83,
+    "mapped_parent": 23,
+    "best_parent": 23,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9931484306333457,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 84,
+    "mapped_parent": 24,
+    "best_parent": 24,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9917787554160195,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 85,
+    "mapped_parent": 25,
+    "best_parent": 25,
+    "best_cos": 1.0000000000000004,
+    "lead": 0.9938693493684706,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 86,
+    "mapped_parent": 26,
+    "best_parent": 26,
+    "best_cos": 1.0000000000000004,
+    "lead": 0.9931484306333459,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 87,
+    "mapped_parent": 27,
+    "best_parent": 27,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9948415159572567,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 88,
+    "mapped_parent": 28,
+    "best_parent": 28,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9925800654158896,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 89,
+    "mapped_parent": 29,
+    "best_parent": 29,
+    "best_cos": 1.0000000000000004,
+    "lead": 0.9917787554160197,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 90,
+    "mapped_parent": 0,
+    "best_parent": 0,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9942135780125082,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 91,
+    "mapped_parent": 1,
+    "best_parent": 1,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9945572961281353,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 92,
+    "mapped_parent": 2,
+    "best_parent": 2,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9947019069002082,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 93,
+    "mapped_parent": 3,
+    "best_parent": 3,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9958661429533263,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 94,
+    "mapped_parent": 4,
+    "best_parent": 4,
+    "best_cos": 1.0000000000000004,
+    "lead": 0.9950032569848638,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 95,
+    "mapped_parent": 5,
+    "best_parent": 5,
+    "best_cos": 1.0000000000000004,
+    "lead": 0.9925799359956902,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 96,
+    "mapped_parent": 6,
+    "best_parent": 6,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9925777080702562,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 97,
+    "mapped_parent": 7,
+    "best_parent": 7,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9943114272221825,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 98,
+    "mapped_parent": 8,
+    "best_parent": 8,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9943114272221825,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 99,
+    "mapped_parent": 9,
+    "best_parent": 9,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9957455030258174,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 100,
+    "mapped_parent": 10,
+    "best_parent": 10,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9925799359956899,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 101,
+    "mapped_parent": 11,
+    "best_parent": 11,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9945572961281353,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 102,
+    "mapped_parent": 12,
+    "best_parent": 12,
+    "best_cos": 1.0000000000000004,
+    "lead": 0.9965883775861695,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 103,
+    "mapped_parent": 13,
+    "best_parent": 13,
+    "best_cos": 1.0000000000000004,
+    "lead": 0.9947953599940914,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 104,
+    "mapped_parent": 14,
+    "best_parent": 14,
+    "best_cos": 1.0,
+    "lead": 0.9955095908372519,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 105,
+    "mapped_parent": 15,
+    "best_parent": 15,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9945856086906637,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 106,
+    "mapped_parent": 16,
+    "best_parent": 16,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9948541914752201,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 107,
+    "mapped_parent": 17,
+    "best_parent": 17,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9955566907555248,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 108,
+    "mapped_parent": 18,
+    "best_parent": 18,
+    "best_cos": 1.0000000000000004,
+    "lead": 0.9947953599940914,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 109,
+    "mapped_parent": 19,
+    "best_parent": 19,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9945856086906637,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 110,
+    "mapped_parent": 20,
+    "best_parent": 20,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9941733876466216,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 111,
+    "mapped_parent": 21,
+    "best_parent": 21,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9949560085754535,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 112,
+    "mapped_parent": 22,
+    "best_parent": 22,
+    "best_cos": 1.0000000000000004,
+    "lead": 0.9925777080702565,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 113,
+    "mapped_parent": 23,
+    "best_parent": 23,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9931484306333457,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 114,
+    "mapped_parent": 24,
+    "best_parent": 24,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9917787554160195,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 115,
+    "mapped_parent": 25,
+    "best_parent": 25,
+    "best_cos": 1.0000000000000004,
+    "lead": 0.9938693493684706,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 116,
+    "mapped_parent": 26,
+    "best_parent": 26,
+    "best_cos": 1.0000000000000004,
+    "lead": 0.9931484306333459,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 117,
+    "mapped_parent": 27,
+    "best_parent": 27,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9948415159572567,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 118,
+    "mapped_parent": 28,
+    "best_parent": 28,
+    "best_cos": 1.0000000000000002,
+    "lead": 0.9925800654158896,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   },
+   {
+    "child_layer": 119,
+    "mapped_parent": 29,
+    "best_parent": 29,
+    "best_cos": 1.0000000000000004,
+    "lead": 0.9917787554160197,
+    "tensors_equal_to_mapped": 9,
+    "tensors": 9
+   }
+  ]
+ },
+ "trained": {
+  "n_child_layers": 120,
+  "n_parent_layers": 30,
+  "best_is_mapped": 120,
+  "min_best_cos": 0.930565704429152,
+  "min_lead": 0.9263656892163594,
+  "tensors_bitwise_equal_to_mapped": 0,
+  "tensors_total": 1080,
+  "whole_layers_bitwise_equal_to_any_parent": 0,
+  "layers": [
+   {
+    "child_layer": 0,
+    "mapped_parent": 0,
+    "best_parent": 0,
+    "best_cos": 0.9946868960340347,
+    "lead": 0.9889751817734358,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 1,
+    "mapped_parent": 1,
+    "best_parent": 1,
+    "best_cos": 0.9921529163410887,
+    "lead": 0.9861932852126523,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 2,
+    "mapped_parent": 2,
+    "best_parent": 2,
+    "best_cos": 0.9898877614955819,
+    "lead": 0.9839535315923381,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 3,
+    "mapped_parent": 3,
+    "best_parent": 3,
+    "best_cos": 0.988886757334259,
+    "lead": 0.9848110962544214,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 4,
+    "mapped_parent": 4,
+    "best_parent": 4,
+    "best_cos": 0.9873801913855828,
+    "lead": 0.9821372505458966,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 5,
+    "mapped_parent": 5,
+    "best_parent": 5,
+    "best_cos": 0.9862506977160745,
+    "lead": 0.9785529353579356,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 6,
+    "mapped_parent": 6,
+    "best_parent": 6,
+    "best_cos": 0.9859490632686907,
+    "lead": 0.9793340068768072,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 7,
+    "mapped_parent": 7,
+    "best_parent": 7,
+    "best_cos": 0.9864367312896067,
+    "lead": 0.9811869906811465,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 8,
+    "mapped_parent": 8,
+    "best_parent": 8,
+    "best_cos": 0.987417896274095,
+    "lead": 0.9822484833690793,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 9,
+    "mapped_parent": 9,
+    "best_parent": 9,
+    "best_cos": 0.9863380531757766,
+    "lead": 0.9817768164820011,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 10,
+    "mapped_parent": 10,
+    "best_parent": 10,
+    "best_cos": 0.9862616010810608,
+    "lead": 0.9788038919753411,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 11,
+    "mapped_parent": 11,
+    "best_parent": 11,
+    "best_cos": 0.9859526268046267,
+    "lead": 0.9792985853389192,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 12,
+    "mapped_parent": 12,
+    "best_parent": 12,
+    "best_cos": 0.9865001099409374,
+    "lead": 0.982771048692317,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 13,
+    "mapped_parent": 13,
+    "best_parent": 13,
+    "best_cos": 0.9867918980915604,
+    "lead": 0.9822102781997802,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 14,
+    "mapped_parent": 14,
+    "best_parent": 14,
+    "best_cos": 0.9836374821220596,
+    "lead": 0.9789109483540231,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 15,
+    "mapped_parent": 15,
+    "best_parent": 15,
+    "best_cos": 0.9823327783642745,
+    "lead": 0.9770021285402327,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 16,
+    "mapped_parent": 16,
+    "best_parent": 16,
+    "best_cos": 0.9811859684124367,
+    "lead": 0.9763504670113253,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 17,
+    "mapped_parent": 17,
+    "best_parent": 17,
+    "best_cos": 0.9805906340285067,
+    "lead": 0.9761461482940815,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 18,
+    "mapped_parent": 18,
+    "best_parent": 18,
+    "best_cos": 0.9799880121408553,
+    "lead": 0.9751263555213294,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 19,
+    "mapped_parent": 19,
+    "best_parent": 19,
+    "best_cos": 0.9800847648563907,
+    "lead": 0.9744727809845232,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 20,
+    "mapped_parent": 20,
+    "best_parent": 20,
+    "best_cos": 0.9799627227179467,
+    "lead": 0.973864838789964,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 21,
+    "mapped_parent": 21,
+    "best_parent": 21,
+    "best_cos": 0.9814504216682247,
+    "lead": 0.977088562701346,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 22,
+    "mapped_parent": 22,
+    "best_parent": 22,
+    "best_cos": 0.9811223488622063,
+    "lead": 0.9731263796815268,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 23,
+    "mapped_parent": 23,
+    "best_parent": 23,
+    "best_cos": 0.98221867066881,
+    "lead": 0.9756873085705416,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 24,
+    "mapped_parent": 24,
+    "best_parent": 24,
+    "best_cos": 0.9823866722567584,
+    "lead": 0.9739797108171497,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 25,
+    "mapped_parent": 25,
+    "best_parent": 25,
+    "best_cos": 0.9825379375923242,
+    "lead": 0.9761247379810747,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 26,
+    "mapped_parent": 26,
+    "best_parent": 26,
+    "best_cos": 0.9830908480046151,
+    "lead": 0.9762948419702991,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 27,
+    "mapped_parent": 27,
+    "best_parent": 27,
+    "best_cos": 0.9835001966484614,
+    "lead": 0.9785241082274785,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 28,
+    "mapped_parent": 28,
+    "best_parent": 28,
+    "best_cos": 0.9849933548747618,
+    "lead": 0.9774385851223715,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 29,
+    "mapped_parent": 29,
+    "best_parent": 29,
+    "best_cos": 0.9903825430756326,
+    "lead": 0.981743100047736,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 30,
+    "mapped_parent": 0,
+    "best_parent": 0,
+    "best_cos": 0.9354115472408564,
+    "lead": 0.9299429815717462,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 31,
+    "mapped_parent": 1,
+    "best_parent": 1,
+    "best_cos": 0.9387966809737586,
+    "lead": 0.9337872369186762,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 32,
+    "mapped_parent": 2,
+    "best_parent": 2,
+    "best_cos": 0.938947175085266,
+    "lead": 0.9331812230431653,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 33,
+    "mapped_parent": 3,
+    "best_parent": 3,
+    "best_cos": 0.930565704429152,
+    "lead": 0.9263656892163594,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 34,
+    "mapped_parent": 4,
+    "best_parent": 4,
+    "best_cos": 0.93955765881765,
+    "lead": 0.9348017722119468,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 35,
+    "mapped_parent": 5,
+    "best_parent": 5,
+    "best_cos": 0.934787538084837,
+    "lead": 0.9269543080273918,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 36,
+    "mapped_parent": 6,
+    "best_parent": 6,
+    "best_cos": 0.9426789010143289,
+    "lead": 0.9354207535195725,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 37,
+    "mapped_parent": 7,
+    "best_parent": 7,
+    "best_cos": 0.9422289391767121,
+    "lead": 0.9371901756891005,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 38,
+    "mapped_parent": 8,
+    "best_parent": 8,
+    "best_cos": 0.9405815506397477,
+    "lead": 0.936308491690708,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 39,
+    "mapped_parent": 9,
+    "best_parent": 9,
+    "best_cos": 0.9421470885975167,
+    "lead": 0.9380082645723299,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 40,
+    "mapped_parent": 10,
+    "best_parent": 10,
+    "best_cos": 0.9420410929568575,
+    "lead": 0.9346126532752463,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 41,
+    "mapped_parent": 11,
+    "best_parent": 11,
+    "best_cos": 0.943537896372082,
+    "lead": 0.9376710222977171,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 42,
+    "mapped_parent": 12,
+    "best_parent": 12,
+    "best_cos": 0.9446694569895112,
+    "lead": 0.9410664911598192,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 43,
+    "mapped_parent": 13,
+    "best_parent": 13,
+    "best_cos": 0.9422768254465471,
+    "lead": 0.9367448137037673,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 44,
+    "mapped_parent": 14,
+    "best_parent": 14,
+    "best_cos": 0.9447322594445051,
+    "lead": 0.9394891908726952,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 45,
+    "mapped_parent": 15,
+    "best_parent": 15,
+    "best_cos": 0.9442415683823955,
+    "lead": 0.9390950858953474,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 46,
+    "mapped_parent": 16,
+    "best_parent": 16,
+    "best_cos": 0.9442449943364659,
+    "lead": 0.9382367238287204,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 47,
+    "mapped_parent": 17,
+    "best_parent": 17,
+    "best_cos": 0.944962165807988,
+    "lead": 0.9395497482425776,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 48,
+    "mapped_parent": 18,
+    "best_parent": 18,
+    "best_cos": 0.9431361539426464,
+    "lead": 0.9391044383221274,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 49,
+    "mapped_parent": 19,
+    "best_parent": 19,
+    "best_cos": 0.9433228516409826,
+    "lead": 0.9365841076711866,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 50,
+    "mapped_parent": 20,
+    "best_parent": 20,
+    "best_cos": 0.9435528057489316,
+    "lead": 0.9375078355781781,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 51,
+    "mapped_parent": 21,
+    "best_parent": 21,
+    "best_cos": 0.9447150990683288,
+    "lead": 0.9407020341478787,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 52,
+    "mapped_parent": 22,
+    "best_parent": 22,
+    "best_cos": 0.9445936984399871,
+    "lead": 0.9368225241164617,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 53,
+    "mapped_parent": 23,
+    "best_parent": 23,
+    "best_cos": 0.943411340137678,
+    "lead": 0.9355160796344816,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 54,
+    "mapped_parent": 24,
+    "best_parent": 24,
+    "best_cos": 0.9445754177045276,
+    "lead": 0.937546653118525,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 55,
+    "mapped_parent": 25,
+    "best_parent": 25,
+    "best_cos": 0.9447456292235373,
+    "lead": 0.9359760486328172,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 56,
+    "mapped_parent": 26,
+    "best_parent": 26,
+    "best_cos": 0.9417630381985447,
+    "lead": 0.934016128984794,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 57,
+    "mapped_parent": 27,
+    "best_parent": 27,
+    "best_cos": 0.9437887728195388,
+    "lead": 0.9382336920089374,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 58,
+    "mapped_parent": 28,
+    "best_parent": 28,
+    "best_cos": 0.9425126222019564,
+    "lead": 0.9354292660119256,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 59,
+    "mapped_parent": 29,
+    "best_parent": 29,
+    "best_cos": 0.9455008501077697,
+    "lead": 0.9378398031882911,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 60,
+    "mapped_parent": 0,
+    "best_parent": 0,
+    "best_cos": 0.9442086066208951,
+    "lead": 0.9388448515769505,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 61,
+    "mapped_parent": 1,
+    "best_parent": 1,
+    "best_cos": 0.9452867972401076,
+    "lead": 0.9406679768949631,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 62,
+    "mapped_parent": 2,
+    "best_parent": 2,
+    "best_cos": 0.944067751664635,
+    "lead": 0.9388153904828248,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 63,
+    "mapped_parent": 3,
+    "best_parent": 3,
+    "best_cos": 0.9458833741013689,
+    "lead": 0.941558749617867,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 64,
+    "mapped_parent": 4,
+    "best_parent": 4,
+    "best_cos": 0.9444712475615568,
+    "lead": 0.9390447720609223,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 65,
+    "mapped_parent": 5,
+    "best_parent": 5,
+    "best_cos": 0.9447412012046996,
+    "lead": 0.9391632151580245,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 66,
+    "mapped_parent": 6,
+    "best_parent": 6,
+    "best_cos": 0.9451966874973823,
+    "lead": 0.9377931266201575,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 67,
+    "mapped_parent": 7,
+    "best_parent": 7,
+    "best_cos": 0.9450426447452736,
+    "lead": 0.9389499518341808,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 68,
+    "mapped_parent": 8,
+    "best_parent": 8,
+    "best_cos": 0.9449931140736579,
+    "lead": 0.9404938215308505,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 69,
+    "mapped_parent": 9,
+    "best_parent": 9,
+    "best_cos": 0.9446359452061068,
+    "lead": 0.9400899407680917,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 70,
+    "mapped_parent": 10,
+    "best_parent": 10,
+    "best_cos": 0.944108236774728,
+    "lead": 0.9373203455929574,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 71,
+    "mapped_parent": 11,
+    "best_parent": 11,
+    "best_cos": 0.9459303478495097,
+    "lead": 0.9402418000418661,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 72,
+    "mapped_parent": 12,
+    "best_parent": 12,
+    "best_cos": 0.9444906120937715,
+    "lead": 0.9402797899753644,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 73,
+    "mapped_parent": 13,
+    "best_parent": 13,
+    "best_cos": 0.9449534842034784,
+    "lead": 0.938431627976683,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 74,
+    "mapped_parent": 14,
+    "best_parent": 14,
+    "best_cos": 0.9453117064732319,
+    "lead": 0.9385327126564088,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 75,
+    "mapped_parent": 15,
+    "best_parent": 15,
+    "best_cos": 0.9441659454001253,
+    "lead": 0.9387376627726302,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 76,
+    "mapped_parent": 16,
+    "best_parent": 16,
+    "best_cos": 0.9451684105674775,
+    "lead": 0.9405602796354073,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 77,
+    "mapped_parent": 17,
+    "best_parent": 17,
+    "best_cos": 0.94648619061941,
+    "lead": 0.9423866581938306,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 78,
+    "mapped_parent": 18,
+    "best_parent": 18,
+    "best_cos": 0.944457517349256,
+    "lead": 0.9393868417448222,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 79,
+    "mapped_parent": 19,
+    "best_parent": 19,
+    "best_cos": 0.9442640810931687,
+    "lead": 0.9387764669008171,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 80,
+    "mapped_parent": 20,
+    "best_parent": 20,
+    "best_cos": 0.9454913076998622,
+    "lead": 0.9397836422419187,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 81,
+    "mapped_parent": 21,
+    "best_parent": 21,
+    "best_cos": 0.9436581509773894,
+    "lead": 0.936925121287792,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 82,
+    "mapped_parent": 22,
+    "best_parent": 22,
+    "best_cos": 0.9433771694859711,
+    "lead": 0.9358745780089801,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 83,
+    "mapped_parent": 23,
+    "best_parent": 23,
+    "best_cos": 0.9438889785981541,
+    "lead": 0.9365983759388825,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 84,
+    "mapped_parent": 24,
+    "best_parent": 24,
+    "best_cos": 0.9433850176788279,
+    "lead": 0.9360392633326382,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 85,
+    "mapped_parent": 25,
+    "best_parent": 25,
+    "best_cos": 0.9449897348738605,
+    "lead": 0.9382218502689796,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 86,
+    "mapped_parent": 26,
+    "best_parent": 26,
+    "best_cos": 0.9441596450086182,
+    "lead": 0.9374506707349206,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 87,
+    "mapped_parent": 27,
+    "best_parent": 27,
+    "best_cos": 0.9441759650807888,
+    "lead": 0.9402370753300197,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 88,
+    "mapped_parent": 28,
+    "best_parent": 28,
+    "best_cos": 0.9431710929288529,
+    "lead": 0.935917684914161,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 89,
+    "mapped_parent": 29,
+    "best_parent": 29,
+    "best_cos": 0.9449745084324342,
+    "lead": 0.9375623854923598,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 90,
+    "mapped_parent": 0,
+    "best_parent": 0,
+    "best_cos": 0.9947339852950016,
+    "lead": 0.9891267188718333,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 91,
+    "mapped_parent": 1,
+    "best_parent": 1,
+    "best_cos": 0.9959218935802353,
+    "lead": 0.9907114508389009,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 92,
+    "mapped_parent": 2,
+    "best_parent": 2,
+    "best_cos": 0.9956743068483767,
+    "lead": 0.9905455835318197,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 93,
+    "mapped_parent": 3,
+    "best_parent": 3,
+    "best_cos": 0.9957710993777462,
+    "lead": 0.9918760085479896,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 94,
+    "mapped_parent": 4,
+    "best_parent": 4,
+    "best_cos": 0.9947818110228845,
+    "lead": 0.989493634529623,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 95,
+    "mapped_parent": 5,
+    "best_parent": 5,
+    "best_cos": 0.9958617724095351,
+    "lead": 0.9888074306122115,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 96,
+    "mapped_parent": 6,
+    "best_parent": 6,
+    "best_cos": 0.9950070838146308,
+    "lead": 0.9877908300608468,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 97,
+    "mapped_parent": 7,
+    "best_parent": 7,
+    "best_cos": 0.9947408967004379,
+    "lead": 0.9889674521839508,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 98,
+    "mapped_parent": 8,
+    "best_parent": 8,
+    "best_cos": 0.9951992578886497,
+    "lead": 0.9898778098623813,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 99,
+    "mapped_parent": 9,
+    "best_parent": 9,
+    "best_cos": 0.9949746397518107,
+    "lead": 0.9908293797912537,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 100,
+    "mapped_parent": 10,
+    "best_parent": 10,
+    "best_cos": 0.9939312708122306,
+    "lead": 0.9865632590723211,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 101,
+    "mapped_parent": 11,
+    "best_parent": 11,
+    "best_cos": 0.9948184990165592,
+    "lead": 0.9892139286608553,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 102,
+    "mapped_parent": 12,
+    "best_parent": 12,
+    "best_cos": 0.9945392345720551,
+    "lead": 0.9908144446921375,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 103,
+    "mapped_parent": 13,
+    "best_parent": 13,
+    "best_cos": 0.9939352645051523,
+    "lead": 0.9886450374815597,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 104,
+    "mapped_parent": 14,
+    "best_parent": 14,
+    "best_cos": 0.9946944502795365,
+    "lead": 0.9896563973935361,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 105,
+    "mapped_parent": 15,
+    "best_parent": 15,
+    "best_cos": 0.9935781060877672,
+    "lead": 0.9879573059663379,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 106,
+    "mapped_parent": 16,
+    "best_parent": 16,
+    "best_cos": 0.9937962854047279,
+    "lead": 0.9889503684489035,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 107,
+    "mapped_parent": 17,
+    "best_parent": 17,
+    "best_cos": 0.9940508612310099,
+    "lead": 0.98925310187043,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 108,
+    "mapped_parent": 18,
+    "best_parent": 18,
+    "best_cos": 0.9931454241611714,
+    "lead": 0.9875189993058627,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 109,
+    "mapped_parent": 19,
+    "best_parent": 19,
+    "best_cos": 0.9929874174764692,
+    "lead": 0.9875841219128696,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 110,
+    "mapped_parent": 20,
+    "best_parent": 20,
+    "best_cos": 0.9925734459289604,
+    "lead": 0.9870614983109971,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 111,
+    "mapped_parent": 21,
+    "best_parent": 21,
+    "best_cos": 0.9913916737652068,
+    "lead": 0.986400470438923,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 112,
+    "mapped_parent": 22,
+    "best_parent": 22,
+    "best_cos": 0.9912940444545992,
+    "lead": 0.9835533219425973,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 113,
+    "mapped_parent": 23,
+    "best_parent": 23,
+    "best_cos": 0.9916690796381497,
+    "lead": 0.9851467844022241,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 114,
+    "mapped_parent": 24,
+    "best_parent": 24,
+    "best_cos": 0.9918173332438196,
+    "lead": 0.9841146805672046,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 115,
+    "mapped_parent": 25,
+    "best_parent": 25,
+    "best_cos": 0.9910802987513686,
+    "lead": 0.9850405209037972,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 116,
+    "mapped_parent": 26,
+    "best_parent": 26,
+    "best_cos": 0.9920603256171956,
+    "lead": 0.9850714223922638,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 117,
+    "mapped_parent": 27,
+    "best_parent": 27,
+    "best_cos": 0.992556875241041,
+    "lead": 0.9874156660704353,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 118,
+    "mapped_parent": 28,
+    "best_parent": 28,
+    "best_cos": 0.9937786029812932,
+    "lead": 0.9854709372825908,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   },
+   {
+    "child_layer": 119,
+    "mapped_parent": 29,
+    "best_parent": 29,
+    "best_cos": 0.9940254294577386,
+    "lead": 0.9852678111865454,
+    "tensors_equal_to_mapped": 0,
+    "tensors": 9
+   }
+  ]
+ }
+}

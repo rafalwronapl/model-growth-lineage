@@ -1,0 +1,424 @@
+{
+  "status": "candidate inventory before parent FIT, no ranking",
+  "source": "e3b/parent_records.json > SEL > sentiment (address keys only)",
+  "layers": {
+    "24": [
+      {
+        "address": "L24N96",
+        "excluded_because": "changed-readout pilot source"
+      },
+      {
+        "address": "L24N352",
+        "excluded_because": null
+      },
+      {
+        "address": "L24N638",
+        "excluded_because": null
+      },
+      {
+        "address": "L24N668",
+        "excluded_because": null
+      },
+      {
+        "address": "L24N974",
+        "excluded_because": null
+      },
+      {
+        "address": "L24N1228",
+        "excluded_because": null
+      },
+      {
+        "address": "L24N1547",
+        "excluded_because": null
+      },
+      {
+        "address": "L24N1865",
+        "excluded_because": null
+      },
+      {
+        "address": "L24N1951",
+        "excluded_because": null
+      },
+      {
+        "address": "L24N2454",
+        "excluded_because": null
+      },
+      {
+        "address": "L24N3390",
+        "excluded_because": null
+      },
+      {
+        "address": "L24N3751",
+        "excluded_because": null
+      },
+      {
+        "address": "L24N4021",
+        "excluded_because": null
+      },
+      {
+        "address": "L24N4273",
+        "excluded_because": null
+      },
+      {
+        "address": "L24N4309",
+        "excluded_because": null
+      },
+      {
+        "address": "L24N5080",
+        "excluded_because": null
+      },
+      {
+        "address": "L24N5270",
+        "excluded_because": null
+      },
+      {
+        "address": "L24N6515",
+        "excluded_because": null
+      },
+      {
+        "address": "L24N6997",
+        "excluded_because": null
+      },
+      {
+        "address": "L24N7310",
+        "excluded_because": null
+      },
+      {
+        "address": "L24N7574",
+        "excluded_because": null
+      },
+      {
+        "address": "L24N8217",
+        "excluded_because": null
+      },
+      {
+        "address": "L24N8962",
+        "excluded_because": null
+      },
+      {
+        "address": "L24N9316",
+        "excluded_because": null
+      },
+      {
+        "address": "L24N9667",
+        "excluded_because": null
+      },
+      {
+        "address": "L24N9708",
+        "excluded_because": null
+      },
+      {
+        "address": "L24N10103",
+        "excluded_because": null
+      },
+      {
+        "address": "L24N10820",
+        "excluded_because": null
+      },
+      {
+        "address": "L24N10861",
+        "excluded_because": null
+      },
+      {
+        "address": "L24N10935",
+        "excluded_because": null
+      }
+    ],
+    "25": [
+      {
+        "address": "L25N436",
+        "excluded_because": null
+      },
+      {
+        "address": "L25N461",
+        "excluded_because": null
+      },
+      {
+        "address": "L25N844",
+        "excluded_because": null
+      },
+      {
+        "address": "L25N861",
+        "excluded_because": null
+      },
+      {
+        "address": "L25N921",
+        "excluded_because": null
+      },
+      {
+        "address": "L25N931",
+        "excluded_because": null
+      },
+      {
+        "address": "L25N1060",
+        "excluded_because": null
+      },
+      {
+        "address": "L25N1172",
+        "excluded_because": null
+      },
+      {
+        "address": "L25N1294",
+        "excluded_because": null
+      },
+      {
+        "address": "L25N1475",
+        "excluded_because": null
+      },
+      {
+        "address": "L25N2215",
+        "excluded_because": null
+      },
+      {
+        "address": "L25N2396",
+        "excluded_because": null
+      },
+      {
+        "address": "L25N2503",
+        "excluded_because": null
+      },
+      {
+        "address": "L25N2563",
+        "excluded_because": null
+      },
+      {
+        "address": "L25N3529",
+        "excluded_because": null
+      },
+      {
+        "address": "L25N4236",
+        "excluded_because": null
+      },
+      {
+        "address": "L25N4396",
+        "excluded_because": null
+      },
+      {
+        "address": "L25N4419",
+        "excluded_because": null
+      },
+      {
+        "address": "L25N4604",
+        "excluded_because": null
+      },
+      {
+        "address": "L25N4618",
+        "excluded_because": null
+      },
+      {
+        "address": "L25N6176",
+        "excluded_because": null
+      },
+      {
+        "address": "L25N6692",
+        "excluded_because": null
+      },
+      {
+        "address": "L25N6745",
+        "excluded_because": null
+      },
+      {
+        "address": "L25N7490",
+        "excluded_because": null
+      },
+      {
+        "address": "L25N8054",
+        "excluded_because": null
+      },
+      {
+        "address": "L25N8173",
+        "excluded_because": null
+      },
+      {
+        "address": "L25N8216",
+        "excluded_because": null
+      },
+      {
+        "address": "L25N8671",
+        "excluded_because": null
+      },
+      {
+        "address": "L25N9072",
+        "excluded_because": null
+      },
+      {
+        "address": "L25N9102",
+        "excluded_because": null
+      },
+      {
+        "address": "L25N9195",
+        "excluded_because": null
+      },
+      {
+        "address": "L25N9276",
+        "excluded_because": null
+      },
+      {
+        "address": "L25N9313",
+        "excluded_because": null
+      },
+      {
+        "address": "L25N9734",
+        "excluded_because": null
+      },
+      {
+        "address": "L25N9949",
+        "excluded_because": null
+      },
+      {
+        "address": "L25N10122",
+        "excluded_because": null
+      },
+      {
+        "address": "L25N10331",
+        "excluded_because": null
+      },
+      {
+        "address": "L25N10669",
+        "excluded_because": null
+      },
+      {
+        "address": "L25N10788",
+        "excluded_because": null
+      }
+    ],
+    "26": [
+      {
+        "address": "L26N107",
+        "excluded_because": null
+      },
+      {
+        "address": "L26N221",
+        "excluded_because": null
+      },
+      {
+        "address": "L26N315",
+        "excluded_because": null
+      },
+      {
+        "address": "L26N387",
+        "excluded_because": null
+      },
+      {
+        "address": "L26N725",
+        "excluded_because": null
+      },
+      {
+        "address": "L26N1384",
+        "excluded_because": null
+      },
+      {
+        "address": "L26N2292",
+        "excluded_because": null
+      },
+      {
+        "address": "L26N2648",
+        "excluded_because": null
+      },
+      {
+        "address": "L26N2836",
+        "excluded_because": null
+      },
+      {
+        "address": "L26N3054",
+        "excluded_because": null
+      },
+      {
+        "address": "L26N3368",
+        "excluded_because": null
+      },
+      {
+        "address": "L26N3502",
+        "excluded_because": null
+      },
+      {
+        "address": "L26N3748",
+        "excluded_because": null
+      },
+      {
+        "address": "L26N3904",
+        "excluded_because": null
+      },
+      {
+        "address": "L26N4333",
+        "excluded_because": null
+      },
+      {
+        "address": "L26N4617",
+        "excluded_because": null
+      },
+      {
+        "address": "L26N4765",
+        "excluded_because": null
+      },
+      {
+        "address": "L26N5401",
+        "excluded_because": null
+      },
+      {
+        "address": "L26N5660",
+        "excluded_because": null
+      },
+      {
+        "address": "L26N5769",
+        "excluded_because": null
+      },
+      {
+        "address": "L26N5894",
+        "excluded_because": null
+      },
+      {
+        "address": "L26N5992",
+        "excluded_because": null
+      },
+      {
+        "address": "L26N5998",
+        "excluded_because": null
+      },
+      {
+        "address": "L26N6114",
+        "excluded_because": null
+      },
+      {
+        "address": "L26N6462",
+        "excluded_because": null
+      },
+      {
+        "address": "L26N7022",
+        "excluded_because": null
+      },
+      {
+        "address": "L26N7201",
+        "excluded_because": null
+      },
+      {
+        "address": "L26N7392",
+        "excluded_because": null
+      },
+      {
+        "address": "L26N7639",
+        "excluded_because": null
+      },
+      {
+        "address": "L26N7821",
+        "excluded_because": null
+      },
+      {
+        "address": "L26N8028",
+        "excluded_because": null
+      },
+      {
+        "address": "L26N8142",
+        "excluded_because": null
+      },
+      {
+        "address": "L26N9680",
+        "excluded_because": null
+      },
+      {
+        "address": "L26N10373",
+        "excluded_because": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+{"commands": [
+ ["analysis/twin_vs_old_prospective_20261118/predict.py", "--weights"],
+ ["analysis/twin_vs_old_prospective_20261118/predict.py", "--weights", "--rows", "--freeze"],
+ ["analysis/twin_vs_old_prospective_20261118/run.py", "--model", "32B"],
+ ["analysis/twin_vs_old_prospective_20261118/run.py", "--model", "14B"],
+ ["analysis/twin_vs_old_prospective_20261118/analyze.py"]
+]}

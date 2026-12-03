@@ -1,0 +1,182 @@
+{
+  "coverage": {
+    "num_close": {
+      "classes": [
+        "no",
+        "yes"
+      ],
+      "native_paired_blocks": 33,
+      "n": 66,
+      "design": "within_block"
+    },
+    "yesno": {
+      "classes": [
+        "no",
+        "yes"
+      ],
+      "native_paired_blocks": 19,
+      "n": 38,
+      "design": "within_block"
+    },
+    "sva_was": {
+      "classes": [
+        "pl",
+        "sg"
+      ],
+      "native_paired_blocks": 20,
+      "n": 40,
+      "design": "within_block"
+    },
+    "pronoun_distract": {
+      "classes": [
+        "female",
+        "male"
+      ],
+      "native_paired_blocks": 0,
+      "n": 40,
+      "design": "descriptive_across_blocks"
+    }
+  },
+  "results": {
+    "step0": {
+      "num_close": {
+        "n": 66,
+        "accuracy": 0.5,
+        "by_class": {
+          "no": 0,
+          "yes": 1
+        },
+        "ties": 0,
+        "quartiles": [
+          -6.34515380859375,
+          0.19409537315368652,
+          6.254539608955383
+        ],
+        "representative_seconds": 112.9095132999937,
+        "run_seconds": 293.50729409995256,
+        "max_sampled_rss": 2448785408
+      },
+      "yesno": {
+        "n": 38,
+        "accuracy": 0.5,
+        "by_class": {
+          "no": 0,
+          "yes": 1
+        },
+        "ties": 0,
+        "quartiles": [
+          -6.751078367233276,
+          0.047861337661743164,
+          6.7354347705841064
+        ],
+        "representative_seconds": 12.754526799952146,
+        "run_seconds": 88.18452119990252,
+        "max_sampled_rss": 2452004864
+      },
+      "sva_was": {
+        "n": 40,
+        "accuracy": 0.525,
+        "by_class": {
+          "pl": 1,
+          "sg": 0.05
+        },
+        "ties": 0,
+        "quartiles": [
+          -1.151884138584137,
+          1.3322423696517944,
+          4.42751932144165
+        ],
+        "representative_seconds": 3.9962217999855056,
+        "run_seconds": 92.58599069993943,
+        "max_sampled_rss": 2451369984
+      },
+      "pronoun_distract": {
+        "n": 40,
+        "accuracy": 0.475,
+        "by_class": {
+          "female": 0.15,
+          "male": 0.8
+        },
+        "ties": 0,
+        "quartiles": [
+          -0.5269040167331696,
+          -0.010778099298477173,
+          0.5608484447002411
+        ],
+        "representative_seconds": 5.364655700046569,
+        "run_seconds": 134.14200970024103,
+        "max_sampled_rss": 2452721664
+      }
+    },
+    "step15500": {
+      "num_close": {
+        "n": 66,
+        "accuracy": 0.5,
+        "by_class": {
+          "no": 0,
+          "yes": 1
+        },
+        "ties": 0,
+        "quartiles": [
+          -2.5803219079971313,
+          -0.01631605625152588,
+          2.3892316222190857
+        ],
+        "representative_seconds": 99.44273589999648,
+        "run_seconds": 195.48882959986804,
+        "max_sampled_rss": 2448666624
+      },
+      "yesno": {
+        "n": 38,
+        "accuracy": 0.5,
+        "by_class": {
+          "no": 0,
+          "yes": 1
+        },
+        "ties": 0,
+        "quartiles": [
+          -2.309446692466736,
+          0.10695874691009521,
+          2.5699338912963867
+        ],
+        "representative_seconds": 2.5748883999767713,
+        "run_seconds": 82.09548989968607,
+        "max_sampled_rss": 2451640320
+      },
+      "sva_was": {
+        "n": 40,
+        "accuracy": 1,
+        "by_class": {
+          "pl": 1,
+          "sg": 1
+        },
+        "ties": 0,
+        "quartiles": [
+          1.5913171768188477,
+          2.8820033073425293,
+          4.105347275733948
+        ],
+        "representative_seconds": 3.3179179999860935,
+        "run_seconds": 78.72175889986102,
+        "max_sampled_rss": 2451742720
+      },
+      "pronoun_distract": {
+        "n": 40,
+        "accuracy": 0.425,
+        "by_class": {
+          "female": 0,
+          "male": 0.85
+        },
+        "ties": 0,
+        "quartiles": [
+          -1.3229150772094727,
+          -0.3603825569152832,
+          0.5334064960479736
+        ],
+        "representative_seconds": 4.235299899999518,
+        "run_seconds": 215.79837119980948,
+        "max_sampled_rss": 2452209664
+      }
+    }
+  }
+}

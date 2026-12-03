@@ -1,0 +1,83 @@
+[
+  {
+    "repo": "alea-institute/kl3m-006-170m-checkpoint-63000",
+    "revision": "8619fe406352ad2fe0fd310a35bb564aba2db047",
+    "config": {
+      "model_type": "llama",
+      "hidden_size": 576,
+      "num_hidden_layers": 30,
+      "intermediate_size": 1536,
+      "num_attention_heads": 9,
+      "num_key_value_heads": 3,
+      "vocab_size": 131072,
+      "rope_theta": 100000.0,
+      "max_position_embeddings": 4096
+    },
+    "tokenizer_sha256": "074430d968492fbde1a39bf566373015850b154b9c8757eb1e5dae95639d6e32",
+    "weights": [
+      {
+        "path": "model.safetensors",
+        "size": 726834088,
+        "sha256": "8bdee64f1653a1766e2ba09874d54c5e1adb35fbdfed9c3428b0e93064a04405",
+        "tensor_count": 272,
+        "dtypes": [
+          "F32"
+        ]
+      }
+    ]
+  },
+  {
+    "repo": "alea-institute/kl3m-007-500m-step0",
+    "revision": "b0f17026c21f71542cbc38b24e7a53fbcf8f5957",
+    "config": {
+      "model_type": "llama",
+      "hidden_size": 576,
+      "num_hidden_layers": 120,
+      "intermediate_size": 1536,
+      "num_attention_heads": 9,
+      "num_key_value_heads": 3,
+      "vocab_size": 131072,
+      "rope_theta": 100000.0,
+      "max_position_embeddings": 4096
+    },
+    "tokenizer_sha256": "074430d968492fbde1a39bf566373015850b154b9c8757eb1e5dae95639d6e32",
+    "weights": [
+      {
+        "path": "model.safetensors",
+        "size": 2001360824,
+        "sha256": "c04e9d7a7d9b4923d693a3a255648b5f461bf6dd4e26027286f5df6d56c2bc9a",
+        "tensor_count": 1082,
+        "dtypes": [
+          "F32"
+        ]
+      }
+    ]
+  },
+  {
+    "repo": "alea-institute/kl3m-007-500m-checkpoint-15500",
+    "revision": "0259c98de8fbe932dc23642e985eeef25da86388",
+    "config": {
+      "model_type": "llama",
+      "hidden_size": 576,
+      "num_hidden_layers": 120,
+      "intermediate_size": 1536,
+      "num_attention_heads": 9,
+      "num_key_value_heads": 3,
+      "vocab_size": 131072,
+      "rope_theta": 100000.0,
+      "max_position_embeddings": 4096
+    },
+    "tokenizer_sha256": "074430d968492fbde1a39bf566373015850b154b9c8757eb1e5dae95639d6e32",
+    "weights": [
+      {
+        "path": "model.safetensors",
+        "size": 2001360824,
+        "sha256": "c53f4187ae11147091e86b026ef259df8ba1ee81b1a7c60fd2b59f84f990a2d5",
+        "tensor_count": 1082,
+        "dtypes": [
+          "F32"
+        ]
+      }
+    ]
+  }
+]

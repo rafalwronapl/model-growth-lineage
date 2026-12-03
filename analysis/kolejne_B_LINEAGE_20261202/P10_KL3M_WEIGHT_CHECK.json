@@ -1,0 +1,14 @@
+{
+  "verified_weight_files": [
+    "D:\\scorer_cache\\huggingface\\hub\\models--alea-institute--kl3m-006-170m-checkpoint-63000\\snapshots\\8619fe406352ad2fe0fd310a35bb564aba2db047\\model.safetensors",
+    "D:\\scorer_cache\\huggingface\\hub\\models--alea-institute--kl3m-007-500m-step0\\snapshots\\b0f17026c21f71542cbc38b24e7a53fbcf8f5957\\model.safetensors",
+    "D:\\scorer_cache\\huggingface\\p10_kl3m\\0259c98de8fbe932dc23642e985eeef25da86388\\model.safetensors"
+  ],
+  "bitwise_layer_tensor_checks": 1080,
+  "bitwise_shared_tensors": [
+    "model.embed_tokens.weight",
+    "model.norm.weight"
+  ],
+  "later_schema_matches_initial": true,
+  "changed_training_probe": "model.layers.0.mlp.down_proj.weight"
+}

@@ -1,0 +1,5 @@
+﻿02.12.2026. GO dla pozostałych ośmiu źródeł na FIT rodzica w trybie full, z zachowaniem wspólnego slotu.
+
+W trzech zatwierdzonych źródłach sprawdziłem 18 warstw z zapisów NPZ (7+6+5), łańcuchy poprzedników, terminalne skróty, wyniki, czasy i wspólne dziesięć ujemnych bloków. Ranking odtworzony ze wszystkich score w każdej warstwie dał wszystkie 15 wybranych pozycji i znaki +1 we wszystkich trzech źródłach. Sprawdziłem zestawy 25 rzeczywistych dawców na źródło, kalipery, decyle, niepowtarzalność, kolejność SHA i globalnie optymalny koszt przypisania w odpowiednich warstwach względem ponownie obliczonych rang. Z końcowych stanów L31, wag normy i danych odczytu odtworzyłem dziesięć marginesów na źródło. Maksymalne odchylenia od przesiewu: L24N1951 7,15e−7, L25N9102 4,77e−7, L26N5998 9,54e−7.
+
+Zapisane i zweryfikowane czasy 124,289, 20,253 i 19,348 s. Konserwatywne ETA 8 × 124,289 s = 16,57 min przy progu 90 min; szczyt procesu 1,4405 GiB. Kwalifikacja dotyczy doboru piątek i dawców pozostałych źródeł na rodzicu. Sprawdza wykonalność dopasowania na trzech źródłach; wynik pozostałych ośmiu jest otwarty. Bez nowych forwardów i bez paneli prospektywnych.

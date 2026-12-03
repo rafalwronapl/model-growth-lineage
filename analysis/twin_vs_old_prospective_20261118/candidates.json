@@ -1,0 +1,2228 @@
+{
+ "summary": {
+  "n_pairs": 34,
+  "n_evaluable": null,
+  "n_evaluable_clean": null,
+  "n_clean": 11,
+  "evaluable_by_task": null,
+  "fresh_rows": null,
+  "n_A": 19,
+  "n_B": 15,
+  "twin_already_ablated_in_child_atlas": [
+   "emotion|L54N18284",
+   "emotion|L62N16794",
+   "reflexive|L56N18761",
+   "tense|L63N14381",
+   "yesno|L59N23898"
+  ],
+  "n_with_cached_cos": 34,
+  "cached_predictions": {
+   "attractor|L44N12747": "OLD",
+   "attractor|L47N6875": "OLD",
+   "capital|L46N157": "OLD",
+   "capital|L47N4429": "OLD",
+   "color|L38N9718": "OLD",
+   "color|L41N2092": "OLD",
+   "color|L42N201": "OLD",
+   "color|L46N3560": "OLD",
+   "emotion|L38N4460": "OLD",
+   "emotion|L46N2970": "TWIN",
+   "emotion|L47N8437": "OLD",
+   "gender_noun_pronoun|L40N1814": "OLD",
+   "gender_noun_pronoun|L47N8413": "OLD",
+   "language|L41N1357": "OLD",
+   "pronoun_so|L40N1814": "OLD",
+   "pronoun_so|L43N4300": "OLD",
+   "pronoun_so|L47N8413": "OLD",
+   "reflexive|L40N4937": "OLD",
+   "reflexive|L41N3998": "OLD",
+   "reflexive|L46N3194": "OLD",
+   "sva_has|L44N4140": "OLD",
+   "sva_has|L46N4580": "OLD",
+   "sva_has|L47N6806": "OLD",
+   "sva_was|L39N4757": "OLD",
+   "sva_was|L44N11620": "OLD",
+   "sva_was|L45N2115": "OLD",
+   "sva_was|L47N2456": "OLD",
+   "sva_was|L47N6875": "OLD",
+   "tense|L47N557": "TWIN",
+   "tense|L47N9438": "OLD",
+   "yesno|L43N10074": "TWIN",
+   "yesno|L43N7386": "OLD",
+   "yesno|L45N2127": "OLD",
+   "yesno|L46N8225": "OLD"
+  },
+  "cost": {
+   "n_variants_32B": 204,
+   "L0": 54,
+   "layer0_equivalent_variants": 43.9,
+   "hours": [
+    3.29,
+    4.39
+   ],
+   "parent_14B_variants": 46,
+   "testI_crosscheck_s_per_variant_384rows": 38.9,
+   "note": "t0 = 4.5-6 min per full-depth variant (lab logs); 14B side extra (<1 h); evaluable tasks only would be cheaper"
+  },
+  "rules": {
+   "predictor": "PRIMARY (round 2, B3): one-sided permutation Spearman rho(dgate, u), dgate = cos_gate_twin - cos_gate_old, u = twin share; sign classification (dgate>0; and dgate>-0.07) and AUC DESCRIPTIVE only; cos_down = secondary. Round 3 (R2-H1): GATE_PREDICTS_SHARE additionally needs rho>=0.40 within group A (n_u>=8); all-19 passes but A fails -> REPLICATES_TEST_I_ONLY; A n_u<8 -> A_UNDERPOWERED",
+   "variants_per_pair": [
+    "old",
+    "twin",
+    "both(old+twin)",
+    "fake1",
+    "fake2",
+    "fake3"
+   ],
+   "per_task_extra": [
+    "baseline (no ablation)"
+   ],
+   "parent_side": "14B: ablation of the parent neuron on the same fresh rows (1 variant per pair) for the additivity ratio Q"
+  }
+ },
+ "pairs": [
+  {
+   "task": "attractor",
+   "parent": "L44N12747",
+   "parent_effect": -0.26149576902389526,
+   "sources": [
+    "stream_v2",
+    "stream_v3"
+   ],
+   "by_class": {
+    "cong": -0.33609530558952916,
+    "inc": -0.17333268035541882
+   },
+   "child_layer": 60,
+   "old": "L60N12747",
+   "twin": "L60N26571",
+   "sign": -1,
+   "group": "A_prospective",
+   "old_seen_in_child_atlas": false,
+   "twin_seen_in_child_atlas": false,
+   "twin_prior_ablation": null,
+   "eval_cls": null,
+   "cos": {
+    "old_down": 0.6310774683952332,
+    "old_gate": 0.6929734349250793,
+    "twin_down": 0.4100199043750763,
+    "twin_gate": 0.48481497168540955
+   },
+   "stratum": "clean",
+   "cos_recomputed": {
+    "old_down": 0.6310774683952332,
+    "old_gate": 0.6929734349250793,
+    "twin_down": 0.4100199043750763,
+    "twin_gate": 0.48481497168540955
+   },
+   "fakes": [
+    {
+     "child": "L60N26337",
+     "cos_gate": 0.2012949287891388,
+     "cos_down": -0.05622958764433861,
+     "gate_gap": 0.28352004289627075
+    },
+    {
+     "child": "L60N21524",
+     "cos_gate": 0.17614589631557465,
+     "cos_down": 0.03919178992509842,
+     "gate_gap": 0.3086690902709961
+    },
+    {
+     "child": "L60N17600",
+     "cos_gate": 0.15036983788013458,
+     "cos_down": 0.0216914564371109,
+     "gate_gap": 0.33444511890411377
+    }
+   ],
+   "fake_pool_size": 0,
+   "fake_mode": "nearest_similar",
+   "predicted_carrier": "OLD",
+   "dgate": -0.2081584632396698,
+   "ddown": -0.22105756402015686,
+   "predicted_carrier_secondary_down": "OLD"
+  },
+  {
+   "task": "attractor",
+   "parent": "L47N6875",
+   "parent_effect": 0.5031684786081314,
+   "sources": [
+    "stream_v2",
+    "stream_v3"
+   ],
+   "by_class": {
+    "cong": 0.4699001770753127,
+    "inc": 0.5424855622378263
+   },
+   "child_layer": 63,
+   "old": "L63N6875",
+   "twin": "L63N20699",
+   "sign": 1,
+   "group": "A_prospective",
+   "old_seen_in_child_atlas": true,
+   "twin_seen_in_child_atlas": false,
+   "twin_prior_ablation": null,
+   "eval_cls": null,
+   "cos": {
+    "old_down": 0.7925137877464294,
+    "old_gate": 0.8629919290542603,
+    "twin_down": 0.27871644496917725,
+    "twin_gate": 0.2871933579444885
+   },
+   "stratum": "clean",
+   "cos_recomputed": {
+    "old_down": 0.7925137877464294,
+    "old_gate": 0.8629919290542603,
+    "twin_down": 0.27871644496917725,
+    "twin_gate": 0.2871933579444885
+   },
+   "fakes": [
+    {
+     "child": "L63N23631",
+     "cos_gate": 0.21936726570129395,
+     "cos_down": -0.04047105833888054,
+     "gate_gap": 0.06782609224319458
+    },
+    {
+     "child": "L63N22571",
+     "cos_gate": 0.2021910548210144,
+     "cos_down": 0.3942725658416748,
+     "gate_gap": 0.08500230312347412
+    },
+    {
+     "child": "L63N15563",
+     "cos_gate": 0.1976662278175354,
+     "cos_down": -0.041701093316078186,
+     "gate_gap": 0.08952713012695312
+    }
+   ],
+   "fake_pool_size": 0,
+   "fake_mode": "nearest_similar",
+   "predicted_carrier": "OLD",
+   "dgate": -0.5757985711097717,
+   "ddown": -0.5137973427772522,
+   "predicted_carrier_secondary_down": "OLD"
+  },
+  {
+   "task": "capital",
+   "parent": "L46N157",
+   "parent_effect": 0.14856765667597452,
+   "sources": [
+    "stream_v2"
+   ],
+   "by_class": {
+    "London": 0.011986613273620605,
+    "Cairo": -0.004590352376302083,
+    "Beijing": 1.049243654523577,
+    "Lisbon": -0.013073563575744629,
+    "Stockholm": -0.0019135475158691406,
+    "Berlin": -0.007500171661376953,
+    "Lima": -0.0012819290161132813,
+    "Athens": -0.01867198944091797,
+    "Ottawa": -0.0052165985107421875,
+    "Vienna": -0.00722956657409668,
+    "Tokyo": -0.0018801689147949219,
+    "Warsaw": 0.0028557777404785156,
+    "Santiago": -0.00041484832763671875,
+    "Ankara": -0.0035552978515625,
+    "Rome": -0.0434269905090332,
+    "Nairobi": -0.011762619018554688
+   },
+   "parent_effect_eval": 1.049243654523577,
+   "child_layer": 62,
+   "old": "L62N157",
+   "twin": "L62N13981",
+   "sign": 1,
+   "group": "A_prospective",
+   "old_seen_in_child_atlas": false,
+   "twin_seen_in_child_atlas": false,
+   "twin_prior_ablation": null,
+   "eval_cls": "Beijing",
+   "cos": {
+    "old_down": 0.7558240294456482,
+    "old_gate": 0.8161237239837646,
+    "twin_down": 0.4052309989929199,
+    "twin_gate": 0.4684290885925293
+   },
+   "stratum": "clean",
+   "cos_recomputed": {
+    "old_down": 0.7558240294456482,
+    "old_gate": 0.8161237239837646,
+    "twin_down": 0.4052309989929199,
+    "twin_gate": 0.4684290885925293
+   },
+   "fakes": [
+    {
+     "child": "L62N25535",
+     "cos_gate": 0.2134072631597519,
+     "cos_down": -0.003982608672231436,
+     "gate_gap": 0.2550218105316162
+    },
+    {
+     "child": "L62N27190",
+     "cos_gate": 0.1414087861776352,
+     "cos_down": -0.0035683701280504465,
+     "gate_gap": 0.3270202875137329
+    },
+    {
+     "child": "L62N21548",
+     "cos_gate": 0.1331348717212677,
+     "cos_down": 0.049333106726408005,
+     "gate_gap": 0.3352942168712616
+    }
+   ],
+   "fake_pool_size": 0,
+   "fake_mode": "nearest_similar",
+   "predicted_carrier": "OLD",
+   "dgate": -0.34769463539123535,
+   "ddown": -0.35059303045272827,
+   "predicted_carrier_secondary_down": "OLD"
+  },
+  {
+   "task": "capital",
+   "parent": "L47N4429",
+   "parent_effect": 0.21379228432973227,
+   "sources": [
+    "stream_v2"
+   ],
+   "by_class": {
+    "London": 0.5925419330596924,
+    "Cairo": 0.008374532063802084,
+    "Beijing": 0.6896430424281529,
+    "Lisbon": -0.01000666618347168,
+    "Stockholm": -0.008861064910888672,
+    "Berlin": 0.6635403633117676,
+    "Lima": -0.0010328292846679688,
+    "Athens": -0.04555988311767578,
+    "Ottawa": -0.014528274536132812,
+    "Vienna": -0.003454446792602539,
+    "Tokyo": 0.31992673873901367,
+    "Warsaw": -0.0010547637939453125,
+    "Santiago": -0.0032108306884765627,
+    "Ankara": 0.043534278869628906,
+    "Rome": -0.0710301399230957,
+    "Nairobi": -0.0012693405151367188
+   },
+   "child_layer": 63,
+   "old": "L63N4429",
+   "twin": "L63N18253",
+   "sign": 1,
+   "group": "A_prospective",
+   "old_seen_in_child_atlas": false,
+   "twin_seen_in_child_atlas": false,
+   "twin_prior_ablation": null,
+   "eval_cls": null,
+   "cos": {
+    "old_down": 0.7462761998176575,
+    "old_gate": 0.8225433230400085,
+    "twin_down": 0.4371774196624756,
+    "twin_gate": 0.5525832772254944
+   },
+   "stratum": "clean",
+   "cos_recomputed": {
+    "old_down": 0.7462761998176575,
+    "old_gate": 0.8225433230400085,
+    "twin_down": 0.4371774196624756,
+    "twin_gate": 0.5525832772254944
+   },
+   "fakes": [
+    {
+     "child": "L63N16001",
+     "cos_gate": 0.11663246154785156,
+     "cos_down": 0.06136143207550049,
+     "gate_gap": 0.4359508156776428
+    },
+    {
+     "child": "L63N13904",
+     "cos_gate": 0.11287348717451096,
+     "cos_down": -0.16126857697963715,
+     "gate_gap": 0.43970978260040283
+    },
+    {
+     "child": "L63N20283",
+     "cos_gate": 0.10450427979230881,
+     "cos_down": -0.010209796950221062,
+     "gate_gap": 0.448078989982605
+    }
+   ],
+   "fake_pool_size": 0,
+   "fake_mode": "nearest_similar",
+   "predicted_carrier": "OLD",
+   "dgate": -0.26996004581451416,
+   "ddown": -0.3090987801551819,
+   "predicted_carrier_secondary_down": "OLD"
+  },
+  {
+   "task": "color",
+   "parent": "L38N9718",
+   "parent_effect": -0.17705908914407095,
+   "sources": [
+    "atlasI"
+   ],
+   "by_class": {
+    "green": -0.31054518222808836,
+    "brown": -0.01478571891784668,
+    "red": -0.1357760959201389,
+    "yellow": 0.025783538818359375,
+    "white": 0.016858482360839845,
+    "orange": -0.22109699249267578,
+    "black": -0.038779258728027344,
+    "blue": -0.7528249621391296
+   },
+   "parent_effect_eval": -0.7528249621391296,
+   "child_layer": 54,
+   "old": "L54N9718",
+   "twin": "L54N23542",
+   "sign": -1,
+   "group": "B_twin_seen_in_TestI",
+   "old_seen_in_child_atlas": false,
+   "twin_seen_in_child_atlas": false,
+   "twin_prior_ablation": "Test I secondary",
+   "eval_cls": "blue",
+   "cos": {
+    "old_down": 0.6752013564109802,
+    "old_gate": 0.6111330986022949,
+    "twin_down": 0.6185481548309326,
+    "twin_gate": 0.5353914499282837
+   },
+   "stratum": "twin_seen",
+   "cos_recomputed": {
+    "old_down": 0.6752023100852966,
+    "old_gate": 0.6111330986022949,
+    "twin_down": 0.6185488104820251,
+    "twin_gate": 0.5353915095329285
+   },
+   "fakes": [
+    {
+     "child": "L54N14335",
+     "cos_gate": 0.16061823070049286,
+     "cos_down": 0.028990238904953003,
+     "gate_gap": 0.3747732639312744
+    },
+    {
+     "child": "L54N16478",
+     "cos_gate": 0.08986920118331909,
+     "cos_down": -0.01185691263526678,
+     "gate_gap": 0.4455223083496094
+    },
+    {
+     "child": "L54N23342",
+     "cos_gate": 0.08479204028844833,
+     "cos_down": 0.0009011913207359612,
+     "gate_gap": 0.45059946179389954
+    }
+   ],
+   "fake_pool_size": 0,
+   "fake_mode": "nearest_similar",
+   "predicted_carrier": "OLD",
+   "dgate": -0.07574164867401123,
+   "ddown": -0.05665320158004761,
+   "predicted_carrier_secondary_down": "OLD"
+  },
+  {
+   "task": "color",
+   "parent": "L41N2092",
+   "parent_effect": -0.1379792888959249,
+   "sources": [
+    "atlasI"
+   ],
+   "by_class": {
+    "green": -0.7361962795257568,
+    "brown": -0.00268402099609375,
+    "red": 0.04834217495388455,
+    "yellow": -0.14919662475585938,
+    "white": 0.11635608673095703,
+    "orange": 0.07248644828796387,
+    "black": 0.02571258544921875,
+    "blue": -0.0023737549781799316
+   },
+   "parent_effect_eval": -0.7361962795257568,
+   "child_layer": 57,
+   "old": "L57N2092",
+   "twin": "L57N15916",
+   "sign": -1,
+   "group": "B_twin_seen_in_TestI",
+   "old_seen_in_child_atlas": false,
+   "twin_seen_in_child_atlas": false,
+   "twin_prior_ablation": "Test I secondary",
+   "eval_cls": "green",
+   "cos": {
+    "old_down": 0.6398531794548035,
+    "old_gate": 0.5492852330207825,
+    "twin_down": 0.6460039615631104,
+    "twin_gate": 0.5395289659500122
+   },
+   "stratum": "twin_seen",
+   "cos_recomputed": {
+    "old_down": 0.6398528814315796,
+    "old_gate": 0.5492852926254272,
+    "twin_down": 0.6460044384002686,
+    "twin_gate": 0.5395289659500122
+   },
+   "fakes": [
+    {
+     "child": "L57N18958",
+     "cos_gate": 0.21515922248363495,
+     "cos_down": 0.04352390766143799,
+     "gate_gap": 0.32436972856521606
+    },
+    {
+     "child": "L57N25707",
+     "cos_gate": 0.11404731869697571,
+     "cos_down": -0.026491275057196617,
+     "gate_gap": 0.4254816472530365
+    },
+    {
+     "child": "L57N17167",
+     "cos_gate": 0.08374325186014175,
+     "cos_down": -0.012759359553456306,
+     "gate_gap": 0.45578572154045105
+    }
+   ],
+   "fake_pool_size": 0,
+   "fake_mode": "nearest_similar",
+   "predicted_carrier": "OLD",
+   "dgate": -0.009756267070770264,
+   "ddown": 0.006150782108306885,
+   "predicted_carrier_secondary_down": "TWIN"
+  },
+  {
+   "task": "color",
+   "parent": "L42N201",
+   "parent_effect": -0.10871672630310059,
+   "sources": [
+    "atlasI"
+   ],
+   "by_class": {
+    "green": -0.06035158634185791,
+    "brown": 0.016991806030273438,
+    "red": -0.026654269960191514,
+    "yellow": -0.0018527984619140625,
+    "white": -0.8681230545043945,
+    "orange": 0.0034038543701171873,
+    "black": -0.081207275390625,
+    "blue": 0.06973469257354736
+   },
+   "parent_effect_eval": -0.8681230545043945,
+   "child_layer": 58,
+   "old": "L58N201",
+   "twin": "L58N14025",
+   "sign": -1,
+   "group": "B_twin_seen_in_TestI",
+   "old_seen_in_child_atlas": false,
+   "twin_seen_in_child_atlas": false,
+   "twin_prior_ablation": "Test I secondary",
+   "eval_cls": "white",
+   "cos": {
+    "old_down": 0.6979725956916809,
+    "old_gate": 0.6164950728416443,
+    "twin_down": 0.5750963687896729,
+    "twin_gate": 0.5161810517311096
+   },
+   "stratum": "twin_seen",
+   "cos_recomputed": {
+    "old_down": 0.6979722380638123,
+    "old_gate": 0.6164951324462891,
+    "twin_down": 0.5750965476036072,
+    "twin_gate": 0.5161810517311096
+   },
+   "fakes": [
+    {
+     "child": "L58N17834",
+     "cos_gate": 0.1634914129972458,
+     "cos_down": 0.04466718062758446,
+     "gate_gap": 0.35268962383270264
+    },
+    {
+     "child": "L58N24504",
+     "cos_gate": 0.12552958726882935,
+     "cos_down": 0.04231749102473259,
+     "gate_gap": 0.3906514644622803
+    },
+    {
+     "child": "L58N22196",
+     "cos_gate": 0.10401313751935959,
+     "cos_down": -0.0006223088130354881,
+     "gate_gap": 0.41216790676116943
+    }
+   ],
+   "fake_pool_size": 0,
+   "fake_mode": "nearest_similar",
+   "predicted_carrier": "OLD",
+   "dgate": -0.10031402111053467,
+   "ddown": -0.12287622690200806,
+   "predicted_carrier_secondary_down": "OLD"
+  },
+  {
+   "task": "color",
+   "parent": "L46N3560",
+   "parent_effect": 0.17625140647093454,
+   "sources": [
+    "atlasI"
+   ],
+   "by_class": {
+    "green": 0.0027219533920288088,
+    "brown": 0.0022029876708984375,
+    "red": 0.0047507815890842015,
+    "yellow": 0.00742340087890625,
+    "white": 0.0025394439697265627,
+    "orange": 0.0005985736846923828,
+    "black": 0.0021074295043945314,
+    "blue": 2.0789329409599304
+   },
+   "parent_effect_eval": 2.0789329409599304,
+   "child_layer": 62,
+   "old": "L62N3560",
+   "twin": "L62N17384",
+   "sign": 1,
+   "group": "B_twin_seen_in_TestI",
+   "old_seen_in_child_atlas": true,
+   "twin_seen_in_child_atlas": false,
+   "twin_prior_ablation": "Test I secondary",
+   "eval_cls": "blue",
+   "cos": {
+    "old_down": 0.6849223971366882,
+    "old_gate": 0.8839259147644043,
+    "twin_down": 0.4635768234729767,
+    "twin_gate": 0.7435647249221802
+   },
+   "stratum": "twin_seen",
+   "cos_recomputed": {
+    "old_down": 0.6849222779273987,
+    "old_gate": 0.8839259743690491,
+    "twin_down": 0.46357741951942444,
+    "twin_gate": 0.7435645461082458
+   },
+   "fakes": [
+    {
+     "child": "L62N24159",
+     "cos_gate": 0.1957715004682541,
+     "cos_down": 0.13138984143733978,
+     "gate_gap": 0.5477930307388306
+    },
+    {
+     "child": "L62N23235",
+     "cos_gate": 0.16741196811199188,
+     "cos_down": 0.029426325112581253,
+     "gate_gap": 0.5761525630950928
+    },
+    {
+     "child": "L62N20781",
+     "cos_gate": 0.14306491613388062,
+     "cos_down": 0.028051944449543953,
+     "gate_gap": 0.6004996299743652
+    }
+   ],
+   "fake_pool_size": 0,
+   "fake_mode": "nearest_similar",
+   "predicted_carrier": "OLD",
+   "dgate": -0.14036118984222412,
+   "ddown": -0.22134557366371155,
+   "predicted_carrier_secondary_down": "OLD"
+  },
+  {
+   "task": "emotion",
+   "parent": "L38N4460",
+   "parent_effect": -0.3373463402191798,
+   "sources": [
+    "atlasI"
+   ],
+   "by_class": {
+    "happy": 0.14195425311724344,
+    "sad": -0.816646933555603
+   },
+   "parent_effect_eval": -0.816646933555603,
+   "child_layer": 54,
+   "old": "L54N4460",
+   "twin": "L54N18284",
+   "sign": -1,
+   "group": "B_twin_seen_in_TestI",
+   "old_seen_in_child_atlas": false,
+   "twin_seen_in_child_atlas": true,
+   "twin_prior_ablation": "Test I secondary",
+   "eval_cls": "sad",
+   "cos": {
+    "old_down": 0.6931753754615784,
+    "old_gate": 0.6178178787231445,
+    "twin_down": 0.5602279305458069,
+    "twin_gate": 0.5123559832572937
+   },
+   "stratum": "twin_seen",
+   "cos_recomputed": {
+    "old_down": 0.6931767463684082,
+    "old_gate": 0.617817759513855,
+    "twin_down": 0.560228168964386,
+    "twin_gate": 0.5123559832572937
+   },
+   "fakes": [
+    {
+     "child": "L54N19782",
+     "cos_gate": 0.08741231262683868,
+     "cos_down": 0.06675118207931519,
+     "gate_gap": 0.4249436855316162
+    },
+    {
+     "child": "L54N24854",
+     "cos_gate": 0.08673188835382462,
+     "cos_down": 0.10514192283153534,
+     "gate_gap": 0.4256241023540497
+    },
+    {
+     "child": "L54N25415",
+     "cos_gate": 0.07756488770246506,
+     "cos_down": -0.0887904167175293,
+     "gate_gap": 0.43479108810424805
+    }
+   ],
+   "fake_pool_size": 0,
+   "fake_mode": "nearest_similar",
+   "predicted_carrier": "OLD",
+   "dgate": -0.10546189546585083,
+   "ddown": -0.13294744491577148,
+   "predicted_carrier_secondary_down": "OLD"
+  },
+  {
+   "task": "emotion",
+   "parent": "L46N2970",
+   "parent_effect": 0.6752334833145142,
+   "sources": [
+    "atlasI"
+   ],
+   "by_class": {
+    "happy": -0.5368933975696564,
+    "sad": 1.8873603641986847
+   },
+   "parent_effect_eval": 1.8873603641986847,
+   "child_layer": 62,
+   "old": "L62N2970",
+   "twin": "L62N16794",
+   "sign": 1,
+   "group": "B_twin_seen_in_TestI",
+   "old_seen_in_child_atlas": false,
+   "twin_seen_in_child_atlas": true,
+   "twin_prior_ablation": "Test I secondary",
+   "eval_cls": "sad",
+   "cos": {
+    "old_down": 0.5595030188560486,
+    "old_gate": 0.6039464473724365,
+    "twin_down": 0.4966372549533844,
+    "twin_gate": 0.6536705493927002
+   },
+   "stratum": "twin_seen",
+   "cos_recomputed": {
+    "old_down": 0.5595039129257202,
+    "old_gate": 0.6039464473724365,
+    "twin_down": 0.4966370761394501,
+    "twin_gate": 0.6536705493927002
+   },
+   "fakes": [
+    {
+     "child": "L62N24270",
+     "cos_gate": 0.10827944427728653,
+     "cos_down": 0.0023354359436780214,
+     "gate_gap": 0.5453910827636719
+    },
+    {
+     "child": "L62N21277",
+     "cos_gate": 0.10413724929094315,
+     "cos_down": 0.03820018097758293,
+     "gate_gap": 0.5495333075523376
+    },
+    {
+     "child": "L62N15878",
+     "cos_gate": 0.0975806713104248,
+     "cos_down": 0.03499678522348404,
+     "gate_gap": 0.5560898780822754
+    }
+   ],
+   "fake_pool_size": 0,
+   "fake_mode": "nearest_similar",
+   "predicted_carrier": "TWIN",
+   "dgate": 0.04972410202026367,
+   "ddown": -0.06286576390266418,
+   "predicted_carrier_secondary_down": "OLD"
+  },
+  {
+   "task": "emotion",
+   "parent": "L47N8437",
+   "parent_effect": 0.467901070912679,
+   "sources": [
+    "atlasI"
+   ],
+   "by_class": {
+    "happy": 1.4808078110218048,
+    "sad": -0.5450056691964468
+   },
+   "parent_effect_eval": 1.4808078110218048,
+   "child_layer": 63,
+   "old": "L63N8437",
+   "twin": "L63N22261",
+   "sign": 1,
+   "group": "B_twin_seen_in_TestI",
+   "old_seen_in_child_atlas": false,
+   "twin_seen_in_child_atlas": false,
+   "twin_prior_ablation": "Test I secondary",
+   "eval_cls": "happy",
+   "cos": {
+    "old_down": 0.5871769785881042,
+    "old_gate": 0.7433741092681885,
+    "twin_down": 0.5574793815612793,
+    "twin_gate": 0.6044008135795593
+   },
+   "stratum": "twin_seen",
+   "cos_recomputed": {
+    "old_down": 0.5871771574020386,
+    "old_gate": 0.743374228477478,
+    "twin_down": 0.5574799180030823,
+    "twin_gate": 0.6044009327888489
+   },
+   "fakes": [
+    {
+     "child": "L63N20893",
+     "cos_gate": 0.17081932723522186,
+     "cos_down": 0.03783661872148514,
+     "gate_gap": 0.4335815906524658
+    },
+    {
+     "child": "L63N24295",
+     "cos_gate": 0.15388965606689453,
+     "cos_down": -0.06345528364181519,
+     "gate_gap": 0.45051127672195435
+    },
+    {
+     "child": "L63N20654",
+     "cos_gate": 0.15237684547901154,
+     "cos_down": 0.07254005968570709,
+     "gate_gap": 0.45202410221099854
+    }
+   ],
+   "fake_pool_size": 0,
+   "fake_mode": "nearest_similar",
+   "predicted_carrier": "OLD",
+   "dgate": -0.13897329568862915,
+   "ddown": -0.02969759702682495,
+   "predicted_carrier_secondary_down": "OLD"
+  },
+  {
+   "task": "gender_noun_pronoun",
+   "parent": "L40N1814",
+   "parent_effect": -0.30115000406901044,
+   "sources": [
+    "atlasI"
+   ],
+   "by_class": {
+    "female": -0.5731265269792997,
+    "male": 0.020276795734058727
+   },
+   "parent_effect_eval": -0.5731265269792997,
+   "child_layer": 56,
+   "old": "L56N1814",
+   "twin": "L56N15638",
+   "sign": -1,
+   "group": "B_twin_seen_in_TestI",
+   "old_seen_in_child_atlas": false,
+   "twin_seen_in_child_atlas": false,
+   "twin_prior_ablation": "Test I secondary",
+   "eval_cls": "female",
+   "cos": {
+    "old_down": 0.7284116744995117,
+    "old_gate": 0.6334865093231201,
+    "twin_down": 0.3682665228843689,
+    "twin_gate": 0.45146968960762024
+   },
+   "stratum": "twin_seen",
+   "cos_recomputed": {
+    "old_down": 0.7284115552902222,
+    "old_gate": 0.6334865689277649,
+    "twin_down": 0.36826619505882263,
+    "twin_gate": 0.45146965980529785
+   },
+   "fakes": [
+    {
+     "child": "L56N16494",
+     "cos_gate": 0.19550828635692596,
+     "cos_down": -0.022532325237989426,
+     "gate_gap": 0.2559613585472107
+    },
+    {
+     "child": "L56N18536",
+     "cos_gate": 0.18044713139533997,
+     "cos_down": 0.08023925125598907,
+     "gate_gap": 0.2710225284099579
+    },
+    {
+     "child": "L56N20812",
+     "cos_gate": 0.10902809351682663,
+     "cos_down": 0.057032424956560135,
+     "gate_gap": 0.3424415588378906
+    }
+   ],
+   "fake_pool_size": 0,
+   "fake_mode": "nearest_similar",
+   "predicted_carrier": "OLD",
+   "dgate": -0.18201681971549988,
+   "ddown": -0.3601451516151428,
+   "predicted_carrier_secondary_down": "OLD"
+  },
+  {
+   "task": "gender_noun_pronoun",
+   "parent": "L47N8413",
+   "parent_effect": 0.5063848396142324,
+   "sources": [
+    "atlasI"
+   ],
+   "by_class": {
+    "female": 1.1594507808868701,
+    "male": -0.2654203637079759
+   },
+   "parent_effect_eval": 1.1594507808868701,
+   "child_layer": 63,
+   "old": "L63N8413",
+   "twin": "L63N22237",
+   "sign": 1,
+   "group": "B_twin_seen_in_TestI",
+   "old_seen_in_child_atlas": true,
+   "twin_seen_in_child_atlas": false,
+   "twin_prior_ablation": "Test I secondary",
+   "eval_cls": "female",
+   "cos": {
+    "old_down": 0.7253620624542236,
+    "old_gate": 0.8852079510688782,
+    "twin_down": 0.41328927874565125,
+    "twin_gate": 0.5498359799385071
+   },
+   "stratum": "twin_seen",
+   "cos_recomputed": {
+    "old_down": 0.72536301612854,
+    "old_gate": 0.8852079510688782,
+    "twin_down": 0.4132896661758423,
+    "twin_gate": 0.5498359799385071
+   },
+   "fakes": [
+    {
+     "child": "L63N16564",
+     "cos_gate": 0.1674523651599884,
+     "cos_down": -0.1628352254629135,
+     "gate_gap": 0.3823836147785187
+    },
+    {
+     "child": "L63N20408",
+     "cos_gate": 0.14100492000579834,
+     "cos_down": -0.010645330883562565,
+     "gate_gap": 0.40883105993270874
+    },
+    {
+     "child": "L63N13929",
+     "cos_gate": 0.11907485127449036,
+     "cos_down": 0.047744303941726685,
+     "gate_gap": 0.4307611286640167
+    }
+   ],
+   "fake_pool_size": 0,
+   "fake_mode": "nearest_similar",
+   "predicted_carrier": "OLD",
+   "dgate": -0.3353719711303711,
+   "ddown": -0.3120727837085724,
+   "predicted_carrier_secondary_down": "OLD"
+  },
+  {
+   "task": "language",
+   "parent": "L41N1357",
+   "parent_effect": -0.13266594956318536,
+   "sources": [
+    "atlasI"
+   ],
+   "by_class": {
+    "Spanish": 0.2638866424560547,
+    "German": 0.10804958343505859,
+    "Chinese": -0.14752042293548584,
+    "Armenian": 0.10613231658935547,
+    "Arabic": -0.9200020790100097,
+    "Croatian": 0.21076927185058594,
+    "French": -0.33003940582275393,
+    "English": 0.020036888122558594,
+    "Dutch": -0.10312831401824951,
+    "Greek": -0.6280040740966797
+   },
+   "child_layer": 57,
+   "old": "L57N1357",
+   "twin": "L57N15181",
+   "sign": -1,
+   "group": "B_twin_seen_in_TestI",
+   "old_seen_in_child_atlas": false,
+   "twin_seen_in_child_atlas": false,
+   "twin_prior_ablation": "Test I secondary",
+   "eval_cls": null,
+   "cos": {
+    "old_down": 0.7035490274429321,
+    "old_gate": 0.6764193773269653,
+    "twin_down": 0.6635631918907166,
+    "twin_gate": 0.6333519816398621
+   },
+   "stratum": "twin_seen",
+   "cos_recomputed": {
+    "old_down": 0.7035497426986694,
+    "old_gate": 0.6764193177223206,
+    "twin_down": 0.6635634303092957,
+    "twin_gate": 0.6333519816398621
+   },
+   "fakes": [
+    {
+     "child": "L57N14752",
+     "cos_gate": 0.1756330281496048,
+     "cos_down": -0.28735724091529846,
+     "gate_gap": 0.45771896839141846
+    },
+    {
+     "child": "L57N15661",
+     "cos_gate": 0.11395563930273056,
+     "cos_down": -0.002839848631992936,
+     "gate_gap": 0.5193963646888733
+    },
+    {
+     "child": "L57N14944",
+     "cos_gate": 0.10771265625953674,
+     "cos_down": 0.0037678792141377926,
+     "gate_gap": 0.5256392955780029
+    }
+   ],
+   "fake_pool_size": 0,
+   "fake_mode": "nearest_similar",
+   "predicted_carrier": "OLD",
+   "dgate": -0.04306739568710327,
+   "ddown": -0.039985835552215576,
+   "predicted_carrier_secondary_down": "OLD"
+  },
+  {
+   "task": "pronoun_so",
+   "parent": "L40N1814",
+   "parent_effect": -0.9131708916495828,
+   "sources": [
+    "stream_v2",
+    "stream_v3"
+   ],
+   "by_class": {
+    "female": -1.8516552167780258,
+    "male": 0.025313433478860295
+   },
+   "parent_effect_eval": -1.8516552167780258,
+   "child_layer": 56,
+   "old": "L56N1814",
+   "twin": "L56N15638",
+   "sign": -1,
+   "group": "A_prospective",
+   "old_seen_in_child_atlas": true,
+   "twin_seen_in_child_atlas": false,
+   "twin_prior_ablation": "Test I (gender_noun_pronoun), E2/L5, E3v2",
+   "eval_cls": "female",
+   "cos": {
+    "old_down": 0.7284116744995117,
+    "old_gate": 0.6334865093231201,
+    "twin_down": 0.3682665228843689,
+    "twin_gate": 0.45146968960762024
+   },
+   "stratum": "twin_seen",
+   "cos_recomputed": {
+    "old_down": 0.7284115552902222,
+    "old_gate": 0.6334865689277649,
+    "twin_down": 0.36826619505882263,
+    "twin_gate": 0.45146965980529785
+   },
+   "fakes": [
+    {
+     "child": "L56N16494",
+     "cos_gate": 0.19550828635692596,
+     "cos_down": -0.022532325237989426,
+     "gate_gap": 0.2559613585472107
+    },
+    {
+     "child": "L56N18536",
+     "cos_gate": 0.18044713139533997,
+     "cos_down": 0.08023925125598907,
+     "gate_gap": 0.2710225284099579
+    },
+    {
+     "child": "L56N20812",
+     "cos_gate": 0.10902809351682663,
+     "cos_down": 0.057032424956560135,
+     "gate_gap": 0.3424415588378906
+    }
+   ],
+   "fake_pool_size": 0,
+   "fake_mode": "nearest_similar",
+   "predicted_carrier": "OLD",
+   "dgate": -0.18201681971549988,
+   "ddown": -0.3601451516151428,
+   "predicted_carrier_secondary_down": "OLD"
+  },
+  {
+   "task": "pronoun_so",
+   "parent": "L43N4300",
+   "parent_effect": 0.3159988066729377,
+   "sources": [
+    "stream_v2",
+    "stream_v2",
+    "stream_v3"
+   ],
+   "by_class": {
+    "female": 0.6706178609062644,
+    "male": -0.0386202475603889
+   },
+   "parent_effect_eval": 0.6706178609062644,
+   "child_layer": 59,
+   "old": "L59N4300",
+   "twin": "L59N18124",
+   "sign": 1,
+   "group": "A_prospective",
+   "old_seen_in_child_atlas": true,
+   "twin_seen_in_child_atlas": false,
+   "twin_prior_ablation": null,
+   "eval_cls": "female",
+   "cos": {
+    "old_down": 0.7461802959442139,
+    "old_gate": 0.8514438271522522,
+    "twin_down": 0.29614394903182983,
+    "twin_gate": 0.4862403869628906
+   },
+   "stratum": "clean",
+   "cos_recomputed": {
+    "old_down": 0.7461802959442139,
+    "old_gate": 0.8514438271522522,
+    "twin_down": 0.29614394903182983,
+    "twin_gate": 0.4862403869628906
+   },
+   "fakes": [
+    {
+     "child": "L59N17126",
+     "cos_gate": 0.1554383486509323,
+     "cos_down": 0.031738363206386566,
+     "gate_gap": 0.3308020234107971
+    },
+    {
+     "child": "L59N17872",
+     "cos_gate": 0.10240504890680313,
+     "cos_down": -0.006621154025197029,
+     "gate_gap": 0.3838353455066681
+    },
+    {
+     "child": "L59N22512",
+     "cos_gate": 0.08408340066671371,
+     "cos_down": 0.027882695198059082,
+     "gate_gap": 0.4021569788455963
+    }
+   ],
+   "fake_pool_size": 0,
+   "fake_mode": "nearest_similar",
+   "predicted_carrier": "OLD",
+   "dgate": -0.3652034401893616,
+   "ddown": -0.45003634691238403,
+   "predicted_carrier_secondary_down": "OLD"
+  },
+  {
+   "task": "pronoun_so",
+   "parent": "L47N8413",
+   "parent_effect": 0.8035456994000603,
+   "sources": [
+    "stream_v2",
+    "stream_v2",
+    "stream_v3"
+   ],
+   "by_class": {
+    "female": 1.5377497112049776,
+    "male": 0.06934168759514303
+   },
+   "parent_effect_eval": 1.5377497112049776,
+   "child_layer": 63,
+   "old": "L63N8413",
+   "twin": "L63N22237",
+   "sign": 1,
+   "group": "A_prospective",
+   "old_seen_in_child_atlas": false,
+   "twin_seen_in_child_atlas": false,
+   "twin_prior_ablation": "Test I (gender_noun_pronoun), E3v2",
+   "eval_cls": "female",
+   "cos": {
+    "old_down": 0.7253620624542236,
+    "old_gate": 0.8852079510688782,
+    "twin_down": 0.41328927874565125,
+    "twin_gate": 0.5498359799385071
+   },
+   "stratum": "twin_seen",
+   "cos_recomputed": {
+    "old_down": 0.72536301612854,
+    "old_gate": 0.8852079510688782,
+    "twin_down": 0.4132896661758423,
+    "twin_gate": 0.5498359799385071
+   },
+   "fakes": [
+    {
+     "child": "L63N16564",
+     "cos_gate": 0.1674523651599884,
+     "cos_down": -0.1628352254629135,
+     "gate_gap": 0.3823836147785187
+    },
+    {
+     "child": "L63N20408",
+     "cos_gate": 0.14100492000579834,
+     "cos_down": -0.010645330883562565,
+     "gate_gap": 0.40883105993270874
+    },
+    {
+     "child": "L63N13929",
+     "cos_gate": 0.11907485127449036,
+     "cos_down": 0.047744303941726685,
+     "gate_gap": 0.4307611286640167
+    }
+   ],
+   "fake_pool_size": 0,
+   "fake_mode": "nearest_similar",
+   "predicted_carrier": "OLD",
+   "dgate": -0.3353719711303711,
+   "ddown": -0.3120727837085724,
+   "predicted_carrier_secondary_down": "OLD"
+  },
+  {
+   "task": "reflexive",
+   "parent": "L40N4937",
+   "parent_effect": -0.19503508595859304,
+   "sources": [
+    "stream_v2",
+    "stream_v3"
+   ],
+   "by_class": {
+    "female": -0.32196276328142953,
+    "male": -0.06810740863575655
+   },
+   "parent_effect_eval": -0.32196276328142953,
+   "child_layer": 56,
+   "old": "L56N4937",
+   "twin": "L56N18761",
+   "sign": -1,
+   "group": "A_prospective",
+   "old_seen_in_child_atlas": false,
+   "twin_seen_in_child_atlas": true,
+   "twin_prior_ablation": "atlas 32B v2/v3, decomp_pron, T5, M3",
+   "eval_cls": "female",
+   "cos": {
+    "old_down": 0.6612722277641296,
+    "old_gate": 0.7269378900527954,
+    "twin_down": 0.6305926442146301,
+    "twin_gate": 0.6691725850105286
+   },
+   "stratum": "twin_seen",
+   "cos_recomputed": {
+    "old_down": 0.6612722277641296,
+    "old_gate": 0.7269378900527954,
+    "twin_down": 0.6305926442146301,
+    "twin_gate": 0.6691725850105286
+   },
+   "fakes": [
+    {
+     "child": "L56N18334",
+     "cos_gate": 0.11540576070547104,
+     "cos_down": -0.034643176943063736,
+     "gate_gap": 0.5537668466567993
+    },
+    {
+     "child": "L56N20812",
+     "cos_gate": 0.09744863212108612,
+     "cos_down": 0.05492676794528961,
+     "gate_gap": 0.5717239379882812
+    },
+    {
+     "child": "L56N17791",
+     "cos_gate": 0.06538698077201843,
+     "cos_down": 0.017927341163158417,
+     "gate_gap": 0.6037856340408325
+    }
+   ],
+   "fake_pool_size": 0,
+   "fake_mode": "nearest_similar",
+   "predicted_carrier": "OLD",
+   "dgate": -0.057765305042266846,
+   "ddown": -0.03067958354949951,
+   "predicted_carrier_secondary_down": "OLD"
+  },
+  {
+   "task": "reflexive",
+   "parent": "L41N3998",
+   "parent_effect": -0.5130296454710119,
+   "sources": [
+    "stream_v2",
+    "stream_v3"
+   ],
+   "by_class": {
+    "female": -0.18751907348632812,
+    "male": -0.8385402174556956
+   },
+   "parent_effect_eval": -0.8385402174556956,
+   "child_layer": 57,
+   "old": "L57N3998",
+   "twin": "L57N17822",
+   "sign": -1,
+   "group": "A_prospective",
+   "old_seen_in_child_atlas": true,
+   "twin_seen_in_child_atlas": false,
+   "twin_prior_ablation": "A3 decomp_copy_reflexive (control)",
+   "eval_cls": "male",
+   "cos": {
+    "old_down": 0.7100483179092407,
+    "old_gate": 0.6969112753868103,
+    "twin_down": 0.6732569336891174,
+    "twin_gate": 0.6305179595947266
+   },
+   "stratum": "twin_seen",
+   "cos_recomputed": {
+    "old_down": 0.7100483179092407,
+    "old_gate": 0.6969112753868103,
+    "twin_down": 0.6732569336891174,
+    "twin_gate": 0.6305179595947266
+   },
+   "fakes": [
+    {
+     "child": "L57N24970",
+     "cos_gate": 0.0585230216383934,
+     "cos_down": 0.03100827895104885,
+     "gate_gap": 0.571994960308075
+    },
+    {
+     "child": "L57N17748",
+     "cos_gate": 0.05766971409320831,
+     "cos_down": 0.0016576893394812942,
+     "gate_gap": 0.5728482604026794
+    },
+    {
+     "child": "L57N21725",
+     "cos_gate": 0.052710533142089844,
+     "cos_down": -0.015640772879123688,
+     "gate_gap": 0.5778074264526367
+    }
+   ],
+   "fake_pool_size": 0,
+   "fake_mode": "nearest_similar",
+   "predicted_carrier": "OLD",
+   "dgate": -0.06639331579208374,
+   "ddown": -0.03679138422012329,
+   "predicted_carrier_secondary_down": "OLD"
+  },
+  {
+   "task": "reflexive",
+   "parent": "L46N3194",
+   "parent_effect": 0.4577844844144933,
+   "sources": [
+    "stream_v2",
+    "stream_v3"
+   ],
+   "by_class": {
+    "female": 0.3334358720218434,
+    "male": 0.5821330968071433
+   },
+   "child_layer": 62,
+   "old": "L62N3194",
+   "twin": "L62N17018",
+   "sign": 1,
+   "group": "A_prospective",
+   "old_seen_in_child_atlas": false,
+   "twin_seen_in_child_atlas": false,
+   "twin_prior_ablation": "decomp_pron, T5, M3",
+   "eval_cls": null,
+   "cos": {
+    "old_down": 0.7790036201477051,
+    "old_gate": 0.8753040432929993,
+    "twin_down": 0.36229658126831055,
+    "twin_gate": 0.42582857608795166
+   },
+   "stratum": "twin_seen",
+   "cos_recomputed": {
+    "old_down": 0.7790036201477051,
+    "old_gate": 0.8753040432929993,
+    "twin_down": 0.36229658126831055,
+    "twin_gate": 0.42582857608795166
+   },
+   "fakes": [
+    {
+     "child": "L62N15813",
+     "cos_gate": 0.18734875321388245,
+     "cos_down": -0.017304643988609314,
+     "gate_gap": 0.2384798228740692
+    },
+    {
+     "child": "L62N21788",
+     "cos_gate": 0.13412751257419586,
+     "cos_down": -0.09587880223989487,
+     "gate_gap": 0.291701078414917
+    },
+    {
+     "child": "L62N23955",
+     "cos_gate": 0.08896223455667496,
+     "cos_down": 0.044494710862636566,
+     "gate_gap": 0.3368663489818573
+    }
+   ],
+   "fake_pool_size": 0,
+   "fake_mode": "nearest_similar",
+   "predicted_carrier": "OLD",
+   "dgate": -0.4494754672050476,
+   "ddown": -0.41670703887939453,
+   "predicted_carrier_secondary_down": "OLD"
+  },
+  {
+   "task": "sva_has",
+   "parent": "L44N4140",
+   "parent_effect": -0.2811813900868098,
+   "sources": [
+    "atlasI"
+   ],
+   "by_class": {
+    "pl": -0.4889900225859422,
+    "sg": -0.03558936986056241
+   },
+   "parent_effect_eval": -0.4889900225859422,
+   "child_layer": 60,
+   "old": "L60N4140",
+   "twin": "L60N17964",
+   "sign": -1,
+   "group": "B_twin_seen_in_TestI",
+   "old_seen_in_child_atlas": false,
+   "twin_seen_in_child_atlas": false,
+   "twin_prior_ablation": "Test I secondary",
+   "eval_cls": "pl",
+   "cos": {
+    "old_down": 0.6218538284301758,
+    "old_gate": 0.8042300939559937,
+    "twin_down": 0.6187427639961243,
+    "twin_gate": 0.739392101764679
+   },
+   "stratum": "twin_seen",
+   "cos_recomputed": {
+    "old_down": 0.6218540072441101,
+    "old_gate": 0.8042299747467041,
+    "twin_down": 0.6187422871589661,
+    "twin_gate": 0.7393923401832581
+   },
+   "fakes": [
+    {
+     "child": "L60N24917",
+     "cos_gate": 0.20260150730609894,
+     "cos_down": 0.006197706796228886,
+     "gate_gap": 0.5367908477783203
+    },
+    {
+     "child": "L60N25725",
+     "cos_gate": 0.18510447442531586,
+     "cos_down": -0.0710969790816307,
+     "gate_gap": 0.554287850856781
+    },
+    {
+     "child": "L60N21227",
+     "cos_gate": 0.178874209523201,
+     "cos_down": 0.010306145064532757,
+     "gate_gap": 0.5605181455612183
+    }
+   ],
+   "fake_pool_size": 0,
+   "fake_mode": "nearest_similar",
+   "predicted_carrier": "OLD",
+   "dgate": -0.0648379921913147,
+   "ddown": -0.0031110644340515137,
+   "predicted_carrier_secondary_down": "OLD"
+  },
+  {
+   "task": "sva_has",
+   "parent": "L46N4580",
+   "parent_effect": -0.16151236494382223,
+   "sources": [
+    "atlasI"
+   ],
+   "by_class": {
+    "pl": -0.2701429220346304,
+    "sg": -0.033130797472867096
+   },
+   "parent_effect_eval": -0.2701429220346304,
+   "child_layer": 62,
+   "old": "L62N4580",
+   "twin": "L62N18404",
+   "sign": -1,
+   "group": "B_twin_seen_in_TestI",
+   "old_seen_in_child_atlas": true,
+   "twin_seen_in_child_atlas": false,
+   "twin_prior_ablation": "Test I secondary",
+   "eval_cls": "pl",
+   "cos": {
+    "old_down": 0.4698554575443268,
+    "old_gate": 0.7498224973678589,
+    "twin_down": 0.31839558482170105,
+    "twin_gate": 0.5789300203323364
+   },
+   "stratum": "twin_seen",
+   "cos_recomputed": {
+    "old_down": 0.4698551893234253,
+    "old_gate": 0.7498224973678589,
+    "twin_down": 0.3183954954147339,
+    "twin_gate": 0.5789300203323364
+   },
+   "fakes": [
+    {
+     "child": "L62N14367",
+     "cos_gate": 0.2203214168548584,
+     "cos_down": 0.2645832896232605,
+     "gate_gap": 0.358608603477478
+    },
+    {
+     "child": "L62N22242",
+     "cos_gate": 0.1898808628320694,
+     "cos_down": -0.0017469841986894608,
+     "gate_gap": 0.3890491724014282
+    },
+    {
+     "child": "L62N20412",
+     "cos_gate": 0.1828184872865677,
+     "cos_down": -0.00897142756730318,
+     "gate_gap": 0.39611154794692993
+    }
+   ],
+   "fake_pool_size": 0,
+   "fake_mode": "nearest_similar",
+   "predicted_carrier": "OLD",
+   "dgate": -0.17089247703552246,
+   "ddown": -0.15145987272262573,
+   "predicted_carrier_secondary_down": "OLD"
+  },
+  {
+   "task": "sva_has",
+   "parent": "L47N6806",
+   "parent_effect": 0.3019435952107112,
+   "sources": [
+    "atlasI"
+   ],
+   "by_class": {
+    "pl": 0.19182522480304426,
+    "sg": 0.43208348751068115
+   },
+   "parent_effect_eval": 0.43208348751068115,
+   "child_layer": 63,
+   "old": "L63N6806",
+   "twin": "L63N20630",
+   "sign": 1,
+   "group": "B_twin_seen_in_TestI",
+   "old_seen_in_child_atlas": true,
+   "twin_seen_in_child_atlas": false,
+   "twin_prior_ablation": "Test I secondary",
+   "eval_cls": "sg",
+   "cos": {
+    "old_down": 0.7349190711975098,
+    "old_gate": 0.810033917427063,
+    "twin_down": 0.3774718642234802,
+    "twin_gate": 0.43964704871177673
+   },
+   "stratum": "twin_seen",
+   "cos_recomputed": {
+    "old_down": 0.7349196076393127,
+    "old_gate": 0.8100340366363525,
+    "twin_down": 0.3774723410606384,
+    "twin_gate": 0.4396471083164215
+   },
+   "fakes": [
+    {
+     "child": "L63N25461",
+     "cos_gate": 0.1737690418958664,
+     "cos_down": 0.03561652824282646,
+     "gate_gap": 0.2658780813217163
+    },
+    {
+     "child": "L63N25475",
+     "cos_gate": 0.13858306407928467,
+     "cos_down": 0.024494558572769165,
+     "gate_gap": 0.30106404423713684
+    },
+    {
+     "child": "L63N18009",
+     "cos_gate": 0.12950986623764038,
+     "cos_down": -0.026646213605999947,
+     "gate_gap": 0.31013724207878113
+    }
+   ],
+   "fake_pool_size": 0,
+   "fake_mode": "nearest_similar",
+   "predicted_carrier": "OLD",
+   "dgate": -0.37038686871528625,
+   "ddown": -0.35744720697402954,
+   "predicted_carrier_secondary_down": "OLD"
+  },
+  {
+   "task": "sva_was",
+   "parent": "L39N4757",
+   "parent_effect": -0.17725318670272827,
+   "sources": [
+    "stream_v3"
+   ],
+   "by_class": {
+    "pl": -0.04111696141106742,
+    "sg": -0.36784390211105344
+   },
+   "parent_effect_eval": -0.36784390211105344,
+   "child_layer": 55,
+   "old": "L55N4757",
+   "twin": "L55N18581",
+   "sign": -1,
+   "group": "A_prospective",
+   "old_seen_in_child_atlas": false,
+   "twin_seen_in_child_atlas": false,
+   "twin_prior_ablation": null,
+   "eval_cls": "sg",
+   "cos": {
+    "old_down": 0.7155137658119202,
+    "old_gate": 0.7079745531082153,
+    "twin_down": 0.5086276531219482,
+    "twin_gate": 0.5130952596664429
+   },
+   "stratum": "clean",
+   "cos_recomputed": {
+    "old_down": 0.7155137658119202,
+    "old_gate": 0.7079745531082153,
+    "twin_down": 0.5086276531219482,
+    "twin_gate": 0.5130952596664429
+   },
+   "fakes": [
+    {
+     "child": "L55N18656",
+     "cos_gate": 0.13908061385154724,
+     "cos_down": 0.004899510182440281,
+     "gate_gap": 0.37401464581489563
+    },
+    {
+     "child": "L55N14095",
+     "cos_gate": 0.07853715121746063,
+     "cos_down": 0.08522983640432358,
+     "gate_gap": 0.43455809354782104
+    },
+    {
+     "child": "L55N22128",
+     "cos_gate": 0.07483673095703125,
+     "cos_down": 0.007472375873476267,
+     "gate_gap": 0.4382585287094116
+    }
+   ],
+   "fake_pool_size": 0,
+   "fake_mode": "nearest_similar",
+   "predicted_carrier": "OLD",
+   "dgate": -0.19487929344177246,
+   "ddown": -0.20688611268997192,
+   "predicted_carrier_secondary_down": "OLD"
+  },
+  {
+   "task": "sva_was",
+   "parent": "L44N11620",
+   "parent_effect": 0.1383351186911265,
+   "sources": [
+    "stream_v2"
+   ],
+   "by_class": {
+    "sg": 0.4826112190882365,
+    "pl": -0.2059409817059835
+   },
+   "parent_effect_eval": 0.4826112190882365,
+   "child_layer": 60,
+   "old": "L60N11620",
+   "twin": "L60N25444",
+   "sign": 1,
+   "group": "A_prospective",
+   "old_seen_in_child_atlas": false,
+   "twin_seen_in_child_atlas": false,
+   "twin_prior_ablation": "atlas 32B v2",
+   "eval_cls": "sg",
+   "cos": {
+    "old_down": 0.77873694896698,
+    "old_gate": 0.7612754106521606,
+    "twin_down": 0.5295429825782776,
+    "twin_gate": 0.4245288074016571
+   },
+   "stratum": "twin_seen",
+   "cos_recomputed": {
+    "old_down": 0.77873694896698,
+    "old_gate": 0.7612754106521606,
+    "twin_down": 0.5295429825782776,
+    "twin_gate": 0.4245288074016571
+   },
+   "fakes": [
+    {
+     "child": "L60N25725",
+     "cos_gate": 0.21432700753211975,
+     "cos_down": -0.07690950483083725,
+     "gate_gap": 0.21020179986953735
+    },
+    {
+     "child": "L60N21227",
+     "cos_gate": 0.15867045521736145,
+     "cos_down": 0.010534579865634441,
+     "gate_gap": 0.26585835218429565
+    },
+    {
+     "child": "L60N19991",
+     "cos_gate": 0.12427981197834015,
+     "cos_down": -0.010724018327891827,
+     "gate_gap": 0.30024898052215576
+    }
+   ],
+   "fake_pool_size": 0,
+   "fake_mode": "nearest_similar",
+   "predicted_carrier": "OLD",
+   "dgate": -0.33674660325050354,
+   "ddown": -0.2491939663887024,
+   "predicted_carrier_secondary_down": "OLD"
+  },
+  {
+   "task": "sva_was",
+   "parent": "L45N2115",
+   "parent_effect": -0.5508191014329592,
+   "sources": [
+    "stream_v2",
+    "stream_v3"
+   ],
+   "by_class": {
+    "pl": -0.89549919962883,
+    "sg": -0.06826696395874024
+   },
+   "parent_effect_eval": -0.89549919962883,
+   "child_layer": 61,
+   "old": "L61N2115",
+   "twin": "L61N15939",
+   "sign": -1,
+   "group": "A_prospective",
+   "old_seen_in_child_atlas": true,
+   "twin_seen_in_child_atlas": false,
+   "twin_prior_ablation": null,
+   "eval_cls": "pl",
+   "cos": {
+    "old_down": 0.6810212731361389,
+    "old_gate": 0.6399523615837097,
+    "twin_down": 0.5455741286277771,
+    "twin_gate": 0.5205255150794983
+   },
+   "stratum": "clean",
+   "cos_recomputed": {
+    "old_down": 0.6810212731361389,
+    "old_gate": 0.6399523615837097,
+    "twin_down": 0.5455741286277771,
+    "twin_gate": 0.5205255150794983
+   },
+   "fakes": [
+    {
+     "child": "L61N22854",
+     "cos_gate": 0.2152782827615738,
+     "cos_down": 0.07894959300756454,
+     "gate_gap": 0.3052472472190857
+    },
+    {
+     "child": "L61N15930",
+     "cos_gate": 0.18137113749980927,
+     "cos_down": -0.009246381931006908,
+     "gate_gap": 0.33915436267852783
+    },
+    {
+     "child": "L61N17990",
+     "cos_gate": 0.17112749814987183,
+     "cos_down": -0.033051662147045135,
+     "gate_gap": 0.34939801692962646
+    }
+   ],
+   "fake_pool_size": 0,
+   "fake_mode": "nearest_similar",
+   "predicted_carrier": "OLD",
+   "dgate": -0.11942684650421143,
+   "ddown": -0.13544714450836182,
+   "predicted_carrier_secondary_down": "OLD"
+  },
+  {
+   "task": "sva_was",
+   "parent": "L47N2456",
+   "parent_effect": 0.4046856015920639,
+   "sources": [
+    "stream_v2",
+    "stream_v3"
+   ],
+   "by_class": {
+    "pl": 0.6737716283117022,
+    "sg": 0.02796516418457031
+   },
+   "parent_effect_eval": 0.6737716283117022,
+   "child_layer": 63,
+   "old": "L63N2456",
+   "twin": "L63N16280",
+   "sign": 1,
+   "group": "A_prospective",
+   "old_seen_in_child_atlas": true,
+   "twin_seen_in_child_atlas": false,
+   "twin_prior_ablation": null,
+   "eval_cls": "pl",
+   "cos": {
+    "old_down": 0.7040819525718689,
+    "old_gate": 0.8773487210273743,
+    "twin_down": 0.3084048628807068,
+    "twin_gate": 0.594475269317627
+   },
+   "stratum": "clean",
+   "cos_recomputed": {
+    "old_down": 0.7040819525718689,
+    "old_gate": 0.8773487210273743,
+    "twin_down": 0.3084048628807068,
+    "twin_gate": 0.594475269317627
+   },
+   "fakes": [
+    {
+     "child": "L63N23565",
+     "cos_gate": 0.3508543074131012,
+     "cos_down": 0.031685613095760345,
+     "gate_gap": 0.24362096190452576
+    },
+    {
+     "child": "L63N25687",
+     "cos_gate": 0.20764721930027008,
+     "cos_down": 0.1523183286190033,
+     "gate_gap": 0.38682806491851807
+    },
+    {
+     "child": "L63N22132",
+     "cos_gate": 0.13598975539207458,
+     "cos_down": -0.05001941695809364,
+     "gate_gap": 0.45848551392555237
+    }
+   ],
+   "fake_pool_size": 0,
+   "fake_mode": "nearest_similar",
+   "predicted_carrier": "OLD",
+   "dgate": -0.2828734517097473,
+   "ddown": -0.3956770896911621,
+   "predicted_carrier_secondary_down": "OLD"
+  },
+  {
+   "task": "sva_was",
+   "parent": "L47N6875",
+   "parent_effect": 0.15363149344921112,
+   "sources": [
+    "stream_v3"
+   ],
+   "by_class": {
+    "pl": -0.09230899810791016,
+    "sg": 0.4979481816291809
+   },
+   "parent_effect_eval": 0.4979481816291809,
+   "child_layer": 63,
+   "old": "L63N6875",
+   "twin": "L63N20699",
+   "sign": 1,
+   "group": "A_prospective",
+   "old_seen_in_child_atlas": true,
+   "twin_seen_in_child_atlas": false,
+   "twin_prior_ablation": null,
+   "eval_cls": "sg",
+   "cos": {
+    "old_down": 0.7925137877464294,
+    "old_gate": 0.8629919290542603,
+    "twin_down": 0.27871644496917725,
+    "twin_gate": 0.2871933579444885
+   },
+   "stratum": "clean",
+   "cos_recomputed": {
+    "old_down": 0.7925137877464294,
+    "old_gate": 0.8629919290542603,
+    "twin_down": 0.27871644496917725,
+    "twin_gate": 0.2871933579444885
+   },
+   "fakes": [
+    {
+     "child": "L63N23631",
+     "cos_gate": 0.21936726570129395,
+     "cos_down": -0.04047105833888054,
+     "gate_gap": 0.06782609224319458
+    },
+    {
+     "child": "L63N22571",
+     "cos_gate": 0.2021910548210144,
+     "cos_down": 0.3942725658416748,
+     "gate_gap": 0.08500230312347412
+    },
+    {
+     "child": "L63N15563",
+     "cos_gate": 0.1976662278175354,
+     "cos_down": -0.041701093316078186,
+     "gate_gap": 0.08952713012695312
+    }
+   ],
+   "fake_pool_size": 0,
+   "fake_mode": "nearest_similar",
+   "predicted_carrier": "OLD",
+   "dgate": -0.5757985711097717,
+   "ddown": -0.5137973427772522,
+   "predicted_carrier_secondary_down": "OLD"
+  },
+  {
+   "task": "tense",
+   "parent": "L47N557",
+   "parent_effect": -0.3369697630405426,
+   "sources": [
+    "atlasI"
+   ],
+   "by_class": {
+    "past": -0.010066157893130654,
+    "present": -0.5511479871026401
+   },
+   "parent_effect_eval": -0.5511479871026401,
+   "child_layer": 63,
+   "old": "L63N557",
+   "twin": "L63N14381",
+   "sign": -1,
+   "group": "B_twin_seen_in_TestI",
+   "old_seen_in_child_atlas": false,
+   "twin_seen_in_child_atlas": true,
+   "twin_prior_ablation": "Test I secondary",
+   "eval_cls": "present",
+   "cos": {
+    "old_down": 0.21262921392917633,
+    "old_gate": 0.4835461974143982,
+    "twin_down": 0.3009135127067566,
+    "twin_gate": 0.5201095938682556
+   },
+   "stratum": "twin_seen",
+   "cos_recomputed": {
+    "old_down": 0.21262921392917633,
+    "old_gate": 0.48354628682136536,
+    "twin_down": 0.3009134531021118,
+    "twin_gate": 0.5201095938682556
+   },
+   "fakes": [
+    {
+     "child": "L63N19789",
+     "cos_gate": 0.21618114411830902,
+     "cos_down": 0.0017217692220583558,
+     "gate_gap": 0.3039284348487854
+    },
+    {
+     "child": "L63N15699",
+     "cos_gate": 0.15314416587352753,
+     "cos_down": 0.05582151934504509,
+     "gate_gap": 0.3669654130935669
+    },
+    {
+     "child": "L63N20068",
+     "cos_gate": 0.12016541510820389,
+     "cos_down": 0.014083021320402622,
+     "gate_gap": 0.3999441862106323
+    }
+   ],
+   "fake_pool_size": 0,
+   "fake_mode": "nearest_similar",
+   "predicted_carrier": "TWIN",
+   "dgate": 0.03656339645385742,
+   "ddown": 0.08828429877758026,
+   "predicted_carrier_secondary_down": "TWIN"
+  },
+  {
+   "task": "tense",
+   "parent": "L47N9438",
+   "parent_effect": -0.22288535038630167,
+   "sources": [
+    "atlasI"
+   ],
+   "by_class": {
+    "past": -0.5430862527144583,
+    "present": -0.013098552309233567
+   },
+   "parent_effect_eval": -0.5430862527144583,
+   "child_layer": 63,
+   "old": "L63N9438",
+   "twin": "L63N23262",
+   "sign": -1,
+   "group": "B_twin_seen_in_TestI",
+   "old_seen_in_child_atlas": false,
+   "twin_seen_in_child_atlas": false,
+   "twin_prior_ablation": "Test I secondary",
+   "eval_cls": "past",
+   "cos": {
+    "old_down": 0.4597609043121338,
+    "old_gate": 0.6087172627449036,
+    "twin_down": 0.4533829987049103,
+    "twin_gate": 0.4848812222480774
+   },
+   "stratum": "twin_seen",
+   "cos_recomputed": {
+    "old_down": 0.45976173877716064,
+    "old_gate": 0.6087172627449036,
+    "twin_down": 0.45338234305381775,
+    "twin_gate": 0.48488113284111023
+   },
+   "fakes": [
+    {
+     "child": "L63N20402",
+     "cos_gate": 0.17317228019237518,
+     "cos_down": 0.01054171472787857,
+     "gate_gap": 0.31170886754989624
+    },
+    {
+     "child": "L63N14411",
+     "cos_gate": 0.16419364511966705,
+     "cos_down": -0.09190645813941956,
+     "gate_gap": 0.320687472820282
+    },
+    {
+     "child": "L63N20939",
+     "cos_gate": 0.13243277370929718,
+     "cos_down": 0.010507142171263695,
+     "gate_gap": 0.35244834423065186
+    }
+   ],
+   "fake_pool_size": 0,
+   "fake_mode": "nearest_similar",
+   "predicted_carrier": "OLD",
+   "dgate": -0.12383604049682617,
+   "ddown": -0.006377905607223511,
+   "predicted_carrier_secondary_down": "OLD"
+  },
+  {
+   "task": "yesno",
+   "parent": "L43N10074",
+   "parent_effect": -0.8380238190293312,
+   "sources": [
+    "stream_v2",
+    "stream_v3"
+   ],
+   "by_class": {
+    "no": -1.4622703334864449,
+    "yes": 0.6780034303665161
+   },
+   "parent_effect_eval": -1.4622703334864449,
+   "child_layer": 59,
+   "old": "L59N10074",
+   "twin": "L59N23898",
+   "sign": -1,
+   "group": "A_prospective",
+   "old_seen_in_child_atlas": true,
+   "twin_seen_in_child_atlas": true,
+   "twin_prior_ablation": "atlas 32B v2/v3, A3 (control)",
+   "eval_cls": "no",
+   "cos": {
+    "old_down": 0.6098174452781677,
+    "old_gate": 0.6801714301109314,
+    "twin_down": 0.6817135810852051,
+    "twin_gate": 0.7273741364479065
+   },
+   "stratum": "twin_seen",
+   "cos_recomputed": {
+    "old_down": 0.6098174452781677,
+    "old_gate": 0.6801714301109314,
+    "twin_down": 0.6817135810852051,
+    "twin_gate": 0.7273741364479065
+   },
+   "fakes": [
+    {
+     "child": "L59N15529",
+     "cos_gate": 0.08924886584281921,
+     "cos_down": -0.039100054651498795,
+     "gate_gap": 0.6381253004074097
+    },
+    {
+     "child": "L59N24574",
+     "cos_gate": 0.08209110796451569,
+     "cos_down": -0.019625162705779076,
+     "gate_gap": 0.645283043384552
+    },
+    {
+     "child": "L59N20060",
+     "cos_gate": 0.07285572588443756,
+     "cos_down": 0.002327398397028446,
+     "gate_gap": 0.6545184254646301
+    }
+   ],
+   "fake_pool_size": 0,
+   "fake_mode": "nearest_similar",
+   "predicted_carrier": "TWIN",
+   "dgate": 0.0472027063369751,
+   "ddown": 0.07189613580703735,
+   "predicted_carrier_secondary_down": "TWIN"
+  },
+  {
+   "task": "yesno",
+   "parent": "L43N7386",
+   "parent_effect": 0.4691324383020401,
+   "sources": [
+    "stream_v2"
+   ],
+   "by_class": {
+    "no": 0.6357610341041319,
+    "yes": 0.16528029301587274
+   },
+   "parent_effect_eval": 0.6357610341041319,
+   "child_layer": 59,
+   "old": "L59N7386",
+   "twin": "L59N21210",
+   "sign": 1,
+   "group": "A_prospective",
+   "old_seen_in_child_atlas": false,
+   "twin_seen_in_child_atlas": false,
+   "twin_prior_ablation": null,
+   "eval_cls": "no",
+   "cos": {
+    "old_down": 0.7277395129203796,
+    "old_gate": 0.7389088273048401,
+    "twin_down": 0.48714518547058105,
+    "twin_gate": 0.4410974979400635
+   },
+   "stratum": "clean",
+   "cos_recomputed": {
+    "old_down": 0.7277395129203796,
+    "old_gate": 0.7389088273048401,
+    "twin_down": 0.48714518547058105,
+    "twin_gate": 0.4410974979400635
+   },
+   "fakes": [
+    {
+     "child": "L59N24574",
+     "cos_gate": 0.15663717687129974,
+     "cos_down": -0.0835481509566307,
+     "gate_gap": 0.28446030616760254
+    },
+    {
+     "child": "L59N27468",
+     "cos_gate": 0.15284523367881775,
+     "cos_down": 0.015131146647036076,
+     "gate_gap": 0.2882522642612457
+    },
+    {
+     "child": "L59N20060",
+     "cos_gate": 0.11334235221147537,
+     "cos_down": -0.05435272678732872,
+     "gate_gap": 0.3277551531791687
+    }
+   ],
+   "fake_pool_size": 0,
+   "fake_mode": "nearest_similar",
+   "predicted_carrier": "OLD",
+   "dgate": -0.2978113293647766,
+   "ddown": -0.24059432744979858,
+   "predicted_carrier_secondary_down": "OLD"
+  },
+  {
+   "task": "yesno",
+   "parent": "L45N2127",
+   "parent_effect": -0.5567145248254141,
+   "sources": [
+    "stream_v3"
+   ],
+   "by_class": {
+    "no": -0.029509418150957895,
+    "yes": -1.8370697838919503
+   },
+   "parent_effect_eval": -1.8370697838919503,
+   "child_layer": 61,
+   "old": "L61N2127",
+   "twin": "L61N15951",
+   "sign": -1,
+   "group": "A_prospective",
+   "old_seen_in_child_atlas": false,
+   "twin_seen_in_child_atlas": false,
+   "twin_prior_ablation": "A3 decomp_copy_yesno (control)",
+   "eval_cls": "yes",
+   "cos": {
+    "old_down": 0.5693053007125854,
+    "old_gate": 0.7126034498214722,
+    "twin_down": 0.5284161567687988,
+    "twin_gate": 0.5773917436599731
+   },
+   "stratum": "twin_seen",
+   "cos_recomputed": {
+    "old_down": 0.5693053007125854,
+    "old_gate": 0.7126034498214722,
+    "twin_down": 0.5284161567687988,
+    "twin_gate": 0.5773917436599731
+   },
+   "fakes": [
+    {
+     "child": "L61N24416",
+     "cos_gate": 0.1820826232433319,
+     "cos_down": -0.05475901439785957,
+     "gate_gap": 0.39530912041664124
+    },
+    {
+     "child": "L61N24251",
+     "cos_gate": 0.1814156025648117,
+     "cos_down": -0.018345380201935768,
+     "gate_gap": 0.39597612619400024
+    },
+    {
+     "child": "L61N19979",
+     "cos_gate": 0.1186591163277626,
+     "cos_down": -0.04216999188065529,
+     "gate_gap": 0.45873263478279114
+    }
+   ],
+   "fake_pool_size": 0,
+   "fake_mode": "nearest_similar",
+   "predicted_carrier": "OLD",
+   "dgate": -0.13521170616149902,
+   "ddown": -0.04088914394378662,
+   "predicted_carrier_secondary_down": "OLD"
+  },
+  {
+   "task": "yesno",
+   "parent": "L46N8225",
+   "parent_effect": -1.7855798453092575,
+   "sources": [
+    "stream_v2",
+    "stream_v3"
+   ],
+   "by_class": {
+    "no": -2.27275147858788,
+    "yes": -0.6024487359183175
+   },
+   "parent_effect_eval": -2.27275147858788,
+   "child_layer": 62,
+   "old": "L62N8225",
+   "twin": "L62N22049",
+   "sign": -1,
+   "group": "A_prospective",
+   "old_seen_in_child_atlas": true,
+   "twin_seen_in_child_atlas": false,
+   "twin_prior_ablation": null,
+   "eval_cls": "no",
+   "cos": {
+    "old_down": 0.7330073714256287,
+    "old_gate": 0.8373793959617615,
+    "twin_down": 0.2832757830619812,
+    "twin_gate": 0.41718989610671997
+   },
+   "stratum": "clean",
+   "cos_recomputed": {
+    "old_down": 0.7330073714256287,
+    "old_gate": 0.8373793959617615,
+    "twin_down": 0.2832757830619812,
+    "twin_gate": 0.41718989610671997
+   },
+   "fakes": [
+    {
+     "child": "L62N14369",
+     "cos_gate": 0.17081280052661896,
+     "cos_down": -0.025928320363163948,
+     "gate_gap": 0.246377095580101
+    },
+    {
+     "child": "L62N27397",
+     "cos_gate": 0.09960057586431503,
+     "cos_down": 0.008965549059212208,
+     "gate_gap": 0.31758931279182434
+    },
+    {
+     "child": "L62N14546",
+     "cos_gate": 0.07025323063135147,
+     "cos_down": -0.03204578906297684,
+     "gate_gap": 0.3469366729259491
+    }
+   ],
+   "fake_pool_size": 0,
+   "fake_mode": "nearest_similar",
+   "predicted_carrier": "OLD",
+   "dgate": -0.4201894998550415,
+   "ddown": -0.44973158836364746,
+   "predicted_carrier_secondary_down": "OLD"
+  }
+ ]
+}

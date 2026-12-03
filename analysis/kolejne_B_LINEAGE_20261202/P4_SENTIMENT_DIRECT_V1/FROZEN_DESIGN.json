@@ -1,0 +1,10 @@
+{
+  "scope": "design only: prospective Yi recovery and retrieval, fixed FIT-selected source identifiers, PRED and TEST input panels, control construction and decision rules",
+  "date": "2026-12-02",
+  "tag": "freeze/p4-sentiment-direct-controls/20261202",
+  "commit": "81adfd2d40dcf568c625fe9f9ce3d8a4a74829ce",
+  "documents": ["PROTOKOL.md", "PROTOKOL_KONTROLI_LINEAGE_V1.md", "parent_screen/selection.json", "parent_pred.json", "child_test.json"],
+  "precedence": "PROTOKOL_KONTROLI_LINEAGE_V1.md specifies the strengthened joint restitution verdict and controls; the original address retrieval test is preserved.",
+  "prospective_model_results": "pending",
+  "execution_gate": "parent-only implementation and synthetic controls review, FIT matching of donor coordinates and signs, measured representative cost/coverage and separate executable freeze before canonical TEST"
+}

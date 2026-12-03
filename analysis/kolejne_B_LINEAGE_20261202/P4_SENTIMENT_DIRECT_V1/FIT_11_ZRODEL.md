@@ -1,0 +1,10 @@
+﻿# P4 — dopasowanie pozostałych 11 źródeł na FIT rodzica
+
+Wyłącznie 10 ujemnych bloków Yi-6B z zatwierdzonego odczytu. Pierwsze źródło L24N2454 pozostaje zapisanym, osobno zrecenzowanym wynikiem. Kolejność pozostałych adresów pochodzi z zamrożonego rankingu. Tryb check weryfikuje źródłowe pliki Git i wypisuje plan, bez odczytu wag i bez modelu. Pełne dopasowanie piątek i dawców na 11 źródłach jest przygotowaniem FIT. Sprawdzenie skuteczności w dziecku pozostaje osobnym etapem.
+
+1. W katalogu niniejszego pliku: python strong_fit_remaining.py check.
+2. Przy wolnym slocie i niezależnym dopuszczeniu kodu: python strong_fit_remaining.py pilot. Na L24N1951, L25N9102 i L26N5998 sprawdza się koszt każdej głębokości, parytet z przesiewem rodzica oraz wykonalność dopasowania wszystkich 25 dawców dla danej piątki. Pilot zapisuje się po każdej warstwie. Pozostałe źródła mają łącznie 8 jednostek; najwolniejszy czas pilota × 8 jest estymatą dalszego czasu. Limit tego przesiewu to 1 h, próg narzędzia 90 min. Nie wyprowadzać z niego czasu prospektywnych paneli ani 21 ramion.
+3. Po sprawdzeniu 3 wyników i odrębnej niezależnej akceptacji wyniku pilota, przy prawidłowej bramce czasu i wolnym slocie: python strong_fit_remaining.py full. Te trzy źródła są wczytywane ze zweryfikowanych zapisów. Tryb full zatrzyma się przy nieaktualnych czasach, sumach kontrolnych, brakach pilota lub STOP_MATCH w pilocie. Późniejsze niedopasowanie zapisuje się jako STOP_MATCH; pozostałe niezależne panele FIT można scharakteryzować, ale wynik porównania zamrożonego na 12 źródeł pozostaje zablokowany bez kompletu.
+4. Plik strong_fit_remaining/STOP zatrzymuje przed kolejną jednostką. Nie modyfikować rekordów pilota; po uszkodzeniu lub zmianie klucza zachować zapisy i wyjaśnić przyczynę przed wznowieniem. Ograniczenia przy pracy są dziedziczone z p4.guard (rezerwa RAM 1 GiB i dysku 4 GiB). Weryfikacja całej kampanii obejmuje wyniki każdego źródła oraz pełne wartości surowe, zwłaszcza skalę bezpośredniego zapisu faktycznych dawców.
+
+Tryb full ma wewnętrzną bramkę techniczną. Decyzję recenzenta wyniku i współdzielony slot sprawdza osoba prowadząca kolejkę przed uruchomieniem.

@@ -1,0 +1,68 @@
+11-18 10:51:56 model Qwen2.5-14B pairs 19 tasks ['attractor', 'emotion', 'gender_noun_pronoun', 'reflexive', 'sva_has', 'sva_was', 'yesno'] rows 393 variants 19 
+11-18 10:51:56 waiting for >=8 GiB free RAM
+11-18 10:52:56 waiting for >=8 GiB free RAM
+11-18 10:53:56 waiting for >=8 GiB free RAM
+11-18 10:54:56 waiting for >=8 GiB free RAM
+11-18 10:55:56 waiting for >=8 GiB free RAM
+11-18 10:56:56 waiting for >=8 GiB free RAM
+11-18 10:57:56 waiting for >=8 GiB free RAM
+11-18 10:58:56 waiting for >=8 GiB free RAM
+11-18 10:59:56 waiting for >=8 GiB free RAM
+11-18 11:00:56 waiting for >=8 GiB free RAM
+11-18 11:01:56 waiting for >=8 GiB free RAM
+11-18 11:02:56 waiting for >=8 GiB free RAM
+11-18 11:03:56 waiting for >=8 GiB free RAM
+11-18 11:04:56 waiting for >=8 GiB free RAM
+11-18 11:05:56 waiting for >=8 GiB free RAM
+11-18 11:06:56 waiting for >=8 GiB free RAM
+11-18 11:08:07 model loaded; L0 38 groups 19 start layer 0
+11-18 11:08:26 layer 0 21s
+11-18 11:08:45 layer 1 39s
+11-18 11:09:02 layer 2 56s
+11-18 11:09:19 layer 3 73s
+11-18 11:09:35 layer 4 89s
+11-18 11:09:51 layer 5 105s
+11-18 11:10:07 layer 6 121s
+11-18 11:10:23 layer 7 137s
+11-18 11:10:40 layer 8 155s
+11-18 11:10:56 layer 9 170s
+11-18 11:11:13 layer 10 188s
+11-18 11:11:30 layer 11 204s
+11-18 11:11:46 layer 12 221s
+11-18 11:12:05 layer 13 240s
+11-18 11:12:21 layer 14 255s
+11-18 11:12:39 layer 15 273s
+11-18 11:12:56 layer 16 291s
+11-18 11:13:20 layer 17 314s
+11-18 11:13:41 layer 18 335s
+11-18 11:13:59 layer 19 354s
+11-18 11:14:19 layer 20 374s
+11-18 11:14:39 layer 21 393s
+11-18 11:14:56 layer 22 411s
+11-18 11:15:15 layer 23 429s
+11-18 11:15:32 layer 24 446s
+11-18 11:15:49 layer 25 464s
+11-18 11:16:10 layer 26 485s
+11-18 11:16:31 layer 27 506s
+11-18 11:16:52 layer 28 526s
+11-18 11:17:13 layer 29 548s
+11-18 11:17:36 layer 30 571s
+11-18 11:18:02 layer 31 597s
+11-18 11:18:27 layer 32 621s
+11-18 11:18:50 layer 33 645s
+11-18 11:19:20 layer 34 675s
+11-18 11:19:59 layer 35 714s
+11-18 11:20:27 layer 36 741s
+11-18 11:20:51 layer 37 766s
+11-18 11:22:12 layer 38 846s
+11-18 11:23:18 layer 39 913s
+11-18 11:24:28 layer 40 983s
+11-18 11:25:39 layer 41 1053s
+11-18 11:27:14 layer 42 1148s
+11-18 11:29:10 layer 43 1264s
+11-18 11:30:39 layer 44 1353s
+11-18 11:31:48 layer 45 1423s
+11-18 11:33:02 layer 46 1497s
+11-18 11:34:12 layer 47 1567s
+11-18 11:34:53 checkpoint kept until result verified: partial_Qwen2.5-14B.ckpt
+11-18 11:34:53 DONE Qwen2.5-14B 26 variants 1607s

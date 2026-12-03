@@ -1,0 +1,5 @@
+﻿02.12.2026. GO dla pozostałych 99 jednostek FIT rodzica w screen_parent.py full, z zachowaniem blokady wspólnego slotu i bramek zasobów.
+
+Niezależnie przeliczyłem 30 skończonych różnic z trzech plików po 10 tych samych ujemnych bloków FIT. Średnie zmiany marginesu i liczby dodatnich różnic: L24N352 +0,0001763821 (6/10), L25N436 +0,0006845951 (10/10), L26N107 +0,0005900621 (10/10). Wszystkie adresy są pierwszymi dopuszczonymi w swoich warstwach. Przeliczone SHA-256 trzech jednostek oraz dodatkowej bazy zgadzają się z pilot_inputs.json. Klucze jednostek i bramki są zgodne z identity.json.
+
+W najwolniejszej jednostce zmierzono 17,8844 s. Pozostaje 102 − 3 = 99 adresów. ETA 29,51 min przy zachowanym cache bazy (pierwotna budowa 336,9 s). Próg 1,5 × 1 h = 90 min. Maksymalny peak procesu 1,3892 GiB; najmniej wolnej pamięci przy zapisie jednostki 3,7747 GiB. Błąd względny samokontroli strumieniowej najwyżej 3,63 × 10⁻⁷. Próba dotyczy trzech jednostek, więc 29,51 min pozostaje szacunkiem. Wynik kwalifikuje przesiew na rodzicu, bez wnioskowania o dopasowaniu źródeł u dziecka. Recenzja bez dodatkowych forwardów.

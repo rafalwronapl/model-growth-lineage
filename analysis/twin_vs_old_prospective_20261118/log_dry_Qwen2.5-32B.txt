@@ -1,0 +1,3 @@
+11-18 07:20:35 model Qwen2.5-32B pairs 19 tasks ['attractor', 'emotion', 'gender_noun_pronoun', 'reflexive', 'sva_has', 'sva_was', 'yesno'] rows 393 variants 108 dry_source_candidates
+11-18 07:20:35 L0 54 labels ['attractor|both|L60N12747+L60N26571', 'attractor|both|L63N6875+L63N20699', 'attractor|fake|L60N14831', 'attractor|fake|L60N15831', 'attractor|fake|L60N16831', 'attractor|fake|L63N14831', 'attractor|fake|L63N15831', 'attractor|fake|L63N16831', 'attractor|old|L60N12747', 'attractor|old|L63N6875', 'attractor|twin|L60N26571', 'attractor|twin|L63N20699'] ...
+11-18 07:20:35 DRY done

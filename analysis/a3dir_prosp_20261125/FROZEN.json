@@ -1,0 +1,9 @@
+{
+ "frozen": "2026-11-25 20:31",
+ "review": "REVIEW_OPUS.md (zatwierdzam po poprawkach drobnych; R1-R3,R5,R6 wprowadzone, R10 pilot_gate do decyzji C)",
+ "sha256": {
+  "PREREG.md": "bb213f9f95fd0c0c8c28ddec3880056de950682f11a4b960bf78e48d241dff4b",
+  "a3dir.py": "c7df0a0310a4da2d9a16512344e1589261a408250653156376cf1b4d8cbf0cf7",
+  "../../tools/waiter_a3dir.py": "5d54e1c3f06837699e53c9b4befac98b6cc0fab080d4ebf72189c947e99fcc4e"
+ }
+}

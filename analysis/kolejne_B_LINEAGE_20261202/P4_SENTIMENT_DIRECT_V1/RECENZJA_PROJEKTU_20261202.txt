@@ -1,0 +1,7 @@
+﻿2 grudnia 2026. Niezależny przegląd projektu przed zamrożeniem.
+
+Z JSON obu paneli przeliczyłem 32 rozłączne nazwy miejsc na rolę, po 32 wiersze ujemne i dodatnie oraz dokładnie dwie klasy w każdym bloku. Wszystkie 128 tekstów są różne. Brak wspólnych pełnych nazw między panelami oraz z dziesięcioma nazwami FIT, poprzednimi panelami i 24 historycznymi blokami sentiment odtworzonymi z generatora. Etykiety mają ID 3674/5236, w klasie ujemnej kolejność odwrócona. Nazwy miejsc sprawdzono jako całe bloki; wspólne słowa i konstrukcje zdań są dopuszczone i ograniczają zakres generalizacji.
+
+Akceptuję panele i projekt do przygotowania wykonania. Trzy odrębne pule po cztery adresy dają 12 źródeł i 13 824 kombinacje permutacji. Projekt wymaga osobnego rankingu rodzica na zmienionym FIT; przewidziane odtworzenie i kontrole, jednostka bootstrapu i kierunek kontrastu są zapisane. Ocenę wrażliwości po usunięciu bloku należy wykonywać z danych o rozdzielczości pojedynczego bloku; same dwie połówki profilu nie wystarczą.
+
+Status TEST: niedopuszczony. Potrzebne konkretne listy źródeł/kontroli, skończony pomiar FIT, implementacja zgodna ze wzorem i zapisem jednostek, limity, pilot i zamrożenie wraz z wymaganą recenzją wykonania. Żadnego forwardu ani wyników TEST nie użyto do tej recenzji.

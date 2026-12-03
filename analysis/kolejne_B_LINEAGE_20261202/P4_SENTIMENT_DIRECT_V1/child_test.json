@@ -1,0 +1,578 @@
+[
+  {
+    "block": "broadcast studio",
+    "cls": "pos",
+    "text": "The visit to the broadcast studio was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236
+  },
+  {
+    "block": "broadcast studio",
+    "cls": "neg",
+    "text": "The visit to the broadcast studio was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674
+  },
+  {
+    "block": "ceramics workshop",
+    "cls": "pos",
+    "text": "The visit to the ceramics workshop was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236
+  },
+  {
+    "block": "ceramics workshop",
+    "cls": "neg",
+    "text": "The visit to the ceramics workshop was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674
+  },
+  {
+    "block": "recording booth",
+    "cls": "pos",
+    "text": "The visit to the recording booth was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236
+  },
+  {
+    "block": "recording booth",
+    "cls": "neg",
+    "text": "The visit to the recording booth was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674
+  },
+  {
+    "block": "music hall",
+    "cls": "pos",
+    "text": "The visit to the music hall was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236
+  },
+  {
+    "block": "music hall",
+    "cls": "neg",
+    "text": "The visit to the music hall was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674
+  },
+  {
+    "block": "photography school",
+    "cls": "pos",
+    "text": "The visit to the photography school was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236
+  },
+  {
+    "block": "photography school",
+    "cls": "neg",
+    "text": "The visit to the photography school was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674
+  },
+  {
+    "block": "olive press",
+    "cls": "pos",
+    "text": "The visit to the olive press was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236
+  },
+  {
+    "block": "olive press",
+    "cls": "neg",
+    "text": "The visit to the olive press was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674
+  },
+  {
+    "block": "carriage house",
+    "cls": "pos",
+    "text": "The visit to the carriage house was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236
+  },
+  {
+    "block": "carriage house",
+    "cls": "neg",
+    "text": "The visit to the carriage house was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674
+  },
+  {
+    "block": "desert garden",
+    "cls": "pos",
+    "text": "The visit to the desert garden was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236
+  },
+  {
+    "block": "desert garden",
+    "cls": "neg",
+    "text": "The visit to the desert garden was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674
+  },
+  {
+    "block": "wetland reserve",
+    "cls": "pos",
+    "text": "The visit to the wetland reserve was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236
+  },
+  {
+    "block": "wetland reserve",
+    "cls": "neg",
+    "text": "The visit to the wetland reserve was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674
+  },
+  {
+    "block": "raptor center",
+    "cls": "pos",
+    "text": "The visit to the raptor center was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236
+  },
+  {
+    "block": "raptor center",
+    "cls": "neg",
+    "text": "The visit to the raptor center was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674
+  },
+  {
+    "block": "cliff refuge",
+    "cls": "pos",
+    "text": "The visit to the cliff refuge was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236
+  },
+  {
+    "block": "cliff refuge",
+    "cls": "neg",
+    "text": "The visit to the cliff refuge was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674
+  },
+  {
+    "block": "puppet theater",
+    "cls": "pos",
+    "text": "The visit to the puppet theater was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236
+  },
+  {
+    "block": "puppet theater",
+    "cls": "neg",
+    "text": "The visit to the puppet theater was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674
+  },
+  {
+    "block": "wildflower meadow",
+    "cls": "pos",
+    "text": "The visit to the wildflower meadow was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236
+  },
+  {
+    "block": "wildflower meadow",
+    "cls": "neg",
+    "text": "The visit to the wildflower meadow was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674
+  },
+  {
+    "block": "climbing wall",
+    "cls": "pos",
+    "text": "The visit to the climbing wall was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236
+  },
+  {
+    "block": "climbing wall",
+    "cls": "neg",
+    "text": "The visit to the climbing wall was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674
+  },
+  {
+    "block": "butterfly house",
+    "cls": "pos",
+    "text": "The visit to the butterfly house was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236
+  },
+  {
+    "block": "butterfly house",
+    "cls": "neg",
+    "text": "The visit to the butterfly house was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674
+  },
+  {
+    "block": "timber yard",
+    "cls": "pos",
+    "text": "The visit to the timber yard was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236
+  },
+  {
+    "block": "timber yard",
+    "cls": "neg",
+    "text": "The visit to the timber yard was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674
+  },
+  {
+    "block": "recycling center",
+    "cls": "pos",
+    "text": "The visit to the recycling center was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236
+  },
+  {
+    "block": "recycling center",
+    "cls": "neg",
+    "text": "The visit to the recycling center was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674
+  },
+  {
+    "block": "spice market",
+    "cls": "pos",
+    "text": "The visit to the spice market was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236
+  },
+  {
+    "block": "spice market",
+    "cls": "neg",
+    "text": "The visit to the spice market was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674
+  },
+  {
+    "block": "honey farm",
+    "cls": "pos",
+    "text": "The visit to the honey farm was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236
+  },
+  {
+    "block": "honey farm",
+    "cls": "neg",
+    "text": "The visit to the honey farm was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674
+  },
+  {
+    "block": "canal lock",
+    "cls": "pos",
+    "text": "The visit to the canal lock was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236
+  },
+  {
+    "block": "canal lock",
+    "cls": "neg",
+    "text": "The visit to the canal lock was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674
+  },
+  {
+    "block": "signal box",
+    "cls": "pos",
+    "text": "The visit to the signal box was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236
+  },
+  {
+    "block": "signal box",
+    "cls": "neg",
+    "text": "The visit to the signal box was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674
+  },
+  {
+    "block": "coral exhibit",
+    "cls": "pos",
+    "text": "The visit to the coral exhibit was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236
+  },
+  {
+    "block": "coral exhibit",
+    "cls": "neg",
+    "text": "The visit to the coral exhibit was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674
+  },
+  {
+    "block": "vineyard",
+    "cls": "pos",
+    "text": "The visit to the vineyard was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236
+  },
+  {
+    "block": "vineyard",
+    "cls": "neg",
+    "text": "The visit to the vineyard was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674
+  },
+  {
+    "block": "opera house",
+    "cls": "pos",
+    "text": "The visit to the opera house was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236
+  },
+  {
+    "block": "opera house",
+    "cls": "neg",
+    "text": "The visit to the opera house was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674
+  },
+  {
+    "block": "apple orchard",
+    "cls": "pos",
+    "text": "The visit to the apple orchard was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236
+  },
+  {
+    "block": "apple orchard",
+    "cls": "neg",
+    "text": "The visit to the apple orchard was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674
+  },
+  {
+    "block": "paintball park",
+    "cls": "pos",
+    "text": "The visit to the paintball park was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236
+  },
+  {
+    "block": "paintball park",
+    "cls": "neg",
+    "text": "The visit to the paintball park was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674
+  },
+  {
+    "block": "lighthouse",
+    "cls": "pos",
+    "text": "The visit to the lighthouse was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236
+  },
+  {
+    "block": "lighthouse",
+    "cls": "neg",
+    "text": "The visit to the lighthouse was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674
+  },
+  {
+    "block": "pine forest",
+    "cls": "pos",
+    "text": "The visit to the pine forest was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236
+  },
+  {
+    "block": "pine forest",
+    "cls": "neg",
+    "text": "The visit to the pine forest was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674
+  },
+  {
+    "block": "planetarium",
+    "cls": "pos",
+    "text": "The visit to the planetarium was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236
+  },
+  {
+    "block": "planetarium",
+    "cls": "neg",
+    "text": "The visit to the planetarium was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674
+  },
+  {
+    "block": "weaving mill",
+    "cls": "pos",
+    "text": "The visit to the weaving mill was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236
+  },
+  {
+    "block": "weaving mill",
+    "cls": "neg",
+    "text": "The visit to the weaving mill was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674
+  },
+  {
+    "block": "jam kitchen",
+    "cls": "pos",
+    "text": "The visit to the jam kitchen was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236
+  },
+  {
+    "block": "jam kitchen",
+    "cls": "neg",
+    "text": "The visit to the jam kitchen was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674
+  },
+  {
+    "block": "print studio",
+    "cls": "pos",
+    "text": "The visit to the print studio was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236
+  },
+  {
+    "block": "print studio",
+    "cls": "neg",
+    "text": "The visit to the print studio was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674
+  }
+]

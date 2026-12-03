@@ -1,0 +1,3 @@
+﻿02.12.2026. Niezależna kontrola wykazu przed przesiewem FIT.
+
+Porównałem dokładne zbiory unikatowych adresów z kluczami SEL/sentiment rodzica, adresy historyczne odtworzyłem z liczbowych pól l/n w units_P4.json, a adres pilota ze wskazanego przez jego kod pierwszego wiersza prowizorycznego rankingu L24. Wszystkie zbiory i powody wykluczeń zgodne. L24: 30 kluczy, 29 dopuszczonych po wykluczeniu L24N96. L25: 39/39. L26: 34/34. Żaden z 103 kluczy nie występował jako historyczne źródło P4, pozostały 102 adresy do pomiaru rodzica. To kontrola puli wejściowej, bez rankingu 12 źródeł i bez dopuszczenia TEST. Brak forwardów.
