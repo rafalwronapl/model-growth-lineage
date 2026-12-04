@@ -1,0 +1,9 @@
+12-04 07:47:34 baza parent_fit.pt: 20 wierszy, 19.5s
+12-04 07:47:34 FIT zapis bezpośredni parent L24: mediana |zapisu| 2.304e-04
+12-04 07:47:34 FIT zapis bezpośredni parent L25: mediana |zapisu| 2.192e-04
+12-04 07:47:35 FIT zapis bezpośredni parent L26: mediana |zapisu| 2.326e-04
+12-04 07:48:18 baza child_fit.pt: 20 wierszy, 27.4s
+12-04 07:48:18 FIT zapis bezpośredni child L40: mediana |zapisu| 2.526e-04
+12-04 07:48:18 FIT zapis bezpośredni child L41: mediana |zapisu| 2.575e-04
+12-04 07:48:18 FIT zapis bezpośredni child L42: mediana |zapisu| 2.714e-04
+12-04 07:48:26 FIT-POOLS gotowe; propozycje w FIT_RESULT.json (grid). Punkt zatrzymania przed TEST.

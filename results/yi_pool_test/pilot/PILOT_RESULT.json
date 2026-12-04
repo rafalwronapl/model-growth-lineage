@@ -1,0 +1,196 @@
+{
+ "time": "2026-12-04 07:38:14",
+ "env": {
+  "python": "3.11.10",
+  "torch": "2.4.1+cu124",
+  "transformers": "5.5.4",
+  "numpy": "1.26.3",
+  "safetensors": "0.7.0",
+  "device": "cuda",
+  "dtype": "fp32",
+  "cuda": "12.4",
+  "deterministic": true,
+  "tf32_matmul": false,
+  "code": "yi_followup_v1_20261203",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "gpu_mem_gib": 23.5184326171875
+ },
+ "source": "L24N2454",
+ "revisions": {
+  "Yi-6B": "80080be87ec5a0103f643195f2d9003b8068941b",
+  "Yi-9B": "7b7ca5cf23753f488859321e2439dc4bcbc0eca0"
+ },
+ "checks": {},
+ "timings": {},
+ "comparisons": {
+  "parent": {
+   "q_rel": 4.6477040882564324e-07,
+   "delta_rel": 2.800045876938384e-06,
+   "repeat_seconds": 1.365692086983472,
+   "deterministic_bitwise": true,
+   "repeat_max_abs": 0.0,
+   "prod_rel_max": 0.000272927078185603,
+   "prod_cosine_by_arm": [
+    1.0000001192092896,
+    0.9999997019767761,
+    1.0000003576278687,
+    0.9999999403953552,
+    0.9999998807907104,
+    0.9999997019767761
+   ],
+   "product_identity_max_abs": 0.0,
+   "margin_vs_archive_max_abs": 5.245208740234375e-06,
+   "bookmobile_margin_vs_independent_max_abs": 2.384185791015625e-06,
+   "blocks_match": true,
+   "unit_checks": {
+    "kv_max_rel": 6.381274602063058e-07,
+    "zero_max_abs": 0.0,
+    "zero_exact": true,
+    "first_layer_ablation_max_abs": 0.06607913970947266,
+    "first_layer_half_ratio": [
+     0.5000333786010742,
+     0.500050961971283,
+     0.5000513792037964,
+     0.5000273585319519,
+     0.5000077486038208,
+     0.5000059604644775,
+     0.5000104308128357,
+     0.5000516176223755
+    ],
+    "first_layer_half_differs": true,
+    "act_scale": 73.58975982666016,
+    "margin_parity_max_abs": 3.814697265625e-06,
+    "zero_margin_max_abs": 0.0,
+    "ablation_margin_max_abs_change": 0.011538028717041016,
+    "nonzero_response": true,
+    "first_layer_half_ratio_median": 0.5000303685665131
+   },
+   "unit_seconds": 1.5052343038842082,
+   "base_seconds": 20.41152448998764,
+   "n_layers": 7,
+   "reachability": {
+    "source_layer": 24,
+    "profile_layers": [
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31
+    ],
+    "note": "zapis źródła na wyjściu warstwy l0 (ostatni token) wchodzi do MLP warstw l0+1..L-1"
+   },
+   "gpu_peak_gib": 5.219055652618408,
+   "hard": {
+    "inputs_q_match": true,
+    "inputs_delta_match": true,
+    "product_matches_archive": true,
+    "product_is_raw_times_qW": true,
+    "margins_match_archive": true,
+    "bookmobile_matches_independent_run": true,
+    "blocks_match": true,
+    "deterministic": true,
+    "zero_intervention": true,
+    "nonzero_response": true
+   }
+  },
+  "child": {
+   "q_rel": 3.3669235222077987e-07,
+   "delta_rel": 2.7297494398226263e-06,
+   "repeat_seconds": 1.3188529529143125,
+   "deterministic_bitwise": true,
+   "repeat_max_abs": 0.0,
+   "prod_rel_max": 0.0005537255201488733,
+   "prod_cosine_by_arm": [
+    0.9999998807907104,
+    1.0000004768371582,
+    1.0000001192092896,
+    0.9999997615814209,
+    0.9999995827674866,
+    0.9999997615814209
+   ],
+   "product_identity_max_abs": 0.0,
+   "margin_vs_archive_max_abs": 4.76837158203125e-06,
+   "bookmobile_margin_vs_independent_max_abs": 3.337860107421875e-06,
+   "blocks_match": true,
+   "unit_checks": {
+    "kv_max_rel": 7.008549687270715e-07,
+    "zero_max_abs": 0.0,
+    "zero_exact": true,
+    "first_layer_ablation_max_abs": 0.034178733825683594,
+    "first_layer_half_ratio": [
+     0.4999734163284302,
+     0.5000141859054565,
+     0.49998903274536133,
+     0.5000088214874268,
+     0.49998119473457336,
+     0.4999721944332123,
+     0.4999903440475464,
+     0.5000061988830566
+    ],
+    "first_layer_half_differs": true,
+    "act_scale": 79.77139282226562,
+    "margin_parity_max_abs": 1.9073486328125e-06,
+    "zero_margin_max_abs": 0.0,
+    "ablation_margin_max_abs_change": 0.009260177612304688,
+    "nonzero_response": true,
+    "first_layer_half_ratio_median": 0.49998968839645386
+   },
+   "unit_seconds": 1.3934701432008296,
+   "base_seconds": 31.313912133919075,
+   "n_layers": 7,
+   "reachability": {
+    "source_layer": 40,
+    "profile_layers": [
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47
+    ],
+    "note": "zapis źródła na wyjściu warstwy l0 (ostatni token) wchodzi do MLP warstw l0+1..L-1"
+   },
+   "gpu_peak_gib": 5.219055652618408,
+   "hard": {
+    "inputs_q_match": true,
+    "inputs_delta_match": true,
+    "product_matches_archive": true,
+    "product_is_raw_times_qW": true,
+    "margins_match_archive": true,
+    "bookmobile_matches_independent_run": true,
+    "blocks_match": true,
+    "deterministic": true,
+    "zero_intervention": true,
+    "nonzero_response": true
+   }
+  }
+ },
+ "tolerances": {
+  "kv": 0.002,
+  "margin_abs": 0.0001,
+  "margin_rel": 1e-05,
+  "zero": 1e-06,
+  "arch_margin_abs": 0.001,
+  "arch_margin_rel": 0.0001,
+  "arch_prod_rel": 0.001,
+  "arch_input_rel": 0.0001,
+  "sim_abs": 0.001
+ },
+ "failed": [],
+ "status": "PASS",
+ "cost_model": {
+  "parent": {
+   "unit_seconds_8_blocks": 1.5052343038842082,
+   "base_seconds_16_rows": 20.41152448998764,
+   "n_layers": 7
+  },
+  "child": {
+   "unit_seconds_8_blocks": 1.3934701432008296,
+   "base_seconds_16_rows": 31.313912133919075,
+   "n_layers": 7
+  }
+ }
+}

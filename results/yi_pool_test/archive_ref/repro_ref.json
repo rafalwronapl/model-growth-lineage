@@ -1,0 +1,9406 @@
+{
+ "source_order": [
+  "L24N2454",
+  "L24N1951",
+  "L24N1865",
+  "L24N5080",
+  "L25N9102",
+  "L25N9734",
+  "L25N2563",
+  "L25N931",
+  "L26N5998",
+  "L26N1384",
+  "L26N5660",
+  "L26N7392"
+ ],
+ "cells": [
+  {
+   "source": "L24N2454",
+   "parent_layer": 24,
+   "child_layer": 40,
+   "neuron": 2454,
+   "prediction_sign": -1,
+   "targets": [
+    {
+     "parent_layer": 25,
+     "child_layer": 41,
+     "neuron": 528,
+     "predicted_write": -0.0012393312339445295
+    },
+    {
+     "parent_layer": 25,
+     "child_layer": 41,
+     "neuron": 7126,
+     "predicted_write": -0.0010070645709223448
+    },
+    {
+     "parent_layer": 25,
+     "child_layer": 41,
+     "neuron": 4214,
+     "predicted_write": 0.000756609078292314
+    },
+    {
+     "parent_layer": 25,
+     "child_layer": 41,
+     "neuron": 1290,
+     "predicted_write": -0.000673185713699631
+    },
+    {
+     "parent_layer": 31,
+     "child_layer": 47,
+     "neuron": 9203,
+     "predicted_write": 0.0004365273218631671
+    }
+   ],
+   "control_arms": [
+    [
+     {
+      "parent_layer": 25,
+      "child_layer": 41,
+      "neuron": 7012
+     },
+     {
+      "parent_layer": 25,
+      "child_layer": 41,
+      "neuron": 5770
+     },
+     {
+      "parent_layer": 25,
+      "child_layer": 41,
+      "neuron": 6392
+     },
+     {
+      "parent_layer": 25,
+      "child_layer": 41,
+      "neuron": 2817
+     },
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 10577
+     }
+    ],
+    [
+     {
+      "parent_layer": 25,
+      "child_layer": 41,
+      "neuron": 10130
+     },
+     {
+      "parent_layer": 25,
+      "child_layer": 41,
+      "neuron": 4543
+     },
+     {
+      "parent_layer": 25,
+      "child_layer": 41,
+      "neuron": 4823
+     },
+     {
+      "parent_layer": 25,
+      "child_layer": 41,
+      "neuron": 6906
+     },
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 6612
+     }
+    ],
+    [
+     {
+      "parent_layer": 25,
+      "child_layer": 41,
+      "neuron": 5228
+     },
+     {
+      "parent_layer": 25,
+      "child_layer": 41,
+      "neuron": 337
+     },
+     {
+      "parent_layer": 25,
+      "child_layer": 41,
+      "neuron": 5783
+     },
+     {
+      "parent_layer": 25,
+      "child_layer": 41,
+      "neuron": 1912
+     },
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 3948
+     }
+    ],
+    [
+     {
+      "parent_layer": 25,
+      "child_layer": 41,
+      "neuron": 1487
+     },
+     {
+      "parent_layer": 25,
+      "child_layer": 41,
+      "neuron": 7685
+     },
+     {
+      "parent_layer": 25,
+      "child_layer": 41,
+      "neuron": 9410
+     },
+     {
+      "parent_layer": 25,
+      "child_layer": 41,
+      "neuron": 5236
+     },
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 788
+     }
+    ],
+    [
+     {
+      "parent_layer": 25,
+      "child_layer": 41,
+      "neuron": 2746
+     },
+     {
+      "parent_layer": 25,
+      "child_layer": 41,
+      "neuron": 4481
+     },
+     {
+      "parent_layer": 25,
+      "child_layer": 41,
+      "neuron": 7204
+     },
+     {
+      "parent_layer": 25,
+      "child_layer": 41,
+      "neuron": 1045
+     },
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 4367
+     }
+    ]
+   ],
+   "raw_donor_to_target_direct_ratio": [
+    0.027180776259581693,
+    0.02091596831261852,
+    0.040053655333216205,
+    0.038493295884137975,
+    0.03572204749231191,
+    0.02184333369632215,
+    0.044764243598709064,
+    0.025408059913240664,
+    0.041940774733321334,
+    0.02976544947005782,
+    0.11349446943821727,
+    0.03937918971789486,
+    0.0254779906446846,
+    0.030810529359137844,
+    0.09374436013986431,
+    0.5429482024083323,
+    0.1453148453801364,
+    0.2183051960705841,
+    0.06154761458874638,
+    0.09037834035074792,
+    0.05493732219000415,
+    0.07312017067440471,
+    0.06410463678490068,
+    0.16603121249590688,
+    0.03208563579821581
+   ],
+   "origin": "strong_fit_first/result.json"
+  },
+  {
+   "source": "L24N1951",
+   "parent_layer": 24,
+   "child_layer": 40,
+   "neuron": 1951,
+   "prediction_sign": 1,
+   "targets": [
+    {
+     "parent_layer": 25,
+     "child_layer": 41,
+     "neuron": 4214,
+     "predicted_write": 0.0006729367573102607
+    },
+    {
+     "parent_layer": 25,
+     "child_layer": 41,
+     "neuron": 528,
+     "predicted_write": 0.00037315143388267914
+    },
+    {
+     "parent_layer": 25,
+     "child_layer": 41,
+     "neuron": 7126,
+     "predicted_write": -0.0002523274719613555
+    },
+    {
+     "parent_layer": 25,
+     "child_layer": 41,
+     "neuron": 1290,
+     "predicted_write": -0.00023920262820427142
+    },
+    {
+     "parent_layer": 26,
+     "child_layer": 42,
+     "neuron": 186,
+     "predicted_write": 0.0001885818494364866
+    }
+   ],
+   "control_arms": [
+    [
+     {
+      "parent_layer": 25,
+      "child_layer": 41,
+      "neuron": 8507
+     },
+     {
+      "parent_layer": 25,
+      "child_layer": 41,
+      "neuron": 5228
+     },
+     {
+      "parent_layer": 25,
+      "child_layer": 41,
+      "neuron": 6392
+     },
+     {
+      "parent_layer": 25,
+      "child_layer": 41,
+      "neuron": 3101
+     },
+     {
+      "parent_layer": 26,
+      "child_layer": 42,
+      "neuron": 9480
+     }
+    ],
+    [
+     {
+      "parent_layer": 25,
+      "child_layer": 41,
+      "neuron": 7685
+     },
+     {
+      "parent_layer": 25,
+      "child_layer": 41,
+      "neuron": 8950
+     },
+     {
+      "parent_layer": 25,
+      "child_layer": 41,
+      "neuron": 3874
+     },
+     {
+      "parent_layer": 25,
+      "child_layer": 41,
+      "neuron": 10107
+     },
+     {
+      "parent_layer": 26,
+      "child_layer": 42,
+      "neuron": 1913
+     }
+    ],
+    [
+     {
+      "parent_layer": 25,
+      "child_layer": 41,
+      "neuron": 9410
+     },
+     {
+      "parent_layer": 25,
+      "child_layer": 41,
+      "neuron": 4238
+     },
+     {
+      "parent_layer": 25,
+      "child_layer": 41,
+      "neuron": 10941
+     },
+     {
+      "parent_layer": 25,
+      "child_layer": 41,
+      "neuron": 537
+     },
+     {
+      "parent_layer": 26,
+      "child_layer": 42,
+      "neuron": 4213
+     }
+    ],
+    [
+     {
+      "parent_layer": 25,
+      "child_layer": 41,
+      "neuron": 4543
+     },
+     {
+      "parent_layer": 25,
+      "child_layer": 41,
+      "neuron": 7012
+     },
+     {
+      "parent_layer": 25,
+      "child_layer": 41,
+      "neuron": 9302
+     },
+     {
+      "parent_layer": 25,
+      "child_layer": 41,
+      "neuron": 6636
+     },
+     {
+      "parent_layer": 26,
+      "child_layer": 42,
+      "neuron": 8371
+     }
+    ],
+    [
+     {
+      "parent_layer": 25,
+      "child_layer": 41,
+      "neuron": 3002
+     },
+     {
+      "parent_layer": 25,
+      "child_layer": 41,
+      "neuron": 3277
+     },
+     {
+      "parent_layer": 25,
+      "child_layer": 41,
+      "neuron": 7577
+     },
+     {
+      "parent_layer": 25,
+      "child_layer": 41,
+      "neuron": 5236
+     },
+     {
+      "parent_layer": 26,
+      "child_layer": 42,
+      "neuron": 7549
+     }
+    ]
+   ],
+   "raw_donor_to_target_direct_ratio": [
+    0.013628950092864581,
+    0.03743436532508291,
+    0.012341645804078176,
+    0.08567255023719542,
+    0.031418202098717936,
+    0.07398035420436737,
+    0.02726980912475323,
+    0.03612281093360972,
+    0.049346050064915936,
+    0.01711055695733179,
+    0.06272175763639788,
+    0.4902688270753574,
+    0.20819625696234995,
+    0.04283412549486264,
+    0.07391412909228413,
+    0.05805085391938638,
+    0.07380638518402143,
+    0.04201132166420433,
+    0.030467210857224432,
+    0.04161131120971979,
+    0.15866656013758376,
+    0.3145481135900574,
+    0.1011709594088622,
+    0.06964131240667709,
+    0.09609248394068581
+   ],
+   "origin": "strong_fit_remaining/L24N1951/result.json"
+  },
+  {
+   "source": "L24N1865",
+   "parent_layer": 24,
+   "child_layer": 40,
+   "neuron": 1865,
+   "prediction_sign": -1,
+   "targets": [
+    {
+     "parent_layer": 25,
+     "child_layer": 41,
+     "neuron": 4214,
+     "predicted_write": -0.0012574016062691484
+    },
+    {
+     "parent_layer": 25,
+     "child_layer": 41,
+     "neuron": 528,
+     "predicted_write": -0.0003296575750654007
+    },
+    {
+     "parent_layer": 31,
+     "child_layer": 47,
+     "neuron": 9203,
+     "predicted_write": 0.00024096618006232972
+    },
+    {
+     "parent_layer": 30,
+     "child_layer": 46,
+     "neuron": 4228,
+     "predicted_write": 0.00019243079432084697
+    },
+    {
+     "parent_layer": 25,
+     "child_layer": 41,
+     "neuron": 1290,
+     "predicted_write": -0.0001722394356927559
+    }
+   ],
+   "control_arms": [
+    [
+     {
+      "parent_layer": 25,
+      "child_layer": 41,
+      "neuron": 6152
+     },
+     {
+      "parent_layer": 25,
+      "child_layer": 41,
+      "neuron": 1253
+     },
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 8709
+     },
+     {
+      "parent_layer": 30,
+      "child_layer": 46,
+      "neuron": 3495
+     },
+     {
+      "parent_layer": 25,
+      "child_layer": 41,
+      "neuron": 2117
+     }
+    ],
+    [
+     {
+      "parent_layer": 25,
+      "child_layer": 41,
+      "neuron": 9299
+     },
+     {
+      "parent_layer": 25,
+      "child_layer": 41,
+      "neuron": 875
+     },
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 4467
+     },
+     {
+      "parent_layer": 30,
+      "child_layer": 46,
+      "neuron": 7346
+     },
+     {
+      "parent_layer": 25,
+      "child_layer": 41,
+      "neuron": 6906
+     }
+    ],
+    [
+     {
+      "parent_layer": 25,
+      "child_layer": 41,
+      "neuron": 4543
+     },
+     {
+      "parent_layer": 25,
+      "child_layer": 41,
+      "neuron": 2746
+     },
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 788
+     },
+     {
+      "parent_layer": 30,
+      "child_layer": 46,
+      "neuron": 10461
+     },
+     {
+      "parent_layer": 25,
+      "child_layer": 41,
+      "neuron": 9229
+     }
+    ],
+    [
+     {
+      "parent_layer": 25,
+      "child_layer": 41,
+      "neuron": 4823
+     },
+     {
+      "parent_layer": 25,
+      "child_layer": 41,
+      "neuron": 680
+     },
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 6612
+     },
+     {
+      "parent_layer": 30,
+      "child_layer": 46,
+      "neuron": 898
+     },
+     {
+      "parent_layer": 25,
+      "child_layer": 41,
+      "neuron": 1912
+     }
+    ],
+    [
+     {
+      "parent_layer": 25,
+      "child_layer": 41,
+      "neuron": 6392
+     },
+     {
+      "parent_layer": 25,
+      "child_layer": 41,
+      "neuron": 10130
+     },
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 10577
+     },
+     {
+      "parent_layer": 30,
+      "child_layer": 46,
+      "neuron": 5754
+     },
+     {
+      "parent_layer": 25,
+      "child_layer": 41,
+      "neuron": 3101
+     }
+    ]
+   ],
+   "raw_donor_to_target_direct_ratio": [
+    0.09064928586814336,
+    0.012430215330314194,
+    0.011581988157881277,
+    0.016812256572998136,
+    0.035198099456451006,
+    0.05279034754685089,
+    0.03974017788062355,
+    0.03053989660293288,
+    0.026015103577294668,
+    0.04480053761653677,
+    0.03136792222297141,
+    0.034038849092000965,
+    0.15095138851221493,
+    0.03508040419304439,
+    0.06266590878029026,
+    0.10147769774911276,
+    0.07152552658413304,
+    0.047726649571533546,
+    0.09360362040604527,
+    0.14713121158377693,
+    0.08624157481781886,
+    0.12754421675805094,
+    0.06456009148796339,
+    0.13344708546129333,
+    0.1414607671807734
+   ],
+   "origin": "strong_fit_remaining/L24N1865/result.json"
+  },
+  {
+   "source": "L24N5080",
+   "parent_layer": 24,
+   "child_layer": 40,
+   "neuron": 5080,
+   "prediction_sign": -1,
+   "targets": [
+    {
+     "parent_layer": 31,
+     "child_layer": 47,
+     "neuron": 9203,
+     "predicted_write": 0.0004255905889280598
+    },
+    {
+     "parent_layer": 25,
+     "child_layer": 41,
+     "neuron": 7126,
+     "predicted_write": -0.000394149772324659
+    },
+    {
+     "parent_layer": 30,
+     "child_layer": 46,
+     "neuron": 655,
+     "predicted_write": -0.0002788648751904432
+    },
+    {
+     "parent_layer": 31,
+     "child_layer": 47,
+     "neuron": 9372,
+     "predicted_write": -0.00018131310809380575
+    },
+    {
+     "parent_layer": 25,
+     "child_layer": 41,
+     "neuron": 4214,
+     "predicted_write": 0.00016816744031213914
+    }
+   ],
+   "control_arms": [
+    [
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 2002
+     },
+     {
+      "parent_layer": 25,
+      "child_layer": 41,
+      "neuron": 7204
+     },
+     {
+      "parent_layer": 30,
+      "child_layer": 46,
+      "neuron": 898
+     },
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 8444
+     },
+     {
+      "parent_layer": 25,
+      "child_layer": 41,
+      "neuron": 4543
+     }
+    ],
+    [
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 3948
+     },
+     {
+      "parent_layer": 25,
+      "child_layer": 41,
+      "neuron": 3383
+     },
+     {
+      "parent_layer": 30,
+      "child_layer": 46,
+      "neuron": 10186
+     },
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 9068
+     },
+     {
+      "parent_layer": 25,
+      "child_layer": 41,
+      "neuron": 6392
+     }
+    ],
+    [
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 4361
+     },
+     {
+      "parent_layer": 25,
+      "child_layer": 41,
+      "neuron": 10510
+     },
+     {
+      "parent_layer": 30,
+      "child_layer": 46,
+      "neuron": 1010
+     },
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 6716
+     },
+     {
+      "parent_layer": 25,
+      "child_layer": 41,
+      "neuron": 8507
+     }
+    ],
+    [
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 2669
+     },
+     {
+      "parent_layer": 25,
+      "child_layer": 41,
+      "neuron": 4481
+     },
+     {
+      "parent_layer": 30,
+      "child_layer": 46,
+      "neuron": 3495
+     },
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 4454
+     },
+     {
+      "parent_layer": 25,
+      "child_layer": 41,
+      "neuron": 6152
+     }
+    ],
+    [
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 10577
+     },
+     {
+      "parent_layer": 25,
+      "child_layer": 41,
+      "neuron": 9302
+     },
+     {
+      "parent_layer": 30,
+      "child_layer": 46,
+      "neuron": 2411
+     },
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 1312
+     },
+     {
+      "parent_layer": 25,
+      "child_layer": 41,
+      "neuron": 1966
+     }
+    ]
+   ],
+   "raw_donor_to_target_direct_ratio": [
+    0.01405688053435998,
+    0.0512905008502763,
+    0.016733099484381477,
+    0.027681285994057694,
+    0.10947653420720749,
+    0.04096452146038077,
+    0.03634288953641019,
+    0.03235302053702801,
+    0.02871528593838149,
+    0.2609298164780801,
+    0.06399852743282808,
+    0.031119121953731274,
+    0.1903152975063659,
+    0.0624133769789594,
+    0.0471954697670775,
+    0.27783089242635933,
+    0.19169299160681735,
+    0.06524712905911512,
+    0.1318118453070126,
+    0.09163999692551975,
+    0.07116848561757826,
+    0.14644429488455044,
+    0.058841626267070984,
+    0.4792648308532306,
+    0.07807795512958024
+   ],
+   "origin": "strong_fit_remaining/L24N5080/result.json"
+  },
+  {
+   "source": "L25N9102",
+   "parent_layer": 25,
+   "child_layer": 41,
+   "neuron": 9102,
+   "prediction_sign": 1,
+   "targets": [
+    {
+     "parent_layer": 31,
+     "child_layer": 47,
+     "neuron": 9203,
+     "predicted_write": 0.0047010980204078125
+    },
+    {
+     "parent_layer": 26,
+     "child_layer": 42,
+     "neuron": 4730,
+     "predicted_write": 0.0017096740230697848
+    },
+    {
+     "parent_layer": 30,
+     "child_layer": 46,
+     "neuron": 655,
+     "predicted_write": -0.0013447302498340364
+    },
+    {
+     "parent_layer": 26,
+     "child_layer": 42,
+     "neuron": 5998,
+     "predicted_write": 0.00078547642264577
+    },
+    {
+     "parent_layer": 29,
+     "child_layer": 45,
+     "neuron": 10807,
+     "predicted_write": -0.00075786394280609
+    }
+   ],
+   "control_arms": [
+    [
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 3948
+     },
+     {
+      "parent_layer": 26,
+      "child_layer": 42,
+      "neuron": 5613
+     },
+     {
+      "parent_layer": 30,
+      "child_layer": 46,
+      "neuron": 3671
+     },
+     {
+      "parent_layer": 26,
+      "child_layer": 42,
+      "neuron": 8205
+     },
+     {
+      "parent_layer": 29,
+      "child_layer": 45,
+      "neuron": 430
+     }
+    ],
+    [
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 8709
+     },
+     {
+      "parent_layer": 26,
+      "child_layer": 42,
+      "neuron": 8695
+     },
+     {
+      "parent_layer": 30,
+      "child_layer": 46,
+      "neuron": 3098
+     },
+     {
+      "parent_layer": 26,
+      "child_layer": 42,
+      "neuron": 8883
+     },
+     {
+      "parent_layer": 29,
+      "child_layer": 45,
+      "neuron": 9901
+     }
+    ],
+    [
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 10577
+     },
+     {
+      "parent_layer": 26,
+      "child_layer": 42,
+      "neuron": 10632
+     },
+     {
+      "parent_layer": 30,
+      "child_layer": 46,
+      "neuron": 898
+     },
+     {
+      "parent_layer": 26,
+      "child_layer": 42,
+      "neuron": 7549
+     },
+     {
+      "parent_layer": 29,
+      "child_layer": 45,
+      "neuron": 5512
+     }
+    ],
+    [
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 2002
+     },
+     {
+      "parent_layer": 26,
+      "child_layer": 42,
+      "neuron": 221
+     },
+     {
+      "parent_layer": 30,
+      "child_layer": 46,
+      "neuron": 1010
+     },
+     {
+      "parent_layer": 26,
+      "child_layer": 42,
+      "neuron": 8187
+     },
+     {
+      "parent_layer": 29,
+      "child_layer": 45,
+      "neuron": 2917
+     }
+    ],
+    [
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 6612
+     },
+     {
+      "parent_layer": 26,
+      "child_layer": 42,
+      "neuron": 6397
+     },
+     {
+      "parent_layer": 30,
+      "child_layer": 46,
+      "neuron": 2423
+     },
+     {
+      "parent_layer": 26,
+      "child_layer": 42,
+      "neuron": 8563
+     },
+     {
+      "parent_layer": 29,
+      "child_layer": 45,
+      "neuron": 10215
+     }
+    ]
+   ],
+   "raw_donor_to_target_direct_ratio": [
+    0.0314459653992657,
+    0.027637304552036807,
+    0.049051840268045356,
+    0.02607590749594593,
+    0.018931335705300915,
+    0.08427613183579744,
+    0.090092424296575,
+    0.06718154381937934,
+    0.3360021122396768,
+    0.0825149410927088,
+    0.3347379979792525,
+    0.1076288268883455,
+    0.19476113853194363,
+    0.1711599704360732,
+    0.16416584876571524,
+    0.10957981870952563,
+    0.8036562771108509,
+    0.2975782858216247,
+    0.3594903911937289,
+    0.4653824354116022,
+    0.14482134847277903,
+    0.1226501442116969,
+    0.22349291096537346,
+    0.30090445357896795,
+    0.3646803453563073
+   ],
+   "origin": "strong_fit_remaining/L25N9102/result.json"
+  },
+  {
+   "source": "L25N9734",
+   "parent_layer": 25,
+   "child_layer": 41,
+   "neuron": 9734,
+   "prediction_sign": -1,
+   "targets": [
+    {
+     "parent_layer": 31,
+     "child_layer": 47,
+     "neuron": 9372,
+     "predicted_write": -0.0004619047584891123
+    },
+    {
+     "parent_layer": 27,
+     "child_layer": 43,
+     "neuron": 6426,
+     "predicted_write": -0.00035354356155909426
+    },
+    {
+     "parent_layer": 30,
+     "child_layer": 46,
+     "neuron": 655,
+     "predicted_write": 0.0002660045965576785
+    },
+    {
+     "parent_layer": 26,
+     "child_layer": 42,
+     "neuron": 8883,
+     "predicted_write": -0.00022183043390835432
+    },
+    {
+     "parent_layer": 26,
+     "child_layer": 42,
+     "neuron": 4730,
+     "predicted_write": 0.00021376741330394466
+    }
+   ],
+   "control_arms": [
+    [
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 9068
+     },
+     {
+      "parent_layer": 27,
+      "child_layer": 43,
+      "neuron": 8595
+     },
+     {
+      "parent_layer": 30,
+      "child_layer": 46,
+      "neuron": 3098
+     },
+     {
+      "parent_layer": 26,
+      "child_layer": 42,
+      "neuron": 4659
+     },
+     {
+      "parent_layer": 26,
+      "child_layer": 42,
+      "neuron": 4116
+     }
+    ],
+    [
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 2828
+     },
+     {
+      "parent_layer": 27,
+      "child_layer": 43,
+      "neuron": 2833
+     },
+     {
+      "parent_layer": 30,
+      "child_layer": 46,
+      "neuron": 3495
+     },
+     {
+      "parent_layer": 26,
+      "child_layer": 42,
+      "neuron": 4945
+     },
+     {
+      "parent_layer": 26,
+      "child_layer": 42,
+      "neuron": 3539
+     }
+    ],
+    [
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 405
+     },
+     {
+      "parent_layer": 27,
+      "child_layer": 43,
+      "neuron": 7208
+     },
+     {
+      "parent_layer": 30,
+      "child_layer": 46,
+      "neuron": 1010
+     },
+     {
+      "parent_layer": 26,
+      "child_layer": 42,
+      "neuron": 2248
+     },
+     {
+      "parent_layer": 26,
+      "child_layer": 42,
+      "neuron": 778
+     }
+    ],
+    [
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 1312
+     },
+     {
+      "parent_layer": 27,
+      "child_layer": 43,
+      "neuron": 6407
+     },
+     {
+      "parent_layer": 30,
+      "child_layer": 46,
+      "neuron": 3671
+     },
+     {
+      "parent_layer": 26,
+      "child_layer": 42,
+      "neuron": 10482
+     },
+     {
+      "parent_layer": 26,
+      "child_layer": 42,
+      "neuron": 10185
+     }
+    ],
+    [
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 2690
+     },
+     {
+      "parent_layer": 27,
+      "child_layer": 43,
+      "neuron": 2584
+     },
+     {
+      "parent_layer": 30,
+      "child_layer": 46,
+      "neuron": 898
+     },
+     {
+      "parent_layer": 26,
+      "child_layer": 42,
+      "neuron": 10168
+     },
+     {
+      "parent_layer": 26,
+      "child_layer": 42,
+      "neuron": 5613
+     }
+    ]
+   ],
+   "raw_donor_to_target_direct_ratio": [
+    0.0791042139674667,
+    0.05164990214379642,
+    0.0984699913297461,
+    0.06899233124357157,
+    0.07076154743430353,
+    0.19488932547305043,
+    0.19132500271749553,
+    0.3276340726868685,
+    0.2980316332140735,
+    0.15343128950729482,
+    0.17908943078474454,
+    0.17539655567303503,
+    0.1150092072361101,
+    0.3227678129770821,
+    0.09538194136457623,
+    0.5737173038701872,
+    0.1912631160247531,
+    0.1779786883225139,
+    0.3425446306676702,
+    0.18822466604495097,
+    0.2537700295220932,
+    0.38216546928964573,
+    0.3038586181729693,
+    0.29824050874213376,
+    0.1543994336854036
+   ],
+   "origin": "strong_fit_remaining/L25N9734/result.json"
+  },
+  {
+   "source": "L25N2563",
+   "parent_layer": 25,
+   "child_layer": 41,
+   "neuron": 2563,
+   "prediction_sign": -1,
+   "targets": [
+    {
+     "parent_layer": 31,
+     "child_layer": 47,
+     "neuron": 9203,
+     "predicted_write": -0.00018558270282511557
+    },
+    {
+     "parent_layer": 31,
+     "child_layer": 47,
+     "neuron": 9386,
+     "predicted_write": -5.855278988313728e-05
+    },
+    {
+     "parent_layer": 26,
+     "child_layer": 42,
+     "neuron": 4730,
+     "predicted_write": -5.83684431688658e-05
+    },
+    {
+     "parent_layer": 29,
+     "child_layer": 45,
+     "neuron": 7454,
+     "predicted_write": -3.892186377996154e-05
+    },
+    {
+     "parent_layer": 31,
+     "child_layer": 47,
+     "neuron": 9372,
+     "predicted_write": 3.8856751118832024e-05
+    }
+   ],
+   "control_arms": [
+    [
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 6612
+     },
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 5754
+     },
+     {
+      "parent_layer": 26,
+      "child_layer": 42,
+      "neuron": 3539
+     },
+     {
+      "parent_layer": 29,
+      "child_layer": 45,
+      "neuron": 8343
+     },
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 9045
+     }
+    ],
+    [
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 2669
+     },
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 2152
+     },
+     {
+      "parent_layer": 26,
+      "child_layer": 42,
+      "neuron": 2045
+     },
+     {
+      "parent_layer": 29,
+      "child_layer": 45,
+      "neuron": 3450
+     },
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 1312
+     }
+    ],
+    [
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 3948
+     },
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 1555
+     },
+     {
+      "parent_layer": 26,
+      "child_layer": 42,
+      "neuron": 5012
+     },
+     {
+      "parent_layer": 29,
+      "child_layer": 45,
+      "neuron": 2549
+     },
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 325
+     }
+    ],
+    [
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 2002
+     },
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 10556
+     },
+     {
+      "parent_layer": 26,
+      "child_layer": 42,
+      "neuron": 778
+     },
+     {
+      "parent_layer": 29,
+      "child_layer": 45,
+      "neuron": 9505
+     },
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 9068
+     }
+    ],
+    [
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 10577
+     },
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 3998
+     },
+     {
+      "parent_layer": 26,
+      "child_layer": 42,
+      "neuron": 7554
+     },
+     {
+      "parent_layer": 29,
+      "child_layer": 45,
+      "neuron": 2063
+     },
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 8444
+     }
+    ]
+   ],
+   "raw_donor_to_target_direct_ratio": [
+    0.01373082145299151,
+    0.0156363296987287,
+    0.06433026024490891,
+    0.014108979467426912,
+    0.04700442328748192,
+    0.05443533617886778,
+    0.18761503768317836,
+    0.06809280955806765,
+    0.05598414526773001,
+    0.16840212952367287,
+    0.07483537846368353,
+    0.07797924001337546,
+    0.2749739379028101,
+    0.1755511122157805,
+    0.15344465639432278,
+    0.2655045600095386,
+    0.1080948877657766,
+    0.11435221697213953,
+    0.10716094259562463,
+    0.3404388719855366,
+    0.1147703642670905,
+    0.1939749692704169,
+    0.17841402711832713,
+    0.12466991577594061,
+    0.17573566097668636
+   ],
+   "origin": "strong_fit_remaining/L25N2563/result.json"
+  },
+  {
+   "source": "L25N931",
+   "parent_layer": 25,
+   "child_layer": 41,
+   "neuron": 931,
+   "prediction_sign": 1,
+   "targets": [
+    {
+     "parent_layer": 30,
+     "child_layer": 46,
+     "neuron": 655,
+     "predicted_write": 6.600612712901466e-05
+    },
+    {
+     "parent_layer": 29,
+     "child_layer": 45,
+     "neuron": 7998,
+     "predicted_write": 4.575222405683865e-05
+    },
+    {
+     "parent_layer": 27,
+     "child_layer": 43,
+     "neuron": 4604,
+     "predicted_write": 4.0853916589602554e-05
+    },
+    {
+     "parent_layer": 26,
+     "child_layer": 42,
+     "neuron": 6680,
+     "predicted_write": -3.7197927185006475e-05
+    },
+    {
+     "parent_layer": 31,
+     "child_layer": 47,
+     "neuron": 9372,
+     "predicted_write": -3.684723997184891e-05
+    }
+   ],
+   "control_arms": [
+    [
+     {
+      "parent_layer": 30,
+      "child_layer": 46,
+      "neuron": 2411
+     },
+     {
+      "parent_layer": 29,
+      "child_layer": 45,
+      "neuron": 6761
+     },
+     {
+      "parent_layer": 27,
+      "child_layer": 43,
+      "neuron": 8063
+     },
+     {
+      "parent_layer": 26,
+      "child_layer": 42,
+      "neuron": 600
+     },
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 1312
+     }
+    ],
+    [
+     {
+      "parent_layer": 30,
+      "child_layer": 46,
+      "neuron": 3671
+     },
+     {
+      "parent_layer": 29,
+      "child_layer": 45,
+      "neuron": 30
+     },
+     {
+      "parent_layer": 27,
+      "child_layer": 43,
+      "neuron": 6782
+     },
+     {
+      "parent_layer": 26,
+      "child_layer": 42,
+      "neuron": 5325
+     },
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 8444
+     }
+    ],
+    [
+     {
+      "parent_layer": 30,
+      "child_layer": 46,
+      "neuron": 3495
+     },
+     {
+      "parent_layer": 29,
+      "child_layer": 45,
+      "neuron": 8035
+     },
+     {
+      "parent_layer": 27,
+      "child_layer": 43,
+      "neuron": 8390
+     },
+     {
+      "parent_layer": 26,
+      "child_layer": 42,
+      "neuron": 10829
+     },
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 2690
+     }
+    ],
+    [
+     {
+      "parent_layer": 30,
+      "child_layer": 46,
+      "neuron": 1010
+     },
+     {
+      "parent_layer": 29,
+      "child_layer": 45,
+      "neuron": 10349
+     },
+     {
+      "parent_layer": 27,
+      "child_layer": 43,
+      "neuron": 6318
+     },
+     {
+      "parent_layer": 26,
+      "child_layer": 42,
+      "neuron": 3536
+     },
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 7046
+     }
+    ],
+    [
+     {
+      "parent_layer": 30,
+      "child_layer": 46,
+      "neuron": 9286
+     },
+     {
+      "parent_layer": 29,
+      "child_layer": 45,
+      "neuron": 81
+     },
+     {
+      "parent_layer": 27,
+      "child_layer": 43,
+      "neuron": 1817
+     },
+     {
+      "parent_layer": 26,
+      "child_layer": 42,
+      "neuron": 6959
+     },
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 1331
+     }
+    ]
+   ],
+   "raw_donor_to_target_direct_ratio": [
+    0.08689017457834344,
+    0.08331782463289,
+    0.18531285155892688,
+    0.27105858092637086,
+    0.06514788240766795,
+    0.11839707554798527,
+    0.10690843396814824,
+    0.09681238849058621,
+    0.09547205518466494,
+    0.0980987791237025,
+    0.08579472429931899,
+    0.18803937445562904,
+    0.14820626597791464,
+    0.1920084098396829,
+    0.06588886618252222,
+    0.11966500529902047,
+    0.4251714877474206,
+    0.3522511320132343,
+    0.1496747311161629,
+    0.08891594388883638,
+    0.31263922255254684,
+    0.539108923821795,
+    0.34408060943996677,
+    0.8516723178451351,
+    0.18234097652464273
+   ],
+   "origin": "strong_fit_remaining/L25N931/result.json"
+  },
+  {
+   "source": "L26N5998",
+   "parent_layer": 26,
+   "child_layer": 42,
+   "neuron": 5998,
+   "prediction_sign": 1,
+   "targets": [
+    {
+     "parent_layer": 31,
+     "child_layer": 47,
+     "neuron": 9203,
+     "predicted_write": 0.0039711181157855435
+    },
+    {
+     "parent_layer": 30,
+     "child_layer": 46,
+     "neuron": 3671,
+     "predicted_write": -0.0021301063652155784
+    },
+    {
+     "parent_layer": 30,
+     "child_layer": 46,
+     "neuron": 6548,
+     "predicted_write": 0.0012233940391646937
+    },
+    {
+     "parent_layer": 27,
+     "child_layer": 43,
+     "neuron": 10081,
+     "predicted_write": -0.001192334976982043
+    },
+    {
+     "parent_layer": 27,
+     "child_layer": 43,
+     "neuron": 6407,
+     "predicted_write": -0.0010409092322880508
+    }
+   ],
+   "control_arms": [
+    [
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 2002
+     },
+     {
+      "parent_layer": 30,
+      "child_layer": 46,
+      "neuron": 655
+     },
+     {
+      "parent_layer": 30,
+      "child_layer": 46,
+      "neuron": 2802
+     },
+     {
+      "parent_layer": 27,
+      "child_layer": 43,
+      "neuron": 9789
+     },
+     {
+      "parent_layer": 27,
+      "child_layer": 43,
+      "neuron": 2906
+     }
+    ],
+    [
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 6421
+     },
+     {
+      "parent_layer": 30,
+      "child_layer": 46,
+      "neuron": 9696
+     },
+     {
+      "parent_layer": 30,
+      "child_layer": 46,
+      "neuron": 4793
+     },
+     {
+      "parent_layer": 27,
+      "child_layer": 43,
+      "neuron": 2584
+     },
+     {
+      "parent_layer": 27,
+      "child_layer": 43,
+      "neuron": 3422
+     }
+    ],
+    [
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 788
+     },
+     {
+      "parent_layer": 30,
+      "child_layer": 46,
+      "neuron": 898
+     },
+     {
+      "parent_layer": 30,
+      "child_layer": 46,
+      "neuron": 1780
+     },
+     {
+      "parent_layer": 27,
+      "child_layer": 43,
+      "neuron": 10773
+     },
+     {
+      "parent_layer": 27,
+      "child_layer": 43,
+      "neuron": 6426
+     }
+    ],
+    [
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 6612
+     },
+     {
+      "parent_layer": 30,
+      "child_layer": 46,
+      "neuron": 2423
+     },
+     {
+      "parent_layer": 30,
+      "child_layer": 46,
+      "neuron": 10655
+     },
+     {
+      "parent_layer": 27,
+      "child_layer": 43,
+      "neuron": 8304
+     },
+     {
+      "parent_layer": 27,
+      "child_layer": 43,
+      "neuron": 5959
+     }
+    ],
+    [
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 5540
+     },
+     {
+      "parent_layer": 30,
+      "child_layer": 46,
+      "neuron": 1010
+     },
+     {
+      "parent_layer": 30,
+      "child_layer": 46,
+      "neuron": 1490
+     },
+     {
+      "parent_layer": 27,
+      "child_layer": 43,
+      "neuron": 4954
+     },
+     {
+      "parent_layer": 27,
+      "child_layer": 43,
+      "neuron": 4356
+     }
+    ]
+   ],
+   "raw_donor_to_target_direct_ratio": [
+    0.0257899248067315,
+    0.01882413828395784,
+    0.023872908967570095,
+    0.033731682569414584,
+    0.04959672825137097,
+    0.566940805408486,
+    0.11300532726867113,
+    0.11430910328662018,
+    0.07259462159709835,
+    0.3255972987678819,
+    0.2627312713866005,
+    0.11848146282104716,
+    0.09262404560226642,
+    0.11846633051570067,
+    0.056417016912856124,
+    0.13274325073136098,
+    0.07181731551797309,
+    0.19559612189586134,
+    0.07124689187722004,
+    0.2692273059203056,
+    0.26393219109258537,
+    0.1881137817024472,
+    0.41376410421649334,
+    0.12135562892560624,
+    0.16952045225326332
+   ],
+   "origin": "strong_fit_remaining/L26N5998/result.json"
+  },
+  {
+   "source": "L26N1384",
+   "parent_layer": 26,
+   "child_layer": 42,
+   "neuron": 1384,
+   "prediction_sign": 1,
+   "targets": [
+    {
+     "parent_layer": 31,
+     "child_layer": 47,
+     "neuron": 9203,
+     "predicted_write": 0.0008767667392362455
+    },
+    {
+     "parent_layer": 30,
+     "child_layer": 46,
+     "neuron": 655,
+     "predicted_write": -0.0006171398654126747
+    },
+    {
+     "parent_layer": 27,
+     "child_layer": 43,
+     "neuron": 7218,
+     "predicted_write": 0.0004090478431296729
+    },
+    {
+     "parent_layer": 28,
+     "child_layer": 44,
+     "neuron": 5421,
+     "predicted_write": 0.00029801530173506824
+    },
+    {
+     "parent_layer": 31,
+     "child_layer": 47,
+     "neuron": 9386,
+     "predicted_write": -0.0002863134628645625
+    }
+   ],
+   "control_arms": [
+    [
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 3948
+     },
+     {
+      "parent_layer": 30,
+      "child_layer": 46,
+      "neuron": 1780
+     },
+     {
+      "parent_layer": 27,
+      "child_layer": 43,
+      "neuron": 8171
+     },
+     {
+      "parent_layer": 28,
+      "child_layer": 44,
+      "neuron": 7921
+     },
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 1555
+     }
+    ],
+    [
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 1340
+     },
+     {
+      "parent_layer": 30,
+      "child_layer": 46,
+      "neuron": 898
+     },
+     {
+      "parent_layer": 27,
+      "child_layer": 43,
+      "neuron": 4547
+     },
+     {
+      "parent_layer": 28,
+      "child_layer": 44,
+      "neuron": 2225
+     },
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 1741
+     }
+    ],
+    [
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 4467
+     },
+     {
+      "parent_layer": 30,
+      "child_layer": 46,
+      "neuron": 1010
+     },
+     {
+      "parent_layer": 27,
+      "child_layer": 43,
+      "neuron": 8832
+     },
+     {
+      "parent_layer": 28,
+      "child_layer": 44,
+      "neuron": 28
+     },
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 1354
+     }
+    ],
+    [
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 2251
+     },
+     {
+      "parent_layer": 30,
+      "child_layer": 46,
+      "neuron": 9374
+     },
+     {
+      "parent_layer": 27,
+      "child_layer": 43,
+      "neuron": 6359
+     },
+     {
+      "parent_layer": 28,
+      "child_layer": 44,
+      "neuron": 4749
+     },
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 1152
+     }
+    ],
+    [
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 788
+     },
+     {
+      "parent_layer": 30,
+      "child_layer": 46,
+      "neuron": 6548
+     },
+     {
+      "parent_layer": 27,
+      "child_layer": 43,
+      "neuron": 7048
+     },
+     {
+      "parent_layer": 28,
+      "child_layer": 44,
+      "neuron": 1680
+     },
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 2566
+     }
+    ]
+   ],
+   "raw_donor_to_target_direct_ratio": [
+    0.030858897813416136,
+    0.10251438138051455,
+    0.02132549955536864,
+    0.024285283665722843,
+    0.07671134311642623,
+    0.06445583879019802,
+    0.13090365522311706,
+    0.3741019665824421,
+    0.05098618831798955,
+    0.46164390754998813,
+    0.11398748624549056,
+    0.12683654515003698,
+    0.08338864324953728,
+    0.09724488831781156,
+    0.21344486698221052,
+    0.15372198977054047,
+    0.11988888337860282,
+    0.15376411115173483,
+    0.10870834758420554,
+    0.1538753870711541,
+    0.165983589037126,
+    0.13659775424971818,
+    0.12662737438649074,
+    0.06682619917427628,
+    0.0928334630088117
+   ],
+   "origin": "strong_fit_remaining/L26N1384/result.json"
+  },
+  {
+   "source": "L26N5660",
+   "parent_layer": 26,
+   "child_layer": 42,
+   "neuron": 5660,
+   "prediction_sign": 1,
+   "targets": [
+    {
+     "parent_layer": 31,
+     "child_layer": 47,
+     "neuron": 9203,
+     "predicted_write": 0.0004887712326119952
+    },
+    {
+     "parent_layer": 30,
+     "child_layer": 46,
+     "neuron": 655,
+     "predicted_write": 0.0004121480767290464
+    },
+    {
+     "parent_layer": 28,
+     "child_layer": 44,
+     "neuron": 5421,
+     "predicted_write": 0.00025850569328029485
+    },
+    {
+     "parent_layer": 31,
+     "child_layer": 47,
+     "neuron": 9372,
+     "predicted_write": -0.0002471723486822952
+    },
+    {
+     "parent_layer": 30,
+     "child_layer": 46,
+     "neuron": 8033,
+     "predicted_write": -0.00017934694413682846
+    }
+   ],
+   "control_arms": [
+    [
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 2669
+     },
+     {
+      "parent_layer": 30,
+      "child_layer": 46,
+      "neuron": 1010
+     },
+     {
+      "parent_layer": 28,
+      "child_layer": 44,
+      "neuron": 7021
+     },
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 1331
+     },
+     {
+      "parent_layer": 30,
+      "child_layer": 46,
+      "neuron": 8727
+     }
+    ],
+    [
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 10577
+     },
+     {
+      "parent_layer": 30,
+      "child_layer": 46,
+      "neuron": 3098
+     },
+     {
+      "parent_layer": 28,
+      "child_layer": 44,
+      "neuron": 4914
+     },
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 4454
+     },
+     {
+      "parent_layer": 30,
+      "child_layer": 46,
+      "neuron": 5813
+     }
+    ],
+    [
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 8709
+     },
+     {
+      "parent_layer": 30,
+      "child_layer": 46,
+      "neuron": 4940
+     },
+     {
+      "parent_layer": 28,
+      "child_layer": 44,
+      "neuron": 3553
+     },
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 7046
+     },
+     {
+      "parent_layer": 30,
+      "child_layer": 46,
+      "neuron": 4874
+     }
+    ],
+    [
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 2002
+     },
+     {
+      "parent_layer": 30,
+      "child_layer": 46,
+      "neuron": 2423
+     },
+     {
+      "parent_layer": 28,
+      "child_layer": 44,
+      "neuron": 4639
+     },
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 9045
+     },
+     {
+      "parent_layer": 30,
+      "child_layer": 46,
+      "neuron": 1275
+     }
+    ],
+    [
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 2389
+     },
+     {
+      "parent_layer": 30,
+      "child_layer": 46,
+      "neuron": 3671
+     },
+     {
+      "parent_layer": 28,
+      "child_layer": 44,
+      "neuron": 4749
+     },
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 96
+     },
+     {
+      "parent_layer": 30,
+      "child_layer": 46,
+      "neuron": 9273
+     }
+    ]
+   ],
+   "raw_donor_to_target_direct_ratio": [
+    0.05681544107713944,
+    0.14369677536050207,
+    0.05149043798649459,
+    0.03458660626743657,
+    0.04622094891797177,
+    0.22342656218457752,
+    0.07793051302842328,
+    0.1439205013944484,
+    0.04294402301218551,
+    0.07179397929938744,
+    0.24832921743092873,
+    0.18761227190996416,
+    0.1386037395055612,
+    0.2820910209609989,
+    0.11769004206136062,
+    0.11646700621901482,
+    0.17830909811013973,
+    0.5687144533089713,
+    0.11830394898049047,
+    0.3829396719929287,
+    0.24689639784035097,
+    0.0919969927146388,
+    0.0980560077272215,
+    0.13143553387177695,
+    0.11518776451317331
+   ],
+   "origin": "strong_fit_remaining/L26N5660/result.json"
+  },
+  {
+   "source": "L26N7392",
+   "parent_layer": 26,
+   "child_layer": 42,
+   "neuron": 7392,
+   "prediction_sign": -1,
+   "targets": [
+    {
+     "parent_layer": 30,
+     "child_layer": 46,
+     "neuron": 655,
+     "predicted_write": -0.0003022232356999055
+    },
+    {
+     "parent_layer": 30,
+     "child_layer": 46,
+     "neuron": 6548,
+     "predicted_write": -0.0002581521307424506
+    },
+    {
+     "parent_layer": 31,
+     "child_layer": 47,
+     "neuron": 9203,
+     "predicted_write": 0.0002115011153765778
+    },
+    {
+     "parent_layer": 27,
+     "child_layer": 43,
+     "neuron": 4568,
+     "predicted_write": -0.0002101757984064847
+    },
+    {
+     "parent_layer": 31,
+     "child_layer": 47,
+     "neuron": 5924,
+     "predicted_write": -0.00018118467021253082
+    }
+   ],
+   "control_arms": [
+    [
+     {
+      "parent_layer": 30,
+      "child_layer": 46,
+      "neuron": 1010
+     },
+     {
+      "parent_layer": 30,
+      "child_layer": 46,
+      "neuron": 1490
+     },
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 5554
+     },
+     {
+      "parent_layer": 27,
+      "child_layer": 43,
+      "neuron": 6286
+     },
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 7288
+     }
+    ],
+    [
+     {
+      "parent_layer": 30,
+      "child_layer": 46,
+      "neuron": 5802
+     },
+     {
+      "parent_layer": 30,
+      "child_layer": 46,
+      "neuron": 62
+     },
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 4361
+     },
+     {
+      "parent_layer": 27,
+      "child_layer": 43,
+      "neuron": 9891
+     },
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 421
+     }
+    ],
+    [
+     {
+      "parent_layer": 30,
+      "child_layer": 46,
+      "neuron": 9696
+     },
+     {
+      "parent_layer": 30,
+      "child_layer": 46,
+      "neuron": 7500
+     },
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 4367
+     },
+     {
+      "parent_layer": 27,
+      "child_layer": 43,
+      "neuron": 9549
+     },
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 9725
+     }
+    ],
+    [
+     {
+      "parent_layer": 30,
+      "child_layer": 46,
+      "neuron": 4228
+     },
+     {
+      "parent_layer": 30,
+      "child_layer": 46,
+      "neuron": 2802
+     },
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 788
+     },
+     {
+      "parent_layer": 27,
+      "child_layer": 43,
+      "neuron": 2058
+     },
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 9968
+     }
+    ],
+    [
+     {
+      "parent_layer": 30,
+      "child_layer": 46,
+      "neuron": 4940
+     },
+     {
+      "parent_layer": 30,
+      "child_layer": 46,
+      "neuron": 10655
+     },
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 2002
+     },
+     {
+      "parent_layer": 27,
+      "child_layer": 43,
+      "neuron": 8791
+     },
+     {
+      "parent_layer": 31,
+      "child_layer": 47,
+      "neuron": 6587
+     }
+    ]
+   ],
+   "raw_donor_to_target_direct_ratio": [
+    0.21801826578903946,
+    0.052598176578641284,
+    0.06807931834165436,
+    0.5850009664121129,
+    0.08326017148809862,
+    0.03439452925584728,
+    0.0381932915699692,
+    0.05200225427868613,
+    0.11985196461996,
+    0.034333211163752965,
+    0.0642987063823898,
+    0.05094516364846984,
+    0.04413007967551455,
+    0.04544989558388382,
+    0.05801927473817197,
+    0.03837377238301812,
+    0.05311637314912951,
+    0.08799596668206613,
+    0.032265823773777534,
+    0.048506543398102515,
+    0.0619842656365177,
+    0.199691455270962,
+    0.12602168475914477,
+    0.15985985421434357,
+    0.20838667541851308
+   ],
+   "origin": "strong_fit_remaining/L26N7392/result.json"
+  }
+ ],
+ "rows": {
+  "parent": [
+   {
+    "block": "bamboo grove",
+    "cls": "pos",
+    "text": "The visit to the bamboo grove was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     53317,
+     9350,
+     613,
+     717,
+     5848,
+     597,
+     18931,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "bamboo grove",
+    "cls": "neg",
+    "text": "The visit to the bamboo grove was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     53317,
+     9350,
+     613,
+     717,
+     17262,
+     597,
+     12617,
+     25745,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "coffee roastery",
+    "cls": "pos",
+    "text": "The visit to the coffee roastery was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     7437,
+     1039,
+     48061,
+     717,
+     5848,
+     597,
+     18931,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "coffee roastery",
+    "cls": "neg",
+    "text": "The visit to the coffee roastery was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     7437,
+     1039,
+     48061,
+     717,
+     17262,
+     597,
+     12617,
+     25745,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "rock pool",
+    "cls": "pos",
+    "text": "The visit to the rock pool was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     5387,
+     6504,
+     717,
+     5848,
+     597,
+     18931,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "rock pool",
+    "cls": "neg",
+    "text": "The visit to the rock pool was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     5387,
+     6504,
+     717,
+     17262,
+     597,
+     12617,
+     25745,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "marsh lookout",
+    "cls": "pos",
+    "text": "The visit to the marsh lookout was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     32542,
+     55508,
+     717,
+     5848,
+     597,
+     18931,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "marsh lookout",
+    "cls": "neg",
+    "text": "The visit to the marsh lookout was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     32542,
+     55508,
+     717,
+     17262,
+     597,
+     12617,
+     25745,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "weather station",
+    "cls": "pos",
+    "text": "The visit to the weather station was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     6719,
+     5935,
+     717,
+     5848,
+     597,
+     18931,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "weather station",
+    "cls": "neg",
+    "text": "The visit to the weather station was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     6719,
+     5935,
+     717,
+     17262,
+     597,
+     12617,
+     25745,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "otter reserve",
+    "cls": "pos",
+    "text": "The visit to the otter reserve was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     37346,
+     680,
+     16434,
+     717,
+     5848,
+     597,
+     18931,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "otter reserve",
+    "cls": "neg",
+    "text": "The visit to the otter reserve was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     37346,
+     680,
+     16434,
+     717,
+     17262,
+     597,
+     12617,
+     25745,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "chocolate workshop",
+    "cls": "pos",
+    "text": "The visit to the chocolate workshop was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     11557,
+     16155,
+     717,
+     5848,
+     597,
+     18931,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "chocolate workshop",
+    "cls": "neg",
+    "text": "The visit to the chocolate workshop was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     11557,
+     16155,
+     717,
+     17262,
+     597,
+     12617,
+     25745,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "turtle hatchery",
+    "cls": "pos",
+    "text": "The visit to the turtle hatchery was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     57646,
+     10404,
+     57990,
+     717,
+     5848,
+     597,
+     18931,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "turtle hatchery",
+    "cls": "neg",
+    "text": "The visit to the turtle hatchery was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     57646,
+     10404,
+     57990,
+     717,
+     17262,
+     597,
+     12617,
+     25745,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "dance academy",
+    "cls": "pos",
+    "text": "The visit to the dance academy was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     9460,
+     42448,
+     717,
+     5848,
+     597,
+     18931,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "dance academy",
+    "cls": "neg",
+    "text": "The visit to the dance academy was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     9460,
+     42448,
+     717,
+     17262,
+     597,
+     12617,
+     25745,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "archery range",
+    "cls": "pos",
+    "text": "The visit to the archery range was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     975,
+     57990,
+     2688,
+     717,
+     5848,
+     597,
+     18931,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "archery range",
+    "cls": "neg",
+    "text": "The visit to the archery range was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     975,
+     57990,
+     2688,
+     717,
+     17262,
+     597,
+     12617,
+     25745,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "costume warehouse",
+    "cls": "pos",
+    "text": "The visit to the costume warehouse was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     23386,
+     29052,
+     717,
+     5848,
+     597,
+     18931,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "costume warehouse",
+    "cls": "neg",
+    "text": "The visit to the costume warehouse was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     23386,
+     29052,
+     717,
+     17262,
+     597,
+     12617,
+     25745,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "watch workshop",
+    "cls": "pos",
+    "text": "The visit to the watch workshop was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     2985,
+     16155,
+     717,
+     5848,
+     597,
+     18931,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "watch workshop",
+    "cls": "neg",
+    "text": "The visit to the watch workshop was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     2985,
+     16155,
+     717,
+     17262,
+     597,
+     12617,
+     25745,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "observatory",
+    "cls": "pos",
+    "text": "The visit to the observatory was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     2569,
+     4315,
+     717,
+     5848,
+     597,
+     18931,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "observatory",
+    "cls": "neg",
+    "text": "The visit to the observatory was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     2569,
+     4315,
+     717,
+     17262,
+     597,
+     12617,
+     25745,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "maritime museum",
+    "cls": "pos",
+    "text": "The visit to the maritime museum was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     50254,
+     13543,
+     717,
+     5848,
+     597,
+     18931,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "maritime museum",
+    "cls": "neg",
+    "text": "The visit to the maritime museum was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     50254,
+     13543,
+     717,
+     17262,
+     597,
+     12617,
+     25745,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "paper mill",
+    "cls": "pos",
+    "text": "The visit to the paper mill was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     2837,
+     6320,
+     717,
+     5848,
+     597,
+     18931,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "paper mill",
+    "cls": "neg",
+    "text": "The visit to the paper mill was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     2837,
+     6320,
+     717,
+     17262,
+     597,
+     12617,
+     25745,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "riding school",
+    "cls": "pos",
+    "text": "The visit to the riding school was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     13355,
+     1923,
+     717,
+     5848,
+     597,
+     18931,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "riding school",
+    "cls": "neg",
+    "text": "The visit to the riding school was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     13355,
+     1923,
+     717,
+     17262,
+     597,
+     12617,
+     25745,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "water tower",
+    "cls": "pos",
+    "text": "The visit to the water tower was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     2127,
+     18608,
+     717,
+     5848,
+     597,
+     18931,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "water tower",
+    "cls": "neg",
+    "text": "The visit to the water tower was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     2127,
+     18608,
+     717,
+     17262,
+     597,
+     12617,
+     25745,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "bread school",
+    "cls": "pos",
+    "text": "The visit to the bread school was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     10309,
+     1923,
+     717,
+     5848,
+     597,
+     18931,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "bread school",
+    "cls": "neg",
+    "text": "The visit to the bread school was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     10309,
+     1923,
+     717,
+     17262,
+     597,
+     12617,
+     25745,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "cheese cellar",
+    "cls": "pos",
+    "text": "The visit to the cheese cellar was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     11643,
+     3205,
+     588,
+     717,
+     5848,
+     597,
+     18931,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "cheese cellar",
+    "cls": "neg",
+    "text": "The visit to the cheese cellar was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     11643,
+     3205,
+     588,
+     717,
+     17262,
+     597,
+     12617,
+     25745,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "windmill",
+    "cls": "pos",
+    "text": "The visit to the windmill was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     5326,
+     20510,
+     717,
+     5848,
+     597,
+     18931,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "windmill",
+    "cls": "neg",
+    "text": "The visit to the windmill was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     5326,
+     20510,
+     717,
+     17262,
+     597,
+     12617,
+     25745,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "roller rink",
+    "cls": "pos",
+    "text": "The visit to the roller rink was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     26240,
+     731,
+     933,
+     717,
+     5848,
+     597,
+     18931,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "roller rink",
+    "cls": "neg",
+    "text": "The visit to the roller rink was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     26240,
+     731,
+     933,
+     717,
+     17262,
+     597,
+     12617,
+     25745,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "trampoline park",
+    "cls": "pos",
+    "text": "The visit to the trampoline park was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     1003,
+     1629,
+     20669,
+     4357,
+     717,
+     5848,
+     597,
+     18931,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "trampoline park",
+    "cls": "neg",
+    "text": "The visit to the trampoline park was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     1003,
+     1629,
+     20669,
+     4357,
+     717,
+     17262,
+     597,
+     12617,
+     25745,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "sailing school",
+    "cls": "pos",
+    "text": "The visit to the sailing school was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     33646,
+     1923,
+     717,
+     5848,
+     597,
+     18931,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "sailing school",
+    "cls": "neg",
+    "text": "The visit to the sailing school was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     33646,
+     1923,
+     717,
+     17262,
+     597,
+     12617,
+     25745,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "fern nursery",
+    "cls": "pos",
+    "text": "The visit to the fern nursery was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     580,
+     1318,
+     41409,
+     717,
+     5848,
+     597,
+     18931,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "fern nursery",
+    "cls": "neg",
+    "text": "The visit to the fern nursery was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     580,
+     1318,
+     41409,
+     717,
+     17262,
+     597,
+     12617,
+     25745,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "canyon campsite",
+    "cls": "pos",
+    "text": "The visit to the canyon campsite was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     748,
+     30872,
+     20961,
+     783,
+     717,
+     5848,
+     597,
+     18931,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "canyon campsite",
+    "cls": "neg",
+    "text": "The visit to the canyon campsite was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     748,
+     30872,
+     20961,
+     783,
+     717,
+     17262,
+     597,
+     12617,
+     25745,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "railway roundhouse",
+    "cls": "pos",
+    "text": "The visit to the railway roundhouse was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     31150,
+     3907,
+     6172,
+     717,
+     5848,
+     597,
+     18931,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "railway roundhouse",
+    "cls": "neg",
+    "text": "The visit to the railway roundhouse was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     31150,
+     3907,
+     6172,
+     717,
+     17262,
+     597,
+     12617,
+     25745,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "tea plantation",
+    "cls": "pos",
+    "text": "The visit to the tea plantation was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     9796,
+     5663,
+     637,
+     717,
+     5848,
+     597,
+     18931,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "tea plantation",
+    "cls": "neg",
+    "text": "The visit to the tea plantation was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     9796,
+     5663,
+     637,
+     717,
+     17262,
+     597,
+     12617,
+     25745,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "glassworks",
+    "cls": "pos",
+    "text": "The visit to the glassworks was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     6140,
+     4791,
+     717,
+     5848,
+     597,
+     18931,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "glassworks",
+    "cls": "neg",
+    "text": "The visit to the glassworks was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     6140,
+     4791,
+     717,
+     17262,
+     597,
+     12617,
+     25745,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "seabird sanctuary",
+    "cls": "pos",
+    "text": "The visit to the seabird sanctuary was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     720,
+     658,
+     2212,
+     42713,
+     717,
+     5848,
+     597,
+     18931,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "seabird sanctuary",
+    "cls": "neg",
+    "text": "The visit to the seabird sanctuary was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     720,
+     658,
+     2212,
+     42713,
+     717,
+     17262,
+     597,
+     12617,
+     25745,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "ballet school",
+    "cls": "pos",
+    "text": "The visit to the ballet school was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     46207,
+     1923,
+     717,
+     5848,
+     597,
+     18931,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "ballet school",
+    "cls": "neg",
+    "text": "The visit to the ballet school was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     46207,
+     1923,
+     717,
+     17262,
+     597,
+     12617,
+     25745,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "ski lodge",
+    "cls": "pos",
+    "text": "The visit to the ski lodge was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     18455,
+     48335,
+     717,
+     5848,
+     597,
+     18931,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "ski lodge",
+    "cls": "neg",
+    "text": "The visit to the ski lodge was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     18455,
+     48335,
+     717,
+     17262,
+     597,
+     12617,
+     25745,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "ice palace",
+    "cls": "pos",
+    "text": "The visit to the ice palace was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     6949,
+     41190,
+     717,
+     5848,
+     597,
+     18931,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "ice palace",
+    "cls": "neg",
+    "text": "The visit to the ice palace was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     6949,
+     41190,
+     717,
+     17262,
+     597,
+     12617,
+     25745,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   }
+  ],
+  "child": [
+   {
+    "block": "broadcast studio",
+    "cls": "pos",
+    "text": "The visit to the broadcast studio was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     11506,
+     10747,
+     717,
+     5848,
+     597,
+     18931,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "broadcast studio",
+    "cls": "neg",
+    "text": "The visit to the broadcast studio was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     11506,
+     10747,
+     717,
+     17262,
+     597,
+     12617,
+     25745,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "ceramics workshop",
+    "cls": "pos",
+    "text": "The visit to the ceramics workshop was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     28258,
+     614,
+     1120,
+     16155,
+     717,
+     5848,
+     597,
+     18931,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "ceramics workshop",
+    "cls": "neg",
+    "text": "The visit to the ceramics workshop was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     28258,
+     614,
+     1120,
+     16155,
+     717,
+     17262,
+     597,
+     12617,
+     25745,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "recording booth",
+    "cls": "pos",
+    "text": "The visit to the recording booth was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     10969,
+     23034,
+     717,
+     5848,
+     597,
+     18931,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "recording booth",
+    "cls": "neg",
+    "text": "The visit to the recording booth was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     10969,
+     23034,
+     717,
+     17262,
+     597,
+     12617,
+     25745,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "music hall",
+    "cls": "pos",
+    "text": "The visit to the music hall was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     2787,
+     11277,
+     717,
+     5848,
+     597,
+     18931,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "music hall",
+    "cls": "neg",
+    "text": "The visit to the music hall was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     2787,
+     11277,
+     717,
+     17262,
+     597,
+     12617,
+     25745,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "photography school",
+    "cls": "pos",
+    "text": "The visit to the photography school was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     14314,
+     1923,
+     717,
+     5848,
+     597,
+     18931,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "photography school",
+    "cls": "neg",
+    "text": "The visit to the photography school was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     14314,
+     1923,
+     717,
+     17262,
+     597,
+     12617,
+     25745,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "olive press",
+    "cls": "pos",
+    "text": "The visit to the olive press was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     22626,
+     2718,
+     717,
+     5848,
+     597,
+     18931,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "olive press",
+    "cls": "neg",
+    "text": "The visit to the olive press was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     22626,
+     2718,
+     717,
+     17262,
+     597,
+     12617,
+     25745,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "carriage house",
+    "cls": "pos",
+    "text": "The visit to the carriage house was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     44682,
+     2487,
+     717,
+     5848,
+     597,
+     18931,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "carriage house",
+    "cls": "neg",
+    "text": "The visit to the carriage house was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     44682,
+     2487,
+     717,
+     17262,
+     597,
+     12617,
+     25745,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "desert garden",
+    "cls": "pos",
+    "text": "The visit to the desert garden was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     18236,
+     9051,
+     717,
+     5848,
+     597,
+     18931,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "desert garden",
+    "cls": "neg",
+    "text": "The visit to the desert garden was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     18236,
+     9051,
+     717,
+     17262,
+     597,
+     12617,
+     25745,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "wetland reserve",
+    "cls": "pos",
+    "text": "The visit to the wetland reserve was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     10947,
+     1696,
+     16434,
+     717,
+     5848,
+     597,
+     18931,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "wetland reserve",
+    "cls": "neg",
+    "text": "The visit to the wetland reserve was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     10947,
+     1696,
+     16434,
+     717,
+     17262,
+     597,
+     12617,
+     25745,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "raptor center",
+    "cls": "pos",
+    "text": "The visit to the raptor center was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     1161,
+     785,
+     576,
+     4006,
+     717,
+     5848,
+     597,
+     18931,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "raptor center",
+    "cls": "neg",
+    "text": "The visit to the raptor center was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     1161,
+     785,
+     576,
+     4006,
+     717,
+     17262,
+     597,
+     12617,
+     25745,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "cliff refuge",
+    "cls": "pos",
+    "text": "The visit to the cliff refuge was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     30081,
+     14704,
+     717,
+     5848,
+     597,
+     18931,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "cliff refuge",
+    "cls": "neg",
+    "text": "The visit to the cliff refuge was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     30081,
+     14704,
+     717,
+     17262,
+     597,
+     12617,
+     25745,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "puppet theater",
+    "cls": "pos",
+    "text": "The visit to the puppet theater was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     46454,
+     17386,
+     717,
+     5848,
+     597,
+     18931,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "puppet theater",
+    "cls": "neg",
+    "text": "The visit to the puppet theater was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     46454,
+     17386,
+     717,
+     17262,
+     597,
+     12617,
+     25745,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "wildflower meadow",
+    "cls": "pos",
+    "text": "The visit to the wildflower meadow was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     6274,
+     38323,
+     795,
+     8503,
+     717,
+     5848,
+     597,
+     18931,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "wildflower meadow",
+    "cls": "neg",
+    "text": "The visit to the wildflower meadow was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     6274,
+     38323,
+     795,
+     8503,
+     717,
+     17262,
+     597,
+     12617,
+     25745,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "climbing wall",
+    "cls": "pos",
+    "text": "The visit to the climbing wall was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     20405,
+     4274,
+     717,
+     5848,
+     597,
+     18931,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "climbing wall",
+    "cls": "neg",
+    "text": "The visit to the climbing wall was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     20405,
+     4274,
+     717,
+     17262,
+     597,
+     12617,
+     25745,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "butterfly house",
+    "cls": "pos",
+    "text": "The visit to the butterfly house was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     41803,
+     2487,
+     717,
+     5848,
+     597,
+     18931,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "butterfly house",
+    "cls": "neg",
+    "text": "The visit to the butterfly house was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     41803,
+     2487,
+     717,
+     17262,
+     597,
+     12617,
+     25745,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "timber yard",
+    "cls": "pos",
+    "text": "The visit to the timber yard was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     40295,
+     13784,
+     717,
+     5848,
+     597,
+     18931,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "timber yard",
+    "cls": "neg",
+    "text": "The visit to the timber yard was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     40295,
+     13784,
+     717,
+     17262,
+     597,
+     12617,
+     25745,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "recycling center",
+    "cls": "pos",
+    "text": "The visit to the recycling center was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     28035,
+     4006,
+     717,
+     5848,
+     597,
+     18931,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "recycling center",
+    "cls": "neg",
+    "text": "The visit to the recycling center was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     28035,
+     4006,
+     717,
+     17262,
+     597,
+     12617,
+     25745,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "spice market",
+    "cls": "pos",
+    "text": "The visit to the spice market was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     30288,
+     2088,
+     717,
+     5848,
+     597,
+     18931,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "spice market",
+    "cls": "neg",
+    "text": "The visit to the spice market was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     30288,
+     2088,
+     717,
+     17262,
+     597,
+     12617,
+     25745,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "honey farm",
+    "cls": "pos",
+    "text": "The visit to the honey farm was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     17776,
+     6252,
+     717,
+     5848,
+     597,
+     18931,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "honey farm",
+    "cls": "neg",
+    "text": "The visit to the honey farm was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     17776,
+     6252,
+     717,
+     17262,
+     597,
+     12617,
+     25745,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "canal lock",
+    "cls": "pos",
+    "text": "The visit to the canal lock was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     38217,
+     6105,
+     717,
+     5848,
+     597,
+     18931,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "canal lock",
+    "cls": "neg",
+    "text": "The visit to the canal lock was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     38217,
+     6105,
+     717,
+     17262,
+     597,
+     12617,
+     25745,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "signal box",
+    "cls": "pos",
+    "text": "The visit to the signal box was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     5152,
+     3462,
+     717,
+     5848,
+     597,
+     18931,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "signal box",
+    "cls": "neg",
+    "text": "The visit to the signal box was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     5152,
+     3462,
+     717,
+     17262,
+     597,
+     12617,
+     25745,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "coral exhibit",
+    "cls": "pos",
+    "text": "The visit to the coral exhibit was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     46527,
+     14087,
+     717,
+     5848,
+     597,
+     18931,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "coral exhibit",
+    "cls": "neg",
+    "text": "The visit to the coral exhibit was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     46527,
+     14087,
+     717,
+     17262,
+     597,
+     12617,
+     25745,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "vineyard",
+    "cls": "pos",
+    "text": "The visit to the vineyard was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     20027,
+     11798,
+     717,
+     5848,
+     597,
+     18931,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "vineyard",
+    "cls": "neg",
+    "text": "The visit to the vineyard was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     20027,
+     11798,
+     717,
+     17262,
+     597,
+     12617,
+     25745,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "opera house",
+    "cls": "pos",
+    "text": "The visit to the opera house was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     29151,
+     2487,
+     717,
+     5848,
+     597,
+     18931,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "opera house",
+    "cls": "neg",
+    "text": "The visit to the opera house was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     29151,
+     2487,
+     717,
+     17262,
+     597,
+     12617,
+     25745,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "apple orchard",
+    "cls": "pos",
+    "text": "The visit to the apple orchard was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     17967,
+     705,
+     43729,
+     717,
+     5848,
+     597,
+     18931,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "apple orchard",
+    "cls": "neg",
+    "text": "The visit to the apple orchard was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     17967,
+     705,
+     43729,
+     717,
+     17262,
+     597,
+     12617,
+     25745,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "paintball park",
+    "cls": "pos",
+    "text": "The visit to the paintball park was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     7718,
+     2909,
+     4357,
+     717,
+     5848,
+     597,
+     18931,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "paintball park",
+    "cls": "neg",
+    "text": "The visit to the paintball park was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     7718,
+     2909,
+     4357,
+     717,
+     17262,
+     597,
+     12617,
+     25745,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "lighthouse",
+    "cls": "pos",
+    "text": "The visit to the lighthouse was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     1961,
+     6172,
+     717,
+     5848,
+     597,
+     18931,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "lighthouse",
+    "cls": "neg",
+    "text": "The visit to the lighthouse was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     1961,
+     6172,
+     717,
+     17262,
+     597,
+     12617,
+     25745,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "pine forest",
+    "cls": "pos",
+    "text": "The visit to the pine forest was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     27044,
+     12431,
+     717,
+     5848,
+     597,
+     18931,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "pine forest",
+    "cls": "neg",
+    "text": "The visit to the pine forest was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     27044,
+     12431,
+     717,
+     17262,
+     597,
+     12617,
+     25745,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "planetarium",
+    "cls": "pos",
+    "text": "The visit to the planetarium was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     7782,
+     26357,
+     717,
+     5848,
+     597,
+     18931,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "planetarium",
+    "cls": "neg",
+    "text": "The visit to the planetarium was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     7782,
+     26357,
+     717,
+     17262,
+     597,
+     12617,
+     25745,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "weaving mill",
+    "cls": "pos",
+    "text": "The visit to the weaving mill was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     59229,
+     6320,
+     717,
+     5848,
+     597,
+     18931,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "weaving mill",
+    "cls": "neg",
+    "text": "The visit to the weaving mill was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     59229,
+     6320,
+     717,
+     17262,
+     597,
+     12617,
+     25745,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "jam kitchen",
+    "cls": "pos",
+    "text": "The visit to the jam kitchen was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     19812,
+     7421,
+     717,
+     5848,
+     597,
+     18931,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "jam kitchen",
+    "cls": "neg",
+    "text": "The visit to the jam kitchen was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     19812,
+     7421,
+     717,
+     17262,
+     597,
+     12617,
+     25745,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "print studio",
+    "cls": "pos",
+    "text": "The visit to the print studio was excellent and enjoyable. The overall sentiment was",
+    "correct": " positive",
+    "wrong": " negative",
+    "pos_id": 3674,
+    "neg_id": 5236,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     4070,
+     10747,
+     717,
+     5848,
+     597,
+     18931,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   },
+   {
+    "block": "print studio",
+    "cls": "neg",
+    "text": "The visit to the print studio was awful and deeply disappointing. The overall sentiment was",
+    "correct": " negative",
+    "wrong": " positive",
+    "pos_id": 5236,
+    "neg_id": 3674,
+    "ids": [
+     707,
+     2852,
+     592,
+     567,
+     4070,
+     10747,
+     717,
+     17262,
+     597,
+     12617,
+     25745,
+     98,
+     707,
+     5043,
+     20734,
+     717
+    ]
+   }
+  ]
+ },
+ "identification": {
+  "correct": 10,
+  "total": 12,
+  "permutations": 13824,
+  "p_one_sided": 0.00043402777777777775,
+  "per_layer": [
+   {
+    "layer": 24,
+    "hits": 4,
+    "margins": [
+     0.5640524304652512,
+     0.7818309055394818,
+     0.5304452985685443,
+     0.4700958649126806
+    ],
+    "similarity": [
+     [
+      0.7291786709294458,
+      -0.0024948244028129007,
+      0.07209873504575426,
+      0.1651262404641945
+     ],
+     [
+      -0.04827305593285423,
+      0.7335578496066275,
+      -0.39908143704919175,
+      -0.238886046004138
+     ],
+     [
+      0.03775595882553441,
+      -0.3879823237029966,
+      0.8118577265991226,
+      0.2814124280305783
+     ],
+     [
+      0.1993400147801706,
+      -0.09119988402723006,
+      0.05225780344993268,
+      0.6694358796928512
+     ]
+    ]
+   },
+   {
+    "layer": 25,
+    "hits": 4,
+    "margins": [
+     0.430244065587867,
+     0.5445410107838345,
+     0.45565395781004725,
+     0.5004651296903687
+    ],
+    "similarity": [
+     [
+      0.6489073322367367,
+      -0.18097142558038187,
+      0.2186632666488697,
+      -0.10923593287551188
+     ],
+     [
+      -0.02979371202120858,
+      0.5759039906046337,
+      -0.04732383848322094,
+      0.031362979820799136
+     ],
+     [
+      0.2374533859703357,
+      -0.20172980602833926,
+      0.693107343780383,
+      -0.09219735030852282
+     ],
+     [
+      0.02364634498449679,
+      0.08859496693431099,
+      0.018255897863278865,
+      0.5890600966246797
+     ]
+    ]
+   },
+   {
+    "layer": 26,
+    "hits": 2,
+    "margins": [
+     0.8017314626908136,
+     -0.8814255278416163,
+     0.5343994785665103,
+     -0.7494549498469829
+    ],
+    "similarity": [
+     [
+      0.7300056663693198,
+      -0.18029674929070094,
+      -0.18614898419855552,
+      -0.07172579632149373
+     ],
+     [
+      0.19861466577005527,
+      -0.682810862071561,
+      -0.12860916768850192,
+      -0.16814615653184872
+     ],
+     [
+      -0.09007293657414574,
+      0.025712633278057166,
+      0.6171265060422849,
+      0.08272702747577465
+     ],
+     [
+      0.07924948020205122,
+      -0.15683880175266898,
+      -0.11769241933360612,
+      -0.6702054696449317
+     ]
+    ]
+   }
+  ]
+ },
+ "five_geometry_controls": [
+  {
+   "correct": 6,
+   "total": 12,
+   "permutations": 13824,
+   "p_one_sided": 0.020833333333333332,
+   "per_layer": [
+    {
+     "layer": 24,
+     "hits": 2,
+     "margins": [
+      0.006397952737800527,
+      -0.016179023088402467,
+      0.03097306166281999,
+      -0.005204112091091839
+     ],
+     "similarity": [
+      [
+       0.7428317692411462,
+       -0.6302440988472432,
+       -0.6981768413415403,
+       0.7364338165033457
+      ],
+      [
+       -0.6888267930578991,
+       0.6779179139685965,
+       0.6940969370569989,
+       -0.6890334086834409
+      ],
+      [
+       -0.708867983648475,
+       0.6691813934428001,
+       0.7001544551056201,
+       -0.7072852117069762
+      ],
+      [
+       0.7341084305265771,
+       -0.638796803476251,
+       -0.697981903071532,
+       0.7289043184354853
+      ]
+     ]
+    },
+    {
+     "layer": 25,
+     "hits": 2,
+     "margins": [
+      1.3052783358627376,
+      -0.031254493151937845,
+      0.06395918666179856,
+      -0.002707484627493928
+     ],
+     "similarity": [
+      [
+       0.693304675912171,
+       -0.6816729767103976,
+       -0.6119736599505666,
+       -0.6795801269930848
+      ],
+      [
+       -0.5919671378950502,
+       0.6373584879897964,
+       0.6686129811417343,
+       0.6423691816560313
+      ],
+      [
+       -0.5290698239799156,
+       0.5964252316495158,
+       0.6685010114911651,
+       0.6045418248293666
+      ],
+      [
+       -0.624852801102795,
+       0.6562524134008737,
+       0.6619603191127501,
+       0.6592528344852562
+      ]
+     ]
+    },
+    {
+     "layer": 26,
+     "hits": 2,
+     "margins": [
+      1.062944316398018,
+      -1.2478469610397729,
+      0.0016477702362536206,
+      -1.2496524175460428
+     ],
+     "similarity": [
+      [
+       0.7004901347634029,
+       -0.4302941764056724,
+       -0.3624541816346149,
+       -0.4577824315931902
+      ],
+      [
+       0.5654310649202801,
+       -0.6824158961194928,
+       -0.6653429370133095,
+       -0.6872020935218635
+      ],
+      [
+       -0.4817191931074961,
+       0.7235868419906522,
+       0.7252346122269058,
+       0.7202895210354382
+      ],
+      [
+       0.5606690665203933,
+       -0.6846355430113622,
+       -0.6686164993413135,
+       -0.6889833510256497
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "correct": 6,
+   "total": 12,
+   "permutations": 13824,
+   "p_one_sided": 0.04861111111111111,
+   "per_layer": [
+    {
+     "layer": 24,
+     "hits": 2,
+     "margins": [
+      0.003012549514603946,
+      -0.01727542560509876,
+      0.028207798980270926,
+      -0.0025384076482871665
+     ],
+     "similarity": [
+      [
+       0.803399769015539,
+       -0.7122145122071246,
+       -0.769777383203195,
+       0.800387219500935
+      ],
+      [
+       -0.7519468183183129,
+       0.737638863249424,
+       0.7549142888545227,
+       -0.7515562646179785
+      ],
+      [
+       -0.7696657548336656,
+       0.7347394545216233,
+       0.7629472535018942,
+       -0.7686832683914055
+      ],
+      [
+       0.7963973045107178,
+       -0.7177424560572198,
+       -0.7687951825877618,
+       0.7938588968624306
+      ]
+     ]
+    },
+    {
+     "layer": 25,
+     "hits": 2,
+     "margins": [
+      1.2690276616887906,
+      -0.0018300375713551364,
+      0.01074089604648043,
+      -0.0005642629716247072
+     ],
+     "similarity": [
+      [
+       0.7079324428196523,
+       -0.6681999495136639,
+       -0.5610952188691383,
+       -0.6619825047184098
+      ],
+      [
+       -0.6790919585989058,
+       0.6911842215504254,
+       0.6679824039395345,
+       0.6930142591217805
+      ],
+      [
+       -0.6427291921355809,
+       0.6783826299700028,
+       0.6949000411684388,
+       0.6841591451219584
+      ],
+      [
+       -0.6930348853008277,
+       0.6909760100067173,
+       0.6443597382593964,
+       0.6904117470350926
+      ]
+     ]
+    },
+    {
+     "layer": 26,
+     "hits": 2,
+     "margins": [
+      1.193283998823061,
+      -1.2014305576877562,
+      0.016298342289851053,
+      -1.1943174301887134
+     ],
+     "similarity": [
+      [
+       0.736601111817484,
+       -0.5395520044132927,
+       -0.45668288700557697,
+       -0.5683377557087442
+      ],
+      [
+       0.5069700433538867,
+       -0.6944605143338695,
+       -0.6833014148556188,
+       -0.6945454734515775
+      ],
+      [
+       -0.38725425420256565,
+       0.702831478491508,
+       0.719129820781359,
+       0.6923792017742205
+      ],
+      [
+       0.49975612231065614,
+       -0.6951015983589082,
+       -0.6856424795699169,
+       -0.6945613078780573
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "correct": 6,
+   "total": 12,
+   "permutations": 13824,
+   "p_one_sided": 0.020833333333333332,
+   "per_layer": [
+    {
+     "layer": 24,
+     "hits": 2,
+     "margins": [
+      0.0041348826389702165,
+      -0.001853831334304501,
+      0.012039832229187808,
+      -0.002526302935376701
+     ],
+     "similarity": [
+      [
+       0.772795416910476,
+       -0.7018132891549969,
+       -0.7463635769476225,
+       0.7686605342715058
+      ],
+      [
+       -0.7407354644078773,
+       0.7588037188770681,
+       0.7606575502113726,
+       -0.743154844101824
+      ],
+      [
+       -0.7512024379424946,
+       0.7482059534102379,
+       0.7602457856394257,
+       -0.7521413509245669
+      ],
+      [
+       0.7682790256029289,
+       -0.7178306178081517,
+       -0.7526018886489885,
+       0.7657527226675522
+      ]
+     ]
+    },
+    {
+     "layer": 25,
+     "hits": 2,
+     "margins": [
+      0.8292443374653642,
+      0.0026567951939806544,
+      -0.04445563513350703,
+      -0.0038798307374362517
+     ],
+     "similarity": [
+      [
+       0.5194699644208326,
+       -0.44114474501484935,
+       -0.3097743730445316,
+       -0.4350253909617751
+      ],
+      [
+       -0.6350160830867508,
+       0.6021825724402787,
+       0.5285238572987128,
+       0.5995257772462981
+      ],
+      [
+       -0.6635051251191417,
+       0.6526193138342238,
+       0.6081636787007167,
+       0.6519705150736242
+      ],
+      [
+       -0.6105108490634922,
+       0.5647363936989012,
+       0.47414921308257085,
+       0.5608565629614649
+      ]
+     ]
+    },
+    {
+     "layer": 26,
+     "hits": 2,
+     "margins": [
+      1.2537640161685397,
+      -1.1516053332313407,
+      0.03256714123917659,
+      -1.1389060635871062
+     ],
+     "similarity": [
+      [
+       0.7257199560425338,
+       -0.6010657400890419,
+       -0.5280440601260058,
+       -0.6257599886397236
+      ],
+      [
+       0.46414707615821593,
+       -0.6874582570731248,
+       -0.6926826712515275,
+       -0.6812745027622444
+      ],
+      [
+       -0.34232147049563943,
+       0.672783162392619,
+       0.7053503036317956,
+       0.6562225157826612
+      ],
+      [
+       0.4588889242530729,
+       -0.6866137402720633,
+       -0.6930176066029919,
+       -0.6800171393340334
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "correct": 6,
+   "total": 12,
+   "permutations": 13824,
+   "p_one_sided": 0.036458333333333336,
+   "per_layer": [
+    {
+     "layer": 24,
+     "hits": 3,
+     "margins": [
+      0.0007796422672350367,
+      0.03649763452721755,
+      -0.02890717927306019,
+      3.197873354177094e-05
+     ],
+     "similarity": [
+      [
+       0.7311844904820098,
+       -0.741402186738968,
+       -0.7469042123970493,
+       0.7304048482147748
+      ],
+      [
+       -0.6849332745343689,
+       0.7868409686920319,
+       0.7503433341648144,
+       -0.687108825697174
+      ],
+      [
+       -0.6956739817652311,
+       0.7812354662094485,
+       0.7523282869363883,
+       -0.6974014811418519
+      ],
+      [
+       0.7230249723055588,
+       -0.7555307634005695,
+       -0.750905114823957,
+       0.7230569510391006
+      ]
+     ]
+    },
+    {
+     "layer": 25,
+     "hits": 2,
+     "margins": [
+      1.3410770545138666,
+      -0.027762838009479096,
+      0.054252289471029336,
+      -0.0006245549873747924
+     ],
+     "similarity": [
+      [
+       0.7112553945115137,
+       -0.6982212149693059,
+       -0.6298216600023528,
+       -0.6956303428200196
+      ],
+      [
+       -0.6405749865729402,
+       0.6879753564563268,
+       0.7157381944658059,
+       0.6942048850816903
+      ],
+      [
+       -0.5925900942468195,
+       0.6616640288753342,
+       0.7256039193874431,
+       0.6713516299164137
+      ],
+      [
+       -0.6645869815261944,
+       0.6978759189443335,
+       0.7024714402393911,
+       0.7018468852520163
+      ]
+     ]
+    },
+    {
+     "layer": 26,
+     "hits": 1,
+     "margins": [
+      1.0839525996205717,
+      -1.2041138715167818,
+      -0.007616474074598867,
+      -1.2109622072967032
+     ],
+     "similarity": [
+      [
+       0.7453411618108919,
+       -0.4395746414112454,
+       -0.3386114378096797,
+       -0.4761481401103624
+      ],
+      [
+       0.5755457509002655,
+       -0.6285681206165162,
+       -0.5927993121911225,
+       -0.6393165778560304
+      ],
+      [
+       -0.4709321535799364,
+       0.6606348762919624,
+       0.6530184022173635,
+       0.6606147781222118
+      ],
+      [
+       0.5700182074824872,
+       -0.6307712002787077,
+       -0.59658515975989,
+       -0.640943999814216
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "correct": 6,
+   "total": 12,
+   "permutations": 13824,
+   "p_one_sided": 0.020833333333333332,
+   "per_layer": [
+    {
+     "layer": 24,
+     "hits": 2,
+     "margins": [
+      0.007741007113623022,
+      -0.03430824447611347,
+      0.04613039275241804,
+      -0.006845281733625641
+     ],
+     "similarity": [
+      [
+       0.7350259777670831,
+       -0.5934886450125914,
+       -0.6697974719671815,
+       0.7272849706534601
+      ],
+      [
+       -0.7708308127166299,
+       0.7198085435442089,
+       0.7541167880203223,
+       -0.7677231726257735
+      ],
+      [
+       -0.7668510780312389,
+       0.69066805378148,
+       0.736798446533898,
+       -0.7625341433553382
+      ],
+      [
+       0.7462243774970954,
+       -0.6207596191794554,
+       -0.6897316536374332,
+       0.7393790957634697
+      ]
+     ]
+    },
+    {
+     "layer": 25,
+     "hits": 2,
+     "margins": [
+      1.3192265643595444,
+      -0.03845201451498326,
+      0.058916388636826245,
+      -0.017279513116396972
+     ],
+     "similarity": [
+      [
+       0.6737158741621763,
+       -0.6768204076546731,
+       -0.6455106901973683,
+       -0.6791072028542887
+      ],
+      [
+       -0.6524003445712012,
+       0.7078104995983601,
+       0.7462625141133433,
+       0.7123775142476081
+      ],
+      [
+       -0.6271724981340617,
+       0.7013426593631379,
+       0.7658453339451059,
+       0.7069289453082797
+      ],
+      [
+       -0.6638688135862332,
+       0.7066179647092892,
+       0.7277532415753336,
+       0.7104737284589366
+      ]
+     ]
+    },
+    {
+     "layer": 26,
+     "hits": 2,
+     "margins": [
+      1.1130268752802273,
+      -1.0752503718998203,
+      0.02211004405713146,
+      -1.0647845205978461
+     ],
+     "similarity": [
+      [
+       0.677944154682424,
+       -0.5026779438674229,
+       -0.4350827205978033,
+       -0.5279132622648313
+      ],
+      [
+       0.44358706094738687,
+       -0.6316633109524334,
+       -0.6302038722489804,
+       -0.6278060074869469
+      ],
+      [
+       -0.3322815190569661,
+       0.6353397217515363,
+       0.6574497658086678,
+       0.6215647318597629
+      ],
+      [
+       0.4371847262679549,
+       -0.6320145685111931,
+       -0.6319689654887819,
+       -0.6275997943298911
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "raw_profiles_variants": {
+  "weighted": [
+   {
+    "correct": 10,
+    "total": 12,
+    "permutations": 13824,
+    "p_one_sided": 0.00043402777777777775,
+    "per_layer": [
+     {
+      "layer": 24,
+      "hits": 4,
+      "margins": [
+       0.564052430465252,
+       0.7818309055394805,
+       0.530445298568543,
+       0.4700958649126806
+      ],
+      "similarity": [
+       [
+        0.7291786709294459,
+        -0.0024948244028130985,
+        0.0720987350457547,
+        0.16512624046419389
+       ],
+       [
+        -0.048273055932854046,
+        0.7335578496066265,
+        -0.39908143704919086,
+        -0.23888604600413804
+       ],
+       [
+        0.037755958825534626,
+        -0.38798232370299657,
+        0.8118577265991216,
+        0.2814124280305786
+       ],
+       [
+        0.1993400147801708,
+        -0.09119988402723003,
+        0.05225780344993264,
+        0.6694358796928515
+       ]
+      ]
+     },
+     {
+      "layer": 25,
+      "hits": 4,
+      "margins": [
+       0.43024406558786665,
+       0.5445410107838348,
+       0.45565395781004714,
+       0.5004651296903692
+      ],
+      "similarity": [
+       [
+        0.6489073322367365,
+        -0.18097142558038187,
+        0.21866326664886981,
+        -0.10923593287551187
+       ],
+       [
+        -0.0297937120212087,
+        0.5759039906046339,
+        -0.04732383848322097,
+        0.03136297982079915
+       ],
+       [
+        0.2374533859703357,
+        -0.20172980602833923,
+        0.6931073437803829,
+        -0.09219735030852277
+       ],
+       [
+        0.02364634498449676,
+        0.08859496693431104,
+        0.01825589786327885,
+        0.5890600966246802
+       ]
+      ]
+     },
+     {
+      "layer": 26,
+      "hits": 2,
+      "margins": [
+       0.8017314626908135,
+       -0.8814255278416164,
+       0.5343994785665103,
+       -0.7494549498469827
+      ],
+      "similarity": [
+       [
+        0.7300056663693198,
+        -0.1802967492907009,
+        -0.18614898419855547,
+        -0.07172579632149369
+       ],
+       [
+        0.19861466577005524,
+        -0.6828108620715612,
+        -0.12860916768850192,
+        -0.16814615653184875
+       ],
+       [
+        -0.09007293657414567,
+        0.0257126332780572,
+        0.6171265060422849,
+        0.08272702747577468
+       ],
+       [
+        0.0792494802020512,
+        -0.156838801752669,
+        -0.11769241933360607,
+        -0.6702054696449314
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "correct": 6,
+    "total": 12,
+    "permutations": 13824,
+    "p_one_sided": 0.020833333333333332,
+    "per_layer": [
+     {
+      "layer": 24,
+      "hits": 2,
+      "margins": [
+       0.0063979527378009715,
+       -0.016179023088402467,
+       0.03097306166281999,
+       -0.005204112091091617
+      ],
+      "similarity": [
+       [
+        0.7428317692411465,
+        -0.6302440988472426,
+        -0.6981768413415399,
+        0.7364338165033455
+       ],
+       [
+        -0.688826793057899,
+        0.6779179139685965,
+        0.6940969370569989,
+        -0.689033408683441
+       ],
+       [
+        -0.7088679836484748,
+        0.6691813934428001,
+        0.7001544551056201,
+        -0.7072852117069762
+       ],
+       [
+        0.7341084305265774,
+        -0.6387968034762508,
+        -0.697981903071532,
+        0.7289043184354858
+       ]
+      ]
+     },
+     {
+      "layer": 25,
+      "hits": 2,
+      "margins": [
+       1.3052783358627378,
+       -0.031254493151937734,
+       0.06395918666179845,
+       -0.002707484627493817
+      ],
+      "similarity": [
+       [
+        0.693304675912171,
+        -0.6816729767103973,
+        -0.6119736599505667,
+        -0.6795801269930848
+       ],
+       [
+        -0.59196713789505,
+        0.6373584879897963,
+        0.6686129811417341,
+        0.642369181656031
+       ],
+       [
+        -0.5290698239799156,
+        0.5964252316495157,
+        0.668501011491165,
+        0.6045418248293666
+       ],
+       [
+        -0.6248528011027946,
+        0.6562524134008735,
+        0.6619603191127498,
+        0.659252834485256
+       ]
+      ]
+     },
+     {
+      "layer": 26,
+      "hits": 2,
+      "margins": [
+       1.062944316398018,
+       -1.2478469610397729,
+       0.0016477702362536206,
+       -1.2496524175460428
+      ],
+      "similarity": [
+       [
+        0.700490134763403,
+        -0.4302941764056726,
+        -0.3624541816346149,
+        -0.4577824315931903
+       ],
+       [
+        0.5654310649202803,
+        -0.6824158961194926,
+        -0.6653429370133096,
+        -0.6872020935218635
+       ],
+       [
+        -0.48171919310749584,
+        0.7235868419906522,
+        0.7252346122269058,
+        0.7202895210354379
+       ],
+       [
+        0.5606690665203932,
+        -0.6846355430113622,
+        -0.6686164993413133,
+        -0.6889833510256496
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "correct": 6,
+    "total": 12,
+    "permutations": 13824,
+    "p_one_sided": 0.04861111111111111,
+    "per_layer": [
+     {
+      "layer": 24,
+      "hits": 2,
+      "margins": [
+       0.003012549514603835,
+       -0.017275425605098094,
+       0.028207798980271037,
+       -0.0025384076482868334
+      ],
+      "similarity": [
+       [
+        0.803399769015539,
+        -0.7122145122071242,
+        -0.7697773832031947,
+        0.8003872195009352
+       ],
+       [
+        -0.7519468183183117,
+        0.7376388632494241,
+        0.7549142888545222,
+        -0.7515562646179783
+       ],
+       [
+        -0.7696657548336657,
+        0.7347394545216234,
+        0.7629472535018944,
+        -0.7686832683914065
+       ],
+       [
+        0.7963973045107174,
+        -0.7177424560572201,
+        -0.7687951825877619,
+        0.7938588968624306
+       ]
+      ]
+     },
+     {
+      "layer": 25,
+      "hits": 2,
+      "margins": [
+       1.2690276616887903,
+       -0.0018300375713546924,
+       0.010740896046480874,
+       -0.0005642629716244851
+      ],
+      "similarity": [
+       [
+        0.7079324428196521,
+        -0.6681999495136636,
+        -0.5610952188691384,
+        -0.6619825047184097
+       ],
+       [
+        -0.6790919585989058,
+        0.6911842215504255,
+        0.6679824039395343,
+        0.6930142591217802
+       ],
+       [
+        -0.6427291921355808,
+        0.6783826299700026,
+        0.6949000411684387,
+        0.6841591451219579
+       ],
+       [
+        -0.6930348853008279,
+        0.6909760100067174,
+        0.6443597382593964,
+        0.6904117470350929
+       ]
+      ]
+     },
+     {
+      "layer": 26,
+      "hits": 2,
+      "margins": [
+       1.1932839988230612,
+       -1.201430557687756,
+       0.016298342289850942,
+       -1.1943174301887134
+      ],
+      "similarity": [
+       [
+        0.7366011118174841,
+        -0.5395520044132925,
+        -0.456682887005577,
+        -0.5683377557087442
+       ],
+       [
+        0.5069700433538866,
+        -0.6944605143338693,
+        -0.6833014148556187,
+        -0.6945454734515772
+       ],
+       [
+        -0.3872542542025657,
+        0.702831478491508,
+        0.7191298207813589,
+        0.6923792017742202
+       ],
+       [
+        0.4997561223106561,
+        -0.6951015983589082,
+        -0.685642479569917,
+        -0.6945613078780574
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "correct": 6,
+    "total": 12,
+    "permutations": 13824,
+    "p_one_sided": 0.020833333333333332,
+    "per_layer": [
+     {
+      "layer": 24,
+      "hits": 2,
+      "margins": [
+       0.0041348826389703275,
+       -0.0018538313343020585,
+       0.012039832229188696,
+       -0.0025263029353762567
+      ],
+      "similarity": [
+       [
+        0.7727954169104759,
+        -0.7018132891549977,
+        -0.7463635769476227,
+        0.7686605342715056
+       ],
+       [
+        -0.7407354644078774,
+        0.7588037188770702,
+        0.7606575502113723,
+        -0.7431548441018241
+       ],
+       [
+        -0.751202437942495,
+        0.7482059534102375,
+        0.7602457856394262,
+        -0.752141350924567
+       ],
+       [
+        0.7682790256029287,
+        -0.7178306178081518,
+        -0.7526018886489885,
+        0.7657527226675525
+       ]
+      ]
+     },
+     {
+      "layer": 25,
+      "hits": 2,
+      "margins": [
+       0.8292443374653644,
+       0.0026567951939808765,
+       -0.0444556351335067,
+       -0.0038798307374361407
+      ],
+      "similarity": [
+       [
+        0.5194699644208328,
+        -0.44114474501484946,
+        -0.30977437304453165,
+        -0.4350253909617752
+       ],
+       [
+        -0.6350160830867508,
+        0.602182572440279,
+        0.5285238572987128,
+        0.5995257772462981
+       ],
+       [
+        -0.6635051251191415,
+        0.6526193138342236,
+        0.6081636787007169,
+        0.6519705150736242
+       ],
+       [
+        -0.6105108490634921,
+        0.564736393698901,
+        0.4741492130825708,
+        0.5608565629614649
+       ]
+      ]
+     },
+     {
+      "layer": 26,
+      "hits": 2,
+      "margins": [
+       1.2537640161685397,
+       -1.1516053332313407,
+       0.03256714123917648,
+       -1.1389060635871067
+      ],
+      "similarity": [
+       [
+        0.7257199560425338,
+        -0.6010657400890419,
+        -0.5280440601260058,
+        -0.6257599886397238
+       ],
+       [
+        0.46414707615821593,
+        -0.6874582570731247,
+        -0.6926826712515278,
+        -0.6812745027622442
+       ],
+       [
+        -0.34232147049563955,
+        0.6727831623926191,
+        0.7053503036317956,
+        0.6562225157826613
+       ],
+       [
+        0.45888892425307304,
+        -0.6866137402720633,
+        -0.693017606602992,
+        -0.6800171393340336
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "correct": 6,
+    "total": 12,
+    "permutations": 13824,
+    "p_one_sided": 0.036458333333333336,
+    "per_layer": [
+     {
+      "layer": 24,
+      "hits": 3,
+      "margins": [
+       0.0007796422672357028,
+       0.03649763452721744,
+       -0.028907179273060635,
+       3.19787335405497e-05
+      ],
+      "similarity": [
+       [
+        0.73118449048201,
+        -0.7414021867389674,
+        -0.746904212397049,
+        0.7304048482147742
+       ],
+       [
+        -0.684933274534369,
+        0.7868409686920318,
+        0.7503433341648144,
+        -0.6871088256971732
+       ],
+       [
+        -0.6956739817652317,
+        0.781235466209449,
+        0.7523282869363883,
+        -0.6974014811418514
+       ],
+       [
+        0.7230249723055595,
+        -0.7555307634005686,
+        -0.7509051148239572,
+        0.7230569510391001
+       ]
+      ]
+     },
+     {
+      "layer": 25,
+      "hits": 2,
+      "margins": [
+       1.341077054513867,
+       -0.027762838009478985,
+       0.05425228947102945,
+       -0.0006245549873754586
+      ],
+      "similarity": [
+       [
+        0.711255394511514,
+        -0.6982212149693061,
+        -0.6298216600023532,
+        -0.6956303428200198
+       ],
+       [
+        -0.64057498657294,
+        0.6879753564563271,
+        0.7157381944658061,
+        0.6942048850816902
+       ],
+       [
+        -0.5925900942468197,
+        0.6616640288753345,
+        0.7256039193874433,
+        0.6713516299164138
+       ],
+       [
+        -0.6645869815261942,
+        0.6978759189443339,
+        0.7024714402393917,
+        0.7018468852520162
+       ]
+      ]
+     },
+     {
+      "layer": 26,
+      "hits": 1,
+      "margins": [
+       1.0839525996205719,
+       -1.204113871516782,
+       -0.007616474074598756,
+       -1.2109622072967035
+      ],
+      "similarity": [
+       [
+        0.745341161810892,
+        -0.43957464141124547,
+        -0.3386114378096797,
+        -0.4761481401103623
+       ],
+       [
+        0.5755457509002656,
+        -0.6285681206165165,
+        -0.5927993121911225,
+        -0.6393165778560302
+       ],
+       [
+        -0.47093215357993673,
+        0.6606348762919626,
+        0.6530184022173638,
+        0.660614778122212
+       ],
+       [
+        0.5700182074824873,
+        -0.6307712002787078,
+        -0.59658515975989,
+        -0.6409439998142161
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "correct": 6,
+    "total": 12,
+    "permutations": 13824,
+    "p_one_sided": 0.020833333333333332,
+    "per_layer": [
+     {
+      "layer": 24,
+      "hits": 2,
+      "margins": [
+       0.007741007113622689,
+       -0.03430824447611325,
+       0.04613039275241948,
+       -0.006845281733626307
+      ],
+      "similarity": [
+       [
+        0.735025977767083,
+        -0.5934886450125914,
+        -0.6697974719671823,
+        0.7272849706534603
+       ],
+       [
+        -0.7708308127166297,
+        0.7198085435442088,
+        0.754116788020322,
+        -0.7677231726257732
+       ],
+       [
+        -0.7668510780312388,
+        0.6906680537814798,
+        0.7367984465338993,
+        -0.7625341433553388
+       ],
+       [
+        0.7462243774970954,
+        -0.6207596191794552,
+        -0.6897316536374334,
+        0.739379095763469
+       ]
+      ]
+     },
+     {
+      "layer": 25,
+      "hits": 2,
+      "margins": [
+       1.319226564359544,
+       -0.03845201451498337,
+       0.05891638863682658,
+       -0.017279513116396972
+      ],
+      "similarity": [
+       [
+        0.6737158741621759,
+        -0.6768204076546731,
+        -0.6455106901973682,
+        -0.6791072028542882
+       ],
+       [
+        -0.652400344571201,
+        0.7078104995983601,
+        0.7462625141133434,
+        0.7123775142476081
+       ],
+       [
+        -0.6271724981340617,
+        0.7013426593631381,
+        0.7658453339451061,
+        0.7069289453082795
+       ],
+       [
+        -0.6638688135862337,
+        0.7066179647092892,
+        0.7277532415753336,
+        0.7104737284589366
+       ]
+      ]
+     },
+     {
+      "layer": 26,
+      "hits": 2,
+      "margins": [
+       1.113026875280227,
+       -1.0752503718998203,
+       0.02211004405713146,
+       -1.0647845205978461
+      ],
+      "similarity": [
+       [
+        0.6779441546824236,
+        -0.5026779438674231,
+        -0.4350827205978034,
+        -0.5279132622648313
+       ],
+       [
+        0.44358706094738687,
+        -0.6316633109524333,
+        -0.6302038722489806,
+        -0.6278060074869467
+       ],
+       [
+        -0.33228151905696623,
+        0.6353397217515364,
+        0.6574497658086679,
+        0.6215647318597627
+       ],
+       [
+        0.43718472626795524,
+        -0.6320145685111931,
+        -0.6319689654887821,
+        -0.627599794329891
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "1e-05": [
+   {
+    "correct": 10,
+    "total": 12,
+    "permutations": 13824,
+    "p_one_sided": 0.00043402777777777775,
+    "per_layer": [
+     {
+      "layer": 24,
+      "hits": 4,
+      "margins": [
+       0.6357191020059674,
+       0.5526092328709521,
+       0.62910415217845,
+       0.6501317889982814
+      ],
+      "similarity": [
+       [
+        0.6857904791280502,
+        0.050071377122082816,
+        -0.02927397443887473,
+        -0.014604655185467441
+       ],
+       [
+        0.028505873673213195,
+        0.5811151065441653,
+        -0.03431551507070647,
+        0.0045132425640450466
+       ],
+       [
+        -0.020734455375949555,
+        -0.04645956101204693,
+        0.6465706857325771,
+        0.017466533554127202
+       ],
+       [
+        0.020381788657807987,
+        0.03315758249755824,
+        0.0030177801623639568,
+        0.6832893714958397
+       ]
+      ]
+     },
+     {
+      "layer": 25,
+      "hits": 4,
+      "margins": [
+       0.5489671234731603,
+       0.6497853457663361,
+       0.6950986096767375,
+       0.6436979939920547
+      ],
+      "similarity": [
+       [
+        0.5834205156088543,
+        -0.03323440539159893,
+        0.007415355402947609,
+        0.034453392135694004
+       ],
+       [
+        -0.04305014764073475,
+        0.6960281239492716,
+        -0.012626437265403705,
+        0.046242778182935554
+       ],
+       [
+        0.00898309283646084,
+        -0.029319740333229555,
+        0.7089030409386008,
+        0.013804431261863282
+       ],
+       [
+        0.04177958715629714,
+        0.0120216047643169,
+        0.017641185514532757,
+        0.6854775811483519
+       ]
+      ]
+     },
+     {
+      "layer": 26,
+      "hits": 2,
+      "margins": [
+       0.6248868329581487,
+       -0.7276392529916832,
+       0.7013600674465843,
+       -0.713506344858633
+      ],
+      "similarity": [
+       [
+        0.6973642996586451,
+        0.02280141649369712,
+        0.003299369735255889,
+        0.07247746670049636
+       ],
+       [
+        0.03227931589158978,
+        -0.6912452636560451,
+        -0.0566582089530486,
+        0.03639398933563805
+       ],
+       [
+        -0.02200720581476152,
+        -0.0015158163200498335,
+        0.6998442511265345,
+        -0.027165938793660797
+       ],
+       [
+        -0.12710094568795077,
+        -0.0062383365402401535,
+        0.03544813649035608,
+        -0.6780582083682769
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "correct": 6,
+    "total": 12,
+    "permutations": 13824,
+    "p_one_sided": 0.020833333333333332,
+    "per_layer": [
+     {
+      "layer": 24,
+      "hits": 2,
+      "margins": [
+       0.002383112571970436,
+       -0.0007756134011785987,
+       0.0012024327402195834,
+       -0.002326498140206912
+      ],
+      "similarity": [
+       [
+        0.763957451771796,
+        -0.7601563551947078,
+        -0.7620773169737411,
+        0.7615743391998255
+       ],
+       [
+        -0.7669671617789638,
+        0.7655005275052531,
+        0.7662761409064317,
+        -0.7647401633115654
+       ],
+       [
+        -0.7640705746452937,
+        0.7619031654669588,
+        0.7631055982071784,
+        -0.7619096983935487
+       ],
+       [
+        0.7611762529093138,
+        -0.7577776449180766,
+        -0.7595651225559732,
+        0.7588497547691069
+       ]
+      ]
+     },
+     {
+      "layer": 25,
+      "hits": 2,
+      "margins": [
+       1.4705640252865986,
+       -0.0021045837324966676,
+       -0.0014081778869577954,
+       0.0018478912152142257
+      ],
+      "similarity": [
+       [
+        0.7354748181365989,
+        -0.7362466397707031,
+        -0.7350892071499996,
+        -0.7383954757799077
+       ],
+       [
+        -0.7372171929936383,
+        0.738863204247164,
+        0.7390411771362579,
+        0.7409677879796607
+       ],
+       [
+        -0.7358326564638418,
+        0.7378912140223822,
+        0.7389323898780727,
+        0.7403405677650305
+       ],
+       [
+        -0.7382435877313227,
+        0.7396952320546766,
+        0.7393366578180282,
+        0.7415431232698908
+       ]
+      ]
+     },
+     {
+      "layer": 26,
+      "hits": 2,
+      "margins": [
+       1.527213341288049,
+       -1.5271005683939778,
+       0.0021737595541792,
+       -1.525541855413814
+      ],
+      "similarity": [
+       [
+        0.7620567542647713,
+        -0.7651565870232779,
+        -0.7661974446799746,
+        -0.7655589150050821
+       ],
+       [
+        0.759798149110313,
+        -0.7673024192836648,
+        -0.7690524438228479,
+        -0.7674055882841807
+       ],
+       [
+        -0.7566319871416718,
+        0.7653892148789729,
+        0.7675853415778859,
+        0.7654115820237067
+       ],
+       [
+        0.7589138407902489,
+        -0.766512131120443,
+        -0.7683042355620225,
+        -0.7666280146235651
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "correct": 5,
+    "total": 12,
+    "permutations": 13824,
+    "p_one_sided": 0.125,
+    "per_layer": [
+     {
+      "layer": 24,
+      "hits": 2,
+      "margins": [
+       0.0020751306858393104,
+       -0.0005393477925822454,
+       0.0009595276401738184,
+       -0.0020388237563289113
+      ],
+      "similarity": [
+       [
+        0.7620705419436624,
+        -0.7587281217477262,
+        -0.7603758151916078,
+        0.7599954112578231
+       ],
+       [
+        -0.7651089907856519,
+        0.7639922355369597,
+        0.764531583329542,
+        -0.7631348422559094
+       ],
+       [
+        -0.7624204259585807,
+        0.7606261811822662,
+        0.76158570882244,
+        -0.7605330072228106
+       ],
+       [
+        0.7593949791468516,
+        -0.7563842192552508,
+        -0.7579222703861928,
+        0.7573561553905227
+       ]
+      ]
+     },
+     {
+      "layer": 25,
+      "hits": 2,
+      "margins": [
+       1.5109299781565864,
+       -0.0021681293075156427,
+       -0.0026437485731550803,
+       0.001967455782743155
+      ],
+      "similarity": [
+       [
+        0.7571516808529748,
+        -0.7560289535749881,
+        -0.7537782973036117,
+        -0.7582401160340104
+       ],
+       [
+        -0.760239516392159,
+        0.7599428262086954,
+        0.7589597691817939,
+        0.762110955516211
+       ],
+       [
+        -0.7601134685938684,
+        0.7602459397164005,
+        0.7600486387438391,
+        0.7626923873169942
+       ],
+       [
+        -0.7594594829211301,
+        0.7589718104641385,
+        0.757496239588225,
+        0.7609392662468817
+       ]
+      ]
+     },
+     {
+      "layer": 26,
+      "hits": 1,
+      "margins": [
+       1.549823642668882,
+       -1.559679879854683,
+       -0.00033625594337238773,
+       -1.558901037572334
+      ],
+      "similarity": [
+       [
+        0.7766134937822934,
+        -0.7743665095611614,
+        -0.7732101488865886,
+        -0.7752755541419357
+       ],
+       [
+        0.7785125130183389,
+        -0.7811673668363441,
+        -0.7807776731647157,
+        -0.7817220490298064
+       ],
+       [
+        -0.7760603418511384,
+        0.7800996946611842,
+        0.7802412219669798,
+        0.7805774779103521
+       ],
+       [
+        0.7777910402156281,
+        -0.7805408267415928,
+        -0.7801933525218221,
+        -0.7811099973567059
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "correct": 6,
+    "total": 12,
+    "permutations": 13824,
+    "p_one_sided": 0.020833333333333332,
+    "per_layer": [
+     {
+      "layer": 24,
+      "hits": 2,
+      "margins": [
+       0.0031699776137757985,
+       -0.0010948864242330547,
+       0.0015093021559478004,
+       -0.003062680392923567
+      ],
+      "similarity": [
+       [
+        0.7559084425958909,
+        -0.7513582489637483,
+        -0.7535742658394489,
+        0.752738464982115
+       ],
+       [
+        -0.7569260482600277,
+        0.7546279246621509,
+        0.755722811086384,
+        -0.7539106508852556
+       ],
+       [
+        -0.7543984610657495,
+        0.7514351558170401,
+        0.7529444579729879,
+        -0.7514477145698342
+       ],
+       [
+        0.7517371581911224,
+        -0.7476492384436715,
+        -0.74969439389256,
+        0.7486744777981988
+       ]
+      ]
+     },
+     {
+      "layer": 25,
+      "hits": 2,
+      "margins": [
+       1.534939696080137,
+       -0.0018036821643137024,
+       -0.0017048561922615724,
+       0.0015916912007323258
+      ],
+      "similarity": [
+       [
+        0.7684600610493241,
+        -0.768077817912911,
+        -0.7664796350308128,
+        -0.7699890198370423
+       ],
+       [
+        -0.7712697568936815,
+        0.7717388756262327,
+        0.7713547856233871,
+        0.7735425577905464
+       ],
+       [
+        -0.7706838434541325,
+        0.7715477911427218,
+        0.7719541801989444,
+        0.7736590363912059
+       ],
+       [
+        -0.7710134758221219,
+        0.7712803666952954,
+        0.7703997727749514,
+        0.7728720578960278
+       ]
+      ]
+     },
+     {
+      "layer": 26,
+      "hits": 2,
+      "margins": [
+       1.5327905074999988,
+       -1.5397400645598218,
+       0.0011895881442036682,
+       -1.5383044324082782
+      ],
+      "similarity": [
+       [
+        0.7672886923995348,
+        -0.7657059380467268,
+        -0.7655018151004639,
+        -0.7662899306722671
+       ],
+       [
+        0.7682762454692231,
+        -0.7714638190905987,
+        -0.7722246448546952,
+        -0.7717252595257579
+       ],
+       [
+        -0.7646439165928975,
+        0.7693008659154628,
+        0.7706774081935577,
+        0.769487820049354
+       ],
+       [
+        0.7673756702493938,
+        -0.770647567637857,
+        -0.771474628440369,
+        -0.7709287621588845
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "correct": 5,
+    "total": 12,
+    "permutations": 13824,
+    "p_one_sided": 0.125,
+    "per_layer": [
+     {
+      "layer": 24,
+      "hits": 2,
+      "margins": [
+       0.002847768163898756,
+       -0.00015380450974977755,
+       0.0005401299241463153,
+       -0.0027850400557249966
+      ],
+      "similarity": [
+       [
+        0.773459902446655,
+        -0.7713204983550219,
+        -0.772539670539293,
+        0.7706121342827562
+       ],
+       [
+        -0.7749177789779006,
+        0.7749307788094022,
+        0.775084583319152,
+        -0.7721923874127168
+       ],
+       [
+        -0.772606629738412,
+        0.77200321262038,
+        0.7725433425445263,
+        -0.7699477812164855
+       ],
+       [
+        0.7697376040114403,
+        -0.7679983692458949,
+        -0.7690812414823759,
+        0.7669525639557153
+       ]
+      ]
+     },
+     {
+      "layer": 25,
+      "hits": 2,
+      "margins": [
+       1.501993613611734,
+       -0.0017243992146964704,
+       -0.001415632246892451,
+       0.0014809732840975753
+      ],
+      "similarity": [
+       [
+        0.7513161799895439,
+        -0.7523996007125655,
+        -0.7506774336221902,
+        -0.7540432337339247
+       ],
+       [
+        -0.7514925497525073,
+        0.7535254387606546,
+        0.7532753702387176,
+        0.7552498379753511
+       ],
+       [
+        -0.7498692973737048,
+        0.7523570378433675,
+        0.7530178058022651,
+        0.7544334380491575
+       ],
+       [
+        -0.7516543926381123,
+        0.7534456003426508,
+        0.7525786422334724,
+        0.7549265736267484
+       ]
+      ]
+     },
+     {
+      "layer": 26,
+      "hits": 1,
+      "margins": [
+       1.5087184633472783,
+       -1.518361148465587,
+       -0.00048586714752518745,
+       -1.5190229380472036
+      ],
+      "similarity": [
+       [
+        0.7588890035597956,
+        -0.7501836136573555,
+        -0.7498294597874828,
+        -0.7518919145468275
+       ],
+       [
+        0.7613214335147827,
+        -0.7570397149508045,
+        -0.7573682414957854,
+        -0.7584140025983365
+       ],
+       [
+        -0.7591485814810276,
+        0.7562451301828712,
+        0.7570460419599618,
+        0.757531909107487
+       ],
+       [
+        0.7609095972860962,
+        -0.7567268657167678,
+        -0.7570884572375463,
+        -0.7581133407611073
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "correct": 6,
+    "total": 12,
+    "permutations": 13824,
+    "p_one_sided": 0.020833333333333332,
+    "per_layer": [
+     {
+      "layer": 24,
+      "hits": 2,
+      "margins": [
+       0.0034196880612740177,
+       -0.0018324983831364827,
+       0.002257554869559697,
+       -0.0033459526861628897
+      ],
+      "similarity": [
+       [
+        0.7357742538385044,
+        -0.7292967754556797,
+        -0.7322400933863245,
+        0.7323545657772303
+       ],
+       [
+        -0.7380655940131758,
+        0.7338501807730039,
+        0.7356826791561404,
+        -0.7347657495090281
+       ],
+       [
+        -0.7350639066351787,
+        0.7301455557896533,
+        0.732403110659213,
+        -0.7318214103560473
+       ],
+       [
+        0.7317296108675432,
+        -0.725709284781615,
+        -0.7284908434209868,
+        0.7283836581813803
+       ]
+      ]
+     },
+     {
+      "layer": 25,
+      "hits": 2,
+      "margins": [
+       1.5137496543174205,
+       -0.0020049166209328284,
+       -0.0008135165486334861,
+       0.0017111894109300696
+      ],
+      "similarity": [
+       [
+        0.7564828320325394,
+        -0.7580649562121407,
+        -0.7572668222848811,
+        -0.760106776141632
+       ],
+       [
+        -0.7568534071719919,
+        0.7593701246578081,
+        0.7599967269923918,
+        0.7613750412787409
+       ],
+       [
+        -0.7553976761767561,
+        0.7584045550027203,
+        0.7599343074512999,
+        0.7607478239999333
+       ],
+       [
+        -0.7573387176504425,
+        0.7595942656202761,
+        0.7596620329479284,
+        0.7613732223588585
+       ]
+      ]
+     },
+     {
+      "layer": 26,
+      "hits": 2,
+      "margins": [
+       1.394204909400159,
+       -1.390166058840958,
+       0.006302679256358856,
+       -1.3889897407959015
+      ],
+      "similarity": [
+       [
+        0.6969194964373735,
+        -0.6972854129627855,
+        -0.7024590964602739,
+        -0.697687513360081
+       ],
+       [
+        0.692930313462792,
+        -0.6972357453781659,
+        -0.7031801806564597,
+        -0.6973664956155743
+       ],
+       [
+        -0.6889071864590286,
+        0.6942929562861856,
+        0.7006667687854602,
+        0.6943640895291013
+       ],
+       [
+        0.6922452658739304,
+        -0.6965996733996253,
+        -0.7025794679803007,
+        -0.696744474921971
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "0.0001": [
+   {
+    "correct": 10,
+    "total": 12,
+    "permutations": 13824,
+    "p_one_sided": 0.00043402777777777775,
+    "per_layer": [
+     {
+      "layer": 24,
+      "hits": 4,
+      "margins": [
+       0.6343219791989899,
+       0.5511437394819296,
+       0.6211699314200625,
+       0.6502415306840666
+      ],
+      "similarity": [
+       [
+        0.6850017185511668,
+        0.0506797393521768,
+        -0.03071635861908266,
+        -0.013881098132673648
+       ],
+       [
+        0.02883673605747577,
+        0.5799804755394053,
+        -0.032874197439920046,
+        0.004008709869019531
+       ],
+       [
+        -0.022792443072971826,
+        -0.04360433908206403,
+        0.6415046502673707,
+        0.020334718847308145
+       ],
+       [
+        0.020331259827346945,
+        0.03325144682260855,
+        0.002249166722218584,
+        0.6834929775066751
+       ]
+      ]
+     },
+     {
+      "layer": 25,
+      "hits": 4,
+      "margins": [
+       0.546795097987377,
+       0.6452973958944614,
+       0.6915392491070522,
+       0.6413872040991128
+      ],
+      "similarity": [
+       [
+        0.5823900704156755,
+        -0.03436078379301481,
+        0.006376064458982374,
+        0.03559497242829846
+       ],
+       [
+        -0.04440580025881921,
+        0.6936963392347074,
+        -0.01566058363600796,
+        0.048398943340245915
+       ],
+       [
+        0.008599870140813001,
+        -0.030816038696027892,
+        0.7069769923791078,
+        0.01543774327205565
+       ],
+       [
+        0.04270929578812535,
+        0.013465469282507449,
+        0.019429093642533982,
+        0.6840964998872381
+       ]
+      ]
+     },
+     {
+      "layer": 26,
+      "hits": 2,
+      "margins": [
+       0.624376424102008,
+       -0.7252297102261465,
+       0.7030347056814308,
+       -0.7134505081893749
+      ],
+      "similarity": [
+       [
+        0.6952633340119052,
+        0.01726987147669315,
+        0.00205330724801131,
+        0.07088690990989725
+       ],
+       [
+        0.03421112036938879,
+        -0.6874728524902551,
+        -0.05569277833420301,
+        0.03775685773589127
+       ],
+       [
+        -0.02286241400957767,
+        -0.0037400906117074258,
+        0.6992946150697233,
+        -0.027861154016798128
+       ],
+       [
+        -0.12451957837389717,
+        -0.0009808756091483732,
+        0.03647636394005357,
+        -0.6769741442493213
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "correct": 6,
+    "total": 12,
+    "permutations": 13824,
+    "p_one_sided": 0.020833333333333332,
+    "per_layer": [
+     {
+      "layer": 24,
+      "hits": 2,
+      "margins": [
+       0.0023861121556951748,
+       -0.0007702993885400078,
+       0.0011967502846594869,
+       -0.002329848768745979
+      ],
+      "similarity": [
+       [
+        0.7631796724276327,
+        -0.7593861647391911,
+        -0.7613020648380004,
+        0.7607935602719376
+       ],
+       [
+        -0.7661705909892224,
+        0.7647113612856772,
+        0.7654816606742172,
+        -0.7639394879167384
+       ],
+       [
+        -0.7632868041924586,
+        0.7611276779566127,
+        0.7623244282412722,
+        -0.7611219229416227
+       ],
+       [
+        0.7603919290720325,
+        -0.7570022896531228,
+        -0.7587839232642184,
+        0.7580620803032865
+       ]
+      ]
+     },
+     {
+      "layer": 25,
+      "hits": 2,
+      "margins": [
+       1.467560137773228,
+       -0.0020978499392766414,
+       -0.0013865268037301925,
+       0.0018413052087596915
+      ],
+      "similarity": [
+       [
+        0.7339605159405549,
+        -0.73474066639863,
+        -0.733599621832673,
+        -0.7368826879824668
+       ],
+       [
+        -0.735750773457241,
+        0.737404896837788,
+        0.7375981712086286,
+        0.7395027467770646
+       ],
+       [
+        -0.7344132932597323,
+        0.7364799107646389,
+        0.7375358236277171,
+        0.7389223504314473
+       ],
+       [
+        -0.7367278859161156,
+        0.7381877803140042,
+        0.7378461463940227,
+        0.7400290855227639
+       ]
+      ]
+     },
+     {
+      "layer": 26,
+      "hits": 2,
+      "margins": [
+       1.5225270728337899,
+       -1.5224658528986512,
+       0.002177206426060674,
+       -1.52089713899427
+      ],
+      "similarity": [
+       [
+        0.7596681404367013,
+        -0.7628589323970885,
+        -0.7638817248638632,
+        -0.7632422666787997
+       ],
+       [
+        0.7574329640567478,
+        -0.7650328888419035,
+        -0.7667667551534361,
+        -0.7651169915631967
+       ],
+       [
+        -0.7542720507166603,
+        0.7631261755966066,
+        0.7653066413535995,
+        0.7631294349275388
+       ],
+       [
+        0.7565531442135236,
+        -0.7642472455950728,
+        -0.7660232717149158,
+        -0.7643439947807463
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "correct": 5,
+    "total": 12,
+    "permutations": 13824,
+    "p_one_sided": 0.125,
+    "per_layer": [
+     {
+      "layer": 24,
+      "hits": 2,
+      "margins": [
+       0.0020980004582991096,
+       -0.0005425915929069269,
+       0.0009624443871554256,
+       -0.002060713570259498
+      ],
+      "similarity": [
+       [
+        0.7608512757742489,
+        -0.7574956035161853,
+        -0.7591464409249886,
+        0.7587532753159498
+       ],
+       [
+        -0.7638734790745317,
+        0.7627428965060682,
+        0.7632854880989751,
+        -0.7618755394451155
+       ],
+       [
+        -0.7611936843343448,
+        0.7593861283435042,
+        0.7603485727306596,
+        -0.7592825432752173
+       ],
+       [
+        0.7581949743267806,
+        -0.7551708862237876,
+        -0.7567119410697326,
+        0.7561342607565211
+       ]
+      ]
+     },
+     {
+      "layer": 25,
+      "hits": 2,
+      "margins": [
+       1.5061841486311462,
+       -0.002150469096506069,
+       -0.0026017368958577425,
+       0.0019497496367173461
+      ],
+      "similarity": [
+       [
+        0.754768478678501,
+        -0.753640223883547,
+        -0.7514156699526451,
+        -0.7558330559597215
+       ],
+       [
+        -0.7579105841304639,
+        0.757609147252891,
+        0.7566508531316332,
+        0.759759616349397
+       ],
+       [
+        -0.7578069068728127,
+        0.7579351216839209,
+        0.7577621843481284,
+        0.7603639212439861
+       ],
+       [
+        -0.7570925122230303,
+        0.756599844250581,
+        0.755150049567476,
+        0.7585495938872984
+       ]
+      ]
+     },
+     {
+      "layer": 26,
+      "hits": 1,
+      "margins": [
+       1.5484977216422502,
+       -1.558432728756993,
+       -0.00034080859492768845,
+       -1.5576563174491427
+      ],
+      "similarity": [
+       [
+        0.7759460381379049,
+        -0.7737094353258936,
+        -0.7725516835043453,
+        -0.7746192825820517
+       ],
+       [
+        0.7778851837070441,
+        -0.7805475450499489,
+        -0.7801540417218713,
+        -0.7811026590973578
+       ],
+       [
+        -0.775435505415919,
+        0.7794818227194276,
+        0.7796191863816302,
+        0.7799599949765579
+       ],
+       [
+        0.7771647265242624,
+        -0.7799220059243366,
+        -0.7795707973914137,
+        -0.7804915909248802
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "correct": 6,
+    "total": 12,
+    "permutations": 13824,
+    "p_one_sided": 0.020833333333333332,
+    "per_layer": [
+     {
+      "layer": 24,
+      "hits": 2,
+      "margins": [
+       0.0031288594668290592,
+       -0.0010869906336122837,
+       0.001500833757318798,
+       -0.0030213791818507474
+      ],
+      "similarity": [
+       [
+        0.754699362582153,
+        -0.7501650419677688,
+        -0.752373212915143,
+        0.7515705031153239
+       ],
+       [
+        -0.7557160075185904,
+        0.7534340298186445,
+        0.7545210204522568,
+        -0.7527405225364883
+       ],
+       [
+        -0.7531882928137433,
+        0.7502418732306914,
+        0.7517427069880102,
+        -0.7502766208999772
+       ],
+       [
+        0.7505783143906288,
+        -0.7465039500779693,
+        -0.748542118454995,
+        0.7475569352087781
+       ]
+      ]
+     },
+     {
+      "layer": 25,
+      "hits": 2,
+      "margins": [
+       1.5344380167968974,
+       -0.0017764523594424597,
+       -0.0016866468374685528,
+       0.0015645049694467117
+      ],
+      "similarity": [
+       [
+        0.768222122808531,
+        -0.7678239523573755,
+        -0.7662158939883665,
+        -0.7697073644997585
+       ],
+       [
+        -0.7710129784023012,
+        0.7714669017631645,
+        0.7710740353623591,
+        0.7732433541226069
+       ],
+       [
+        -0.770411685853841,
+        0.7712606084769067,
+        0.7716585595257704,
+        0.773345206363239
+       ],
+       [
+        -0.7707507173649715,
+        0.7710020330600789,
+        0.7701123347258356,
+        0.7725665380295256
+       ]
+      ]
+     },
+     {
+      "layer": 26,
+      "hits": 2,
+      "margins": [
+       1.5319492747147365,
+       -1.5388955829357809,
+       0.001188151799420889,
+       -1.5374700125695762
+      ],
+      "similarity": [
+       [
+        0.7668600399976175,
+        -0.7652971279602933,
+        -0.765089234717119,
+        -0.765875999477317
+       ],
+       [
+        0.7678446794827953,
+        -0.7710509034529855,
+        -0.7718054849465658,
+        -0.771306852660028
+       ],
+       [
+        -0.7642207439762374,
+        0.7688946658958835,
+        0.7702640395810557,
+        0.7690758877816348
+       ],
+       [
+        0.7669522728802802,
+        -0.7702420395717211,
+        -0.7710633053176288,
+        -0.7705177396892959
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "correct": 5,
+    "total": 12,
+    "permutations": 13824,
+    "p_one_sided": 0.125,
+    "per_layer": [
+     {
+      "layer": 24,
+      "hits": 2,
+      "margins": [
+       0.0028490087170217615,
+       -0.00015594646067940143,
+       0.0005420387935413107,
+       -0.002787551772881147
+      ],
+      "similarity": [
+       [
+        0.7732263130790218,
+        -0.7710816624167305,
+        -0.7723030503154514,
+        0.770377304362
+       ],
+       [
+        -0.774688326856705,
+        0.77469611751116,
+        0.7748520639718394,
+        -0.7719601052631716
+       ],
+       [
+        -0.7723966128743815,
+        0.7717880464809048,
+        0.7723300852744461,
+        -0.7697348228719225
+       ],
+       [
+        0.7695432640300474,
+        -0.7677982606379068,
+        -0.768883068365743,
+        0.7667557122571662
+       ]
+      ]
+     },
+     {
+      "layer": 25,
+      "hits": 2,
+      "margins": [
+       1.50288523594612,
+       -0.0017249766193287996,
+       -0.0014049487465711552,
+       0.0014819055167295536
+      ],
+      "similarity": [
+       [
+        0.7517531862508688,
+        -0.7528439662354652,
+        -0.7511320496952512,
+        -0.7544877765415754
+       ],
+       [
+        -0.7518474401248084,
+        0.753887816948579,
+        0.7536485210164658,
+        0.7556127935679078
+       ],
+       [
+        -0.7502271615785905,
+        0.7527225852661289,
+        0.7533944580794414,
+        0.7547994068260125
+       ],
+       [
+        -0.752065167209171,
+        0.7538635489369837,
+        0.7530075789203545,
+        0.7553454544537133
+       ]
+      ]
+     },
+     {
+      "layer": 26,
+      "hits": 1,
+      "margins": [
+       1.5079842580892078,
+       -1.517581426132005,
+       -0.00047628555525547345,
+       -1.5182481497362588
+      ],
+      "similarity": [
+       [
+        0.7585003614393946,
+        -0.7498325845704363,
+        -0.7494838966498132,
+        -0.7515364452398573
+       ],
+       [
+        0.7609115933515556,
+        -0.7566698327804495,
+        -0.7570034466684696,
+        -0.7580394040006574
+       ],
+       [
+        -0.758717261283791,
+        0.7558533757606974,
+        0.7566592407101999,
+        0.7571355262654553
+       ],
+       [
+        0.7605047400760925,
+        -0.7563616010714007,
+        -0.7567285259161691,
+        -0.7577434096601664
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "correct": 6,
+    "total": 12,
+    "permutations": 13824,
+    "p_one_sided": 0.020833333333333332,
+    "per_layer": [
+     {
+      "layer": 24,
+      "hits": 2,
+      "margins": [
+       0.0033792793660325504,
+       -0.0018322831724820743,
+       0.0022572774035808374,
+       -0.003305883732737769
+      ],
+      "similarity": [
+       [
+        0.7347427875503506,
+        -0.7282802090108844,
+        -0.7312238238989224,
+        0.7313635081843181
+       ],
+       [
+        -0.7370538703169907,
+        0.7328547003611574,
+        0.7346869835336395,
+        -0.733795124584055
+       ],
+       [
+        -0.7340453343692919,
+        0.7291428012368653,
+        0.7314000786404461,
+        -0.730842619850808
+       ],
+       [
+        0.7307272998332677,
+        -0.7247207395662906,
+        -0.7275029858081528,
+        0.7274214161005299
+       ]
+      ]
+     },
+     {
+      "layer": 25,
+      "hits": 2,
+      "margins": [
+       1.5112759616639866,
+       -0.002009033547591188,
+       -0.0008149061860861506,
+       0.001712428532018917
+      ],
+      "similarity": [
+       [
+        0.7552349155713174,
+        -0.7568368059031283,
+        -0.7560410460926693,
+        -0.7588816805269071
+       ],
+       [
+        -0.7555918505219477,
+        0.7581291848211503,
+        0.758758536654772,
+        0.7601382183687415
+       ],
+       [
+        -0.7541339241743068,
+        0.7571618635175124,
+        0.7586948486018565,
+        0.7595097547879427
+       ],
+       [
+        -0.7560855526333402,
+        0.7583611272534615,
+        0.7584313732897312,
+        0.7601438018217501
+       ]
+      ]
+     },
+     {
+      "layer": 26,
+      "hits": 2,
+      "margins": [
+       1.3931223826812225,
+       -1.3891403428655473,
+       0.00630176445529862,
+       -1.3879703512369095
+      ],
+      "similarity": [
+       [
+        0.6963838700256206,
+        -0.6967385126556018,
+        -0.7019085182292351,
+        -0.6971391628388928
+       ],
+       [
+        0.6924226847622286,
+        -0.6967176581033189,
+        -0.7026590942482703,
+        -0.6968467112023617
+       ],
+       [
+        -0.6884025302492087,
+        0.6937784389797907,
+        0.7001494993077119,
+        0.6938477348524132
+       ],
+       [
+        0.6917418174367611,
+        -0.6960854187935415,
+        -0.702062555093969,
+        -0.6962285338001484
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "0.001": [
+   {
+    "correct": 10,
+    "total": 12,
+    "permutations": 13824,
+    "p_one_sided": 0.00043402777777777775,
+    "per_layer": [
+     {
+      "layer": 24,
+      "hits": 4,
+      "margins": [
+       0.623181855170847,
+       0.5461434316468012,
+       0.6092273272216013,
+       0.6425509328583917
+      ],
+      "similarity": [
+       [
+        0.6788963413912368,
+        0.05571448622038974,
+        -0.03257050127876907,
+        -0.017609237155423986
+       ],
+       [
+        0.027035984742980884,
+        0.5731794163897821,
+        -0.02694911782972836,
+        -0.0009969090252526895
+       ],
+       [
+        -0.023765153611214746,
+        -0.0414232949945113,
+        0.6349290655824487,
+        0.025701738360847364
+       ],
+       [
+        0.020662772344676325,
+        0.0280618547686592,
+        0.004596242040206432,
+        0.6706127876270509
+       ]
+      ]
+     },
+     {
+      "layer": 25,
+      "hits": 4,
+      "margins": [
+       0.5553971623360997,
+       0.6517363225185573,
+       0.6760247607291603,
+       0.6265620960088184
+      ],
+      "similarity": [
+       [
+        0.5800921294197765,
+        -0.03697860023833859,
+        0.008798654507059325,
+        0.02469496708367675
+       ],
+       [
+        -0.04448070258596057,
+        0.688203299194021,
+        -0.007097425022201086,
+        0.03646697667546368
+       ],
+       [
+        0.008993019188104901,
+        -0.023991679059303,
+        0.7005576123317836,
+        0.024532851602623338
+       ],
+       [
+        0.043015952390686785,
+        0.007593055827696319,
+        0.026020907398051067,
+        0.6695780483995052
+       ]
+      ]
+     },
+     {
+      "layer": 26,
+      "hits": 2,
+      "margins": [
+       0.6268938452020159,
+       -0.7142711968532706,
+       0.6965081047004337,
+       -0.6676685128126048
+      ],
+      "similarity": [
+       [
+        0.6946940435628985,
+        0.01935205868091475,
+        0.0034003435389443754,
+        0.06780019836088269
+       ],
+       [
+        0.033536123333297974,
+        -0.6790841914956869,
+        -0.052122623606266,
+        0.03518700535758373
+       ],
+       [
+        -0.02068743790722775,
+        -0.005395555248153987,
+        0.6911125494522797,
+        -0.02010882225299439
+       ],
+       [
+        -0.13030596057796426,
+        -0.01605958724377701,
+        0.017236031955296303,
+        -0.6504324808573084
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "correct": 6,
+    "total": 12,
+    "permutations": 13824,
+    "p_one_sided": 0.020833333333333332,
+    "per_layer": [
+     {
+      "layer": 24,
+      "hits": 2,
+      "margins": [
+       0.002216530987958043,
+       -0.0007386601839471929,
+       0.0011611115545565598,
+       -0.002162694677721677
+      ],
+      "similarity": [
+       [
+        0.7550752439062168,
+        -0.7513203971773765,
+        -0.7532019654631094,
+        0.7528587129182588
+       ],
+       [
+        -0.7581188865709116,
+        0.7566948862119982,
+        0.7574335463959454,
+        -0.7560552908502045
+       ],
+       [
+        -0.7552724025948978,
+        0.7531543808362301,
+        0.7543154923907867,
+        -0.7532715747485285
+       ],
+       [
+        0.7524024397437279,
+        -0.7490566711625165,
+        -0.7508007102773091,
+        0.7502397450660062
+       ]
+      ]
+     },
+     {
+      "layer": 25,
+      "hits": 2,
+      "margins": [
+       1.4781835192876782,
+       -0.0018015526841236307,
+       -0.001608966525813993,
+       0.0015457108003370523
+      ],
+      "similarity": [
+       [
+        0.7396240594359833,
+        -0.7402480681859482,
+        -0.738559459851695,
+        -0.7421006305146258
+       ],
+       [
+        -0.7414200743333954,
+        0.7429321326301926,
+        0.7425970608917505,
+        0.7447336853143163
+       ],
+       [
+        -0.7401558101744184,
+        0.7420857162713159,
+        0.7426253117641786,
+        0.7442342782899926
+       ],
+       [
+        -0.7421408749315681,
+        0.7434581348435203,
+        0.7425863222302871,
+        0.7450038456438574
+       ]
+      ]
+     },
+     {
+      "layer": 26,
+      "hits": 2,
+      "margins": [
+       1.5081841789877484,
+       -1.5089666395037002,
+       0.0022569539092871516,
+       -1.5074783984163704
+      ],
+      "similarity": [
+       [
+        0.7525167324315896,
+        -0.7556674465561588,
+        -0.7567967789685884,
+        -0.7560886497010839
+       ],
+       [
+        0.7507017138639707,
+        -0.7582649256397296,
+        -0.7601144952936709,
+        -0.7583879134978692
+       ],
+       [
+        -0.7476827954169905,
+        0.7564948471936798,
+        0.7587947267316881,
+        0.756537772822401
+       ],
+       [
+        0.7498440524811361,
+        -0.757498436262537,
+        -0.7593913543420101,
+        -0.7576343459352343
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "correct": 5,
+    "total": 12,
+    "permutations": 13824,
+    "p_one_sided": 0.125,
+    "per_layer": [
+     {
+      "layer": 24,
+      "hits": 2,
+      "margins": [
+       0.0019649972949435934,
+       -0.00046171508754988544,
+       0.0008852512234831522,
+       -0.0019257604543125861
+      ],
+      "similarity": [
+       [
+        0.7385102156692764,
+        -0.7351974661467285,
+        -0.7367783004060787,
+        0.7365452183743328
+       ],
+       [
+        -0.7415567683486854,
+        0.7404920630686904,
+        0.7409537781562403,
+        -0.7396937472180715
+       ],
+       [
+        -0.7389242067164024,
+        0.7371745069850911,
+        0.7380597582085743,
+        -0.7371453345146948
+       ],
+       [
+        0.735914893949035,
+        -0.7329399519721427,
+        -0.7344071399197392,
+        0.7339891334947224
+       ]
+      ]
+     },
+     {
+      "layer": 25,
+      "hits": 2,
+      "margins": [
+       1.4904206592115508,
+       -0.002144314782380863,
+       -0.0025685634141825453,
+       0.0019444917947855078
+      ],
+      "similarity": [
+       [
+        0.7469019162988865,
+        -0.7457161504545394,
+        -0.7435187429126643,
+        -0.7479061379928877
+       ],
+       [
+        -0.7501194938238653,
+        0.7497620341915665,
+        0.748827337105422,
+        0.7519063489739474
+       ],
+       [
+        -0.750025518349899,
+        0.750099512975912,
+        0.7499515522950772,
+        0.7525201157092597
+       ],
+       [
+        -0.7492681372179799,
+        0.7487169269554355,
+        0.7472914429064721,
+        0.750661418750221
+       ]
+      ]
+     },
+     {
+      "layer": 26,
+      "hits": 1,
+      "margins": [
+       1.5150672745602236,
+       -1.5251135744836257,
+       -0.0002755469727009352,
+       -1.5242757643042886
+      ],
+      "similarity": [
+       [
+        0.7591400283336435,
+        -0.7570440661351562,
+        -0.7559272462265801,
+        -0.7579469731079932
+       ],
+       [
+        0.7611324850228585,
+        -0.7639810894607671,
+        -0.7636399079240725,
+        -0.7645280857207305
+       ],
+       [
+        -0.7586380552390191,
+        0.762877974655991,
+        0.7630721644865484,
+        0.7633477114592493
+       ],
+       [
+        0.7603843202467027,
+        -0.7633300246051555,
+        -0.7630317945944269,
+        -0.7638914440575859
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "correct": 6,
+    "total": 12,
+    "permutations": 13824,
+    "p_one_sided": 0.020833333333333332,
+    "per_layer": [
+     {
+      "layer": 24,
+      "hits": 2,
+      "margins": [
+       0.003029845078791449,
+       -0.0010492187423055688,
+       0.0014642358096333963,
+       -0.002925404485911942
+      ],
+      "similarity": [
+       [
+        0.7438294464452514,
+        -0.7393531339929708,
+        -0.7415246148558468,
+        0.74079960136646
+       ],
+       [
+        -0.7448437381364637,
+        0.7426221687924438,
+        0.7436713875347494,
+        -0.7419677184091524
+       ],
+       [
+        -0.7422787808733619,
+        0.739390001037186,
+        0.7408542368468194,
+        -0.7394630604157563
+       ],
+       [
+        0.7398048605416594,
+        -0.7357926229156309,
+        -0.737792729820607,
+        0.7368794560557475
+       ]
+      ]
+     },
+     {
+      "layer": 25,
+      "hits": 2,
+      "margins": [
+       1.4929033301748782,
+       -0.0014690752501598237,
+       -0.0013724812412886367,
+       0.0012597960989855217
+      ],
+      "similarity": [
+       [
+        0.7474556277312419,
+        -0.7470623560188077,
+        -0.7454477024436365,
+        -0.7486382322730781
+       ],
+       [
+        -0.7505331268130812,
+        0.7509995487487726,
+        0.7506091654831843,
+        0.7524686239989324
+       ],
+       [
+        -0.7500355934332393,
+        0.7509038112771861,
+        0.7513074769304418,
+        0.7526799581717304
+       ],
+       [
+        -0.7502789726199579,
+        0.7505384150092616,
+        0.7496464128066515,
+        0.7517982111082471
+       ]
+      ]
+     },
+     {
+      "layer": 26,
+      "hits": 2,
+      "margins": [
+       1.5061577396301629,
+       -1.5130219267294012,
+       0.0010879828321852525,
+       -1.5115830191999655
+      ],
+      "similarity": [
+       [
+        0.7540212314553614,
+        -0.7524476327162802,
+        -0.7521365081748015,
+        -0.7530271387728842
+       ],
+       [
+        0.7549062241295547,
+        -0.7581157025998465,
+        -0.7587638361131289,
+        -0.7583683683199873
+       ],
+       [
+        -0.7512315645777387,
+        0.7559120414433061,
+        0.7571762946242238,
+        0.7560883117920385
+       ],
+       [
+        0.7540086105284386,
+        -0.7573022180591679,
+        -0.758016950490132,
+        -0.757574408671527
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "correct": 6,
+    "total": 12,
+    "permutations": 13824,
+    "p_one_sided": 0.036458333333333336,
+    "per_layer": [
+     {
+      "layer": 24,
+      "hits": 3,
+      "margins": [
+       0.0024454685117929476,
+       0.0001887799134724366,
+       0.00020530221293679762,
+       -0.0023789597975267807
+      ],
+      "similarity": [
+       [
+        0.7380195751259928,
+        -0.736480800720372,
+        -0.7373863654229,
+        0.7355741066141999
+       ],
+       [
+        -0.7398399615019751,
+        0.7405119853556196,
+        0.7403232054421471,
+        -0.7375167574973754
+       ],
+       [
+        -0.7374276045051156,
+        0.7374711324495933,
+        0.7376764346625301,
+        -0.735170593846918
+       ],
+       [
+        0.734127661088698,
+        -0.7330140082014536,
+        -0.7337720882546859,
+        0.7317487012911712
+       ]
+      ]
+     },
+     {
+      "layer": 25,
+      "hits": 2,
+      "margins": [
+       1.4691985489045485,
+       -0.0013986437236511717,
+       -0.0015868508555054728,
+       0.0011546257591718012
+      ],
+      "similarity": [
+       [
+        0.7353733662154028,
+        -0.7360869064353617,
+        -0.7338251826891458,
+        -0.7374070058744453
+       ],
+       [
+        -0.7352790559703388,
+        0.7369669414540757,
+        0.7362096343537088,
+        0.7383655851777269
+       ],
+       [
+        -0.7335880926532707,
+        0.7357406544871776,
+        0.7359107995700696,
+        0.737497650425575
+       ],
+       [
+        -0.735477865412631,
+        0.7369204763866156,
+        0.7355386883815802,
+        0.7380751021457874
+       ]
+      ]
+     },
+     {
+      "layer": 26,
+      "hits": 1,
+      "margins": [
+       1.4133146906219962,
+       -1.4230143127873967,
+       -0.0001992683421374597,
+       -1.4237449859890061
+      ],
+      "similarity": [
+       [
+        0.7114891355811294,
+        -0.7018500408757194,
+        -0.701825555040867,
+        -0.7036805108647872
+       ],
+       [
+        0.7139937165294437,
+        -0.709020596257953,
+        -0.7097125932235151,
+        -0.7104960538350648
+       ],
+       [
+        -0.7115472136845974,
+        0.708030344311291,
+        0.7092123304361495,
+        0.709411598778287
+       ],
+       [
+        0.7135618884347362,
+        -0.7086953794678645,
+        -0.7094218189488809,
+        -0.71018309755427
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "correct": 6,
+    "total": 12,
+    "permutations": 13824,
+    "p_one_sided": 0.020833333333333332,
+    "per_layer": [
+     {
+      "layer": 24,
+      "hits": 2,
+      "margins": [
+       0.003167475776678419,
+       -0.0018056771174801423,
+       0.002225173738695574,
+       -0.003093728749276048
+      ],
+      "similarity": [
+       [
+        0.7240518440556203,
+        -0.7176880147010353,
+        -0.7206038986850991,
+        0.7208843682789419
+       ],
+       [
+        -0.7265822569333801,
+        0.7224803593428332,
+        0.7242860364603133,
+        -0.7235276417459265
+       ],
+       [
+        -0.7236755656457344,
+        0.7188797365183232,
+        0.7211049102570187,
+        -0.7206830122473671
+       ],
+       [
+        0.7201546845776465,
+        -0.7142482853183136,
+        -0.7170026464245451,
+        0.7170609558283705
+       ]
+      ]
+     },
+     {
+      "layer": 25,
+      "hits": 2,
+      "margins": [
+       1.495537223963626,
+       -0.001701998442672048,
+       -0.0004783603800248004,
+       0.0013835653933568226
+      ],
+      "similarity": [
+       [
+        0.7473528424305942,
+        -0.7489589690547116,
+        -0.7481843815330319,
+        -0.7506894163882036
+       ],
+       [
+        -0.7475059998585114,
+        0.7500515372329356,
+        0.7507032735142878,
+        0.7517535356756077
+       ],
+       [
+        -0.746060565615682,
+        0.7490979212493818,
+        0.7506542388358554,
+        0.7511325992158802
+       ],
+       [
+        -0.7480215810704081,
+        0.7503045739286661,
+        0.750396785358592,
+        0.7517803507519488
+       ]
+      ]
+     },
+     {
+      "layer": 26,
+      "hits": 2,
+      "margins": [
+       1.3653774574144064,
+       -1.3607483143076844,
+       0.0063354938911276415,
+       -1.3594463417015883
+      ],
+      "similarity": [
+       [
+        0.682464986356012,
+        -0.6829124710583943,
+        -0.6880954201196929,
+        -0.6833062229977924
+       ],
+       [
+        0.6781648733397481,
+        -0.6825834409679363,
+        -0.6885497592661514,
+        -0.6827020789655261
+       ],
+       [
+        -0.6740493237160204,
+        0.6795531553418906,
+        0.6859460340717248,
+        0.6796105401805972
+       ],
+       [
+        0.6774239220508373,
+        -0.6818897258862553,
+        -0.6878921670166986,
+        -0.6820224196507509
+       ]
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,128 @@
+{
+ "time": "2026-12-04 07:37:42",
+ "revisions": {
+  "Yi-6B": "80080be87ec5a0103f643195f2d9003b8068941b",
+  "Yi-9B": "7b7ca5cf23753f488859321e2439dc4bcbc0eca0"
+ },
+ "hf_repo": {
+  "Yi-6B": "01-ai/Yi-6B",
+  "Yi-9B": "01-ai/Yi-9B"
+ },
+ "models": {
+  "Yi-6B": {
+   "dir": "/workspace/models/Yi-6B",
+   "files": {
+    "config.json": {
+     "sha256": "d83b4384262d880318a406a4ab80416eeaa2265c19e96e23bec2762d055351d9",
+     "ok": true,
+     "size": 605,
+     "mtime_ns": 1796369854000000000
+    },
+    "generation_config.json": {
+     "sha256": "9db944b8d40dbe91ed00d5631707a7384877575399274025a9887003f898fafa",
+     "ok": true,
+     "size": 132,
+     "mtime_ns": 1796369778000000000
+    },
+    "model-00001-of-00002.safetensors": {
+     "sha256": "ef83351b38f5b5377283c507015f80c17a79d7e7a4d0b90f5b8f64dd1bb84f5a",
+     "ok": true,
+     "size": 9943068816,
+     "mtime_ns": 1796369794000000000
+    },
+    "model-00002-of-00002.safetensors": {
+     "sha256": "5dd44ffe41b07e5c3ab04fc6a41d8461d45487586a17388e6290aac54568a23c",
+     "ok": true,
+     "size": 2179036016,
+     "mtime_ns": 1796369787000000000
+    },
+    "model.safetensors.index.json": {
+     "sha256": "0860f090dc379e17f263a524e39d8022621e900e34e73b60ca886ae8569254d0",
+     "ok": true,
+     "size": 23950,
+     "mtime_ns": 1796369778000000000
+    },
+    "pytorch_model.bin.index.json": {
+     "sha256": "25962efef0fb364d5b615712098ec7e5436ed4048a44f345d323b3a57cfd8762",
+     "ok": true,
+     "size": 23950,
+     "mtime_ns": 1796369778000000000
+    },
+    "tokenizer.json": {
+     "sha256": "a13ccc285aea27f5e9a98d40e04e330b01d89db6de7af10b013f56eec8eae8a2",
+     "ok": true,
+     "size": 3602758,
+     "mtime_ns": 1796369778000000000
+    },
+    "tokenizer.model": {
+     "sha256": "386c49cf943d71aa110361135338c50e38beeff0a66593480421f37b319e1a39",
+     "ok": true,
+     "size": 1033105,
+     "mtime_ns": 1796369778000000000
+    },
+    "tokenizer_config.json": {
+     "sha256": "80261d812f5b1bfff14b038e71c4ed36adc14b4e44d8e688817dcd8fed9bb8f3",
+     "ok": true,
+     "size": 320,
+     "mtime_ns": 1796369778000000000
+    }
+   },
+   "extra_files": []
+  },
+  "Yi-9B": {
+   "dir": "/workspace/models/Yi-9B",
+   "files": {
+    "config.json": {
+     "sha256": "3c9e44a68c882237a168dbccdf6be3cdf9eb755233c5630ac82fa19e71e68b44",
+     "ok": true,
+     "size": 656,
+     "mtime_ns": 1796369854000000000
+    },
+    "generation_config.json": {
+     "sha256": "687850e21477a02f7e7f5843811d32ed593892c268d9e4e6994ec08366f9d243",
+     "ok": true,
+     "size": 132,
+     "mtime_ns": 1796369795000000000
+    },
+    "model-00001-of-00002.safetensors": {
+     "sha256": "9e28f313f3857add34318a2e9bd38441901cb1278fba6578c6d10e5231ac0e70",
+     "ok": true,
+     "size": 9943068816,
+     "mtime_ns": 1796369812000000000
+    },
+    "model-00002-of-00002.safetensors": {
+     "sha256": "af434a93c07013ced97544bbfe524a6502e4caeabbfe6d750dd3fb6a4d3e4edd",
+     "ok": true,
+     "size": 7715796224,
+     "mtime_ns": 1796369814000000000
+    },
+    "model.safetensors.index.json": {
+     "sha256": "dcd058e6c97f60dbab104d3097734b518f51de6a09bc83c52966e39ed4f60282",
+     "ok": true,
+     "size": 35838,
+     "mtime_ns": 1796369795000000000
+    },
+    "tokenizer.json": {
+     "sha256": "a13ccc285aea27f5e9a98d40e04e330b01d89db6de7af10b013f56eec8eae8a2",
+     "ok": true,
+     "size": 3602758,
+     "mtime_ns": 1796369795000000000
+    },
+    "tokenizer.model": {
+     "sha256": "386c49cf943d71aa110361135338c50e38beeff0a66593480421f37b319e1a39",
+     "ok": true,
+     "size": 1033105,
+     "mtime_ns": 1796369795000000000
+    },
+    "tokenizer_config.json": {
+     "sha256": "80261d812f5b1bfff14b038e71c4ed36adc14b4e44d8e688817dcd8fed9bb8f3",
+     "ok": true,
+     "size": 320,
+     "mtime_ns": 1796369795000000000
+    }
+   },
+   "extra_files": []
+  }
+ },
+ "status": "PASS"
+}

@@ -88,3 +88,35 @@ AI assistants contributed to software, analysis and verification. Rafał Wrona i
 ## License
 
 MIT — see `LICENSE`.
+
+## Yi pool recognition test (Section 5.2, Table 7)
+
+Preregistered TEST in Yi-6B -> Yi-9B (parent layers 24-26, child +16). Pools of six same-layer
+neurons with large FIT direct writes in both models, matched in sign and within 25% in FIT median
+write (16/16/14 pools, 276 neurons). Pools, thresholds, tie rule (strict maximum), primary measure
+(paired ablation-minus-perturbation hit rate per pool) and TEST prompts were committed and tagged
+before the TEST run (lab commit a2b628c). Checkpoint revisions and SHA-256: `results/yi_pool_test/models_verified.json`.
+
+```
+results/yi_pool_test/
+  POOLS_FROZEN.json        frozen pools and decision rules
+  test_panels_fresh.json   TEST prompts (32 per model, disjoint)
+  TEST_RESULT.json         per-pool 6x6 similarity matrices (weighted, raw, raw unoriented,
+                           five matched perturbations each, signed direct write) and summaries
+  neuron_effects.npz       per-neuron margins (9 arms x 32 prompts) and direct writes, both models
+  fit/ pilot/ reproduce12/ logs/ archive_ref/
+scripts/yi_pool_test/      worker, synthetic tests, reproduction scripts
+```
+
+Reproduce Table 7 and the effect comparison (no model needed, ~10 s):
+
+```
+python scripts/yi_pool_test/reproduce_table7.py --root results/yi_pool_test --effects results/yi_pool_test/neuron_effects.npz
+```
+
+Expected: 276/276 copies for all three profiles; perturbations 25.0% / 20.2% / 19.6%; paired
+difference +0.750 [0.728, 0.770] (weighted); signed direct write alone 23.2%; ablation effects
+same sign 249/276, Pearson r = 0.734. Intervals resample pools within layers; pools in one layer
+share perturbation draws and panels, so the intervals are descriptive. Rerunning the worker on the
+models also needs the lab modules it imports (P4 profile code, matched-direction controls, atlas)
+and the archive reference arrays (about 196 MB, not included).
