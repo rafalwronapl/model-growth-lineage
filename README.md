@@ -120,3 +120,7 @@ same sign 249/276, Pearson r = 0.734. Intervals resample pools within layers; po
 share perturbation draws and panels, so the intervals are descriptive. Rerunning the worker on the
 models also needs the lab modules it imports (P4 profile code, matched-direction controls, atlas)
 and the archive reference arrays (about 196 MB, not included).
+
+## Exploratory follow-up data
+
+The [December 5 follow-up](results/followup_2026-12-05/) includes the Yi and SOLAR step-zero comparisons, the growth pilot through 10M tokens, the Bielik activation summaries, and the script for reproducing the clone-share table.

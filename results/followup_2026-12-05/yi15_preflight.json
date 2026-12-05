@@ -1,0 +1,80 @@
+{
+  "revisions": [
+    "80080be87ec5a0103f643195f2d9003b8068941b",
+    "157a3d77ab5a8a8f079510eaa25169b547481f06"
+  ],
+  "tokenizer_sha256": [
+    "a13ccc285aea27f5e9a98d40e04e330b01d89db6de7af10b013f56eec8eae8a2",
+    "a13ccc285aea27f5e9a98d40e04e330b01d89db6de7af10b013f56eec8eae8a2"
+  ],
+  "prompts": [
+    128,
+    128
+  ],
+  "completed": [
+    256,
+    256
+  ],
+  "answer_ids": [
+    [
+      [
+        3674
+      ],
+      [
+        5236
+      ]
+    ],
+    [
+      [
+        3674
+      ],
+      [
+        5236
+      ]
+    ]
+  ],
+  "coordinate_sample": [
+    {
+      "layer": 24,
+      "projection": "gate",
+      "matches": 64,
+      "n": 64,
+      "median_same_index": 0.910347580909729
+    },
+    {
+      "layer": 24,
+      "projection": "up",
+      "matches": 64,
+      "n": 64,
+      "median_same_index": 0.9149831533432007
+    },
+    {
+      "layer": 25,
+      "projection": "gate",
+      "matches": 64,
+      "n": 64,
+      "median_same_index": 0.9125789403915405
+    },
+    {
+      "layer": 25,
+      "projection": "up",
+      "matches": 64,
+      "n": 64,
+      "median_same_index": 0.914154052734375
+    },
+    {
+      "layer": 26,
+      "projection": "gate",
+      "matches": 64,
+      "n": 64,
+      "median_same_index": 0.9119775295257568
+    },
+    {
+      "layer": 26,
+      "projection": "up",
+      "matches": 64,
+      "n": 64,
+      "median_same_index": 0.9144386053085327
+    }
+  ]
+}
